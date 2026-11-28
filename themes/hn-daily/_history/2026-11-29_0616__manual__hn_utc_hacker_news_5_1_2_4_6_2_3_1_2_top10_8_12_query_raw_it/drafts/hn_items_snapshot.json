@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-28T22:58:24.782108+00:00",
+  "window": {
+    "after": "2026-11-28T00:00:00+00:00",
+    "before": "2026-11-29T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "829424",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "author": "nolist_policy",
+      "points": 861,
+      "comments": 362,
+      "published_at": "2026-11-28T11:42:26+00:00"
+    },
+    {
+      "id": "829496",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "author": "abedelez",
+      "points": 827,
+      "comments": 280,
+      "published_at": "2026-11-28T10:37:40+00:00"
+    },
+    {
+      "id": "829521",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "author": "DeepLogin",
+      "points": 814,
+      "comments": 353,
+      "published_at": "2026-11-28T11:51:27+00:00"
+    },
+    {
+      "id": "829015",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "author": "nreece",
+      "points": 523,
+      "comments": 138,
+      "published_at": "2026-11-28T03:19:20+00:00"
+    },
+    {
+      "id": "829281",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "author": "ultraficial",
+      "points": 292,
+      "comments": 152,
+      "published_at": "2026-11-28T03:49:21+00:00"
+    },
+    {
+      "id": "828966",
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "author": "bpierre",
+      "points": 228,
+      "comments": 266,
+      "published_at": "2026-11-28T02:03:25+00:00"
+    },
+    {
+      "id": "829497",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "author": "homarp",
+      "points": 220,
+      "comments": 61,
+      "published_at": "2026-11-28T11:57:04+00:00"
+    },
+    {
+      "id": "828932",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "author": "Tiwariparth6165",
+      "points": 205,
+      "comments": 165,
+      "published_at": "2026-11-28T01:32:56+00:00"
+    },
+    {
+      "id": "829495",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "author": "doppp",
+      "points": 202,
+      "comments": 80,
+      "published_at": "2026-11-28T09:54:19+00:00"
+    },
+    {
+      "id": "829701",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "author": "floitsch",
+      "points": 175,
+      "comments": 24,
+      "published_at": "2026-11-28T17:53:02+00:00"
+    },
+    {
+      "id": "829515",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "author": "BaudouinVH",
+      "points": 131,
+      "comments": 49,
+      "published_at": "2026-11-28T12:50:15+00:00"
+    },
+    {
+      "id": "829816",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "author": "eiiot",
+      "points": 83,
+      "comments": 35,
+      "published_at": "2026-11-28T20:19:37+00:00"
+    },
+    {
+      "id": "829781",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "author": "tombakerbuilds",
+      "points": 81,
+      "comments": 41,
+      "published_at": "2026-11-28T20:07:37+00:00"
+    },
+    {
+      "id": "829723",
+      "title": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "author": "hashbig",
+      "points": 68,
+      "comments": 23,
+      "published_at": "2026-11-28T17:45:23+00:00"
+    },
+    {
+      "id": "828931",
+      "title": "Alaska seized his plane over some beers. He is asking the Supreme Court for help",
+      "url": "https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/",
+      "author": "motionlessveloc",
+      "points": 67,
+      "comments": 72,
+      "published_at": "2026-11-28T01:20:16+00:00"
+    },
+    {
+      "id": "829752",
+      "title": "5.0 Earthquake West of LA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "author": "dboreham",
+      "points": 58,
+      "comments": 16,
+      "published_at": "2026-11-28T17:53:53+00:00"
+    },
+    {
+      "id": "829700",
+      "title": "GTA 6 Graphics Rendering: What We Know So Far",
+      "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+      "author": "bhouston",
+      "points": 57,
+      "comments": 54,
+      "published_at": "2026-11-28T16:35:03+00:00"
+    },
+    {
+      "id": "829644",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "author": "tosh",
+      "points": 51,
+      "comments": 17,
+      "published_at": "2026-11-28T15:55:54+00:00"
+    },
+    {
+      "id": "829409",
+      "title": "FastLanes: Next-gen File Format [pdf]",
+      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+      "author": "todsacerdoti",
+      "points": 48,
+      "comments": 6,
+      "published_at": "2026-11-28T06:14:21+00:00"
+    },
+    {
+      "id": "829595",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "author": "machinerychorus",
+      "points": 46,
+      "comments": 8,
+      "published_at": "2026-11-28T14:52:45+00:00"
+    },
+    {
+      "id": "829594",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "author": "pretext",
+      "points": 45,
+      "comments": 45,
+      "published_at": "2026-11-28T14:42:41+00:00"
+    },
+    {
+      "id": "829083",
+      "title": "Poland signs contract with Palantir worth $300M over 5 years",
+      "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+      "author": "danielam",
+      "points": 44,
+      "comments": 9,
+      "published_at": "2026-11-28T00:32:39+00:00"
+    },
+    {
+      "id": "829732",
+      "title": "Patrick Collison you are WRONG about street furniture!!!",
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "author": "BenPace",
+      "points": 44,
+      "comments": 26,
+      "published_at": "2026-11-28T17:49:13+00:00"
+    },
+    {
+      "id": "829638",
+      "title": "Google will soon share Android developers' addresses publicly",
+      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "author": "gvieri",
+      "points": 41,
+      "comments": 14,
+      "published_at": "2026-11-28T14:23:44+00:00"
+    },
+    {
+      "id": "829615",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "author": "RiccardoSottini",
+      "points": 39,
+      "comments": 37,
+      "published_at": "2026-11-28T14:09:39+00:00"
+    },
+    {
+      "id": "829034",
+      "title": "Claude silently added rules to ignore users skintone preferences in our app",
+      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+      "author": "doctoboggan",
+      "points": 38,
+      "comments": 18,
+      "published_at": "2026-11-28T03:55:15+00:00"
+    },
+    {
+      "id": "829568",
+      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+      "url": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+      "author": "bookofjoe",
+      "points": 38,
+      "comments": 79,
+      "published_at": "2026-11-28T13:21:21+00:00"
+    },
+    {
+      "id": "829686",
+      "title": "Computer Disease",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "author": "jvanderbot",
+      "points": 37,
+      "comments": 12,
+      "published_at": "2026-11-28T17:12:25+00:00"
+    },
+    {
+      "id": "829373",
+      "title": "Goodbye, World: The End of Programmers",
+      "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+      "author": "variety8675",
+      "points": 36,
+      "comments": 38,
+      "published_at": "2026-11-28T06:39:53+00:00"
+    },
+    {
+      "id": "829494",
+      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "author": "kkm",
+      "points": 35,
+      "comments": 11,
+      "published_at": "2026-11-28T00:16:59+00:00"
+    },
+    {
+      "id": "829834",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "author": "firloop",
+      "points": 35,
+      "comments": 24,
+      "published_at": "2026-11-28T18:57:47+00:00"
+    },
+    {
+      "id": "829593",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "author": "abijahkaj",
+      "points": 34,
+      "comments": 20,
+      "published_at": "2026-11-28T14:06:19+00:00"
+    },
+    {
+      "id": "829640",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "author": "coryalthoff",
+      "points": 34,
+      "comments": 93,
+      "published_at": "2026-11-28T16:09:11+00:00"
+    },
+    {
+      "id": "829639",
+      "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+      "url": "https://www.cbc.ca/lite/story/9.7438910",
+      "author": "DeepLogin",
+      "points": 33,
+      "comments": 31,
+      "published_at": "2026-11-28T15:55:42+00:00"
+    },
+    {
+      "id": "829423",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "author": "tempestn",
+      "points": 30,
+      "comments": 0,
+      "published_at": "2026-11-28T06:43:19+00:00"
+    },
+    {
+      "id": "829742",
+      "title": "The Last Thing They Said",
+      "url": "https://socialhome.network/content/31594834",
+      "author": "ColinWright",
+      "points": 29,
+      "comments": 4,
+      "published_at": "2026-11-28T16:20:35+00:00"
+    },
+    {
+      "id": "829384",
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "author": "mtford",
+      "points": 28,
+      "comments": 6,
+      "published_at": "2026-11-28T05:42:49+00:00"
+    },
+    {
+      "id": "829835",
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "author": "gmays",
+      "points": 28,
+      "comments": 5,
+      "published_at": "2026-11-28T20:03:12+00:00"
+    },
+    {
+      "id": "829827",
+      "title": "At YC Startup School, No One Cares About Anything",
+      "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+      "author": "arnavs",
+      "points": 27,
+      "comments": 7,
+      "published_at": "2026-11-28T20:09:15+00:00"
+    },
+    {
+      "id": "829815",
+      "title": "1984 Hosting services are currently being brought back online",
+      "url": "https://1984.hosting/",
+      "author": "Bender",
+      "points": 24,
+      "comments": 4,
+      "published_at": "2026-11-28T17:11:34+00:00"
+    },
+    {
+      "id": "829567",
+      "title": "Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice",
+      "url": "https://dev.ua/en/news/durov-1795852825",
+      "author": "syrgian",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2026-11-28T10:24:43+00:00"
+    },
+    {
+      "id": "829603",
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "author": "emersonrsantos",
+      "points": 23,
+      "comments": 2,
+      "published_at": "2026-11-28T13:17:39+00:00"
+    },
+    {
+      "id": "829613",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "author": "nathan_f77",
+      "points": 23,
+      "comments": 14,
+      "published_at": "2026-11-28T08:37:09+00:00"
+    },
+    {
+      "id": "829637",
+      "title": "The Comfortable Life Is Killing You",
+      "url": "https://poeticoutlaws.substack.com/p/the-comfortable-life-is-killing-you",
+      "author": "erenon",
+      "points": 23,
+      "comments": 12,
+      "published_at": "2026-11-28T13:22:25+00:00"
+    },
+    {
+      "id": "829808",
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "url": "https://elliotbonneville.com/a-715-painting/",
+      "author": "elliotbnvl",
+      "points": 23,
+      "comments": 19,
+      "published_at": "2026-11-28T19:55:00+00:00"
+    },
+    {
+      "id": "829838",
+      "title": "Jared Kushner’s interview reveals naive bias in handling of Putin’s aggression",
+      "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
+      "author": "hbarka",
+      "points": 23,
+      "comments": 6,
+      "published_at": "2026-11-28T20:45:31+00:00"
+    },
+    {
+      "id": "829592",
+      "title": "Hackers breach Erlang and Elixir package manager",
+      "url": "https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/",
+      "author": "turbocon",
+      "points": 22,
+      "comments": 2,
+      "published_at": "2026-11-28T03:39:09+00:00"
+    },
+    {
+      "id": "829845",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "author": "haunter",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-11-28T20:10:36+00:00"
+    },
+    {
+      "id": "829773",
+      "title": "What the Richest Man Did to the Poorest Children",
+      "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
+      "author": "esalman",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-11-28T15:17:18+00:00"
+    },
+    {
+      "id": "829780",
+      "title": "沙特领导的联军",
+      "url": "https://t.me/Financial_Express/3662237",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:23:22+00:00"
+    },
+    {
+      "id": "829782",
+      "title": "美国地质调查局",
+      "url": "https://t.me/Financial_Express/3662238",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:28:22+00:00"
+    },
+    {
+      "id": "829783",
+      "title": "雪佛龙",
+      "url": "https://t.me/Financial_Express/3662239",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:30:43+00:00"
+    },
+    {
+      "id": "829784",
+      "title": "雪佛龙",
+      "url": "https://t.me/Financial_Express/3662240",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:31:22+00:00"
+    },
+    {
+      "id": "829799",
+      "title": "特朗普家族支持的 World Liberty",
+      "url": "https://t.me/Financial_Express/3662241",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:34:02+00:00"
+    },
+    {
+      "id": "829800",
+      "title": "阿根廷政府",
+      "url": "https://t.me/Financial_Express/3662242",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:35:22+00:00"
+    },
+    {
+      "id": "829801",
+      "title": "阿根廷政府表示，将对另外五家实体实施制裁，因其持有福克兰群岛石油公司的股份。",
+      "url": "https://t.me/Financial_Express/3662243",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:35:42+00:00"
+    },
+    {
+      "id": "829802",
+      "title": "“美国高考”SAT 的主办方美国大学理事会（College Board）表示，针对该机构的网络攻击导致用户数据外泄。",
+      "url": "https://t.me/Financial_Express/3662244",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:39:22+00:00"
+    },
+    {
+      "id": "829803",
+      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+      "author": "Aaron Boxerman",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:43:02+00:00"
+    },
+    {
+      "id": "829804",
+      "title": "据韩联社",
+      "url": "https://t.me/Financial_Express/3662245",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:44:22+00:00"
+    },
+    {
+      "id": "829805",
+      "title": "洛杉矶市长",
+      "url": "https://t.me/Financial_Express/3662246",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:44:42+00:00"
+    },
+    {
+      "id": "829806",
+      "title": "洛杉矶市长",
+      "url": "https://t.me/Financial_Express/3662247",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:46:42+00:00"
+    },
+    {
+      "id": "829807",
+      "title": "美国陆军寻求将下属军事基地转型为 AI 数据中心选址",
+      "url": "https://t.me/Financial_Express/3662248",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:52:22+00:00"
+    },
+    {
+      "id": "829809",
+      "title": "Afghan school rocked by deadly blast",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:41:24+00:00"
+    },
+    {
+      "id": "829810",
+      "title": "据韩联社",
+      "url": "https://t.me/Financial_Express/3662249",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:00:02+00:00"
+    },
+    {
+      "id": "829811",
+      "title": "据华盛顿邮报",
+      "url": "https://t.me/Financial_Express/3662250",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:04:22+00:00"
+    },
+    {
+      "id": "829812",
+      "title": "美国媒体",
+      "url": "https://t.me/Financial_Express/3662251",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:04:22+00:00"
+    },
+    {
+      "id": "829813",
+      "title": "美国媒体：伊朗利用星链协助对美国发动袭",
+      "url": "https://t.me/Financial_Express/3662252",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:06:42+00:00"
+    },
+    {
+      "id": "829814",
+      "title": "美媒：伊朗曾利用“星链”支持针对美军的袭击",
+      "url": "https://t.me/Financial_Express/3662253",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:10:42+00:00"
+    },
+    {
+      "id": "829817",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T20:47:34+00:00"
+    },
+    {
+      "id": "829818",
+      "title": "洛杉矶市长",
+      "url": "https://t.me/Financial_Express/3662254",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:27:22+00:00"
+    },
+    {
+      "id": "829819",
+      "title": "洛杉矶市长",
+      "url": "https://t.me/Financial_Express/3662255",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:27:23+00:00"
+    },
+    {
+      "id": "829820",
+      "title": "洛杉矶市长",
+      "url": "https://t.me/Financial_Express/3662256",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:27:23+00:00"
+    },
+    {
+      "id": "829821",
+      "title": "据伊朗学生通讯社",
+      "url": "https://t.me/Financial_Express/3662257",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:27:42+00:00"
+    },
+    {
+      "id": "829822",
+      "title": "伊朗军队",
+      "url": "https://t.me/Financial_Express/3662258",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:28:02+00:00"
+    },
+    {
+      "id": "829823",
+      "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+      "url": "https://t.me/Financial_Express/3662259",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:31:02+00:00"
+    },
+    {
+      "id": "829824",
+      "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+      "url": "https://t.me/Financial_Express/3662260",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:31:03+00:00"
+    },
+    {
+      "id": "829825",
+      "title": "NuScale Power (SMR) Faces A Class Action, Is The Discount Enough?",
+      "url": "https://longbridge.cn/news/307104226",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:21:30+00:00"
+    },
+    {
+      "id": "829826",
+      "title": "SpaceX (SPCX) Will Grant Two Shares A Year To Every American Child",
+      "url": "https://longbridge.cn/news/307104389",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:29:00+00:00"
+    },
+    {
+      "id": "829828",
+      "title": "伊朗称一油轮在霍尔木兹海峡以东海域触雷起火",
+      "url": "https://t.me/Financial_Express/3662261",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:37:42+00:00"
+    },
+    {
+      "id": "829829",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:34:07+00:00"
+    },
+    {
+      "id": "829830",
+      "title": "伊朗称一油轮在霍尔木兹海峡以东海域触雷起火",
+      "url": "https://t.me/Financial_Express/3662262",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:44:22+00:00"
+    },
+    {
+      "id": "829831",
+      "title": "伊拉克国家安全顾问与伊朗国家安全委员会秘书讨论安全协议。",
+      "url": "https://t.me/Financial_Express/3662263",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:51:02+00:00"
+    },
+    {
+      "id": "829832",
+      "title": "伊拉克国家安全顾问",
+      "url": "https://t.me/Financial_Express/3662264",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:51:22+00:00"
+    },
+    {
+      "id": "829833",
+      "title": "八国外长呼吁巴勒斯坦于 2027 年第一季度举行选举",
+      "url": "https://t.me/Financial_Express/3662265",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T21:55:22+00:00"
+    },
+    {
+      "id": "829836",
+      "title": "八国外长呼吁巴勒斯坦于 2027 年第一季度举行选举",
+      "url": "https://t.me/Financial_Express/3662266",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:03:02+00:00"
+    },
+    {
+      "id": "829837",
+      "title": "今年 1 月至 10 月，韩国电动化车辆（包括纯电动汽车、混合动力汽车和氢燃料电池汽车）的新车注册量达到 807,829 辆，较去年同期（676,446 辆）增长了 19.4%。如果这一趋势持续至今年年底，那么韩国电动汽车年度新车注册量极有",
+      "url": "https://t.me/Financial_Express/3662267",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:10:22+00:00"
+    },
+    {
+      "id": "829839",
+      "title": "德专家提议“对华出售大众”引关注",
+      "url": "https://t.me/Financial_Express/3662268",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:14:22+00:00"
+    },
+    {
+      "id": "829840",
+      "title": "沙特民防部门",
+      "url": "https://t.me/Financial_Express/3662269",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:19:02+00:00"
+    },
+    {
+      "id": "829841",
+      "title": "沙特民防部门",
+      "url": "https://t.me/Financial_Express/3662270",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:20:02+00:00"
+    },
+    {
+      "id": "829842",
+      "title": "沙特主导联军称对也门胡塞武装实施军事反击",
+      "url": "https://t.me/Financial_Express/3662271",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:21:22+00:00"
+    },
+    {
+      "id": "829844",
+      "title": "沙特民防部门表示，阿赫萨和布盖格地区的危险已经过去。",
+      "url": "https://t.me/Financial_Express/3662272",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:23:22+00:00"
+    },
+    {
+      "id": "829846",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:00:22+00:00"
+    },
+    {
+      "id": "829847",
+      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:01:23+00:00"
+    },
+    {
+      "id": "829848",
+      "title": "海湾合作委员会秘书长",
+      "url": "https://t.me/Financial_Express/3662273",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:29:42+00:00"
+    },
+    {
+      "id": "829849",
+      "title": "海湾合作委员会秘书长",
+      "url": "https://t.me/Financial_Express/3662274",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:30:02+00:00"
+    },
+    {
+      "id": "829850",
+      "title": "阿联酋宣布声援巴林王国，并谴责在贝鲁特举行的会议上发表的攻击性言论和指控。",
+      "url": "https://t.me/Financial_Express/3662275",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:30:03+00:00"
+    },
+    {
+      "id": "829851",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+      "author": "Jasmine Garsd",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:30:32+00:00"
+    },
+    {
+      "id": "829852",
+      "title": "以军加大打击哈马斯力度 美方施压落实停火 加沙污染严重传染病蔓延",
+      "url": "https://t.me/Financial_Express/3662276",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:36:22+00:00"
+    },
+    {
+      "id": "829853",
+      "title": "市场资讯",
+      "url": "https://t.me/Financial_Express/3662277",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:44:22+00:00"
+    },
+    {
+      "id": "829855",
+      "title": "Monolithic Power Systems Stock Q3 Earnings Beat On AI Data Center Demand",
+      "url": "https://longbridge.cn/news/307104726",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-28T22:19:06+00:00"
+    }
+  ]
+}
