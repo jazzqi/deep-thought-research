@@ -4,8 +4,8 @@ slug: hn-daily
 status: active
 lead_agent: tech_generalist
 created: 2026-08-15
-updated: 2026-11-29T06:58:24+08:00
-revision: 2026-11-29T06:58:24+08:00
+updated: 2026-11-29T08:36:58+08:00
+revision: 2026-11-29T08:36:58+08:00
 sources: []
 ---
 # HN 书摘 · 每日扫描快报
