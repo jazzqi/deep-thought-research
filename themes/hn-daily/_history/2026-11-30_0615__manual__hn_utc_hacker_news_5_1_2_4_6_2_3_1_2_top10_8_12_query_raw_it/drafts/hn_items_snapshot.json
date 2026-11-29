@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-29T22:34:17.242327+00:00",
+  "window": {
+    "after": "2026-11-29T00:00:00+00:00",
+    "before": "2026-11-30T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "830509",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "author": "tarr11",
+      "points": 542,
+      "comments": 344,
+      "published_at": "2026-11-29T14:01:07+00:00"
+    },
+    {
+      "id": "830402",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "author": "bloopernova",
+      "points": 502,
+      "comments": 251,
+      "published_at": "2026-11-29T10:46:31+00:00"
+    },
+    {
+      "id": "830033",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "author": "ChrisArchitect",
+      "points": 440,
+      "comments": 130,
+      "published_at": "2026-11-29T02:24:23+00:00"
+    },
+    {
+      "id": "830342",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "author": "Alien1Being",
+      "points": 407,
+      "comments": 364,
+      "published_at": "2026-11-29T08:41:43+00:00"
+    },
+    {
+      "id": "830092",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "author": "xadz",
+      "points": 224,
+      "comments": 104,
+      "published_at": "2026-11-29T01:14:32+00:00"
+    },
+    {
+      "id": "830702",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "author": "amaccuish",
+      "points": 224,
+      "comments": 82,
+      "published_at": "2026-11-29T18:35:02+00:00"
+    },
+    {
+      "id": "830225",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "author": "peter_d_sherman",
+      "points": 166,
+      "comments": 52,
+      "published_at": "2026-11-29T06:58:25+00:00"
+    },
+    {
+      "id": "830476",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "author": "frostbyte7",
+      "points": 166,
+      "comments": 69,
+      "published_at": "2026-11-29T12:51:39+00:00"
+    },
+    {
+      "id": "830384",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "author": "romania1",
+      "points": 150,
+      "comments": 71,
+      "published_at": "2026-11-29T08:37:49+00:00"
+    },
+    {
+      "id": "830074",
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "author": "heavensteeth",
+      "points": 124,
+      "comments": 53,
+      "published_at": "2026-11-29T01:10:45+00:00"
+    },
+    {
+      "id": "830205",
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "author": "Olshansky",
+      "points": 115,
+      "comments": 18,
+      "published_at": "2026-11-29T03:42:13+00:00"
+    },
+    {
+      "id": "829972",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "author": "remywang",
+      "points": 98,
+      "comments": 19,
+      "published_at": "2026-11-29T00:09:06+00:00"
+    },
+    {
+      "id": "830511",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "author": "whatisthiseven",
+      "points": 90,
+      "comments": 86,
+      "published_at": "2026-11-29T13:43:04+00:00"
+    },
+    {
+      "id": "830167",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "author": "xenophonf",
+      "points": 87,
+      "comments": 28,
+      "published_at": "2026-11-29T05:43:28+00:00"
+    },
+    {
+      "id": "830533",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "author": "robin_reala",
+      "points": 80,
+      "comments": 23,
+      "published_at": "2026-11-29T13:02:00+00:00"
+    },
+    {
+      "id": "830625",
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "author": "hvp1621",
+      "points": 77,
+      "comments": 18,
+      "published_at": "2026-11-29T17:12:02+00:00"
+    },
+    {
+      "id": "830520",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "author": "mpweiher",
+      "points": 74,
+      "comments": 53,
+      "published_at": "2026-11-29T11:37:24+00:00"
+    },
+    {
+      "id": "830844",
+      "title": "I Fucking Hate Snaps",
+      "url": "https://ifuckinghatesnaps.com/",
+      "author": "kennydale",
+      "points": 74,
+      "comments": 43,
+      "published_at": "2026-11-29T20:53:05+00:00"
+    },
+    {
+      "id": "830617",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "author": "DeepLogin",
+      "points": 71,
+      "comments": 19,
+      "published_at": "2026-11-29T16:24:27+00:00"
+    },
+    {
+      "id": "829949",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "author": "vismit2000",
+      "points": 70,
+      "comments": 67,
+      "published_at": "2026-11-29T00:57:07+00:00"
+    },
+    {
+      "id": "830777",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "author": "bifftastic",
+      "points": 64,
+      "comments": 39,
+      "published_at": "2026-11-29T19:54:02+00:00"
+    },
+    {
+      "id": "830866",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "author": "nettlin",
+      "points": 63,
+      "comments": 11,
+      "published_at": "2026-11-29T21:46:02+00:00"
+    },
+    {
+      "id": "830659",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "author": "basilgohar",
+      "points": 61,
+      "comments": 24,
+      "published_at": "2026-11-29T17:26:09+00:00"
+    },
+    {
+      "id": "830309",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "author": "MrBuddyCasino",
+      "points": 59,
+      "comments": 20,
+      "published_at": "2026-11-29T08:00:29+00:00"
+    },
+    {
+      "id": "830745",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "author": "Curiositry",
+      "points": 59,
+      "comments": 16,
+      "published_at": "2026-11-29T18:03:47+00:00"
+    },
+    {
+      "id": "830166",
+      "title": "An Update from Lapham's Quarterly",
+      "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "author": "m-hodges",
+      "points": 52,
+      "comments": 4,
+      "published_at": "2026-11-29T05:08:56+00:00"
+    },
+    {
+      "id": "830174",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "author": "petabyt",
+      "points": 52,
+      "comments": 31,
+      "published_at": "2026-11-29T04:52:21+00:00"
+    },
+    {
+      "id": "830214",
+      "title": "Schneier: Recent outages have economic causes",
+      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "author": "Skyfall106",
+      "points": 51,
+      "comments": 11,
+      "published_at": "2026-11-29T05:35:06+00:00"
+    },
+    {
+      "id": "830660",
+      "title": "Microplastics in Household Dust",
+      "url": "https://idw-online.de/en/news881452",
+      "author": "randycupertino",
+      "points": 47,
+      "comments": 54,
+      "published_at": "2026-11-29T17:48:42+00:00"
+    },
+    {
+      "id": "830602",
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "author": "mishana4life",
+      "points": 42,
+      "comments": 31,
+      "published_at": "2026-11-29T15:38:02+00:00"
+    },
+    {
+      "id": "830494",
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "author": "tosh",
+      "points": 41,
+      "comments": 13,
+      "published_at": "2026-11-29T10:27:46+00:00"
+    },
+    {
+      "id": "830636",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "author": "madflojo",
+      "points": 41,
+      "comments": 6,
+      "published_at": "2026-11-29T17:02:54+00:00"
+    },
+    {
+      "id": "830213",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "author": "nathan_f77",
+      "points": 37,
+      "comments": 51,
+      "published_at": "2026-11-29T04:43:45+00:00"
+    },
+    {
+      "id": "830722",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "author": "ryanedennis",
+      "points": 37,
+      "comments": 1,
+      "published_at": "2026-11-29T18:28:11+00:00"
+    },
+    {
+      "id": "830152",
+      "title": "The US trade gap more than doubled in the last 12 months",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
+      "author": "mandeepj",
+      "points": 36,
+      "comments": 19,
+      "published_at": "2026-11-29T03:28:51+00:00"
+    },
+    {
+      "id": "830669",
+      "title": "Building an Unpopular World",
+      "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+      "author": "Luc",
+      "points": 32,
+      "comments": 41,
+      "published_at": "2026-11-29T17:19:13+00:00"
+    },
+    {
+      "id": "830793",
+      "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+      "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+      "author": "prmph",
+      "points": 32,
+      "comments": 1,
+      "published_at": "2026-11-29T20:11:53+00:00"
+    },
+    {
+      "id": "830683",
+      "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+      "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+      "author": "edent",
+      "points": 31,
+      "comments": 7,
+      "published_at": "2026-11-29T13:58:22+00:00"
+    },
+    {
+      "id": "830151",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "author": "qtqtqt",
+      "points": 29,
+      "comments": 10,
+      "published_at": "2026-11-29T02:49:46+00:00"
+    },
+    {
+      "id": "830106",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "author": "webbrain-one",
+      "points": 28,
+      "comments": 13,
+      "published_at": "2026-11-29T02:52:45+00:00"
+    },
+    {
+      "id": "830429",
+      "title": "Not your typical DNS hosting",
+      "url": "https://dns.kitchen/",
+      "author": "linsomniac",
+      "points": 28,
+      "comments": 3,
+      "published_at": "2026-11-29T02:02:08+00:00"
+    },
+    {
+      "id": "830746",
+      "title": "A curated selection of Arc-inspired browsers",
+      "url": "https://arclikes.com",
+      "author": "lnrd",
+      "points": 27,
+      "comments": 15,
+      "published_at": "2026-11-29T18:35:45+00:00"
+    },
+    {
+      "id": "830805",
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "author": "nomilk",
+      "points": 26,
+      "comments": 3,
+      "published_at": "2026-11-29T19:27:42+00:00"
+    },
+    {
+      "id": "830858",
+      "title": "Software Is Dead, Dying, or on Notice",
+      "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+      "author": "grork",
+      "points": 26,
+      "comments": 25,
+      "published_at": "2026-11-29T21:17:55+00:00"
+    },
+    {
+      "id": "830599",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "author": "ulicaki8991",
+      "points": 25,
+      "comments": 20,
+      "published_at": "2026-11-29T14:06:26+00:00"
+    },
+    {
+      "id": "830616",
+      "title": "Statement by the Cryptography Incident Review Group",
+      "url": "https://cirg.org/statements/1/",
+      "author": "jbegley",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-11-29T12:58:27+00:00"
+    },
+    {
+      "id": "830684",
+      "title": "I Like Working on Hard Problems",
+      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+      "author": "HipstaJules",
+      "points": 25,
+      "comments": 14,
+      "published_at": "2026-11-29T14:43:03+00:00"
+    },
+    {
+      "id": "830685",
+      "title": "A portable SCTP userland stack",
+      "url": "https://github.com/sctplab/usrsctp",
+      "author": "mococa",
+      "points": 25,
+      "comments": 13,
+      "published_at": "2026-11-29T15:51:41+00:00"
+    },
+    {
+      "id": "830701",
+      "title": "Democrats to target tax loophole beloved by US tech billionaires",
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+      "author": "Betelbuddy",
+      "points": 25,
+      "comments": 0,
+      "published_at": "2026-11-29T16:18:01+00:00"
+    },
+    {
+      "id": "830057",
+      "title": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
+      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
+      "author": "gnabgib",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-11-29T00:03:16+00:00"
+    },
+    {
+      "id": "830558",
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "author": "avancemos",
+      "points": 22,
+      "comments": 35,
+      "published_at": "2026-11-29T14:14:59+00:00"
+    },
+    {
+      "id": "830741",
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "author": "bazzmt",
+      "points": 22,
+      "comments": 5,
+      "published_at": "2026-11-29T15:19:14+00:00"
+    },
+    {
+      "id": "830615",
+      "title": "Millions of Children Are Losing Food Stamps",
+      "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+      "author": "ParentiSoundSys",
+      "points": 21,
+      "comments": 12,
+      "published_at": "2026-11-29T16:13:56+00:00"
+    },
+    {
+      "id": "830649",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "author": "wanderingjew",
+      "points": 21,
+      "comments": 11,
+      "published_at": "2026-11-29T16:32:52+00:00"
+    },
+    {
+      "id": "830782",
+      "title": "Have You Tried Using Your Agent?",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "author": "Curiositry",
+      "points": 21,
+      "comments": 15,
+      "published_at": "2026-11-29T18:04:50+00:00"
+    },
+    {
+      "id": "830794",
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "author": "Indian_in_US",
+      "points": 21,
+      "comments": 9,
+      "published_at": "2026-11-29T20:16:21+00:00"
+    },
+    {
+      "id": "830816",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "author": "rbanffy",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-11-29T16:37:15+00:00"
+    },
+    {
+      "id": "830601",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "author": "g_host56",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-11-29T04:05:39+00:00"
+    },
+    {
+      "id": "830781",
+      "title": "A Clear Case of Treason",
+      "url": "https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink",
+      "author": "lksugarman",
+      "points": 20,
+      "comments": 11,
+      "published_at": "2026-11-29T15:23:22+00:00"
+    },
+    {
+      "id": "830792",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "author": "valliveeti",
+      "points": 20,
+      "comments": 20,
+      "published_at": "2026-11-29T18:35:17+00:00"
+    },
+    {
+      "id": "830826",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662893",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:37:02+00:00"
+    },
+    {
+      "id": "830827",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662894",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:38:42+00:00"
+    },
+    {
+      "id": "830828",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662895",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:39:22+00:00"
+    },
+    {
+      "id": "830829",
+      "title": "西班牙人民党宣布赢得议会选举",
+      "url": "https://t.me/Financial_Express/3662896",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:39:42+00:00"
+    },
+    {
+      "id": "830830",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662897",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:40:22+00:00"
+    },
+    {
+      "id": "830831",
+      "title": "美国媒体",
+      "url": "https://t.me/Financial_Express/3662898",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:40:42+00:00"
+    },
+    {
+      "id": "830832",
+      "title": "SpaceX 与特斯拉正在商讨换股比例。",
+      "url": "https://t.me/Financial_Express/3662899",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:42:02+00:00"
+    },
+    {
+      "id": "830833",
+      "title": "SpaceX 和特斯拉接近合并 目前重点敲定换股比例",
+      "url": "https://t.me/Financial_Express/3662900",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:44:02+00:00"
+    },
+    {
+      "id": "830834",
+      "title": "在被问及泽连斯基称愿沿当前战线停火并启动谈判是否为一项进展时，美国总统特朗普表示，是的，我认为是。",
+      "url": "https://t.me/Financial_Express/3662901",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:46:02+00:00"
+    },
+    {
+      "id": "830835",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662902",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:46:03+00:00"
+    },
+    {
+      "id": "830836",
+      "title": "新西兰 10 月份新增就业岗位环比增长 0.3%。",
+      "url": "https://t.me/Financial_Express/3662903",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:46:23+00:00"
+    },
+    {
+      "id": "830837",
+      "title": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
+      "url": "https://t.me/Financial_Express/3662904",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:46:42+00:00"
+    },
+    {
+      "id": "830838",
+      "title": "俄罗斯",
+      "url": "https://t.me/Financial_Express/3662905",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:49:42+00:00"
+    },
+    {
+      "id": "830839",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662906",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:51:02+00:00"
+    },
+    {
+      "id": "830840",
+      "title": "特朗普称赞黄仁勋，称其将推出新芯片",
+      "url": "https://t.me/Financial_Express/3662907",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:53:02+00:00"
+    },
+    {
+      "id": "830841",
+      "title": "西班牙首相佩德罗·桑切斯致电人民党领袖费霍，承认在周日选举中落败。",
+      "url": "https://t.me/Financial_Express/3662908",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:53:22+00:00"
+    },
+    {
+      "id": "830842",
+      "title": "据西班牙埃菲社",
+      "url": "https://t.me/Financial_Express/3662909",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:53:42+00:00"
+    },
+    {
+      "id": "830843",
+      "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
+      "url": "https://t.me/Financial_Express/3662910",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T21:57:42+00:00"
+    },
+    {
+      "id": "830845",
+      "title": "日本央行前理事",
+      "url": "https://t.me/Financial_Express/3662911",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:01:22+00:00"
+    },
+    {
+      "id": "830846",
+      "title": "前日本央行高管前田荣治",
+      "url": "https://t.me/Financial_Express/3662912",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:01:42+00:00"
+    },
+    {
+      "id": "830847",
+      "title": "前日本央行高管前田荣治",
+      "url": "https://t.me/Financial_Express/3662913",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:01:42+00:00"
+    },
+    {
+      "id": "830848",
+      "title": "航天员张志远已经出舱",
+      "url": "https://t.me/Financial_Express/3662914",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:02:02+00:00"
+    },
+    {
+      "id": "830849",
+      "title": "美联储 12 月加息 25 个基点的概率为 98.9%",
+      "url": "https://t.me/Financial_Express/3662915",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:05:22+00:00"
+    },
+    {
+      "id": "830850",
+      "title": "据 CME“美联储观察”",
+      "url": "https://t.me/Financial_Express/3662916",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:06:02+00:00"
+    },
+    {
+      "id": "830851",
+      "title": "西班牙首相桑切斯承认在议会选举中落败",
+      "url": "https://t.me/Financial_Express/3662917",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:07:02+00:00"
+    },
+    {
+      "id": "830852",
+      "title": "百度：考虑宣派公司首次现金股息",
+      "url": "https://t.me/Financial_Express/3662918",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:08:22+00:00"
+    },
+    {
+      "id": "830853",
+      "title": "百度将于 12 月 10 日召开董事会会议，考虑派发股息。",
+      "url": "https://t.me/Financial_Express/3662919",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:08:42+00:00"
+    },
+    {
+      "id": "830854",
+      "title": "以色列安全内阁允许国际稳定部队首批试点人员进入加沙",
+      "url": "https://t.me/Financial_Express/3662920",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:10:02+00:00"
+    },
+    {
+      "id": "830855",
+      "title": "以色列安全内阁允许国际稳定部队首批试点人员进入加沙",
+      "url": "https://t.me/Financial_Express/3662921",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:10:42+00:00"
+    },
+    {
+      "id": "830856",
+      "title": "航天员黎家盈已经出舱",
+      "url": "https://t.me/Financial_Express/3662922",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:11:02+00:00"
+    },
+    {
+      "id": "830857",
+      "title": "SpaceX 否认伊朗使用“星链”对美军发动袭击",
+      "url": "https://t.me/Financial_Express/3662923",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:12:22+00:00"
+    },
+    {
+      "id": "830859",
+      "title": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里全部顺利出舱",
+      "url": "https://t.me/Financial_Express/3662924",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:15:22+00:00"
+    },
+    {
+      "id": "830860",
+      "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+      "url": "https://t.me/Financial_Express/3662925",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:20:22+00:00"
+    },
+    {
+      "id": "830861",
+      "title": "美元指数突破 104 关口，日内跌 0.03%。",
+      "url": "https://t.me/Financial_Express/3662926",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:20:23+00:00"
+    },
+    {
+      "id": "830862",
+      "title": "伊朗最高领袖下令对情报部门进行改革",
+      "url": "https://t.me/Financial_Express/3662927",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:23:02+00:00"
+    },
+    {
+      "id": "830863",
+      "title": "黄仁勋预计不会出席 2026 年英伟达华盛顿 GTC 大会的公开活动。",
+      "url": "https://t.me/Financial_Express/3662928",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:23:03+00:00"
+    },
+    {
+      "id": "830864",
+      "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+      "url": "https://t.me/Financial_Express/3662929",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:23:42+00:00"
+    },
+    {
+      "id": "830865",
+      "title": "西班牙首相桑切斯",
+      "url": "https://t.me/Financial_Express/3662930",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:24:02+00:00"
+    },
+    {
+      "id": "830867",
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:18:21+00:00"
+    },
+    {
+      "id": "830868",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3662931",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T22:29:42+00:00"
+    }
+  ]
+}
