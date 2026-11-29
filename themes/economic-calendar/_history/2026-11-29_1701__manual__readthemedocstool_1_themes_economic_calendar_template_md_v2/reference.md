@@ -1,0 +1,30 @@
+- Polymarket 12-08 FOMC 加息25bp 94.03%/维持3.83%/加息50bp1.84%，expected_bps 24.3，7d +5pp: query_fomc_market(meeting=2026-12-08, days=30, source=polymarket) = 2026-11-28
+- Polymarket 12-08 FOMC 0人异议 69.5%（归一化71.06%），7d +7.5pp: query_fomc_market(meeting=2026-12-08, days=30, source=polymarket) = 2026-11-28
+- Polymarket 2027-01-26 维持42.52%/加息25bp53.53%，expected_bps 13.3，7d +8pp: query_fomc_market(meeting=2026-12-08, days=30, source=polymarket) = 2026-11-28
+- 行情代理 SPY 728.32 +1.62%, TLT 81.27 -1.18%, GLD 334.40 +2.12%, UUP 29.72 +0.41%, USO 137.77 -1.52%: market_quote(symbols=[SPY.US,TLT.US,GLD.US,UUP.US,USO.US]) = 2026-11-29
+- 美国11月非农预测+9万、失业率4.1%，市场基本消化12月加息25bp: query_raw_items(keyword="nonfarm payroll unemployment")[id:829577] = 美国就业报告公布前，市场对美联储加息的预期依然高涨
+- 日历：12-01 RatingDog制造业PMI 前值52.0/共识51.7；ISM制造业 前值55.5/共识55.0；欧元区制造业PMI终值 前值52.9/共识缺；韩国CPI 前值2.8%/共识2.7%: query_calendar_events(days=14, lookback_days=7, importance=high,medium) = 2026-11-29
+- 日历：12-02 ADP 前值8.6万/共识7.95万；12-03 初请 前值18.9万/共识19.25万、ISM非制造业 前值54.5/共识54.5；12-04 失业率 前值4.1%/共识4.1%: query_calendar_events(days=14, lookback_days=7, importance=high,medium) = 2026-11-29
+- 日历：12-08 FOMC；12-09 FOMC利率决策上限4.25%/下限4.0%预测，前值4.0%/3.75%: query_calendar_events(days=14, lookback_days=7, importance=high,medium) = 2026-11-29
+- 中国宏观：10Y 1.5972%/2Y 1.2094%/利差0.3878pp(2026-11-27)；CPI 0.7%、PPI 5.7%、社零0.4%、M2 7.1%、官方制造业PMI 49.3(2026-10): query_indicators(country=china, time_range=7d) = 2026-11-29查询
+- FOMC：2026-10-28 目标区间3.75-4.00%，投票10-2；2026-09-16 SEP中值4.1%；下一次会议2026-12-08(SEP): query_fomc(lookback_days=120, lookahead_days=60) = 2026-11-29
+
+
+- 2026-12-08 FOMC 加息25bp概率 94.0% / 维持3.8% / 加息50bp1.8% / expected_bps 24.3 / 0人异议69.5%(7d +7.5pp): query_fomc_market(meeting="", days=30, source="polymarket") = 2026-11-28
+- 2027-01-26 FOMC 加息25bp 53.5% / 维持42.5% / expected_bps 13.3: query_fomc_market(meeting="", days=30, source="polymarket") = 2026-11-28
+- 2027-03-16 FOMC 加息25bp 48.3% / 维持41.9% / expected_bps 11.9: query_fomc_market(meeting="", days=30, source="polymarket") = 2026-11-28
+- 联邦基金目标区间 3.75-4.00% / 2026-10-28 FOMC 10-2投票(Cook,Hammack主张加息) / 2026-09 SEP中值4.1% / 2026-12-08会议sep_meeting=True: query_fomc(lookback_days=120, lookahead_days=365) = 2026-11-29
+- SPY 728.32 (+1.62%), GLD 334.40 (+2.12%), USO 137.77 (-1.52%), TLT 81.27 (-1.18%), UUP 29.72 (+0.41%): market_quote(symbols=["SPY.US","GLD.US","USO.US","TLT.US","UUP.US"]) = 2026-11-29
+- 美国11月失业率 前值4.1% 共识4.1% (2026-12-04 13:30 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国11月ADP就业人数变动 前值8.6万 共识7.95万 (2026-12-02 13:15 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国11月28日当周初请 前值18.9万 共识19.25万 (2026-12-03 13:30 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国11月ISM制造业 前值55.5 共识55.0 (2026-12-01 15:00 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国11月ISM非制造业 前值54.5 共识54.5 (2026-12-03 15:00 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 中国11月RatingDog制造业PMI 前值52.0 共识51.7 (2026-12-01 01:45 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 中国11月出口同比(美元计) 前值35.2% 共识缺失 (2026-12-06 16:00 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 中国11月进口同比(美元计) 前值41.6% 共识缺失 (2026-12-06 16:00 UTC): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国核心PCE同比 3.3% 前值3.1% 共识3.2% (2026-11-25): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 美国三季度实际GDP年化季环比修正值 4.3% 前值3.4% 共识3.5% (2026-11-25): query_calendar_events(days=14, lookback_days=7, importance="high,medium") = 2026-11-29
+- 中国10月CPI同比0.7%/PPI同比5.7%/社零同比0.4%/10Y国债1.5972%/2Y国债1.2094%/10Y-2Y利差0.3878pp: query_indicators(country="china") = 2026-11-27
+- 美国CPI同比3.7%: query_indicators(country="us", category="macro") = 2026-09-01 (⚠️ 89天前，过期)
+- 市场报道预计11月非农+9万、失业率4.1%: query_raw_items(keyword="nonfarm payroll unemployment Fed")[id:829577] = 2026-11-28

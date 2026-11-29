@@ -1,0 +1,16 @@
+actions:
+- confidence: 0.7
+  priority: P1
+  summary: 周五12-04非农（前值16.5万/共识10.1万）与失业率4.1%验证'温和降温'基准：落8~12万且不破4.1%则95%加息定价维持，跌破8万或失业率≥4.2%则基准被推翻
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-04'
+- priority: P2
+  recurrence: weekly
+  summary: 监控加息共识反转信号：关注2Y收益率/美元/黄金在非农公布后48h内的反应，若Fed官员引用弱数据调整措辞才算越过反应函数门槛
+  target_flow_params: {}
+  type: monitoring
+- priority: P2
+  summary: 补建W48(2026-11-23~29)recap.md：index标注待补且文件不存在，其观察清单无法承接进本期'日历外的已知未知'，需补齐以闭合跨周成绩单
+  target_flow_params: {}
+  type: follow_up
