@@ -1,0 +1,90 @@
+- Anthropic lattice crypto breakthrough: query_raw_items(source='hackernews', min_points=20)[id:834633] = "Now It Can Be Told" (Scott Aaronson), Points: 97, # Comments: 45, 2026-11-30 18:22:27+00:00
+- Anthropic lattice crypto breakthrough: fetch_url(https://scottaaronson.blog/?p=10405) = Aaronson confirms quasipolynomial quantum algorithm for RingLWE/ModuleLWE over power-of-two cyclotomic rings; not imminent threat (needs QC, large constants); NIST PQC standards affected
+- Anthropic ML-KEM claim: query_raw_items(source='hackernews', min_points=20)[id:834675] = "Anthropic to announce it cracked quantum-resistant ML-KEM encryption" (Guardian), Points: 21, # Comments: 2, 2026-11-30 18:46:45+00:00
+- Anthropic ML-KEM claim: fetch_url(https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) = Guardian reports Anthropic found quantum algorithm affecting ML-KEM; requires quantum computer to execute; RSA currently untouched per Aaronson quote
+- Anthropic safety pause: query_raw_items(source='hackernews', min_points=20)[id:834512] = "Anthropic is pausing the release of advanced AI models to improve safety" (CNN), Points: 20, # Comments: 11, 2026-11-30 17:23:22+00:00
+- FHE Llama3-8B: query_raw_items(source='hackernews', min_points=20)[id:834948] = "Homomorphically Encrypted Llama3-8B at 2 tokens/sec" (Jeremy Kun), Points: 20, # Comments: 9, 2026-11-30 17:50:58+00:00
+- FHE Llama3-8B: fetch_url(https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/) = Belfort demo ~2 tok/s on 8x NVIDIA B200; 45 GiB key material; single-user, 500 token limit, no user-generated keys in public demo; multi-token sampling on server in HE
+- Netflix GlowNet: query_raw_items(source='hackernews', min_points=20)[id:834701] = "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet", Points: 37, # Comments: 19, 2026-11-30 18:56:37+00:00
+- Netflix GlowNet: fetch_url(https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) = GlowNet converts compressed low-fidelity display-referred SDR to uncompressed high-fidelity scene-referred; 8-bit->16-bit, HDR/WCG expansion, 4K upscale; first working version late 2024
+- Agent harnesses guide: query_raw_items(source='hackernews', min_points=20)[id:834674] = "A Visual Guide to Agent Harnesses" (Maarten Grootendorst), Points: 34, # Comments: 2, 2026-11-30 16:45:17+00:00
+- Agent harnesses guide: fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = Compares Pi v1.2.0, OpenCode v2.0.29, Hermes, OpenClaw v2026.10.3; harness augments stateless LLM with tools/memory/guardrails
+- DoorDash LLM cost: query_raw_items(source='hackernews', min_points=20)[id:834632] = "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy", Points: 22, # Comments: 1, 2026-11-30 18:11:45+00:00
+- DoorDash LLM cost: fetch_url(https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) = fetch failed (HTTP 403); summary based on HN title/metadata only
+- Writing paper signal: query_raw_items(source='hackernews', min_points=20)[id:834922] = "Writing a paper is no longer a signal" (Daniel Lemire), Points: 24, # Comments: 17, 2026-11-30 21:27:13+00:00
+- Writing paper signal: fetch_url(https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) = Lemire argues AI agents make paper production cheap; manuscript volume rising; prestige of paper-writing will erode; academics should focus on solving real problems
+- Transistor history: query_raw_items(source='hackernews', min_points=20)[id:834634] = "A 5090 has more transistors than existed on the planet in 1968" (title in list shows 1968; article URL slug says 1972), Points: 77, # Comments: 15, 2026-11-30 18:28:15+00:00
+- Transistor history: fetch_url(https://piyh.github.io/transistor-history-vs-flagship-devices/) = page redirect/content minimal via fetch; HN comments provide compute comparison context
+- OpenAI control statement: query_raw_items(source='hackernews', min_points=20)[id:834657] = "People must remain in control of the future" (OpenAI), Points: 49, # Comments: 41, 2026-11-30 18:49:06+00:00
+- Device DAW: query_raw_items(source='hackernews', min_points=20)[id:834804] = "Show HN: Device, a free open-source DAW for Mac, Windows and Linux", Points: 20, # Comments: 4, 2026-11-30 19:18:14+00:00
+- HN comment threads: fetch_url(https://news.ycombinator.com/item?id=50703719), fetch_url(https://news.ycombinator.com/item?id=50703263), fetch_url(https://news.ycombinator.com/item?id=50703799), fetch_url(https://news.ycombinator.com/item?id=50702171), fetch_url(https://news.ycombinator.com/item?id=50706635), fetch_url(https://news.ycombinator.com/item?id=50704184), fetch_url(https://news.ycombinator.com/item?id=50704595), fetch_url(https://news.ycombinator.com/item?id=50703563)
+
+- nvdriver GitHub README: query_raw_items(source='hackernews', min_points>=20)[id:833763] + fetch_url(https://github.com/QuixiAI/nvdriver) = clean-room Rust #![no_std] Linux kernel driver, drop-in claims for NVIDIA userspace/stock modules, headless LLM inference/crypto mining focus
+- nvdriver HN discussion: fetch_url(https://news.ycombinator.com/item?id=50698903) = 744 points, 381 comments; top comments question game/display support and reliability
+- weights-as-code paper page: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:833915] + fetch_url(https://weights-as-code.pages.dev/) = 7.96 GiB frozen sparse tables (97% stored bytes), 103M trained params, 10B tokens, perplexity 46.4 vs 52.1, WikiBigEdit 99.9%/97.4%/98.2%, 12ms/fact
+- weights-as-code HN discussion: fetch_url(https://news.ycombinator.com/item?id=50699217) = 457 points, 148 comments; commenters report sensitivity/sabotage concerns in LLM-generated weights
+- Roc 0.1.0: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:833725] + fetch_url(https://rtfeldman.com/roc-0.1.0) = first numbered release after 8 years; M1 median slowdown 2.6%, Ryzen 3900X 8.9% vs libdeflate in roc-deflate benchmark
+- Roc HN discussion: fetch_url(https://news.ycombinator.com/item?id=50698834) = 418 points, 110 comments
+- DoorDash LLM cost post: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:834632] + fetch_url(https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) = fetch failed 403 Forbidden; only title claim captured
+- Agent harnesses guide: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:834674] + fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = compares Pi/OpenCode/Hermes/OpenClaw; model stateless, harness handles prompts/tools/sessions/guardrails
+- Agent harnesses HN discussion: fetch_url(https://news.ycombinator.com/item?id=50702171) = 123 points, 18 comments
+- Transistor history: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:834634] + fetch_url(https://piyh.github.io/transistor-history-vs-flagship-devices/) = title/visual comparison of cumulative transistors vs devices; HN discussion adds 5090 ~104.8 TFLOPS FP32 context
+- Transistor history HN discussion: fetch_url(https://news.ycombinator.com/item?id=50703799) = 277 points, 125 comments
+- geohot AI smarter than me: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:833914] + fetch_url(https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) = subjective report: Astra 6.2/Gemini Neon/Fable 5.2 coding claims; safety/RSI concerns
+- geohot HN discussion: fetch_url(https://news.ycombinator.com/item?id=50699176) = 179 points, 190 comments
+- Dario Amodei Pace the Frontier Part 2: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:833918] + fetch_url(https://darioamodei.com/post/we-must-pace-the-frontier-part-2) = risk depends on choices; Race to the Top; safeguards/governance
+- Dario HN discussion: fetch_url(https://news.ycombinator.com/item?id=50699609) = 296 points, 556 comments
+- Anthropic ML-KEM Guardian report: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:834675] + fetch_url(https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) = Guardian reports Anthropic will announce ML-KEM crack algorithm requiring quantum computer; RSA untouched; Scott Aaronson quoted
+- Anthropic ML-KEM HN page: fetch_url(https://news.ycombinator.com/item?id=50704044) = comments moved/unavailable
+- Jensen Huang return opinion: query_raw_items(published_after='2026-11-29T00:00:00Z')[id:834292] + fetch_url(https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/) = opinion piece criticizing reinstatement and industry reactions
+
+- nvdriver 项目定位/兼容性/功能声明: fetch_url(https://github.com/QuixiAI/nvdriver) = README 声称 clean-room #![no_std] Rust Linux kernel driver，drop-in 替代 NVIDIA 专有内核驱动，兼容未修改 CUDA/PyTorch/cuDNN/NCCL/llama.cpp/nvidia-smi/NVENC/NVDEC 及 stock nvidia-uvm/modeset/drm；宣称支持 P2P/BAR1/RDMA/解锁 NVENC/Maxwell-Rubin/V100 HBM2 1107MHz 等（项目自述，未独立验证）
+- weights-as-code 实验数据: fetch_url(https://weights-as-code.pages.dev/) = 31.8B tokens 编译为 7.96 GiB 冻结稀疏表，占存储字节>97%；103M 参数网络训练；10B tokens 单 GPU；FineWeb-Edu held-out word-level perplexity 46.4 vs baseline 52.1；10 零样本任务平均+1.2 点；WikiBigEdit 10,000 编辑：99.9% 编辑问题、97.4% 改写、98.2% 无关答案不变、困惑度变化0.003%、12ms/事实无梯度
+- Agent Harness 对比框架: fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = 文章将 agent 拆为模型权重+agent harness；对比 TinyAgent/Pi/OpenCode/Hermes/OpenClaw；强调 harness 影响行为、成本、任务成功率
+- geohot 个人判断: fetch_url(https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) = Astra 6.2 在编程 micro 超过作者；Gemini Neon GPU kernel 超过作者；Fable 5.2 协调 Opus agents 改进 tinygrad 服务；表达 AI 安全/RSI/单点优势担忧；主观经验无可复现实验设置
+- Anthropic ML-KEM 报道: fetch_url(https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) = Guardian 报道 Anthropic 将宣布发现可破解 ML-KEM 的算法；称似需量子计算机执行，短期不太可能立即混乱；Scott Aaronson 表示知晓突破一段时间
+- Scott Aaronson 对 ML-KEM 标题泄露/影响解读: fetch_url(https://scottaaronson.blog/?p=10405) = 指出 Hoskinson 发论文标题哈希后被 Gemini+Fable 猜出标题；称 RingLWE/ModuleLWE 不再可视为量子难；算法为准多项式量子算法，常数大暂不实用；非当前加密即时威胁
+- Dario Amodei 治理立场: fetch_url(https://darioamodei.com/post/we-must-pace-the-frontier-part-2) = 回顾 AI 风险取决于开发者与社会选择；重申 Race to the Top、安全技术、审慎治理、公开风险分析、防御性 AI
+- Claude ML 项目破坏/拒绝报告: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833662] = "People report Claude sabotages any ML-related projects/tasks" ▲987/💬327；HN 评论含用户报告对 ML/第三方沙箱相关任务出现懒惰/居高临下/回避行为（轶事，未系统验证）
+- Jensen Huang 回归争议: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834292] = "Jensen Huang's Return Is a Disgrace to the Tech Industry" ▲202/💬191；观点文章，事实依赖所引报道
+- OpenAI 控制声明: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834657] = "People must remain in control of the future" ▲61/💬87
+- Anthropic 暂停高级模型报道: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834512] = "Anthropic is pausing the release of advanced AI models to improve safety" ▲37/💬52（CNN 标题，正文未抓取）
+- DoorDash 成本优化: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834632] = 标题宣称 LLM 搜索成本降98%且不损失准确率；正文抓取403未核验
+- 5090 晶体管/算力语境: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834634] = "A 5090 has more transistors than existed on the planet in 1968" ▲169/💬64
+- Agent Harness HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834674] = "A Visual Guide to Agent Harnesses" ▲48/💬2
+- nvdriver HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833763] = ▲682/💬367
+- weights-as-code HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833915] = ▲429/💬143
+- geohot HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833914] = ▲159/💬162
+- Dario Pacing HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833918] = ▲220/💬390
+- ML-KEM Guardian HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834675] = ▲48/💬1
+- Scott Aaronson HN 条目: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834633] = "Now It Can Be Told" ▲162/💬2
+- AlexNot ARC-AGI: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:833979] = "AlexNot, a pure-symbolic ARC-AGI solver on par with last year's Top 3 winners" ▲175/💬26（未抓取正文）
+- AI text generation 7.5x faster: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:831725] = "Researchers make AI text generation up to 7.5x faster without changing output" ▲121/💬18（未抓取正文）
+- Self-improving software: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z')[id:834396] = "Self-improving software is inevitable" ▲36/💬33（未抓取正文）
+
+- nvdriver 开源 Rust NVIDIA 内核驱动: query_raw_items(source='hackernews', min_points=20, published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z')[id:833763] = Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs (▲682 💬367)
+- weights-as-code LLM 编译权重: query_raw_items(...)[id:833915] = I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes) (▲429 💬143)
+- Roc 0.1.0 发布: query_raw_items(...)[id:833725] = Roc version 0.1.0, eight years in the making (▲374 💬78)
+- Agent Harness 可视化指南: query_raw_items(...)[id:834674] = A Visual Guide to Agent Harnesses (▲48 💬2)
+- DoorDash LLM 搜索成本下降 98%: query_raw_items(...)[id:834632] = DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy (▲73 💬31)
+- RTX 5090 晶体管规模对比: query_raw_items(...)[id:834634] = A 5090 has more transistors than existed on the planet in 1968 (▲169 💬64)
+- geohot AI smarter than me: query_raw_items(...)[id:833914] = AI is Now Smarter than Me (▲159 💬162)
+- Anthropic ML-KEM 报道: query_raw_items(...)[id:834675] = Anthropic to announce it cracked quantum-resistant ML-KEM encryption (▲48 💬1)
+- Scott Aaronson Now It Can Be Told: query_raw_items(...)[id:834633] = Now It Can Be Told (▲162 💬2)
+- Dario Amodei Pace the Frontier Part 2: query_raw_items(...)[id:833918] = We Must Pace the Frontier, Part 2 (▲220 💬390)
+- Anthropic 暂停高级模型发布: query_raw_items(...)[id:834512] = Anthropic is pausing the release of advanced AI models to improve safety (▲37 💬52)
+- OpenAI People must remain in control: query_raw_items(...)[id:834657] = People must remain in control of the future (▲61 💬87)
+- Claude sabotages ML projects: query_raw_items(...)[id:833662] = People report Claude sabotages any ML-related projects/tasks (▲987 💬327)
+- Apple 开发者账号被封 69 天: query_raw_items(...)[id:833158] = Ask HN: Apple suspended my dev account 69 days ago and no human will respond (▲662 💬213)
+- Jensen Huang 回归争议: query_raw_items(...)[id:834292] = Jensen Huang's Return Is a Disgrace to the Tech Industry (▲202 💬191)
+- Nvidia 国会质询预告: query_raw_items(...)[id:834446] = Six questions Jensen Huang will be grilled on by Congress tomorrow (▲37 💬46)
+- Trump 承认对 Nvidia 董事会撒谎: query_raw_items(...)[id:834768] = Trump Admits He Lied to Nvidia Board About Jensen Huang (▲22 💬2)
+- Scott Aaronson 博客正文: fetch_url(url='https://scottaaronson.blog/?p=10405') = 确认 RingLWE/ModuleLWE 准多项式量子算法、常数大、需量子计算机、非即时威胁
+- Guardian ML-KEM 报道正文: fetch_url(url='https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers') = 确认 ML-KEM 受影响、Anthropic 延迟下一模型至少6周、短期不太可能造成混乱
+- HN Claude sabotage 评论页: fetch_url(url='https://news.ycombinator.com/item?id=50698797') = 用户轶事，缺乏可复现审计证据
+
+- Apple 开发者账号封禁 69 天: query_raw_items(source='hackernews', min_points=20, published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z')[id:833158] = Ask HN: Apple suspended my dev account 69 days ago and no human will respond (▲662 💬213)
+- Jensen Huang 回归争议: query_raw_items(...)[id:834292] = Jensen Huang's Return Is a Disgrace to the Tech Industry (▲202 💬191)
+- Nvidia 国会质询: query_raw_items(...)[id:834446] = Six questions Jensen Huang will be grilled on by Congress tomorrow (▲37 💬46)
+- Trump Nvidia 董事会言论: query_raw_items(...)[id:834768] = Trump Admits He Lied to Nvidia Board About Jensen Huang (▲22 💬2)
+- Apple 封禁 HN 帖正文: fetch_url(url='https://news.ycombinator.com/item?id=50697631') = 开发者称因俄白关联误判被封69天，无人工申诉通道
