@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-30T00:37:30.961175+00:00",
+  "window": {
+    "after": "2026-11-29T00:00:00+00:00",
+    "before": "2026-11-30T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "830509",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "author": "tarr11",
+      "points": 542,
+      "comments": 344,
+      "published_at": "2026-11-29T14:01:07+00:00"
+    },
+    {
+      "id": "830402",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "author": "bloopernova",
+      "points": 502,
+      "comments": 251,
+      "published_at": "2026-11-29T10:46:31+00:00"
+    },
+    {
+      "id": "830033",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "author": "ChrisArchitect",
+      "points": 440,
+      "comments": 130,
+      "published_at": "2026-11-29T02:24:23+00:00"
+    },
+    {
+      "id": "830342",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "author": "Alien1Being",
+      "points": 407,
+      "comments": 364,
+      "published_at": "2026-11-29T08:41:43+00:00"
+    },
+    {
+      "id": "830533",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "author": "robin_reala",
+      "points": 317,
+      "comments": 111,
+      "published_at": "2026-11-29T13:02:00+00:00"
+    },
+    {
+      "id": "830225",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "author": "peter_d_sherman",
+      "points": 225,
+      "comments": 59,
+      "published_at": "2026-11-29T06:58:25+00:00"
+    },
+    {
+      "id": "830092",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "author": "xadz",
+      "points": 224,
+      "comments": 104,
+      "published_at": "2026-11-29T01:14:32+00:00"
+    },
+    {
+      "id": "830702",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "author": "amaccuish",
+      "points": 224,
+      "comments": 82,
+      "published_at": "2026-11-29T18:35:02+00:00"
+    },
+    {
+      "id": "830476",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "author": "frostbyte7",
+      "points": 166,
+      "comments": 69,
+      "published_at": "2026-11-29T12:51:39+00:00"
+    },
+    {
+      "id": "830384",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "author": "romania1",
+      "points": 150,
+      "comments": 71,
+      "published_at": "2026-11-29T08:37:49+00:00"
+    },
+    {
+      "id": "830866",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "author": "nettlin",
+      "points": 147,
+      "comments": 56,
+      "published_at": "2026-11-29T21:46:02+00:00"
+    },
+    {
+      "id": "830074",
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "author": "heavensteeth",
+      "points": 124,
+      "comments": 53,
+      "published_at": "2026-11-29T01:10:45+00:00"
+    },
+    {
+      "id": "830205",
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "author": "Olshansky",
+      "points": 115,
+      "comments": 18,
+      "published_at": "2026-11-29T03:42:13+00:00"
+    },
+    {
+      "id": "830602",
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "author": "mishana4life",
+      "points": 107,
+      "comments": 92,
+      "published_at": "2026-11-29T15:38:02+00:00"
+    },
+    {
+      "id": "829972",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "author": "remywang",
+      "points": 105,
+      "comments": 22,
+      "published_at": "2026-11-29T00:09:06+00:00"
+    },
+    {
+      "id": "830960",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "author": "ondas",
+      "points": 98,
+      "comments": 47,
+      "published_at": "2026-11-29T23:02:27+00:00"
+    },
+    {
+      "id": "830511",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "author": "whatisthiseven",
+      "points": 90,
+      "comments": 86,
+      "published_at": "2026-11-29T13:43:04+00:00"
+    },
+    {
+      "id": "830167",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "author": "xenophonf",
+      "points": 87,
+      "comments": 28,
+      "published_at": "2026-11-29T05:43:28+00:00"
+    },
+    {
+      "id": "830625",
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "author": "hvp1621",
+      "points": 77,
+      "comments": 18,
+      "published_at": "2026-11-29T17:12:02+00:00"
+    },
+    {
+      "id": "830520",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "author": "mpweiher",
+      "points": 74,
+      "comments": 53,
+      "published_at": "2026-11-29T11:37:24+00:00"
+    },
+    {
+      "id": "830844",
+      "title": "I Fucking Hate Snaps",
+      "url": "https://ifuckinghatesnaps.com/",
+      "author": "kennydale",
+      "points": 74,
+      "comments": 43,
+      "published_at": "2026-11-29T20:53:05+00:00"
+    },
+    {
+      "id": "830617",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "author": "DeepLogin",
+      "points": 71,
+      "comments": 19,
+      "published_at": "2026-11-29T16:24:27+00:00"
+    },
+    {
+      "id": "829949",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "author": "vismit2000",
+      "points": 70,
+      "comments": 67,
+      "published_at": "2026-11-29T00:57:07+00:00"
+    },
+    {
+      "id": "830777",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "author": "bifftastic",
+      "points": 64,
+      "comments": 39,
+      "published_at": "2026-11-29T19:54:02+00:00"
+    },
+    {
+      "id": "830659",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "author": "basilgohar",
+      "points": 61,
+      "comments": 24,
+      "published_at": "2026-11-29T17:26:09+00:00"
+    },
+    {
+      "id": "830309",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "author": "MrBuddyCasino",
+      "points": 59,
+      "comments": 20,
+      "published_at": "2026-11-29T08:00:29+00:00"
+    },
+    {
+      "id": "830745",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "author": "Curiositry",
+      "points": 59,
+      "comments": 16,
+      "published_at": "2026-11-29T18:03:47+00:00"
+    },
+    {
+      "id": "830166",
+      "title": "An Update from Lapham's Quarterly",
+      "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+      "author": "m-hodges",
+      "points": 52,
+      "comments": 4,
+      "published_at": "2026-11-29T05:08:56+00:00"
+    },
+    {
+      "id": "830174",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "author": "petabyt",
+      "points": 52,
+      "comments": 31,
+      "published_at": "2026-11-29T04:52:21+00:00"
+    },
+    {
+      "id": "830214",
+      "title": "Schneier: Recent outages have economic causes",
+      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "author": "Skyfall106",
+      "points": 51,
+      "comments": 11,
+      "published_at": "2026-11-29T05:35:06+00:00"
+    },
+    {
+      "id": "830660",
+      "title": "Microplastics in Household Dust",
+      "url": "https://idw-online.de/en/news881452",
+      "author": "randycupertino",
+      "points": 47,
+      "comments": 54,
+      "published_at": "2026-11-29T17:48:42+00:00"
+    },
+    {
+      "id": "830494",
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "author": "tosh",
+      "points": 41,
+      "comments": 13,
+      "published_at": "2026-11-29T10:27:46+00:00"
+    },
+    {
+      "id": "830636",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "author": "madflojo",
+      "points": 41,
+      "comments": 6,
+      "published_at": "2026-11-29T17:02:54+00:00"
+    },
+    {
+      "id": "830615",
+      "title": "Millions of Children Are Losing Food Stamps",
+      "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+      "author": "ParentiSoundSys",
+      "points": 39,
+      "comments": 18,
+      "published_at": "2026-11-29T16:13:56+00:00"
+    },
+    {
+      "id": "830213",
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "author": "nathan_f77",
+      "points": 37,
+      "comments": 51,
+      "published_at": "2026-11-29T04:43:45+00:00"
+    },
+    {
+      "id": "830722",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "author": "ryanedennis",
+      "points": 37,
+      "comments": 1,
+      "published_at": "2026-11-29T18:28:11+00:00"
+    },
+    {
+      "id": "830858",
+      "title": "Software Is Dead, Dying, or on Notice",
+      "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+      "author": "grork",
+      "points": 37,
+      "comments": 65,
+      "published_at": "2026-11-29T21:17:55+00:00"
+    },
+    {
+      "id": "830152",
+      "title": "The US trade gap more than doubled in the last 12 months",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
+      "author": "mandeepj",
+      "points": 36,
+      "comments": 19,
+      "published_at": "2026-11-29T03:28:51+00:00"
+    },
+    {
+      "id": "831003",
+      "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+      "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+      "author": "simonebrunozzi",
+      "points": 34,
+      "comments": 8,
+      "published_at": "2026-11-29T23:03:10+00:00"
+    },
+    {
+      "id": "830669",
+      "title": "Building an Unpopular World",
+      "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+      "author": "Luc",
+      "points": 32,
+      "comments": 41,
+      "published_at": "2026-11-29T17:19:13+00:00"
+    },
+    {
+      "id": "830793",
+      "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+      "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+      "author": "prmph",
+      "points": 32,
+      "comments": 1,
+      "published_at": "2026-11-29T20:11:53+00:00"
+    },
+    {
+      "id": "831067",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "author": "nhatcher",
+      "points": 32,
+      "comments": 12,
+      "published_at": "2026-11-29T23:39:37+00:00"
+    },
+    {
+      "id": "830599",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "author": "ulicaki8991",
+      "points": 31,
+      "comments": 26,
+      "published_at": "2026-11-29T14:06:26+00:00"
+    },
+    {
+      "id": "830683",
+      "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+      "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+      "author": "edent",
+      "points": 31,
+      "comments": 7,
+      "published_at": "2026-11-29T13:58:22+00:00"
+    },
+    {
+      "id": "830151",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "author": "qtqtqt",
+      "points": 29,
+      "comments": 10,
+      "published_at": "2026-11-29T02:49:46+00:00"
+    },
+    {
+      "id": "830558",
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "author": "avancemos",
+      "points": 29,
+      "comments": 66,
+      "published_at": "2026-11-29T14:14:59+00:00"
+    },
+    {
+      "id": "830970",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "author": "gmays",
+      "points": 29,
+      "comments": 12,
+      "published_at": "2026-11-29T21:48:10+00:00"
+    },
+    {
+      "id": "830106",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "author": "webbrain-one",
+      "points": 28,
+      "comments": 13,
+      "published_at": "2026-11-29T02:52:45+00:00"
+    },
+    {
+      "id": "830429",
+      "title": "Not your typical DNS hosting",
+      "url": "https://dns.kitchen/",
+      "author": "linsomniac",
+      "points": 28,
+      "comments": 3,
+      "published_at": "2026-11-29T02:02:08+00:00"
+    },
+    {
+      "id": "830746",
+      "title": "A curated selection of Arc-inspired browsers",
+      "url": "https://arclikes.com",
+      "author": "lnrd",
+      "points": 27,
+      "comments": 15,
+      "published_at": "2026-11-29T18:35:45+00:00"
+    },
+    {
+      "id": "830805",
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "author": "nomilk",
+      "points": 26,
+      "comments": 3,
+      "published_at": "2026-11-29T19:27:42+00:00"
+    },
+    {
+      "id": "830616",
+      "title": "Statement by the Cryptography Incident Review Group",
+      "url": "https://cirg.org/statements/1/",
+      "author": "jbegley",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-11-29T12:58:27+00:00"
+    },
+    {
+      "id": "830684",
+      "title": "I Like Working on Hard Problems",
+      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+      "author": "HipstaJules",
+      "points": 25,
+      "comments": 14,
+      "published_at": "2026-11-29T14:43:03+00:00"
+    },
+    {
+      "id": "830685",
+      "title": "A portable SCTP userland stack",
+      "url": "https://github.com/sctplab/usrsctp",
+      "author": "mococa",
+      "points": 25,
+      "comments": 13,
+      "published_at": "2026-11-29T15:51:41+00:00"
+    },
+    {
+      "id": "830701",
+      "title": "Democrats to target tax loophole beloved by US tech billionaires",
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+      "author": "Betelbuddy",
+      "points": 25,
+      "comments": 0,
+      "published_at": "2026-11-29T16:18:01+00:00"
+    },
+    {
+      "id": "830894",
+      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+      "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+      "author": "pseudolus",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2026-11-29T22:06:00+00:00"
+    },
+    {
+      "id": "830057",
+      "title": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
+      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
+      "author": "gnabgib",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-11-29T00:03:16+00:00"
+    },
+    {
+      "id": "830601",
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "author": "g_host56",
+      "points": 24,
+      "comments": 4,
+      "published_at": "2026-11-29T04:05:39+00:00"
+    },
+    {
+      "id": "831066",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "author": "hackthemack",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-11-29T23:36:54+00:00"
+    },
+    {
+      "id": "830741",
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "author": "bazzmt",
+      "points": 22,
+      "comments": 5,
+      "published_at": "2026-11-29T15:19:14+00:00"
+    },
+    {
+      "id": "830649",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "author": "wanderingjew",
+      "points": 21,
+      "comments": 11,
+      "published_at": "2026-11-29T16:32:52+00:00"
+    },
+    {
+      "id": "830782",
+      "title": "Have You Tried Using Your Agent?",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "author": "Curiositry",
+      "points": 21,
+      "comments": 15,
+      "published_at": "2026-11-29T18:04:50+00:00"
+    },
+    {
+      "id": "830794",
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "author": "Indian_in_US",
+      "points": 21,
+      "comments": 9,
+      "published_at": "2026-11-29T20:16:21+00:00"
+    },
+    {
+      "id": "830816",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "author": "rbanffy",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-11-29T16:37:15+00:00"
+    },
+    {
+      "id": "830781",
+      "title": "A Clear Case of Treason",
+      "url": "https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink",
+      "author": "lksugarman",
+      "points": 20,
+      "comments": 11,
+      "published_at": "2026-11-29T15:23:22+00:00"
+    },
+    {
+      "id": "830792",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "author": "valliveeti",
+      "points": 20,
+      "comments": 20,
+      "published_at": "2026-11-29T18:35:17+00:00"
+    },
+    {
+      "id": "830953",
+      "title": "西部证券给予中国卫星买进的初始评级。",
+      "url": "https://t.me/Financial_Express/3663004",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:32:42+00:00"
+    },
+    {
+      "id": "830963",
+      "title": "现货钯金上涨逾 3%，报每盎司 907.05 美元。",
+      "url": "https://t.me/Financial_Express/3663005",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:34:22+00:00"
+    },
+    {
+      "id": "830964",
+      "title": "委内瑞拉民众对特朗普的“后马杜罗时代”策略日渐失望",
+      "url": "https://t.me/Financial_Express/3663006",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:35:42+00:00"
+    },
+    {
+      "id": "830965",
+      "title": "航天员齐尚·阿里：星辰之路 因友谊而明亮",
+      "url": "https://t.me/Financial_Express/3663007",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:37:22+00:00"
+    },
+    {
+      "id": "830966",
+      "title": "纳斯达克指数期货涨幅扩大至 0.6%，标普 500 期货上涨 0.5%。",
+      "url": "https://t.me/Financial_Express/3663008",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:39:22+00:00"
+    },
+    {
+      "id": "830967",
+      "title": "经济日报金观平：中国经济优势正被重新定义",
+      "url": "https://t.me/Financial_Express/3663009",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:40:42+00:00"
+    },
+    {
+      "id": "830968",
+      "title": "李家超祝贺神 23 载人飞行任务取得圆满成功",
+      "url": "https://t.me/Financial_Express/3663010",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:41:42+00:00"
+    },
+    {
+      "id": "830969",
+      "title": "澳大利亚 S&P/ASX 200 指数上涨 1%，报 8,917.60 点。",
+      "url": "https://t.me/Financial_Express/3663011",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:41:43+00:00"
+    },
+    {
+      "id": "830971",
+      "title": "本周逆回购到期总规模 12940 亿元，其中包括 7940 亿元隔夜逆回购和 5000 亿元 7 天期逆回购。周四并有 1000 亿元 1 个月期国库现金定存到期。",
+      "url": "https://t.me/Financial_Express/3663012",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:46:02+00:00"
+    },
+    {
+      "id": "830972",
+      "title": "日经 225 指数期货早盘上涨 1.1%。",
+      "url": "https://t.me/Financial_Express/3663013",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:46:22+00:00"
+    },
+    {
+      "id": "830973",
+      "title": "中国央行本周逆回购和国库现金定存到期资金合计近 1.4 万亿元。其中包括周一到期的 7940 亿元隔夜逆回购，周三到期的 5000 亿元 7 天期逆回购，周四还有 1000 亿元 1 个月期国库现金定存到期。",
+      "url": "https://t.me/Financial_Express/3663014",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:48:02+00:00"
+    },
+    {
+      "id": "830974",
+      "title": "基准 10 年期日本国债期货早盘下跌 0.1 点。",
+      "url": "https://t.me/Financial_Express/3663015",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:48:42+00:00"
+    },
+    {
+      "id": "830975",
+      "title": "传 RSA2048 加密算法或已被 AI 攻破？马斯克：有听说过",
+      "url": "https://t.me/Financial_Express/3663016",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:49:42+00:00"
+    },
+    {
+      "id": "830976",
+      "title": "日本 10 月零售销售年率 3.6%，预期 2.7%，前值由 2.30%修正为 2.40%。",
+      "url": "https://t.me/Financial_Express/3663017",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:50:22+00:00"
+    },
+    {
+      "id": "830977",
+      "title": "日本 10 月工业产出月率初值 -1.6%，预期 2.2%，前值 2.00%。",
+      "url": "https://t.me/Financial_Express/3663018",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:50:22+00:00"
+    },
+    {
+      "id": "830978",
+      "title": "针对“有一家前沿 AI 实验室攻破了 RSA-2048”的传闻，马斯克在 X 上回复称，其从好几个人那里听说过这件事，但并未提供更多细节。",
+      "url": "https://t.me/Financial_Express/3663019",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:50:23+00:00"
+    },
+    {
+      "id": "830979",
+      "title": "日本 10 月季调后零售销售月率 1.8%，预期 1.20%，前值由-0.70%修正为-0.60%。",
+      "url": "https://t.me/Financial_Express/3663020",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:50:42+00:00"
+    },
+    {
+      "id": "830980",
+      "title": "日本 10 月份工业产值环比-1.6%，预估为 2.1%。日本 10 月份工业产值同比-1.1%，预估 2.7%。",
+      "url": "https://t.me/Financial_Express/3663021",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:50:43+00:00"
+    },
+    {
+      "id": "830981",
+      "title": "日本 10 月工业产出年率初值 -1.1%，前值 1.70%。",
+      "url": "https://t.me/Financial_Express/3663022",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:51:02+00:00"
+    },
+    {
+      "id": "830982",
+      "title": "日本 10 月份零售额环比增长 1.8%，预估为 1.0%。日本 10 月份零售额同比增长 3.6%，预估为 2.7%。",
+      "url": "https://t.me/Financial_Express/3663023",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:51:02+00:00"
+    },
+    {
+      "id": "830983",
+      "title": "日本 10 月零售销售 13.52 万亿日元，前值 12.87 万亿日元。",
+      "url": "https://t.me/Financial_Express/3663024",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:51:42+00:00"
+    },
+    {
+      "id": "830984",
+      "title": "日本 10 月库存月率 -1.4%，前值 2.8%。",
+      "url": "https://t.me/Financial_Express/3663025",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:52:22+00:00"
+    },
+    {
+      "id": "830985",
+      "title": "OPEC+关键会议未取得突破 推迟就产量配额和产能争议做出决定",
+      "url": "https://t.me/Financial_Express/3663026",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:57:22+00:00"
+    },
+    {
+      "id": "830986",
+      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "author": "Jason Horowitz and Carlos Barragán",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:56:59+00:00"
+    },
+    {
+      "id": "830987",
+      "title": "欧佩克+推迟 2027 年产能基准决议 减产或引发成员国退出风险",
+      "url": "https://t.me/Financial_Express/3663027",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:59:42+00:00"
+    },
+    {
+      "id": "830988",
+      "title": "AI 辅助提出量子引力新框架引争议",
+      "url": "https://t.me/Financial_Express/3663028",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:59:43+00:00"
+    },
+    {
+      "id": "830996",
+      "title": "Global ETF Flows — Bond Longs Take $198M, Memory ETF Jumps 7.9%",
+      "url": "https://longbridge.cn/news/307129924",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:37:19+00:00"
+    },
+    {
+      "id": "830997",
+      "title": "HK Stock Concept Tracker | Suzhou Adds RMB 15 Billion to Optical Communication Industry, Highlighting Cost-Effective Allocation in Optical Modules (Attached Concept Stocks)",
+      "url": "https://longbridge.cn/news/307130193",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:44:03+00:00"
+    },
+    {
+      "id": "830998",
+      "title": "[What Northbound Funds Are Trading] Net Inflow of HK$4.587 Billion; Buying Alibaba, Selling CIG",
+      "url": "https://longbridge.cn/news/307130752",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:52:00+00:00"
+    },
+    {
+      "id": "830999",
+      "title": "\"Stock Connect\": SMIC Tops List of Most Actively Traded Stocks in Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/307130693",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:52:00+00:00"
+    },
+    {
+      "id": "831000",
+      "title": "Guojin Headlines: Tech Stocks Drive Market Rebound, Dow Jones Rises Over 5% for the Week, Nasdaq Gains 6%, S&P 500 Up 5.6%",
+      "url": "https://longbridge.cn/news/307130882",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:53:00+00:00"
+    },
+    {
+      "id": "831001",
+      "title": "Report: SpaceX and Tesla Close to Merger Agreement; Musk Recused from Negotiations",
+      "url": "https://longbridge.cn/news/307130502",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:53:54+00:00"
+    },
+    {
+      "id": "831002",
+      "title": "Huawei Visits Jiangsu and Guangdong to \"Promote Ascend Operator Library Construction\"; Ascend Ecosystem Accelerates Industrial Implementation",
+      "url": "https://longbridge.cn/news/307130558",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:55:56+00:00"
+    },
+    {
+      "id": "831016",
+      "title": "Pedro Sanchez concedes defeat in Spanish election",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-11-29T23:57:36+00:00"
+    }
+  ]
+}
