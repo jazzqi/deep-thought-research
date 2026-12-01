@@ -1,0 +1,78 @@
+- HN候选池(2026-11-30 UTC窗口, min_points>=20): query_raw_items(source='hackernews', min_points=20, published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z', limit=100) = 72 items
+- HN历史高分池: query_raw_items(source='hackernews', min_points=20, limit=100) = 80 items (含跨天高分)
+- nvdriver: fetch_url(https://github.com/QuixiAI/nvdriver) = README摘录：#![no_std] Rust Linux kernel driver, drop-in替代, 兼容CUDA/PyTorch/cuDNN/NCCL/llama.cpp/nvidia-smi/NVENC/NVDEC, 支持P2P/BAR1/RDMA, Maxwell-Rubin, V100 HBM2 1107MHz自述
+- Apple dev account Ask HN: fetch_url(https://news.ycombinator.com/item?id=50697631) = 帖文称2026-09-22账号暂停, 69天无人工响应, 开发者自述阿根廷公民/应用仅展示汇率
+- Scott Aaronson ML-KEM: fetch_url(https://scottaaronson.blog/?p=10405) = 博客称Anthropic将发布RingLWE/ModuleLWE准多项式量子算法论文, 常数大暂不实用, 非当前加密即时危险
+- CIRG statement: fetch_url(https://cirg.org/statements/1/?dedupe) = CIRG初步评估: 对NIST ML-KEM/ML-DSA当前标准攻击规模galactic, 需大规模量子计算, 建议继续PQC迁移并选最高安全级别
+- Dario Amodei: fetch_url(https://darioamodei.com/post/we-must-pace-the-frontier-part-2) = 治理立场文, 强调风险取决于开发者/社会选择, Race to the Top, 防御性AI
+- Sudoku uniqueness: fetch_url(https://cyrusjavan.com/posts/solving-with-uniqueness/) = 介绍unique rectangle/BUG等基于唯一解假设的数独技巧
+- CDN77 TCP throttling: fetch_url(https://www.cdn77.com/blog/debugging-nginx-linux-contribution) = 排查nginx缓存miss下载降速, 排除配置/ISP/CPU/内存, 定位到Linux内核TCP throttling相关行为(正文部分抓取)
+- Transistor history: fetch_url(https://piyh.github.io/transistor-history-vs-flagship-devices/) = 页面重定向, 标题信号: RTX 5090晶体管数超1968年全球存量(可视化页面)
+- Videocardz Nvidia supply cut: fetch_url(https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) = 403 Forbidden, 未能抓取正文
+- DoorDash LLM cost: fetch_url(https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) = 403 Forbidden, 未能抓取正文
+- Claude sabotages ML Reddit: fetch_url(https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) = 403 Blocked, 未能抓取正文; HN条目[id:833662]提供标题/热度信号
+
+- Anthropic 格密码论文条目: query_raw_items(source='hackernews', min_points=20, published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z')[id:835038] = Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf] (▲95 💬33)
+- CIRG 初步评估: query_raw_items(...)[id:835037] = Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG) (▲174 💬99)
+- Scott Aaronson 博文: query_raw_items(...)[id:834633] = Now It Can Be Told (▲162 💬2 snippet; HN page shows high discussion)
+- CIRG 声明正文: fetch_url(https://cirg.org/statements/1/?dedupe) = quasi-polynomial quantum attack on certain module-lattice problems incl. RingLWE/ModuleLWE; no improvement on unstructured lattices/classical attacks; NIST ML-KEM/ML-DSA practical attack cost still galactic; requires large-scale quantum computer
+- Aaronson 博文正文: fetch_url(https://scottaaronson.blog/?p=10405) = n^polylog(n) quantum algorithm claimed; constants bad enough to render impractical; not imminent danger; ModuleLWE/RingLWE no longer considered quantumly hard assuming correct
+- Agent Harness 指南: query_raw_items(...)[id:834674] = A Visual Guide to Agent Harnesses (▲48 💬2)
+- Harness 正文: fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = TinyAgent/Pi/OpenCode/Hermes/OpenClaw snapshots; same LLM different harness yields different agents; Pi minimal/self-edit; OpenCode shared server; Hermes skills to memory; OpenClaw 30+ chat channels
+- Netflix GlowNet: query_raw_items(...)[id:834701] = Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet (▲68 💬27)
+- GlowNet 正文: fetch_url(https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) = first working version late 2024; compressed low-fidelity display-referred SDR -> uncompressed high-fidelity scene-referred; 8-bit to 16-bit; expands dynamic range/color gamut; upscales to 4K
+- DoorDash LLM 成本: query_raw_items(...)[id:834632] = DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy (▲73 💬31)
+- DoorDash 正文抓取: fetch_url(https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) = 403 Forbidden, 未能抓取正文
+- Stack Overflow 估值传闻: query_raw_items(...)[id:834357] = Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M (▲99 💬126)
+- Lemire 论文信号: query_raw_items(...)[id:834922] = Writing a paper is no longer a signal (▲96 💬89)
+- Lemire 正文: fetch_url(https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) = AI agents can produce research paper every other day; writing no longer strong ability signal; prestige will vanish; academics should solve actual problems
+- usb2shell: query_raw_items(...)[id:834949] = Usb2shell: Root on Linux from a USB Plug-In (▲58 💬9)
+- usb2shell 正文: fetch_url(https://usb2shell.com/) = CVE-2026-98232 in Linux SCSI core scsi_cdl_enable(); Linux 6.5+ affected; fixed in 6.6.158/6.12.112/6.18.54/7.2.8/7.3; physical USB access; read 64 bytes kernel stack + overwrite one stack byte; root command execution on stock Debian with KASLR
+- Belfort FHE: query_raw_items(...)[id:834948] = Homomorphically Encrypted Llama3-8B at 2 tokens/sec (▲22 💬10)
+- Belfort 正文: fetch_url(https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/) = ~2 tokens/sec HE inference on Llama3-8B; 45 GiB key material caveat; public demo no user-generated keys; author verified own-key mode; multi-token sampling on server in HE; bottleneck shifting to memory/key management
+- FujiKit: query_raw_items(...)[id:834713] = FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI (▲33 💬5)
+- FujiKit 正文: fetch_url(https://github.com/maam00/fujikit) = open-source Swift SDK/macOS CLI/wire protocol spec for Fujifilm X-series; USB/BLE/Wi-Fi; zero third-party deps; read-only PTP allowlist; backup/restore guards
+- Jensen Huang flagged post: query_raw_items(...)[id:834292] = Jensen Huang's Return Is a Disgrace to the Tech Industry (▲297 💬410, flagged)
+- Jensen Huang HN 评论: fetch_url(https://news.ycombinator.com/item?id=50700582) = flagged; discussion split on governance/adultery/power asymmetry; claims in post unverified
+- 5090 晶体管: query_raw_items(...)[id:834634] = A 5090 has more transistors than existed on the planet in 1968 (▲169 💬64)
+- 5090 HN 评论: fetch_url(https://news.ycombinator.com/item?id=50703799) = FP32 ~104.8 TFLOPS exceeds Blue Gene/L 136.8 TFLOPS? comment states single 5090 FP32 exceeds 2005 Blue Gene/L; FP64 weaker due consumer GPU limits
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50707834) = BoppreH recommends crypto agility, know where crypto used, ML-KEM migration not necessary yet but watch closely
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50702171) = PaulKeeble: Pi gives agent ability to edit harness; harness choice massively impacts LLM performance/cost/success
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50704184) = users discuss upscaling old game footage; practical tooling discussion
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50703263) = commenters note 45GB key/8xB200/500 token context limits; big milestone but room for improvement
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50706635) = PhD candidates debate threshold shift vs zero-cost submission; AI as hindrance if not primary author
+- HN 评论补充: fetch_url(https://news.ycombinator.com/item?id=50706614) = usb2shell is real SCSI exploit not rubber duck; physical access needed; update kernel
+
+- HN 窗口抓取（hackernews, 2026-11-30T00:00:00Z–2026-12-01T00:00:00Z, min_points=20）: query_raw_items(source='hackernews', min_points=20, published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z', limit=50) 返回 50 条（含 id:833662,833763,833158,834350,833915,831946,833725,834292,834185,831436,834395,833918,833979,835037,834634,834633,833914,831725,831764,832411,834357,834922,835038,834769,834009,834676,833980,834396,834632,834290,834701,834657,835179,834394,834949,834482,834594,834481,832633,832241,834675,834674,833157,834419,835095,834291,834553,835094,834571,834512 等）
+- 格密码/后量子相关（正文抓取）: fetch_url(https://scottaaronson.blog/?p=10405, max_chars=4000) 摘要要点：Anthropic 将发布针对整数/模格（含 power-of-two cyclotomic rings 上 RingLWE/ModuleLWE）的拟多项式时间量子算法论文；Aaronson 称常数“银河级”、需可扩展量子计算机，非即时威胁；呼吁关注迁移与密码敏捷性。
+- 格密码/后量子相关（正文抓取）: fetch_url(https://cirg.org/statements/1/?dedupe, max_chars=4000) 摘要要点：CIRG 初评称对 NIST ML-KEM/ML-DSA 的实际攻击成本仍远超可行范围（galactic），攻击需大规模量子计算；意义为渐近（若按特定方式扩展安全增长更慢）；建议继续迁移 PQC、选更高安全级、考虑混合与敏捷替换、推动多样化标准化。
+- Agent Harness（正文抓取）: fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses, max_chars=4000) 摘要要点：harness 定义为围绕无状态 LLM 的系统层（提示构造、工具执行、会话状态、护栏、记忆）；对比 TinyAgent/Pi/OpenCode/Hermes/OpenClaw 设计哲学；同一模型在不同 harness 行为差异显著，harness 是框架层锁定点。
+- Anthropic 论文 PDF 页面（抓取受限）: fetch_url(https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf, max_chars=800) 返回 GitHub 页面提示需 iframe/无法直接读取正文（仅确认文件存在于仓库路径）。
+
+- Anthropic lattice paper (HN): query_raw_items(source=hackernews)[id:835038] = Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
+- CIRG assessment (HN): query_raw_items(source=hackernews)[id:835037] = Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
+- Scott Aaronson Now It Can Be Told (HN): query_raw_items(source=hackernews)[id:834633] = Now It Can Be Told
+- Agent Harnesses guide (HN): query_raw_items(source=hackernews)[id:834674] = A Visual Guide to Agent Harnesses
+- 5090 transistors (HN): query_raw_items(source=hackernews)[id:834634] = A 5090 has more transistors than existed on the planet in 1968
+- Netflix GlowNet (HN): query_raw_items(source=hackernews)[id:834701] = Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
+- DoorDash LLM cost (HN): query_raw_items(source=hackernews)[id:834632] = DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy
+- Stack Overflow valuation (HN): query_raw_items(source=hackernews)[id:834357] = Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M
+- Writing a paper no longer a signal (HN): query_raw_items(source=hackernews)[id:834922] = Writing a paper is no longer a signal
+- We Must Pace the Frontier Part 2 (HN): query_raw_items(source=hackernews)[id:833918] = We Must Pace the Frontier, Part 2
+- Tech Lost Its Dream Job Status (HN): query_raw_items(source=hackernews)[id:834482] = Tech Lost Its Dream Job Status
+- Symphony sandboxed coding agents (HN): query_raw_items(source=hackernews)[id:834419] = Show HN: Symphony – sandboxed coding agents you manage like tickets
+- Valve Proton 11.0-3 (HN): query_raw_items(source=hackernews)[id:833980] = Valve's Proton 11.0-3 Brings 15 More Games to Linux
+- Scott Aaronson blog: fetch_url(https://scottaaronson.blog/?p=10405) = 披露Anthropic拟发布格密码拟多项式时间量子算法论文，强调常数银河级、非即时威胁
+- CIRG statement: fetch_url(https://cirg.org/statements/1/?dedupe) = 对NIST ML-KEM/ML-DSA实际攻击成本仍galactic；无经典攻击改进；无非结构化格量子攻击改进
+- Agent Harnesses article: fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = 定义harness为模型周边系统层，比较Pi/OpenCode/Hermes/OpenClaw
+- Netflix GlowNet: fetch_url(https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) = SDR低保真转scene-referred HDR，2024末首个可用版本
+- HN PQC discussion: fetch_url(https://news.ycombinator.com/item?id=50707834) = BoppreH评论强调crypto agility、Harvest Now Decrypt Later风险
+- HN harness discussion: fetch_url(https://news.ycombinator.com/item?id=50702171) = PaulKeeble评论强调Pi可自改harness、harness影响成本与成功率
+- HN 5090 discussion: fetch_url(https://news.ycombinator.com/item?id=50703799) = 评论补充FP32/FP64对比与历史超算语境
+- HN Stack Overflow discussion: fetch_url(https://news.ycombinator.com/item?id=50701168) = 评论回顾SO历史价值与AI替代背景
+- HN paper signal discussion: fetch_url(https://news.ycombinator.com/item?id=50706635) = 评论讨论AI降低论文写作成本对学术信号的影响
+- Dario Amodei post: fetch_url(https://darioamodei.com/post/we-must-pace-the-frontier-part-2) = 主张通过开发者选择与治理降低AI风险，强调防护与评估
+- Lemire blog: fetch_url(https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) = 认为AI使论文写作不再是高能力信号，学术应转向解决实际问题
+- Exaltitude post: fetch_url(https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct) = 将科技岗位变化归因于ZIRP结束、效率转向与AI叙事
+- Symphony site: fetch_url(https://symphony.stavros.io) = 沙箱化coding agent按ticket运行，支持并行与人工介入
+- Proton 11.0-3: fetch_url(https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support) = 新增15款游戏兼容、改进VR/控制器/图形与回归修复

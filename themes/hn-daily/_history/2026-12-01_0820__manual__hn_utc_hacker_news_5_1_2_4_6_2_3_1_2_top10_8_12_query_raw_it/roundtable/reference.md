@@ -1,0 +1,19 @@
+# Reference
+
+- Anthropic lattice paper (HN): query_raw_items(source='hackernews')[id:835038] = Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf], Points 49, # Comments 8, 2026-11-30T23:00:42Z
+- CIRG assessment: query_raw_items(source='hackernews')[id:835037] = Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG), Points 98, # Comments 35, 2026-11-30T22:55:32Z
+- Scott Aaronson blog: query_raw_items(source='hackernews')[id:834633] = Now It Can Be Told, Points 97, # Comments 45, 2026-11-30T18:22:27Z; fetch_url(https://scottaaronson.blog/?p=10405) = quasipolynomial n^polylog(n) quantum algorithm for RingLWE/ModuleLWE; constants galactic; not imminent threat; needs quantum computer
+- CIRG statement: fetch_url(https://cirg.org/statements/1/?dedupe) = asymptotic quantum quasi-polynomial-time attack on certain module-lattice problems; galactic scale vs NIST ML-KEM/ML-DSA; no improvement in classical attacks or quantum attacks on unstructured lattices; recommends continuing PQC transition, highest security levels, hybrids, agility
+- Leaked title tweet: query_raw_items(source='hackernews')[id:834350] = Cryptanalytic result from Anthropic: paper title leaked, Points 21, # Comments 2, 2026-11-30T15:41:36Z
+- Agent harnesses guide: query_raw_items(source='hackernews')[id:834674] = A Visual Guide to Agent Harnesses, Points 34, # Comments 2, 2026-11-30T16:45:17Z; fetch_url(https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) = compares Pi/OpenCode/Hermes/OpenClaw; harness augments stateless LLM with tools/memory/guardrails
+- 5090 transistors: query_raw_items(source='hackernews')[id:834634] = A 5090 has more transistors than existed on the planet in 1968, Points 77, # Comments 15, 2026-11-30T18:28:15Z; fetch_url(https://piyh.github.io/transistor-history-vs-flagship-devices/) = redirect/page moved (content not fully extracted)
+- Netflix GlowNet: query_raw_items(source='hackernews')[id:834701] = Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet, Points 37, # Comments 19, 2026-11-30T18:56:37Z; fetch_url(https://netflixtechblog.com/...) = converts compressed 8-bit SDR to 16-bit scene-referred HDR, artifact cleanup, gamut expansion, 4K upscaling; first working version late 2024
+- DoorDash LLM cost: query_raw_items(source='hackernews')[id:834632] = DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy, Points 22, # Comments 1, 2026-11-30T18:11:45Z; fetch_url blocked (403)
+- Stack Overflow valuation: query_raw_items(source='hackernews')[id:834357] = Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M, Points 36, # Comments 28, 2026-11-30T15:36:53Z
+- Writing a paper no longer a signal: query_raw_items(source='hackernews')[id:834922] = Writing a paper is no longer a signal, Points 24, # Comments 17, 2026-11-30T21:27:13Z
+- Usb2shell: query_raw_items(source='hackernews')[id:834949] = Usb2shell: Root on Linux from a USB Plug-In, Points 24, # Comments 2, 2026-11-30T21:26:04Z
+- Homomorphic Llama: query_raw_items(source='hackernews')[id:834948] = Homomorphically Encrypted Llama3-8B at 2 tokens/sec, Points 20, # Comments 9, 2026-11-30T17:50:58Z
+- FujiKit: query_raw_items(source='hackernews')[id:834713] = FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI, Points 21, # Comments 1, 2026-11-30T18:08:05Z
+- Jensen Huang return: query_raw_items(source='hackernews')[id:834292] = Jensen Huang's Return Is a Disgrace to the Tech Industry, Points 114, # Comments 106, 2026-11-30T14:53:22Z
+- Tech lost dream job: query_raw_items(source='hackernews')[id:834482] = Tech Lost Its Dream Job Status, Points 26, # Comments 25, 2026-11-30T16:37:44Z
+- OpenAI control statement: query_raw_items(source='hackernews')[id:834657] = People must remain in control of the future, Points 49, # Comments 41, 2026-11-30T18:49:06Z
