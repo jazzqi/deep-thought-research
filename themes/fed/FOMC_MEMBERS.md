@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-11-30 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-01 20:40 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（0.6×投票 + 0.4×言论，附样本量与状态）。
 
 ---
@@ -22,20 +22,10 @@
 
 | 口径 | 综合 | 投票轴 | 言论轴 | 票委数 |
 |------|------|--------|--------|--------|
-| 近期（365d EMA） | 0.233 | 0.055 | 0.545 | 12 |
-| 长期（730d） | 0.179 | 0.016 | 0.423 | 12 |
+| 近期（365d EMA） | 0.088 | 0.0 | 0.219 | 1 |
+| 长期（730d） | -0.002 | -0.056 | 0.079 | 1 |
 
-### 言行不一（投票 vs 言论）
-
-| 成员 | 投票轴 | 言论轴 | 差值 | 判定 |
-|------|--------|--------|------|------|
-| 贝丝·哈马克 | +0.24 | +0.75 | -0.50 | 言论比投票更鹰（表态强于行动） |
-| 洛里·洛根 | +0.09 | +0.80 | -0.70 | 言论比投票更鹰（表态强于行动） |
-| 尼尔·卡什卡利 | +0.09 | +0.69 | -0.59 | 言论比投票更鹰（表态强于行动） |
-| 安娜·保尔森 | +0.06 | +0.69 | -0.63 | 言论比投票更鹰（表态强于行动） |
-| 凯文·沃什 | +0.07 | +0.53 | -0.46 | 言论比投票更鹰（表态强于行动） |
-| 迈克尔·巴尔 | +0.00 | +0.63 | -0.63 | 言论比投票更鹰（表态强于行动） |
-| 约翰·威廉姆斯 | +0.00 | +0.59 | -0.59 | 言论比投票更鹰（表态强于行动） |
+> 未检测到显著「言行不一」（两轴差 < 0.30 或样本不足）。
 
 ## 当前委员会成员
 
@@ -45,7 +35,7 @@
 |--------|------|----------|--------------------------|--------|------------------------|
 | 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-11-27 telegram:Financial_Express：BlueBay：预计美联储 12 月加息 25 个基点，明年一季度再加息一次 | 鹰（+0.54/0.46） | （+0.26，投 +0.07，言 +0.53，n=7/样本少） ⚠️言行不一 |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-11-19 telegram:Financial_Express：11 月 20 日隔夜要闻一览 | 鹰（+0.50/0.47） ⚠️shift_to_hawk | （+0.12，投 +0.00，言 +0.31，n=17/样本少） |
-| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-11-25 telegram:Financial_Express：美联储理事鲍曼在银行业监管会议上的讲话中未就经济或货币政策前景发表意见。 | 鹰（+0.62/0.45） ⚠️shift_to_hawk | （+0.09，投 +0.00，言 +0.22，n=15/样本少） |
+| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-01 telegram:Financial_Express：美联储副主席鲍曼表示，她预计将在年底前敲定“巴塞尔”银行资本规则。 | 鹰（+0.47/0.24） ⚠️shift_to_hawk | （+0.09，投 +0.00，言 +0.22，n=15/样本少） |
 | 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-11-23 telegram:Financial_Express：沃什主张美联储应“少出声” 其他官员置若罔闻 | 鹰（+0.68/1.00） ⚠️flip_dove_to_hawk | （+0.11，投 -0.03，言 +0.31，n=20） |
 | 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-11-18 telegram:Financial_Express：英国通胀攀升至一年来最高水平 | — | （+0.00，投 +0.00，言 —，n=8/样本少） |
 | 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-11-25 telegram:Financial_Express：美国白宫国家经济委员会主任哈塞特 | 鹰（+0.75/0.63） ⚠️shift_to_hawk | （+0.28，投 +0.13，言 +0.49，n=15/样本少） |
