@@ -1,0 +1,25 @@
+- HN recent items (2026-12-01~02, min_points>=20 / recent window): query_raw_items(source='hackernews', limit=80, min_points=20) = 80 items returned; used [id:839121],[id:843496],[id:843021],[id:843238],[id:843240],[id:843557],[id:843357],[id:843399],[id:829424]
+- HN 2026-12-02 window: query_raw_items(source='hackernews', published_after='2026-12-02T00:00:00Z', limit=40) = 40 items
+- HN 2026-11-30~12-01 window: query_raw_items(source='hackernews', published_after='2026-11-30T00:00:00Z', published_before='2026-12-01T00:00:00Z', limit=30) = 30 items
+- Telegram Financial Express snapshot: query_raw_items(source='telegram:Financial_Express', limit=30) = 30 items (market context, not cited in HN digest body)
+- Amazon Ergo article: fetch_url(https://www.aboutamazon.com/amazon-ergo) = product announcement, open-weights agentic model, benchmark claims
+- Heretic farewell issue: fetch_url(https://github.com/p-e-w/heretic/issues/601) = archived repo, author farewell statement
+- Warpspec blog: fetch_url(https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/) = TLA+ GPU model checking, 4600x vs TLC on PaxosCommit RM=3
+- Warpspec HN comments: fetch_url(https://news.ycombinator.com/item?id=50730725) = 10 comments, speed/FPGA/AI-generated concerns
+- NSA PQC advisory analysis: fetch_url(https://words.filippo.io/nsa-advisory/) = Filippo Valsorda interpretation; NSA primary URL returned 403
+- Dwarkesh article: fetch_url(https://www.dwarkesh.com/p/no-internal-external-gap) = fetch failed (ConnectError); used HN thread
+- Dwarkesh HN comments: fetch_url(https://news.ycombinator.com/item?id=50735572) = RSI/power asymmetry discussion
+- Gemini 4 Live blog: fetch_url(https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) = product announcement, latency/translation claims
+- Heretic HN thread: fetch_url(https://news.ycombinator.com/item?id=50676672) = community discussion context
+- Amazon Ergo HN thread: fetch_url(https://news.ycombinator.com/item?id=50718402) = license/open-weights debate
+
+
+- Amazon Ergo announcement: fetch_url(https://www.aboutamazon.com/amazon-ergo) = open-weights agentic reasoning model; claims #1 US open-weights on 7 coding benchmarks; held-out Amazon tasks outperform GPT-5.5/Opus 4.8; license prohibits circumventing safety measures/alignment.
+- Amazon Ergo HN thread: fetch_url(https://news.ycombinator.com/item?id=50718402) = license/open-weights debate; users note safety-circumvention prohibition.
+- Gemini 4 Live blog: fetch_url(https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) = >3x lower first-audio latency vs Gemini 3.8 Live; 2000+ preset voices; custom voice replication; proactive video; Live Translate 70+ languages, near-half initial translation start time.
+- Warpspec blog: fetch_url(https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/) = PaxosCommit RM=3 1,357,590,081 distinct states; RTX 5090 3.65s vs TLC 4h40m (4600x); same distinct/generated/depth as TLC on completed models.
+- Warpspec HN thread: fetch_url(https://news.ycombinator.com/item?id=50730725) = discussion on GPU/FPGA feasibility, AI-generated implementation concerns.
+- NSA PQC advisory analysis: fetch_url(https://words.filippo.io/nsa-advisory/) = interprets NSA as urgent move to ML-KEM/ML-DSA; notes AI-company disclosed discoveries; harvest-now-decrypt-later priority.
+- Dwarkesh article: fetch_url(https://www.dwarkesh.com/p/no-internal-external-gap) = fetch failed (ConnectError); used HN metadata/thread.
+- Claude 5-min cache analysis: fetch_url(https://www.requesty.ai/blog/claude-5-minute-prompt-cache) = 23.1% Claude bill on expired-cache rebuilds vs 9.3% GPT (30-day window, Oct24-Nov22 2026); 5-30 min break gap 15.2% vs 0.8%.
+- HN items used: query_raw_items(source='hackernews', min_points=20)[id:839121,id:843021,id:843496,id:843240,id:843238,id:843557,id:839051,id:843239,id:843400,id:839120,id:839265,id:839637,id:843357]

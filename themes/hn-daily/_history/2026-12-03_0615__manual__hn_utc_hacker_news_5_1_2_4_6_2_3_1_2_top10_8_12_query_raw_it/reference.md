@@ -1,0 +1,40 @@
+# Reference · HN 书摘 2026-12-02
+
+- HN 候选池: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z', limit=100) = 72 items
+- [id:839121] Amazon Ergo: query_raw_items(...)[id:839121] = ▲1769 💬685, https://www.aboutamazon.com/amazon-ergo
+- Amazon Ergo 正文: fetch_url(https://www.aboutamazon.com/amazon-ergo) = 官方发布页，含基准与 held-out eval 描述
+- Amazon Ergo HN 评论: fetch_url(https://news.ycombinator.com/item?id=50718402) = 许可证/开放权重讨论
+- [id:838935] Cryptopocalypse: query_raw_items(...)[id:838935] = ▲751 💬423, https://www.argmin.net/p/cryptopocalypse
+- Cryptopocalypse 正文: fetch_url(https://www.argmin.net/p/cryptopocalypse) = Ben Recht 对 AI 破解加密谣言的分析
+- Cryptopocalypse HN 评论: fetch_url(https://news.ycombinator.com/item?id=50716305) = 营销/风险讨论
+- [id:839077] Ty 1.0: query_raw_items(...)[id:839077] = ▲706 💬159, https://astral.sh/blog/ty-1.0
+- Ty 1.0 正文: fetch_url(https://astral.sh/blog/ty-1.0) = Astral 发布 ty 1.0，性能与采用数据
+- Ty 1.0 HN 评论: fetch_url(https://news.ycombinator.com/item?id=50717444) = 类型检查器对比讨论
+- [id:839051] Claude 5-minute cache cost: query_raw_items(...)[id:839051] = ▲454 💬201, https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+- Claude cache 正文: fetch_url(https://www.requesty.ai/blog/claude-5-minute-prompt-cache) = Requesty 30 天流量分析
+- [id:838968] Anthropic suspended us: query_raw_items(...)[id:838968] = ▲496 💬363, https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
+- Anthropic suspended 正文: fetch_url(https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) = Weli 一手停用事件复盘
+- [id:835673] Post-quantum crypto still safe: query_raw_items(...)[id:835673] = ▲238 💬44, https://blog.cloudflare.com/pq-is-still-safe/
+- Cloudflare PQ 正文: fetch_url(https://blog.cloudflare.com/pq-is-still-safe/) = Cloudflare 对 Anthropic 格密码论文的风险评估
+- [id:836948] Hetzner Inference API: query_raw_items(...)[id:836948] = ▲556 💬190, https://www.hetzner.com/ai/inference-api/
+- Hetzner 正文: fetch_url(https://www.hetzner.com/ai/inference-api/) = 欧盟托管 OpenAI 兼容推理 API
+- [id:839249] ATProto Spaces beta: query_raw_items(...)[id:839249] = ▲380 💬155, https://atproto.com/blog/the-spaces-public-beta-is-now-live
+- ATProto Spaces 正文: fetch_url(https://atproto.com/blog/the-spaces-public-beta-is-now-live) = Spaces 公测发布
+- [id:838015] Squashfs AI issues: query_raw_items(...)[id:838015] = ▲228 💬190, https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
+- Squashfs LKML 正文: fetch_url(https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) = Phillip Lougher 回复 AI 辅助审查问题
+- [id:837019] Bob's Company: query_raw_items(...)[id:837019] = ▲509 💬296, https://lucumr.pocoo.org/2026/11/28/bob/
+- Bob's Company 正文: fetch_url(https://lucumr.pocoo.org/2026/11/28/bob/) = Armin Ronacher 短文
+- Top10 快照: query_raw_items 同窗口按 hn_points 排序取前 10（去重同事件）
+
+- NSA Advises Immediate Transition to Post-Quantum Cryptography: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:843021] = NSA Advises Immediate Transition to Post-Quantum Cryptography (▲371 💬240)
+- What to Make of the NSA Advisory: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:843400] = What to Make of the NSA Advisory (▲158 💬44); fetch_url(https://words.filippo.io/nsa-advisory/) = Filippo Valsorda 解读 NSA 公告，指出 P-256/Ed25519 被点名、建议尽快转向 ML-KEM/ML-DSA
+- Introducing Amazon Ergo: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:839121] = Introducing Amazon Ergo, a frontier open weights model (▲1769 💬685); fetch_url(https://www.aboutamazon.com/amazon-ergo) = Amazon 发布开源权重代理推理模型 Ergo，强调企业代理/软件开发、速度与成本
+- Ty 1.0: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:839077] = Ty 1.0: an extremely fast Python type checker and language server (▲706 💬159); fetch_url(https://astral.sh/blog/ty-1.0) = Astral 发布 ty 1.0，Rust 编写，强调性能与增量类型检查
+- Claude's 5-minute timer is 23% of your coding bill: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:839051] = Claude's 5-minute timer is 23% of your coding bill (▲454 💬201); fetch_url(https://www.requesty.ai/blog/claude-5-minute-prompt-cache) = Requesty 分析 30 天编码代理流量，Claude 缓存重建占 23.1%，GPT 9.3%，差异主要来自默认 TTL
+- Cryptopocalypse: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:838935] = Cryptopocalypse (▲751 💬423); fetch_url(https://www.argmin.net/p/cryptopocalypse) = Ben Recht 批评围绕 AI 破解加密/量子威胁的恐慌叙事，指出实用量子计算机仍未实现
+- Hetzner Inference API: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:836948] = Hetzner Inference API (▲556 💬190); fetch_url(https://www.hetzner.com/ai/inference-api/) = Hetzner 推出 EU 托管 OpenAI-compatible 推理 API，零数据留存、透明定价
+- ATProto Spaces public beta: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:839249] = ATProto's private data protocol is now in beta (▲380 💬155); fetch_url(https://atproto.com/blog/the-spaces-public-beta-is-now-live) = ATProto Spaces 公测，支持面向任意群组共享数据的应用
+- Squashfs AI issues patch: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:838015] = Squashfs: Fix a lot of AI issues and AI style issues (▲228 💬190); fetch_url(https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) = LKML 讨论 AI 辅助代码审查的误报/上下文缺失问题，维护者指出部分修复有效但 AI 放大噪音
+- Objections to "AI": query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:842798] = Objections to "AI" (▲456 💬666); fetch_url(https://eugenrochko.com/robots) = Eugen Rochko 从伦理、能源、权力集中、数字污染等角度反对 LLM/“AI”滥用
+- Anthropic suspended us: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:838968] = Anthropic suspended us in the most critical time of the year (▲496 💬363); fetch_url(https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) = 商家支持 Agent 团队称因评估流量被误判蒸馏而遭 Anthropic 暂停模型访问
+- Anthropic and OpenAI should release their secret internal models: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-01T00:00:00Z)[id:843496] = Anthropic and OpenAI should release their secret internal models (▲262 💬102); fetch_url(https://www.dwarkesh.com/p/no-internal-external-gap) = 未能抓取正文（连接失败），仅基于标题与 HN 条目记录
