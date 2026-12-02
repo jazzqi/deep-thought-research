@@ -1,0 +1,61 @@
+# Reference
+
+- Amazon Ergo 发布: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839122] = Amazon releases its first open-weight model, Ergo (TechCrunch, 2026-12-01 17:52:57+00:00, Points: 52, # Comments: 5)
+- Amazon Ergo About 页面: fetch_url(https://www.aboutamazon.com/amazon-ergo) = 未能提取正文（页面返回内容不足）
+- Amazon Ergo TechCrunch 正文: fetch_url(https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) = 1.1T 参数开权重模型，面向长时程 agent 任务；Bedrock+Trainium3 上 400+ tok/s，turbo 模式 2200 tok/s；强调企业 prompt/data “context exhaust” 保护
+- Amazon Ergo HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50718402) = 884 points, 376 comments；讨论焦点含许可证禁止绕过安全对齐、权重版权/许可可执行性
+- Hetzner Inference API: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:836948] = Hetzner Inference API (2026-12-01 08:51:47+00:00, Points: 26, # Comments: 7)
+- Hetzner Inference API 页面: fetch_url(https://www.hetzner.com/ai/inference-api/) = OpenAI/Anthropic 兼容、EU 托管、零数据留存、按 token 计费；模型含 GLM 5.3 Flash/GLM 5.3/Kolibri 1/BGE M3
+- Hetzner HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50712416) = 531 points, 174 comments；讨论 EU 主权推理、与 Privatemode/Infomaniak/Exoscale/Scaleway 对比
+- Cryptopocalypse: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:838935] = Cryptopocalypse (argmin.net, 2026-12-01 15:37:49+00:00, Points: 100, # Comments: 17)
+- Cryptopocalypse 正文: fetch_url(https://www.argmin.net/p/cryptopocalypse) = Ben Recht 批评 AI 公司/社媒放大“量子破解加密”谣言；指出 Anthropic 实际结果是针对特定后量子方案的 galactic quasipolynomial-time quantum 算法，实际不可行
+- Cryptopocalypse HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50716305) = 455 points, 254 comments；讨论 NSA/保密、算法风险与谣言传播
+- Squashfs AI issues: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:838015] = Squashfs: Fix a lot of AI issues and AI style issues (LKML, 2026-12-01 12:13:00+00:00, Points: 30, # Comments: 7)
+- Squashfs LKML: fetch_url(https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) = Phillip Lougher 回复 Andrew Morton/AI 审查意见，指出部分 AI 建议缺乏上下文、存在矛盾，强调元数据无填充等设计约束
+- Squashfs HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50713966) = 216 points, 182 comments；讨论 AI 代码审查噪声、维护者负担、部落知识文档化
+- Anthropic suspended us: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:838968] = Anthropic suspended us in the most critical time of the year (2026-12-01 15:41:50+00:00, Points: 26, # Comments: 4)
+- Anthropic suspended 正文: fetch_url(https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) = AI 客服商因评测流量被误判蒸馏，24h 内回复后无反馈，一周后模型被停；日均 Claude Opus 5.5 支出约 $1000；依赖多模型 fallback 未影响客户
+- Backblaze tracker: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839265] = Backblaze sending the names of files on B2 to an ad tracker again (2026-12-01 17:14:13+00:00, Points: 131, # Comments: 21)
+- Backblaze Bluesky: fetch_url(https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) = Simon Fondrie-Teitler 指出 Backblaze 2021 年曾向 Facebook 发送文件名元数据，现再次向 LinkedIn 发送
+- Backblaze HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50717723) = 275 points, 54 comments；讨论元数据泄露、客户端加密、rclone crypt/restic/borg
+- GTA6 copyright: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839434] = GTA 6 and the Weaponization of Copyright (2026-12-01 21:01:18+00:00, Points: 42, # Comments: 25)
+- GTA6 copyright 正文: fetch_url(https://blog.dera.page/posts/gta-6-weaponization-of-copyright/) = 作者称其 fork 的 VIctory 重编译项目被 Take-Two DMCA 下架；文中称四次通知影响约 10,100 仓库，质疑对独立兼容软件的执法边界
+- GTA6 HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50720975) = 181 points, 145 comments；讨论 DMCA 滥用、私有 fork、自托管 git、互操作性法律边界
+- Ty 1.0: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839077] = Ty 1.0: an extremely fast Python type checker and language server (2026-12-01 16:55:20+00:00, Points: 31, # Comments: 2)
+- Ty 1.0 博客: fetch_url(https://astral.sh/blog/ty-1.0) = Astral 发布 ty 1.0；称 OpenAI 内部迁移后中位 24x 提速、峰值内存降 73%；基准中 16/18 项目 CLI 最快，14/17 编辑器更新最快；强调增量架构与类型推断改进
+- Ty 1.0 HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50717444) = 411 points, 97 comments；讨论与 pyright/mypy/pyrefly 对比、Django 类型化、生态采用
+- ATProto Spaces: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839249] = ATProto's private data protocol is now in beta (2026-12-01 19:07:37+00:00, Points: 25, # Comments: 2)
+- ATProto Spaces 博客: fetch_url(https://atproto.com/blog/the-spaces-public-beta-is-now-live) = atproto spaces 公测上线，支持面向任意群组共享数据的应用；提供文档/SDK/Jetstream 工具；定位为开放社交协议向私密/群组场景扩展
+- CellGemma: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839142] = CellGemma: Predicting cell responses to help accelerate cancer research (2026-12-01 17:06:27+00:00, Points: 28, # Comments: 3)
+- CellGemma 博客: fetch_url(https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) = Google DeepMind 发布 CellGemma，基于 Gemma 4 E4B，预测细胞对药物/细胞因子/CRISPR/真实治疗的响应；训练于 5.64 亿细胞状态，可在单工作站 GPU 运行
+- C++ needs to catch up: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:836809] = C++ Needs to Catch Up, and Fast (2026-12-01 08:18:00+00:00, Points: 22, # Comments: 10)
+- C++ HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50712143) = 305 points, 324 comments；讨论 C++ 工具链/标准库/包管理痛点与 Rust 迁移动力
+- Linux 7.5 QUIC: query_raw_items(source='hackernews', published_after='2026-12-01T00:00:00Z', published_before='2026-12-02T00:00:00Z')[id:839198] = Linux 7.5 To Introduce An In-Kernel QUIC Implementation (2026-12-01 17:09:14+00:00, Points: 20, # Comments: 1)
+- Linux 7.5 QUIC 页面: fetch_url(https://www.phoronix.com/news/Linux-7.5-Networking-QUIC) = 抓取失败（403 Forbidden）
+
+- Amazon Ergo 发布（开权重、1.1T、400+ tok/s、2200 turbo、Bedrock+Trainium3、SGLang/vLLM、context exhaust）: fetch_url(https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) = TechCrunch 2026-12-01 报道确认
+- Amazon Ergo 许可证限制（禁止绕过安全/对齐措施）: fetch_url(https://news.ycombinator.com/item?id=50718402) = HN 评论作者 peri-cl 指出 LICENSE.md Prohibitions 条款
+- Amazon Ergo HN/原始条目: query_raw_items(keyword="Ergo Amazon open-weight")[id:839122] = HN 134pts/27comments; [id:839083] = Telegram 快讯称 1.1T、400 tok/s、2200 tok/s
+- Hetzner Inference API（EU 托管、零数据留存、OpenAI/Anthropic 兼容、prompt caching、GLM 5.3 Flash/5.3/Kolibri 1/BGE M3 定价）: fetch_url(https://www.hetzner.com/ai/inference-api/) = 官网页面确认
+- Hetzner Inference API HN 条目: query_raw_items(keyword="Hetzner inference API")[id:836948] = HN 529pts/174comments（2026-12-01）
+- ty 1.0（Astral、Rust、mypy/Pyright/Pyrefly 替代、OpenAI 内部迁移中位 24x 提速/73% 峰值内存下降、18 个 CLI 项目 16 个最快、17 个编辑器项目 14 个最快）: fetch_url(https://astral.sh/blog/ty-1.0) = Astral 博客 2026-12-01 确认
+- OpenAI GPT-6.2 Cyber 发布及 AWS 合作（网络安全能力、$25M AWS credits、API/Codex/Bedrock 早期访问）: query_raw_items(keyword="Ergo Amazon open-weight")[id:839775] = Telegram 快讯 2026-12-02 00:30:02+00:00
+- Anthropic 误判蒸馏导致客户停服: query_raw_items(limit=50, source="telegram:Financial_Express") 未直接返回该条；沿用当前稿引用原文 https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/（本轮未重新抓取正文）
+- CellGemma/ATProto/Squashfs/Take-Two/Backblaze: 沿用当前稿已引用原文链接，本轮 ai_specialist 未新增外部抓取证据
+
+# Reference
+
+- Amazon Ergo 发布（TechCrunch 报道，1.1T 参数、400+/2200 tok/s、SGLang/vLLM、Bedrock+Trainium3、context exhaust）: fetch_url(https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) = 已抓取正文摘要
+- Amazon Ergo HN 讨论（许可证禁止绕过安全/对齐修改权重）: fetch_url(https://news.ycombinator.com/item?id=50718402) = 评论摘录已核验
+- Amazon Ergo HN 条目: query_raw_items(source='hackernews', limit=50)[id:839122] = ▲134 💬27; [id:839121]=▲65 💬10; [id:839124]=▲60 💬7; [id:839123]=▲25 💬3
+- Ty 1.0 发布（OpenAI 内部迁移中位 24x 提速、峰值内存降 73%；18 CLI 项目 16 最快；17 编辑器增量项目 14 最快）: fetch_url(https://astral.sh/blog/ty-1.0) = 已抓取正文摘要
+- Ty 1.0 HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50717444) = 评论摘录已核验; query_raw_items(...)[id:839077]=▲129 💬22
+- Hetzner Inference API（EU 托管、零数据留存、不用于训练、OpenAI/Anthropic 兼容、prompt caching、GLM 5.3 Flash/GLM 5.3/Kolibri 1/BGE M3）: fetch_url(https://www.hetzner.com/ai/inference-api/) = 已抓取页面摘要
+- Hetzner Inference API HN 条目: query_raw_items(...)[id:836948] = ▲529 💬174
+- ATProto Spaces 公测（群组/私密数据、PDS 存储、lexicon、TypeScript/Go SDK、Jetstream）: fetch_url(https://atproto.com/blog/the-spaces-public-beta-is-now-live) = 已抓取正文摘要; query_raw_items(...)[id:839249]=▲40 💬8
+- CellGemma（Gemma 4 E4B、5.64 亿细胞状态、单工作站 GPU、CAR-T 耐药肿瘤细胞候选药物实验室验证）: fetch_url(https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) = 已抓取正文摘要; query_raw_items(...)[id:839142]=▲42 💬5
+- Cryptopocalypse（Shor 算法背景、量子计算现实限制、Anthropic 披露为 galactic quasipolynomial-time quantum 算法、假想量子计算机需超宇宙原子比特）: fetch_url(https://www.argmin.net/p/cryptopocalypse) = 已抓取正文摘要; query_raw_items(...)[id:838935]=▲197 💬95
+- Squashfs AI 审查噪声（维护者 Phillip Lougher 指出 AI 建议缺乏上下文/矛盾/误判设计约束；元数据表间不应有填充）: fetch_url(https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) = 已抓取邮件摘要; query_raw_items(...)[id:838015]=▲210 💬174
+- Anthropic 误判蒸馏暂停（回归测试流量被误判、24h 内提交解释、1 周无回复后暂停、日均 Claude Opus 5.5 支出约 1000 美元、跨模型 fallback 客户未受影响）: fetch_url(https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) = 已抓取正文摘要; query_raw_items(...)[id:838968]=▲175 💬130
+- GTA 6/Take-Two DMCA（fork VIctory 即被通知、四次通知影响约 10,100 仓库、未明确指出侵权文件、互操作性判例背景）: fetch_url(https://blog.dera.page/posts/gta-6-weaponization-of-copyright/) = 已抓取正文摘要; query_raw_items(...)[id:839434]=▲78 💬54
+- Backblaze B2 文件名元数据再次外传（2021 年曾向 Facebook 发送；此次指向 LinkedIn）: fetch_url(https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) = 已抓取帖子摘要; query_raw_items(...)[id:839265]=▲184 💬28; [id:839120]=▲76 💬11

@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-02T01:01:03.037597+00:00",
+  "window": {
+    "after": "2026-12-01T00:00:00+00:00",
+    "before": "2026-12-02T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "838310",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "author": "meffmadd",
+      "points": 740,
+      "comments": 3,
+      "published_at": "2026-12-01T13:47:57+00:00"
+    },
+    {
+      "id": "836948",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "author": "PaoloBarbolini",
+      "points": 529,
+      "comments": 174,
+      "published_at": "2026-12-01T08:51:47+00:00"
+    },
+    {
+      "id": "837019",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "author": "BerislavLopac",
+      "points": 484,
+      "comments": 283,
+      "published_at": "2026-12-01T08:46:34+00:00"
+    },
+    {
+      "id": "839637",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "author": "United857",
+      "points": 482,
+      "comments": 189,
+      "published_at": "2026-12-01T23:04:12+00:00"
+    },
+    {
+      "id": "838306",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "author": "itshusseinsaleh",
+      "points": 394,
+      "comments": 166,
+      "published_at": "2026-12-01T13:36:15+00:00"
+    },
+    {
+      "id": "835272",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "author": "ruslan5t",
+      "points": 366,
+      "comments": 92,
+      "published_at": "2026-12-01T00:01:11+00:00"
+    },
+    {
+      "id": "835601",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "author": "illidan1000",
+      "points": 316,
+      "comments": 188,
+      "published_at": "2026-12-01T00:50:51+00:00"
+    },
+    {
+      "id": "837968",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "author": "adamci",
+      "points": 313,
+      "comments": 129,
+      "published_at": "2026-12-01T11:00:09+00:00"
+    },
+    {
+      "id": "836809",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "author": "simonask",
+      "points": 297,
+      "comments": 315,
+      "published_at": "2026-12-01T08:18:00+00:00"
+    },
+    {
+      "id": "838550",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "author": "montenegrohugo",
+      "points": 281,
+      "comments": 148,
+      "published_at": "2026-12-01T14:13:59+00:00"
+    },
+    {
+      "id": "835883",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "author": "reddmachine",
+      "points": 273,
+      "comments": 55,
+      "published_at": "2026-12-01T03:08:58+00:00"
+    },
+    {
+      "id": "839638",
+      "title": "Warren Buffett has died",
+      "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "author": "mrkn1",
+      "points": 252,
+      "comments": 2,
+      "published_at": "2026-12-01T23:09:16+00:00"
+    },
+    {
+      "id": "839080",
+      "title": "Michael Caine Has Died",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "author": "ChrisArchitect",
+      "points": 240,
+      "comments": 62,
+      "published_at": "2026-12-01T17:56:29+00:00"
+    },
+    {
+      "id": "835673",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "author": "soheilpro",
+      "points": 216,
+      "comments": 39,
+      "published_at": "2026-12-01T01:34:31+00:00"
+    },
+    {
+      "id": "838015",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "author": "gpi",
+      "points": 210,
+      "comments": 174,
+      "published_at": "2026-12-01T12:13:00+00:00"
+    },
+    {
+      "id": "838935",
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "author": "_delirium",
+      "points": 197,
+      "comments": 95,
+      "published_at": "2026-12-01T15:37:49+00:00"
+    },
+    {
+      "id": "836188",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "author": "sarreph",
+      "points": 194,
+      "comments": 1,
+      "published_at": "2026-12-01T01:19:36+00:00"
+    },
+    {
+      "id": "839265",
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "author": "CTOSian",
+      "points": 184,
+      "comments": 28,
+      "published_at": "2026-12-01T17:14:13+00:00"
+    },
+    {
+      "id": "837969",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "author": "rane",
+      "points": 178,
+      "comments": 82,
+      "published_at": "2026-12-01T11:29:50+00:00"
+    },
+    {
+      "id": "838968",
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "author": "weli",
+      "points": 175,
+      "comments": 130,
+      "published_at": "2026-12-01T15:41:50+00:00"
+    },
+    {
+      "id": "836301",
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "author": "firesteelrain",
+      "points": 174,
+      "comments": 158,
+      "published_at": "2026-12-01T02:45:29+00:00"
+    },
+    {
+      "id": "836611",
+      "title": "Pegasus spyware maker registers as a Canadian lobby",
+      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "author": "miohtama",
+      "points": 151,
+      "comments": 35,
+      "published_at": "2026-12-01T06:46:14+00:00"
+    },
+    {
+      "id": "835638",
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "author": "Skyfall106",
+      "points": 138,
+      "comments": 54,
+      "published_at": "2026-12-01T00:27:51+00:00"
+    },
+    {
+      "id": "839122",
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "author": "jaredwiener",
+      "points": 134,
+      "comments": 27,
+      "published_at": "2026-12-01T17:52:57+00:00"
+    },
+    {
+      "id": "839077",
+      "title": "Ty 1.0: an extremely fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "author": "burntsushi",
+      "points": 129,
+      "comments": 22,
+      "published_at": "2026-12-01T16:55:20+00:00"
+    },
+    {
+      "id": "839228",
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "author": "toomuchtodo",
+      "points": 106,
+      "comments": 82,
+      "published_at": "2026-12-01T17:09:12+00:00"
+    },
+    {
+      "id": "835273",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "author": "theahura",
+      "points": 89,
+      "comments": 36,
+      "published_at": "2026-12-01T00:22:15+00:00"
+    },
+    {
+      "id": "839434",
+      "title": "GTA 6 and the Weaponization of Copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "author": "Mubelotix",
+      "points": 78,
+      "comments": 54,
+      "published_at": "2026-12-01T21:01:18+00:00"
+    },
+    {
+      "id": "839120",
+      "title": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again",
+      "url": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/",
+      "author": "CTOSian",
+      "points": 76,
+      "comments": 11,
+      "published_at": "2026-12-01T17:14:13+00:00"
+    },
+    {
+      "id": "838165",
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "author": "tosh",
+      "points": 75,
+      "comments": 35,
+      "published_at": "2026-12-01T11:48:09+00:00"
+    },
+    {
+      "id": "838548",
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "author": "thombles",
+      "points": 72,
+      "comments": 0,
+      "published_at": "2026-12-01T05:03:32+00:00"
+    },
+    {
+      "id": "838787",
+      "title": "Why is pop culture dying?",
+      "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+      "author": "Michelangelo11",
+      "points": 68,
+      "comments": 103,
+      "published_at": "2026-12-01T16:00:01+00:00"
+    },
+    {
+      "id": "839121",
+      "title": "Introducing Amazon Ergo, a frontier open weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "author": "mtw14",
+      "points": 65,
+      "comments": 10,
+      "published_at": "2026-12-01T17:52:30+00:00"
+    },
+    {
+      "id": "839124",
+      "title": "Amazon Ergo",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "author": "xendo",
+      "points": 60,
+      "comments": 7,
+      "published_at": "2026-12-01T17:55:56+00:00"
+    },
+    {
+      "id": "835882",
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "author": "staticvar",
+      "points": 59,
+      "comments": 21,
+      "published_at": "2026-12-01T02:30:07+00:00"
+    },
+    {
+      "id": "839051",
+      "title": "Claude's 5-minute timer is 23% of your coding bill",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "author": "danvdb",
+      "points": 54,
+      "comments": 20,
+      "published_at": "2026-12-01T16:27:59+00:00"
+    },
+    {
+      "id": "839508",
+      "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "author": "gmays",
+      "points": 53,
+      "comments": 15,
+      "published_at": "2026-12-01T20:39:45+00:00"
+    },
+    {
+      "id": "837214",
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "author": "nvmdbljstm",
+      "points": 52,
+      "comments": 21,
+      "published_at": "2026-12-01T08:57:09+00:00"
+    },
+    {
+      "id": "836023",
+      "title": "Claude silently prevents security camera code from describing ethnicity, age",
+      "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+      "author": "United857",
+      "points": 42,
+      "comments": 12,
+      "published_at": "2026-12-01T03:16:40+00:00"
+    },
+    {
+      "id": "839142",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "author": "carlesonielfa",
+      "points": 42,
+      "comments": 5,
+      "published_at": "2026-12-01T17:06:27+00:00"
+    },
+    {
+      "id": "839782",
+      "title": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "author": "BrokenMirror",
+      "points": 42,
+      "comments": 36,
+      "published_at": "2026-12-01T22:15:36+00:00"
+    },
+    {
+      "id": "837967",
+      "title": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "author": "robin_reala",
+      "points": 41,
+      "comments": 14,
+      "published_at": "2026-12-01T07:10:21+00:00"
+    },
+    {
+      "id": "839249",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "author": "pfraze",
+      "points": 40,
+      "comments": 8,
+      "published_at": "2026-12-01T19:07:37+00:00"
+    },
+    {
+      "id": "838164",
+      "title": "Software Ate the World. Now It's Starving to Death",
+      "url": "https://x.com/awilkinson/article/2127434438682542350",
+      "author": "neokya",
+      "points": 34,
+      "comments": 19,
+      "published_at": "2026-12-01T11:13:32+00:00"
+    },
+    {
+      "id": "839524",
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "author": "themgt",
+      "points": 33,
+      "comments": 9,
+      "published_at": "2026-12-01T21:00:51+00:00"
+    },
+    {
+      "id": "836808",
+      "title": "Flipper One to ship with half the advertised RAM",
+      "url": "https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/",
+      "author": "akersten",
+      "points": 32,
+      "comments": 11,
+      "published_at": "2026-12-01T05:11:37+00:00"
+    },
+    {
+      "id": "839529",
+      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "author": "danso",
+      "points": 32,
+      "comments": 10,
+      "published_at": "2026-12-01T21:14:21+00:00"
+    },
+    {
+      "id": "838644",
+      "title": "Slopaganda is the Oxford Word of the Year 2026",
+      "url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+      "author": "DeepLogin",
+      "points": 31,
+      "comments": 8,
+      "published_at": "2026-12-01T07:18:01+00:00"
+    },
+    {
+      "id": "839266",
+      "title": "Does Silicon Valley Breed Criminal Power Couples?",
+      "url": "https://www.rollingstone.com/culture/culture-features/altruists-sbf-silicon-valley-criminal-power-couples-1235666648/",
+      "author": "mikelgan",
+      "points": 29,
+      "comments": 1,
+      "published_at": "2026-12-01T17:29:07+00:00"
+    },
+    {
+      "id": "837213",
+      "title": "L3Harris Updated Statement Related to the Nov. 13 Ground Stop",
+      "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop",
+      "author": "kakadu",
+      "points": 28,
+      "comments": 0,
+      "published_at": "2026-12-01T01:19:44+00:00"
+    },
+    {
+      "id": "839198",
+      "title": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
+      "author": "voxadam",
+      "points": 28,
+      "comments": 2,
+      "published_at": "2026-12-01T17:09:14+00:00"
+    },
+    {
+      "id": "839492",
+      "title": "15% of Black Friday and Cyber Monday Deals Were Fake",
+      "url": "https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals",
+      "author": "bashevis",
+      "points": 28,
+      "comments": 12,
+      "published_at": "2026-12-01T21:30:20+00:00"
+    },
+    {
+      "id": "839199",
+      "title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+      "url": "https://laravel.com/rust",
+      "author": "pushpak1300",
+      "points": 27,
+      "comments": 6,
+      "published_at": "2026-12-01T17:39:16+00:00"
+    },
+    {
+      "id": "839576",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "author": "cobychapple",
+      "points": 27,
+      "comments": 6,
+      "published_at": "2026-12-01T21:20:01+00:00"
+    },
+    {
+      "id": "839688",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "author": "ivell",
+      "points": 27,
+      "comments": 5,
+      "published_at": "2026-12-01T18:05:55+00:00"
+    },
+    {
+      "id": "838456",
+      "title": "Creator of Heretic uncensored models, Philipp Emanuel Weidmann, is dead",
+      "url": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+      "author": "thunderbong",
+      "points": 26,
+      "comments": 1,
+      "published_at": "2026-12-01T07:32:05+00:00"
+    },
+    {
+      "id": "838994",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "author": "santiago-pl",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-01T14:24:52+00:00"
+    },
+    {
+      "id": "839123",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "author": "moyer",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-01T17:55:18+00:00"
+    },
+    {
+      "id": "839119",
+      "title": "'You try not to look at the face'",
+      "url": "https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/",
+      "author": "ilamont",
+      "points": 24,
+      "comments": 0,
+      "published_at": "2026-12-01T15:20:01+00:00"
+    },
+    {
+      "id": "839433",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "author": "hasheddan",
+      "points": 24,
+      "comments": 4,
+      "published_at": "2026-12-01T20:30:45+00:00"
+    },
+    {
+      "id": "839507",
+      "title": "JetBrains at 26: Our Priorities",
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "author": "0xdeafbeef",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-12-01T19:42:54+00:00"
+    },
+    {
+      "id": "839635",
+      "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+      "author": "HR01",
+      "points": 23,
+      "comments": 1,
+      "published_at": "2026-12-01T21:20:50+00:00"
+    },
+    {
+      "id": "839227",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "author": "whoishiring",
+      "points": 21,
+      "comments": 70,
+      "published_at": "2026-12-01T16:01:40+00:00"
+    },
+    {
+      "id": "839689",
+      "title": "I taught my TV to mute Prime Video ads",
+      "url": "https://pri7am.bearblog.dev/prime-video-ad-muter/",
+      "author": "titusblair",
+      "points": 21,
+      "comments": 7,
+      "published_at": "2026-12-01T19:37:12+00:00"
+    },
+    {
+      "id": "839781",
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "author": "Bluestein",
+      "points": 21,
+      "comments": 7,
+      "published_at": "2026-12-01T21:15:48+00:00"
+    },
+    {
+      "id": "837835",
+      "title": "Antigravity updates its Terms of Service",
+      "url": "https://twitter.com/_mohansolo/status/2127598572006744189",
+      "author": "miohtama",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-01T05:31:40+00:00"
+    },
+    {
+      "id": "839636",
+      "title": "How to dehumanize AI chatbots",
+      "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+      "author": "mikelgan",
+      "points": 20,
+      "comments": 46,
+      "published_at": "2026-12-01T22:23:17+00:00"
+    },
+    {
+      "id": "839816",
+      "title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+      "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+      "author": "mmh0000",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-01T22:28:49+00:00"
+    },
+    {
+      "id": "839661",
+      "title": "日经 225 指数期货早盘上涨 1.4%。",
+      "url": "https://t.me/Financial_Express/3669260",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:46:22+00:00"
+    },
+    {
+      "id": "839663",
+      "title": "苹果 CEO 约翰·特努斯发文悼念沃伦·巴菲特",
+      "url": "https://t.me/Financial_Express/3669262",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:48:02+00:00"
+    },
+    {
+      "id": "839673",
+      "title": "特朗普家族的加密帝国近几日遭遇 6.5 亿美元重创",
+      "url": "https://t.me/Financial_Express/3669263",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:49:42+00:00"
+    },
+    {
+      "id": "839674",
+      "title": "生物制造产业“十五五”规划发布 19 只合成生物概念股获机构高频调研",
+      "url": "https://t.me/Financial_Express/3669264",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:49:43+00:00"
+    },
+    {
+      "id": "839675",
+      "title": "日产在华合资公司产品计划到 2027 年覆盖 70 个市场",
+      "url": "https://t.me/Financial_Express/3669265",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:50:22+00:00"
+    },
+    {
+      "id": "839676",
+      "title": "日本 11 月基础货币同比 -13.4%，前值 -13.6%。",
+      "url": "https://t.me/Financial_Express/3669266",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:50:23+00:00"
+    },
+    {
+      "id": "839677",
+      "title": "截至 11 月底，日本未偿货币基础降至 527.1 万亿日元。",
+      "url": "https://t.me/Financial_Express/3669267",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:50:42+00:00"
+    },
+    {
+      "id": "839678",
+      "title": "埃克森美孚计划将石油和天然气产量提高 10%，达到 50 年来的最高水平。",
+      "url": "https://t.me/Financial_Express/3669268",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:50:43+00:00"
+    },
+    {
+      "id": "839679",
+      "title": "日本 11 月基础货币年率 -13.4%，前值-13.60%。",
+      "url": "https://t.me/Financial_Express/3669269",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:53:02+00:00"
+    },
+    {
+      "id": "839680",
+      "title": "韩国拟改革电动汽车补贴及减税制度",
+      "url": "https://t.me/Financial_Express/3669270",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:53:03+00:00"
+    },
+    {
+      "id": "839681",
+      "title": "长安汽车：11 月销量 24.22 万辆",
+      "url": "https://t.me/Financial_Express/3669271",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:54:02+00:00"
+    },
+    {
+      "id": "839682",
+      "title": "中信建投：海外 AI 产业链企稳 国产算力迎来密集利好",
+      "url": "https://t.me/Financial_Express/3669272",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:54:03+00:00"
+    },
+    {
+      "id": "839683",
+      "title": "埃克森美孚计划将石油产量提高 10%至 50 年来最高水平",
+      "url": "https://t.me/Financial_Express/3669273",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:54:42+00:00"
+    },
+    {
+      "id": "839684",
+      "title": "巴菲特最后寄语：善良",
+      "url": "https://t.me/Financial_Express/3669274",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:55:02+00:00"
+    },
+    {
+      "id": "839685",
+      "title": "比尔·盖茨悼念巴菲特",
+      "url": "https://t.me/Financial_Express/3669275",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:56:02+00:00"
+    },
+    {
+      "id": "839686",
+      "title": "俄称打击乌交通设施 乌称击退俄军进攻",
+      "url": "https://t.me/Financial_Express/3669276",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:56:22+00:00"
+    },
+    {
+      "id": "839687",
+      "title": "巴西延长中国公民赴巴短期免签政策至 2028 年底",
+      "url": "https://t.me/Financial_Express/3669277",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:57:02+00:00"
+    },
+    {
+      "id": "839691",
+      "title": "巴西延长中国公民赴巴短期免签政策至 2028 年底",
+      "url": "https://t.me/Financial_Express/3669278",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:57:42+00:00"
+    },
+    {
+      "id": "839692",
+      "title": "英国空军基地“可疑包裹”风险已排除 不构成安全威胁",
+      "url": "https://t.me/Financial_Express/3669279",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:58:42+00:00"
+    },
+    {
+      "id": "839703",
+      "title": "Yonyou and KINGDEE INT'L: How Far Along Are the Traditional SaaS Leaders in Their AI Transformation?",
+      "url": "https://longbridge.cn/news/307409547",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:46:25+00:00"
+    },
+    {
+      "id": "839704",
+      "title": "\"Stock Connect\": Z.AI Tops the List of Most Actively Traded Stocks in Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/307409634",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:52:00+00:00"
+    },
+    {
+      "id": "839705",
+      "title": "Shanghai/Shenzhen Stock Connect: CATL Tops List of Most Actively Traded Stocks via Shenzhen Stock Connect",
+      "url": "https://longbridge.cn/news/307409628",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:52:00+00:00"
+    },
+    {
+      "id": "839706",
+      "title": "NVIDIA Announces Partnership with Cerebras at GTC Washington to Accelerate AI Agent Inference",
+      "url": "https://longbridge.cn/news/307409419",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:53:27+00:00"
+    },
+    {
+      "id": "839707",
+      "title": "Zhitong HK Stock Morning Brief | Virtual Power Plants to Independently Participate in Electricity Market Trading; Buffett Passes Away at 96",
+      "url": "https://longbridge.cn/news/307409438",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:55:02+00:00"
+    },
+    {
+      "id": "839708",
+      "title": "Can AI Hardware Seize a New Opportunity? Meta Launches $299 Wearable Device Muse Charm as Zuckerberg Bets on the Next-Generation Traffic Gateway",
+      "url": "https://longbridge.cn/news/307409479",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:55:24+00:00"
+    },
+    {
+      "id": "839709",
+      "title": "Apple Executive Chairman Tim Cook Posts Tribute to Buffett",
+      "url": "https://longbridge.cn/news/307409558",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:57:28+00:00"
+    },
+    {
+      "id": "839710",
+      "title": "CICC: US AI Trade Correction – Clearing or Crisis?",
+      "url": "https://longbridge.cn/news/307409574",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:58:02+00:00"
+    },
+    {
+      "id": "839711",
+      "title": "After Major Tech Sell-Off, 'World's Largest Asset Manager' Turns Bullish on US Stocks",
+      "url": "https://longbridge.cn/news/307409590",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:58:13+00:00"
+    },
+    {
+      "id": "839738",
+      "title": "[The 'God of Stocks' Passes Away] Buffett Transformed Berkshire Hathaway from a Near-Bankrupt Textile Company into a Trillion-Dollar Conglomerate, with Personal Assets Reaching $160 Billion",
+      "url": "https://longbridge.cn/news/307409730",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:54:00+00:00"
+    },
+    {
+      "id": "839739",
+      "title": "Buffett Passes Away, Market Bids a Calm Farewell",
+      "url": "https://longbridge.cn/news/307410845",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:56:18+00:00"
+    },
+    {
+      "id": "839783",
+      "title": "CSC: Overseas AI Supply Chain Stabilizes; Domestic Computing Power Sees a Wave of Positive Catalysts",
+      "url": "https://longbridge.cn/news/307409538",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:56:27+00:00"
+    },
+    {
+      "id": "839784",
+      "title": "\"Guojin Headlines\": US Stocks Start December Strong, NASDAQ Closes Up 1.3%, Rumors Circulate of US Government Intent to Take Stake in NVIDIA",
+      "url": "https://longbridge.cn/news/307410124",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-01T23:57:00+00:00"
+    }
+  ]
+}

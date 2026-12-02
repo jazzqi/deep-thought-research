@@ -1,0 +1,17 @@
+- CIRG lattice cryptography assessment: fetch_url(https://cirg.org/statements/1/?dedupe) = Anthropic reported quantum quasi-polynomial-time algorithm for certain module-lattice problems; galactic scale for NIST ML-KEM/ML-DSA; no practical break, recommends PQC transition continue
+- CIRG HN discussion: fetch_url(https://news.ycombinator.com/item?id=50707834) = 800 points, 435 comments; top comment by BoppreH notes galactic scale, HNDL risk, crypto agility recommendation
+- Amazon Ergo announcement: fetch_url(https://www.aboutamazon.com/amazon-ergo) = open-weights agentic reasoning model, Dec 1 2026; strong on DeepSWE/AutomationBench-AA/Terminal-Bench Science; held-out Amazon tasks outperform open-weights and prior-gen proprietary
+- Amazon Ergo HN discussion: fetch_url(https://news.ycombinator.com/item?id=50718402) = 878 points, 369 comments; license prohibits circumventing safety/alignment measures
+- ty 1.0 blog: fetch_url(https://astral.sh/blog/ty-1.0) = Astral released ty 1.0, Rust Python type checker/LSP; median 24x speedup at OpenAI migration, 73% peak memory reduction; fastest in 16/18 CLI benchmarks
+- ty 1.0 HN discussion: fetch_url(https://news.ycombinator.com/item?id=50717444) = 407 points, 97 comments
+- Anthropic suspension post: fetch_url(https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) = AI support agent vendor suspended after distillation-flagged eval traffic; no response; failover to OpenAI kept service up
+- Anthropic suspension HN: fetch_url(https://news.ycombinator.com/item?id=50716345) = 434 points, 323 comments
+- Backblaze tracker: fetch_url(https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) = Simon Fondrie-Teitler reports Backblaze sending file names to LinkedIn tracker again; 2021 similar Facebook incident
+- Backblaze HN: fetch_url(https://news.ycombinator.com/item?id=50717723) = 274 points, 53 comments
+- Lemire paper signal: fetch_url(https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) = AI makes paper writing cheap; writing no longer strong ability signal; academics should solve real problems
+- Lemire HN: fetch_url(https://news.ycombinator.com/item?id=50706635) = 375 points, 302 comments
+- Belfort Bel: fetch_url(https://bel.belfortlabs.com/) = Bel-0 runs Llama 3.1 8B under fully homomorphic encryption; research preview; encrypted query/answer on device
+- Cloudflare Clairic: fetch_url(https://blog.cloudflare.com/open-clairic/) = updated Clairic and Clairic-flash open-weight extraction models; parallel slot autoregressive generation; confidence/spans/probabilities; Workers AI + Hugging Face
+- Hetzner Inference API: fetch_url(https://www.hetzner.com/ai/inference-api/) = OpenAI-compatible inference in EU, zero data retention, ISO 27001/GDPR, prompt caching; models include GLM 5.3 Flash/5.3/Kolibri 1/BGE M3
+- Advent of Code 2026: query_raw_items(hackernews)[id:838310] = ▲740 💬3, https://adventofcode.com/2026
+- HN raw items snapshot: query_raw_items(source=hackernews, limit=80) = 80 items retrieved 2026-12-02 session
