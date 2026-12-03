@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-02 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-03 20:40 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -44,7 +44,7 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-02 telegram:Financial_Express：杰富瑞称美联储 12 月加息已成定局，焦点在沃什会否调整措辞 | 鹰（+0.54/0.38） | （+0.45，投 +0.08，言 +0.54，n=7/样本少） ⚠️言行不一 |
+| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-03 telegram:Financial_Express：美国总统特朗普 | 鹰（+0.54/0.38） | （+0.45，投 +0.08，言 +0.54，n=7/样本少） ⚠️言行不一 |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-11-19 telegram:Financial_Express：11 月 20 日隔夜要闻一览 | 鹰（+0.49/0.45） ⚠️shift_to_hawk | （+0.41，投 +0.08，言 +0.50，n=9/样本少） |
 | 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-01 telegram:Financial_Express：美联储副主席鲍曼表示，她预计将在年底前敲定“巴塞尔”银行资本规则。 | 鹰（+0.47/0.23） ⚠️shift_to_hawk | （+0.50，投 +0.08，言 +0.57，n=8/样本少） ⚠️言行不一 |
 | 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-11-23 telegram:Financial_Express：沃什主张美联储应“少出声” 其他官员置若罔闻 | 鹰（+0.67/0.88） ⚠️flip_dove_to_hawk | （+0.59，投 +0.08，言 +0.63，n=13） ⚠️言行不一 |
