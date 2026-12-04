@@ -1,0 +1,20 @@
+actions:
+- confidence: 0.78
+  priority: P1
+  summary: 复核2026-12-09 FOMC决议、声明措辞、SEP点阵图与投票分歧，验证基准路径（加息25bp）是否兑现
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-10'
+- confidence: 0.75
+  priority: P1
+  recurrence: weekly
+  summary: 监控2026-12-10美国11月CPI（同比/核心同比）与后续PCE/非农，作为Fed反应函数与路径概率的触发/证伪信号
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.65
+  priority: P2
+  summary: 补齐Fed独立性法律状态时间线（Cook相关听证/行政施压）及其对期限溢价与美元的二阶影响评估
+  target_flow: thesis_propose
+  target_flow_params: {}
+  type: research

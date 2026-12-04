@@ -1,0 +1,8 @@
+- 联邦基金目标区间/会议: query_fomc(lookback_days=120,lookahead_days=365) = 3.75-4.00% (2026-09-16 +25bp, 2026-10-28 hold 10-2 Cook/Hammack dissent prefer hike); next 2026-12-08/09 SEP
+- FOMC成员立场/记分卡: query_fomc_members(include_presidents=true,days=30) = committee composite_recent 0.516 (vote 0.155, speech 0.633, n=12); stance_changes_30d incl Waller dove->hawk high Δ+1.36, Warsh hawk->neutral medium Δ-0.36
+- 市场定价: query_fomc_market(days=30,source=polymarket) = Dec 2026 hike25bp 94.15% norm, hold 1.05%, hike50bp 4.70%, expected +25.8bp; Jan 2027 hike25bp 59.59%, hold 36.55%, expected +14.8bp (Polymarket, retail pricing)
+- 美国宏观指标快照: query_indicators(country=us,time_range=7d,limit=30) = fed_funds 3.88% (2026-11-01), 10Y 5.06% (2026-12-01), 2Y 4.84% (2026-12-01), 2s10s 0.21 (2026-12-02), DXY 123.99 (2026-11-27), VIX 19.26 (2026-12-01), HY spread 3.51 (2026-12-01); CPI/PCE/payrolls stale
+- 经济日历: query_calendar_events(country=US,days=30,lookback_days=14,importance=high,medium) = Q3 GDP 4.3% actual; core PCE yoy 3.3% actual (2026-11-25); PCE yoy 3.8%; ISM mfg 55.4 (Dec 1); ISM svcs 55.8 (Dec 3); JOLTS 7.739M; ADP 76k; initial claims 181k (Dec 3); Dec 4 unemployment forecast 4.1%; Dec 10 CPI yoy forecast 3.9%, core 2.9%
+- 新闻: query_raw_items(keyword="Fed OR FOMC OR Powell OR Warsh",limit=30) [id:848118] Trump spoke with Warsh, criticized inflation "yips"; [id:847661] same; [id:847748] jobs report preview, Fed expected +25bp; [id:847414] MS: tightening may extend to March if inflation high
+- 背景文档: read_skill(shared/us-macro-backdrop.md) = 2026-12-01核验版，higher-for-longer/去前瞻指引/Fiscal Dominance框架
+- 模板/成员图谱: ReadThemeDocsTool(themes/fed/template.md, themes/fed/FOMC_MEMBERS.md) = v2结构约束; 2026-12-04生成成员立场/记分卡

@@ -1,0 +1,38 @@
+- 联邦基金目标区间/9月SEP中值4.1%/10月决议10-2: query_fomc(lookback_days=120,lookahead_days=365) = 3.75-4.00%, 2026-09-16 +25bp 12-0 SEP median 4.1%, 2026-10-28 hold 10-2 (Cook/Hammack prefer raise)
+- 12月FOMC会议: query_fomc() = 2026-12-08~09, SEP meeting, no decision yet
+- FOMC成员立场/综合/转边: query_fomc_members(include_presidents=true,days=45) = committee composite +0.516 (vote +0.155 / speech +0.633, n=12 voters); stance_changes_30d incl. Waller dove->hawk Δ+1.36 high 2026-11-16, Cook neutral->hawk Δ+0.48 2026-11-20, Warsh hawk->neutral Δ-0.36 2026-12-03
+- Polymarket 12月/1月/3月定价: query_fomc_market(meeting="",days=30,source="polymarket") = Dec hike25 94.15% norm, hold 1.05%, hike50 4.70%, expected +25.8bp; Jan hike25 59.59%, hold 36.55%, expected +14.8bp; Mar hike25 61.16%, hold 33.32%, expected +14.4bp (retail event contract, not CME FedWatch/OIS)
+- Fed资产负债表: query_indicators(country="us",time_range="7d",limit=30) = fed_balance_sheet 6,732,044M USD (2026-11-25, openbb)
+- 美债收益率/利差: query_indicators(country="us") = yield_10y 5.06% (2026-12-01), yield_2y 4.84% (2026-12-01), yield_spread_2s10s +0.21 (2026-12-02)
+- 美元指数/VIX/信用利差: query_indicators(country="us") = dollar_index 123.9881 (2026-11-27), vix 19.26 (2026-12-01), corporate_spread 0.95 (2026-12-01), high_yield_spread 3.51 (2026-12-01)
+- PCE/核心PCE/GDP: query_calendar_events(country="US",importance="high,medium",lookback_days=14,days=30) = PCE YoY 3.8% actual vs 3.8% forecast vs 3.6% prev (2026-11-25); Core PCE YoY 3.3% vs 3.2% vs 3.1%; Q3 GDP annualized 4.3% vs 3.5% vs 3.4%
+- ISM/JOLTS/初请: query_calendar_events(...) = ISM Mfg 55.4 (2026-12-01), ISM Services 55.8 (2026-12-03), JOLTS 7.739M vs 7.45M (2026-12-01), Initial claims 181k vs 193k (2026-12-03)
+- 密歇根通胀预期: query_calendar_events(...) = 1Y inflation expectations 3.7% (prev 4.3%, 2026-11-20), 5Y 3.3% (prev 3.4%)
+- CPI/非农日历: query_calendar_events(...) = 2026-12-10 CPI YoY forecast 3.9%, Core CPI YoY forecast 2.9%; 2026-12-04 unemployment forecast 4.1% prev 4.1%
+- FOMC成员言论标题索引: 预采集注入（themes/fed/roundtable/fomc_member_news.md, 2026-12-04 session）; 用于立场交叉核验，标题/转引层级未逐条核验全文
+
+- 联邦基金目标区间 3.75–4.00%（2026-10-28）: query_fomc(lookback_days=120,lookahead_days=365) = 2026-10-28 FOMC 10-2 hold, target 3.75–4.00%
+- 2026-09-16 FOMC +25bp, 12-0, SEP median 4.1%: query_fomc(lookback_days=120,lookahead_days=365) = 2026-09-16 decision, sep_fed_funds_median 4.1
+- 2026-12-08~09 FOMC meeting (SEP/press conf TBD): query_fomc(lookback_days=120,lookahead_days=365) = next meeting 2026-12-08, sep_meeting true
+- Polymarket 2026-12-08 decision odds: query_fomc_market(meeting=2026-12-08,days=30,source=polymarket) = hike_25 94.15%, hold 1.05%, hike_50 4.70%, expected +25.8bp
+- Fed balance sheet 6,732,044M USD (2026-11-25): query_indicators(category=macro,country=us,time_range=7d) = fed_balance_sheet 6732044.0
+- PCE YoY 3.8% / Core PCE YoY 3.3% (2026-11-25): query_calendar_events(country=US,lookback_days=14) = PCE 3.8% actual, Core PCE 3.3% actual
+- Q3 GDP annualized 4.3% (2026-11-25): query_calendar_events(country=US,lookback_days=14) = GDP 4.3% actual
+- Initial claims 181k (2026-11-25 release): query_calendar_events(country=US,lookback_days=14) = 189k actual
+- JOLTS 7.739M (2026-12-01): query_calendar_events(country=US,lookback_days=14) = 7.739M actual
+- ISM Manufacturing 55.4 / Services 55.8: query_calendar_events(country=US,lookback_days=14) = 55.4, 55.8 actual
+- CPI YoY forecast 3.9% / Core CPI YoY forecast 2.9% (2026-12-10): query_calendar_events(country=US,days=30) = CPI 3.9 forecast, Core CPI 2.9 forecast
+- FOMC members stance/scorecard/divergences: query_fomc_members(include_presidents=true) = committee composite +0.516 (vote +0.155, speech +0.633, n=12)
+- Warsh/Trump call reporting: query_raw_items(keyword="Fed OR FOMC OR Warsh OR Powell")[id:848118] = Trump challenges Fed’s thinking as Wall Street anticipates another hike
+- Warsh/Trump call reporting: query_raw_items(keyword="Fed OR FOMC OR Warsh OR Powell")[id:847661] = Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”
+- Warsh/Trump call reporting: query_raw_items(keyword="Fed OR FOMC OR Warsh OR Powell")[id:847697] = Trump says he spoke with Fed Chair Warsh about strong US economy
+
+- Fed funds target range 3.75-4.00% (2026-10-28 hold, 10-2): query_fomc() = 3.75-4.00%
+- Next FOMC 2026-12-08~09 SEP meeting: query_fomc() = 2026-12-08/09
+- Polymarket Dec 2026 decision: query_fomc_market(meeting="", days=30, source="polymarket") = hike_25 94.15% norm, hold 1.05%, hike_50 4.70%, expected +25.8bp (asof 2026-12-03)
+- Polymarket Jan 2027: query_fomc_market(...) = hike_25 59.59% norm, hold 36.55%, expected +14.8bp
+- Polymarket Mar 2027: query_fomc_market(...) = hike_25 61.16% norm, hold 33.32%, expected +14.4bp
+- FOMC members/stance: query_fomc_members(include_presidents=true) = committee composite +0.516 (vote +0.155, speech +0.633, n=12), 15 thin/4 ok
+- Fed balance sheet: query_indicators(category="macro", country="us", time_range="7d") = 6,732,044M USD (2026-11-25)
+- US calendar/events: query_calendar_events(days=30, lookback_days=14, importance="high,medium", country="US", limit=200) = PCE YoY 3.8% actual (2026-11-25), Core PCE YoY 3.3% actual, GDP Q3 4.3% actual, ISM Mfg 55.4, ISM Svcs 55.8, JOLTS 7.739M, Initial claims 181k, Continuing 1697k, UMich sentiment 51.5, 1Y inflation exp 3.7%, 5Y 3.3%
+- Raw news: query_raw_items(keyword="Fed CPI NFP Warsh", limit=20) included [id:848346] NFP preview, [id:848118] Trump-Warsh, [id:848122] CITIC Fed cycle, [id:848003] Trump-Warsh call
