@@ -1,0 +1,6 @@
+actions:
+- priority: P2
+  recurrence: daily
+  summary: 追踪黄仁勋参议院听证后续发酵（NVIDIA 治理/对华出口管制叙事，Reuters 45pts·37评论、Politico/NYT 三源同日）
+  target_flow_params: {}
+  type: monitoring

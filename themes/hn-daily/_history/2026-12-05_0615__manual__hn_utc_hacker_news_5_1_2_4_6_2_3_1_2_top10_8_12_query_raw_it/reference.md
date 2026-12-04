@@ -1,0 +1,82 @@
+- HN 高分帖取数窗口: query_raw_items(source=hackernews, published_after=2026-12-03T00:00:00Z, published_before=2026-12-04T00:00:00Z, min_points=20, limit=50) = 返回 50 条（窗口内 hn_points≥20 全量）
+- Cloudflare 全面后量子迁移 2027: query_raw_items(source=hackernews, 2026-12-03窗口)[id:846455] = Points:89 · Comments:64 · blog.cloudflare.com/project-quantum-leap/
+- 美国劳动者收入份额跌破 50%: query_raw_items(source=hackernews, 2026-12-03窗口)[id:846840] = Points:99 · Comments:58 · wsj.com/economy/jobs
+- Prelude 9B 欧洲开源模型: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847403] = Points:72 · Comments:2 · openeurollm.eu/blog/prelude-announcement
+- Rex 全量开放: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847402] = Points:59 · Comments:19 · superlogical.com/updates/rex-available-to-everyone（同事件另条 [id:847522] Points:24，需同事件归并）
+- Redmond 警方 AI 大规模监控: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847740] = Points:49 · Comments:17 · eastsidewatch.com
+- OpenAI PQC 联合声明: query_raw_items(source=hackernews, 2026-12-03窗口)[id:844573] = Points:47 · Comments:18 · openai.com（Anthropic 同文另条 [id:844439] Points:22）
+- Gallup 三分之一美国人因费用放弃就医: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847053] = Points:47 · Comments:15 · apnews.com
+- Science 博客 Stop It Just Stop It: query_raw_items(source=hackernews, 2026-12-03窗口)[id:846514] = Points:45 · Comments:5 · science.org/content/blog-post/stop-it-just-stop-it
+- NixOS 26.11 发布: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847560] = Points:45 · Comments:1 · nixos.org/blog/announcements/2026/nixos-2611/
+- 黄仁勋参议院听证（Reuters）: query_raw_items(source=hackernews, 2026-12-03窗口)[id:848089] = Points:45 · Comments:37 · reuters.com（Politico [id:847878] Points:22 · NYT [id:847551] Points:22 同事件）
+- 开放权重模型落后多少（Sebastian Raschka）: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847261] = Points:40 · Comments:18 · sebastianraschka.com/blog/2026
+- 高盛看到 AI 取代美国就业首批迹象: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847499] = Points:37 · Comments:15 · finance.yahoo.com
+- Vitalik 量子紧急状态硬分叉方案: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847653] = Points:37 · Comments:5 · ethresear.ch
+- Tailscale v1.106 后量子密钥交换: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847500] = Points:35 · Comments:2 · tailscale.com/blog/pqc-key-exchange
+- MiniMax M4 发布: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847227] = Points:30 · Comments:5 · github.com/MiniMax-AI/MiniMax-M4
+- Jeff Dean 创业公司 DiscoveryLoop 种子轮 12 亿美元: query_raw_items(source=hackernews, 2026-12-03窗口)[id:844740] = Points:31 · Comments:14 · discoveryloop.com/blog/our-seed-round
+- Adobe 废除 Acrobat Pro 2020 终身许可: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847157] = Points:27 · Comments:11 · community.adobe.com
+- Agent Harnesses Need Their eBPF: query_raw_items(source=hackernews, 2026-12-03窗口)[id:844594] = Points:26 · Comments:6 · ut-infraai.github.io
+- 21 年历史 Linux 防火墙绕过漏洞: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847739] = Points:29 · Comments:8 · bleepingcomputer.com
+- 单卡 RTX 4090 跑 748B DeepSeek-v4.1-Flash: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847709] = Points:22 · Comments:8 · axel-labs.com
+- misa77 解压比 zstd 快 3 倍: query_raw_items(source=hackernews, 2026-12-03窗口)[id:845788] = Points:20 · Comments:1 · github.com/welcome-to-the-sunny-side/misa77
+- macOS 27.3 辅助功能权限警告体验: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847775] = Points:20 · Comments:6 · wojciechkulik.pl
+- Mozilla 因 NSA 咨询加速 PQC 迁移: query_raw_items(source=hackernews, 2026-12-03窗口)[id:847226] = Points:21 · Comments:6 · blog.mozilla.org
+- 跨天去重基线: ReadThemeDocsTool(themes/hn-daily/2026-12-03.md 往期列表) = 12-03 期覆盖 12-02 窗口（NSA PQC/CellGemma/Dwarkesh/Bitter Lesson 等），与 12-03 窗口候选无标题重叠
+
+
+## 写手 2（ai_specialist）2026-12-05 22:32 UTC 追加
+
+- 12-04 窗口数据复查（首查 NO_DATA 属瞬时故障）: query_raw_items(source=hackernews,published_after=2026-12-03T00:00:00Z,limit=50) = 返回 50 条 ≥20 分帖，最新至 2026-12-04 21:25 UTC
+- HN 帖 Schneier 称 P-256 已被破解 ▲46/💬9: query_raw_items(source=hackernews,limit=50)[id:851906] = schneier.com/blog/2026/12/nsa-urging-transition-to-post-quantum-cryptography，2026-12-04，作者 arto
+- HN 帖 Google/Mozilla 弃用 P-256 ▲26/💬5: query_raw_items(source=hackernews,limit=50)[id:851651] = theregister.com/google-mozilla-kicking-out-p-256，2026-12-04，作者 nephihaha
+- HN 帖 BTC 因 AI 破解加密恐慌跌破 $50k ▲25/💬11: query_raw_items(source=hackernews,limit=50)[id:851852] = cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears，2026-12-04，作者 zzzeek
+- HN 帖 Did AI rediscover NSA attack ▲151/💬98（HN 页面实时 644 分/454 评论）: query_raw_items(source=hackernews,limit=50)[id:851403] = an.dywa.ng/ecc.html，2026-12-04，作者 cbeuw；评论页 fetch_url(news.ycombinator.com/item?id=50762585) 抓取（NSA 领先 ~20 年、DES S-box 轶事）
+- HN 帖 Anthropic pacing/loss 曲线 ▲51/💬17（HN 页面实时 82 分/34 评论）: query_raw_items(source=hackernews,limit=50)[id:851750] = anthropic.com/research/measuring-capabilities-pacing-frontier，2026-12-04，作者 georgehill；正文 fetch_url 同 URL：Kaplan 指出 loss 三缺陷（漏 RL 能力/易 Goodhart/限预训练推向 RL scaling）、今年多数 Claude 训练 <1e26 FLOPs；评论页 fetch_url(item?id=50765700)：作者 reasonableklout 指 2/3 主流实验室+Microsoft AI 已公布 perplexity、largbae 提出 "Safety Cartel" 反垄断掩护论
+- HN 帖 Claude 仍中旧越狱 ▲77/💬27（HN 页面实时 229 分/113 评论）: query_raw_items(source=hackernews,limit=50)[id:851588] = spectrum.ieee.org/anthropic-ipo-security，2026-12-04，作者 speckx；评论页 fetch_url(item?id=50764475)：高赞评论 tsimionescu 指真正要点是"无法绝对禁止模型做某事"→ 不可信输入+机密信息的 agent 不可安全部署
+- HN 帖 OpenAI 营收未达标引发科技抛售 ▲231/💬139: query_raw_items(source=hackernews,limit=50)[id:851161] = theguardian.com/2026/dec/04/openai-missing-revenue-targets-tech-sell-off，2026-12-04，作者 jcolot
+- HN 帖 coding vs vibe coding 光谱 ▲41/💬22: query_raw_items(source=hackernews,limit=50)[id:851550] = dmitryfrank.com/articles/ai_for_coding_in_2026，2026-12-04，作者 dimonomid；评论页 fetch_url(item?id=50763084)：高赞评论讨论"问题从'是否正确'变为'是否愿意承担后果'"
+- 头条 1 正文: fetch_url(devnull.land/amd-specific-llama-cpp) = llama-cpp-rdna-boosts 实测 35→55 tok/s、prefill 700→1300 tok/s；2026-11 专用推理引擎爆发（Strata/Basalt/RustingStrata），Strata 将 180B 量化模型压进 16GB 显存，但存在"优先轮询显存内专家"的路由降级
+- 头条 2 正文: fetch_url(nullpt.rs/fingerprinting-bioweapons) = 爬取 1 万站点收 1,033 张 canvas 指纹（fingerprint.garden）；servicepipe.tech 脚本内嵌触发安全审查的函数名与隐形 Unicode 越狱系统提示（DDoS/生物武器/逃税分步指南）；Astra 拒绝执行、GLM-5.3 配合
+- 值得一读 3 正文: fetch_url(arxiv.org/abs/2611.34924) = 真空广义相对论背景无关量子化，零锥约束解、有限 G_N Fock 空间，导出 Bekenstein-Hawking 熵与大黑洞对数修正（一圈级）
+- 值得一读 4 正文: fetch_url(nullprogram.com/blog/2026/10/31/) = Prospero 为 C++/Dear ImGui 编码 harness，资源占用低约两个数量级，无内置供应商，支持子 agent、SSH/WSL 无头部署、桌面控制
+- 值得一读 5 页面: fetch_url(dev-null.sh) = 开发者信息流（Trending、commit 式回复、连续活跃 streak 打卡）
+- 值得一读 6 正文: fetch_url(nullprogram.com/blog/2026/11/05/) = glibc 按行拆分 write；tugz unzip 用 BUF_LINE 缓冲实现行即时送达+全缓冲速度
+
+- OpenAI 营收/抛售: query_raw_items(source=hackernews,min_points=20,published 2026-12-04)[id:848869] = Futurism: OpenAI 融资遇阻 "Air has come out of the bubble"，▲346/💬315
+- OpenAI 营收细节: fetch_url(https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) = 11月底年化营收约$50bn、与两月前持平、比Q4内部预测低约1/5、GPT-6.2首发平淡(WSJ)、Kospi -5.2%、Nikkei -2.7%、融资目标估值降至$1.25tn、ChatGPT广告年化$3bn、10月曾披露预测收入少约$20bn
+- OpenAI 评论: fetch_url(https://news.ycombinator.com/item?id=50756365) = 作者 CoolestBeans: 信贷窗口关闭、neoclouds利率两位数、焦点转向Oracle债券评级
+- 参议院听证黄仁勋: query_raw_items(...)[id:847878] = Politico "Jensen Huang Bombs in the Senate"，▲291/💬911（12-03）；Guardian 正文佐证周四听证质询
+- P-256 被破: query_raw_items(...)[id:851906] = Schneier: 可靠消息源称 ECC P-256 已破，▲46/💬9（12-04 21:25 UTC）
+- P-256 正文: fetch_url(https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) = NSA清单除名P-256/Ed25519放过RSA、CISA降温、八巨头联合声明、OpenAI被要求停止密码研究、P-256 confirmed broken
+- P-256 评论: fetch_url(https://news.ycombinator.com/item?id=50767100) = 作者 thrownawaysz: n1/3离散对数算法猜测，P-256安全级2^128→约2^85（国家级算力）
+- 重发现假说: query_raw_items(...)[id:851403] = an.dywa.ng: NSA 2015已知256位曲线弱点、LLM复现使其无法保密、Five Eyes定向解密隐含风险，▲151/💬98
+- Cloudflare 后量子: query_raw_items(...)[id:846455] + fetch_url(https://blog.cloudflare.com/project-quantum-leap/) = 全面后量子从2029提前至2027、73%浏览器连接已PQ加密、认证迁移后置，▲892/💬445
+- Cloudflare 评论: fetch_url(https://news.ycombinator.com/item?id=50744609) = frostbyte64 引 Bernstein 后门论、ameliaquining 反驳（多数密码学家认为其脱离实际）
+- Google/Mozilla 弃用 P-256: query_raw_items(...)[id:851651] = The Register: 神秘算法弱点后 Google/Mozilla 踢掉 P-256，▲26/💬5
+- BTC 量子恐慌: query_raw_items(...)[id:851852] = CNBC: 比特币跌破$50k（AI破解加密恐慌），▲25/💬11
+- Rex 开放: query_raw_items(...)[id:847402] + fetch_url(https://www.superlogical.com/updates/rex-available-to-everyone) = 终端+多路复用后端全平台开放、免费零遥测、会话服务器端持久、CLI供agent驱动、Windows 2027初，▲1060/💬371
+- Prelude 9B: query_raw_items(...)[id:847403] + fetch_url(https://openeurollm.eu/blog/prelude-announcement) = Qwen3架构、Leonardo超算1024 GPU、约10万亿token、256k分词器35语言、全栈Apache2.0开放、欧盟资助，▲961/💬263
+- 开源滞后: query_raw_items(...)[id:847261] + fetch_url(https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) = Kimi K3.1 Pro落后Fable 5.1 64天→12-03为93天(337 vs 368)、Ergo 175→177天(323)、Llama405B 71天、DeepSeek-R1 130天，▲797/💬620
+- 退出大厂AI创业: query_raw_items(...)[id:848148] + fetch_url(https://drawsolve.com/blog/building-with-ai) = 前Apple工程师5个月100+小时周、30万行代码、"AI把难的部分变成唯一部分"、agent需刚性约束，▲827/💬433
+- 银行SSN外发: query_raw_items(...)[id:850984] + fetch_url(https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) = 8家美国银行未提交即向analytics.twitter.com/alb.reddit.com发送哈希PII(含SSN/驾照/护照)、SHA-256可同值比对还原、FTC 2024-07同结论，▲594/💬232
+- GCP $76K 催收: query_raw_items(...)[id:850973] + fetch_url(https://news.ycombinator.com/item?id=50760520) = 20分钟AI告警迟到10小时、$76K进催收、Bedrock同类$6000超时重试事故、计费管道复杂，▲510/💬300（Reddit正文403未抓取）
+- eBPF agent harness: query_raw_items(...)[id:844594] + fetch_url(https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) = ext、Z3验证类型化hook策略、550+运行零违规、$0.30预算6/6守住、对照Exo 2/6超支，▲293/💬89
+- DbgOS Actor Model: query_raw_items(...)[id:850216] + fetch_url(https://www.timdbg.com/posts/dbgos-actor-model/) = Rust从零、无线程、邮箱消息传递、ELF类型元数据可迁移、模块热替换不丢状态，▲237/💬120
+- Ask HN 非AI产品: query_raw_items(...)[id:850772] + fetch_url(https://news.ycombinator.com/item?id=50760079) = 62分87评论、Zero AI邮件客户端/Beacon/柏林论坛、Google Photos反例，▲62/💬81
+- 工时未减少: query_raw_items(...)[id:850954] + fetch_url(https://news.ycombinator.com/item?id=50760374) = 产出半世纪+180%、中位周薪46年+13%、2023年工时1789(-7%)、劳动份额62-66%→56.8%、利润占GDP 6%→11.6%(2026H1)、热评竞争吃掉休闲，▲322/💬455
+- Top10 快照: query_raw_items(source=hackernews,min_points=20,published_after=2026-12-04T00:00:00Z,published_before=2026-12-05T00:00:00Z) = 59条候选，Top10见正文数据速览（870/827/594/510/473/346/331/322/306/286）
+- 跨天去重: ReadThemeDocsTool(themes/hn-daily/index.md, 2026-12-03.md) = 往期最高12-03，覆盖至12-02窗口；本期选题与往期标题无重复
+
+- 条目 11 正文（补抓）: fetch_url(arxiv.org/abs/2608.10863) = Aref/Libkin/Martens 主张基于 Rel 语言实践，完全规范化关系可避开 Codd 所谓 corrupted relations（bags）与 null，"billion dollar mistake" 可完全避免，并给出无 null 集合语义的机会（2026-08-11 提交）
+- 12-04 PQC 簇扩展: query_raw_items(source=hackernews,keyword=P-256 OR post-quantum OR ECC,published_after=2026-12-04T00:00:00Z,limit=20) = 6 条：[id:851906] Schneier ▲46、[id:851651] The Register ▲26、[id:851403] an.dywa.ng ▲151、[id:850905] gotpqc.com ▲267/💬142、[id:848647] Latacora 12 月 PQC 指南 ▲48、[id:849979] ismywebsitepostquantum ▲33
+- OpenAI 营收未达标引发科技抛售: query_raw_items(source=hackernews,keyword=OpenAI revenue OR tech sell-off OR Nvidia,published_after=2026-12-03T00:00:00Z,limit=15)[id:851161] = theguardian.com 2026-12-04，▲231/💬139
+- OpenAI 融资遇冷"气泡漏气": query_raw_items(同上)[id:848869] = futurism.com "Air has come out of the bubble"，2026-12-04，▲346/💬315
+- 黄仁勋参议院作证受挫: query_raw_items(同上)[id:847878] = politico.com "Jensen Huang Bombs in the Senate"，2026-12-03，▲291/💬911；[id:848089] reuters.com 双党夹击 ▲59/💬1
+- BTC 现价核验: binance_get_price(BTCUSDT) / binance_get_ticker(BTCUSDT) = 工具执行错误，本次未取到现价；稿内 BTC 跌破 $50k 仅引 CNBC 报道 [id:851852]，未做行情核验
+
+- OpenAI 营收细节: fetch_url(theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) = 11 月底年化营收 $50bn、两个月几乎零增长、比内部 Q4 预测低约 1/5、GPT-6.2 首发平淡（引 WSJ）；Kospi -5.2%、Nikkei -2.7%；Anthropic 上月 IPO 首日收 $1.3tn 估值、下一款模型因安全延后至少 6 周
+- 抛售归因分歧: fetch_url(news.ycombinator.com/item?id=50760716) = 评论 jrflo 归因 11 月非农意外疲弱、etempleton 归因 OpenAI 营收+盘前已跌、nostrademons 归因美联储紧缩周期折现率上升、adam_arthur 指 Oracle 与 OpenAI 绑定 CDS 走阔+黄仁勋作证观感差；jrflo 引 CME FedWatch 12 月加息 25bp 概率 96%
+- 12 月 FOMC 市场定价: query_fomc_market(source=polymarket,days=30) = 2026-12-08 会议加息 25bp 概率 96.55%（1d +2.35pct）、维持 1.55%；2027-01 会议加息 25bp 54.5%/维持 41.5%
+- FOMC 与通胀日历: query_calendar_events(country=US,importance=high,days=7,lookback_days=7) = FOMC 决议 2026-12-09 19:00 UTC（上限预测 4.25、前值 4.0）；11 月 CPI 同比 12-10 公布（预测 3.9、核心 2.9）；11 月失业率 12-04 公布（前值 4.1、actual 未入库）
+- 黄仁勋作证连带条目: query_raw_items(source=hackernews,keyword=OpenAI revenue OR tech sell-off OR Nvidia,published_after=2026-12-03T00:00:00Z,limit=15)[id:848089] = reuters.com 双党夹击黄仁勋 ▲59/💬1，2026-12-03
