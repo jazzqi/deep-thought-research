@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-04 20:46 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-04 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -23,10 +23,20 @@
 
 | 口径 | 综合 | 投票轴 | 言论轴 | 票委数 |
 |------|------|--------|--------|--------|
-| 近期（180d/τ45） | 0.327 | 0.083 | 0.355 | 1 |
-| 长期（730d） | 0.202 | 0.078 | 0.389 | 1 |
+| 近期（180d/τ45） | 0.526 | 0.155 | 0.646 | 12 |
+| 长期（730d） | 0.175 | 0.017 | 0.413 | 12 |
 
-> 未检测到显著「言行不一」（两轴差 < 0.30 或样本不足）。
+### 言行不一（投票 vs 言论）
+
+| 成员 | 投票轴 | 言论轴 | 差值 | 判定 |
+|------|--------|--------|------|------|
+| 洛里·洛根 | +0.16 | +0.83 | -0.67 | 言论比投票更鹰（表态强于行动） |
+| 迈克尔·巴尔 | +0.08 | +0.78 | -0.70 | 言论比投票更鹰（表态强于行动） |
+| 安娜·保尔森 | +0.08 | +0.69 | -0.60 | 言论比投票更鹰（表态强于行动） |
+| 克里斯托弗·沃勒 | +0.08 | +0.63 | -0.54 | 言论比投票更鹰（表态强于行动） |
+| 尼尔·卡什卡利 | +0.16 | +0.74 | -0.58 | 言论比投票更鹰（表态强于行动） |
+| 约翰·威廉姆斯 | +0.08 | +0.56 | -0.48 | 言论比投票更鹰（表态强于行动） |
+| 米歇尔·鲍曼 | +0.08 | +0.57 | -0.49 | 言论比投票更鹰（表态强于行动） |
 
 ## 当前委员会成员
 
@@ -35,17 +45,17 @@
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
 | 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-04 telegram:Financial_Express：蒙特利尔银行：就业数据偏弱，美联储下周仍可能加息 | 鹰（+0.48/1.00） ⚠️shift_to_neutral | （+0.33，投 +0.08，言 +0.35，n=9） |
-| 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-11-19 telegram:Financial_Express：11 月 20 日隔夜要闻一览 | 鹰（+0.49/0.44） ⚠️shift_to_hawk | （+0.41，投 +0.08，言 +0.50，n=9/样本少） |
-| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-01 telegram:Financial_Express：美联储副主席鲍曼表示，她预计将在年底前敲定“巴塞尔”银行资本规则。 | 鹰（+0.47/0.23） ⚠️shift_to_hawk | （+0.50，投 +0.08，言 +0.57，n=8/样本少） ⚠️言行不一 |
-| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-11-23 telegram:Financial_Express：沃什主张美联储应“少出声” 其他官员置若罔闻 | 鹰（+0.67/0.86） ⚠️flip_dove_to_hawk | （+0.59，投 +0.08，言 +0.63，n=13） ⚠️言行不一 |
+| 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-11-19 telegram:Financial_Express：11 月 20 日隔夜要闻一览 | 鹰（+0.49/0.43） ⚠️shift_to_hawk | （+0.41，投 +0.08，言 +0.50，n=9/样本少） |
+| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-01 telegram:Financial_Express：美联储副主席鲍曼表示，她预计将在年底前敲定“巴塞尔”银行资本规则。 | 鹰（+0.47/0.22） ⚠️shift_to_hawk | （+0.50，投 +0.08，言 +0.57，n=8/样本少） ⚠️言行不一 |
+| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-11-23 telegram:Financial_Express：沃什主张美联储应“少出声” 其他官员置若罔闻 | 鹰（+0.67/0.84） ⚠️flip_dove_to_hawk | （+0.59，投 +0.08，言 +0.63，n=13） ⚠️言行不一 |
 | 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-11-18 telegram:Financial_Express：英国通胀攀升至一年来最高水平 | — | （+0.12，投 +0.08，言 —，n=4/样本少） |
-| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-11-25 telegram:Financial_Express：美国白宫国家经济委员会主任哈塞特 | 鹰（+0.67/0.31） ⚠️shift_to_hawk | （+0.63，投 +0.40，言 +0.70，n=10/样本少） |
-| 迈克尔·巴尔 | Michael S. Barr | 理事 / Board of Governors（常任票委） | 2026-11-19 longbridge：Fed's Barr worried regulatory changes may increase financial sector risks | 鹰（+0.81/0.42） | （+0.64，投 +0.08，言 +0.78，n=8/样本少） ⚠️言行不一 |
-| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-11-26 longbridge：What Is the Impact of Proposed U.S. Tariff Hikes? Economists: The Fed’s High Interest Rate… | 鹰（+0.57/0.95） | （+0.51，投 +0.08，言 +0.56，n=9/样本少） ⚠️言行不一 |
+| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-11-25 telegram:Financial_Express：美国白宫国家经济委员会主任哈塞特 | 鹰（+0.67/0.30） ⚠️shift_to_hawk | （+0.63，投 +0.40，言 +0.70，n=10/样本少） |
+| 迈克尔·巴尔 | Michael S. Barr | 理事 / Board of Governors（常任票委） | 2026-11-19 longbridge：Fed's Barr worried regulatory changes may increase financial sector risks | 鹰（+0.81/0.41） | （+0.64，投 +0.08，言 +0.78，n=8/样本少） ⚠️言行不一 |
+| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-11-26 longbridge：What Is the Impact of Proposed U.S. Tariff Hikes? Economists: The Fed’s High Interest Rate… | 鹰（+0.57/0.93） | （+0.51，投 +0.08，言 +0.56，n=9/样本少） ⚠️言行不一 |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/1.00） | （+0.62，投 +0.08，言 +0.69，n=9） ⚠️言行不一 |
-| 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.73/0.93） | （+0.70，投 +0.48，言 +0.75，n=13） |
-| 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-11-18 telegram:Financial_Express：美联储卡什卡利 | 鹰（+0.71/0.22） | （+0.56，投 +0.16，言 +0.74，n=7/样本少） ⚠️言行不一 |
-| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.58） | （+0.72，投 +0.16，言 +0.83，n=9/样本少） ⚠️言行不一 |
+| 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.73/0.91） | （+0.70，投 +0.48，言 +0.75，n=13） |
+| 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-11-18 telegram:Financial_Express：美联储卡什卡利 | 鹰（+0.71/0.21） | （+0.56，投 +0.16，言 +0.74，n=7/样本少） ⚠️言行不一 |
+| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.57） | （+0.72，投 +0.16，言 +0.83，n=9/样本少） ⚠️言行不一 |
 
 ## 地区联储主席（全部 12 位，含非 2026 票委）
 
@@ -54,18 +64,18 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 苏珊·柯林斯 | Susan M. Collins | 波士顿联储主席（非 2026 票委；2028 轮值票委） | 2026-11-14 longbridge：Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate | 鹰（+0.77/0.53） | （+0.76，投 —，言 +0.76，n=3/样本少） |
-| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-11-26 longbridge：What Is the Impact of Proposed U.S. Tariff Hikes? Economists: The Fed’s High Interest Rate… | 鹰（+0.57/0.95） | （+0.51，投 +0.08，言 +0.56，n=9/样本少） ⚠️言行不一 |
+| 苏珊·柯林斯 | Susan M. Collins | 波士顿联储主席（非 2026 票委；2028 轮值票委） | 2026-11-14 longbridge：Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate | 鹰（+0.77/0.52） | （+0.76，投 —，言 +0.76，n=3/样本少） |
+| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-11-26 longbridge：What Is the Impact of Proposed U.S. Tariff Hikes? Economists: The Fed’s High Interest Rate… | 鹰（+0.57/0.93） | （+0.51，投 +0.08，言 +0.56，n=9/样本少） ⚠️言行不一 |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/1.00） | （+0.62，投 +0.08，言 +0.69，n=9） ⚠️言行不一 |
-| 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.73/0.93） | （+0.70，投 +0.48，言 +0.75，n=13） |
-| 托马斯·巴尔金 | Thomas I. Barkin | 里士满联储主席（非 2026 票委；2027 轮值票委） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.59/0.41） | （+0.58，投 —，言 +0.58，n=3/样本少） |
+| 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.73/0.91） | （+0.70，投 +0.48，言 +0.75，n=13） |
+| 托马斯·巴尔金 | Thomas I. Barkin | 里士满联储主席（非 2026 票委；2027 轮值票委） | 2026-11-19 telegram:Financial_Express：① 港股盘后 阿里巴巴、拼多多、网易发布业绩报告； | 鹰（+0.59/0.40） | （+0.58，投 —，言 +0.58，n=3/样本少） |
 | 谢丽尔·维纳布尔 | Cheryl Venable | 亚特兰大联储主席（非 2026 票委；2027 轮值票委） | 数据缺失 | — | （+0.00，投 —，言 +0.00，n=1/样本少） |
 | 奥斯坦·古尔斯比 | Austan D. Goolsbee | 芝加哥联储主席（非 2026 票委；2027 轮值票委） | 2026-11-20 longbridge：[External Economy] Fed's Goolsbee: Inflation has been worryingly high for several consecut… | 鹰（+0.61/1.00） | （+0.60，投 —，言 +0.60，n=8） |
-| 阿尔贝托·穆萨莱姆 | Alberto G. Musalem | 圣路易斯联储主席（非 2026 票委；2028 轮值票委） | 2026-11-18 longbridge：Four consecutive rate hikes? This Federal Reserve official signals the most hawkish stance… | 鹰（+0.90/0.52） | （+0.89，投 —，言 +0.89，n=3/样本少） |
-| 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-11-18 telegram:Financial_Express：美联储卡什卡利 | 鹰（+0.71/0.22） | （+0.56，投 +0.16，言 +0.74，n=7/样本少） ⚠️言行不一 |
-| 杰弗里·施密德 | Jeffrey R. Schmid | 堪萨斯城联储主席（非 2026 票委；2028 轮值票委） | 2026-11-16 longbridge：International ／ Kansas City Fed President Schmid: Inflation Remains Overheated, Fed Needs … | 鹰（+0.74/0.43） | （+0.79，投 —，言 +0.78，n=6/样本少） |
-| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.58） | （+0.72，投 +0.16，言 +0.83，n=9/样本少） ⚠️言行不一 |
-| 玛丽·戴利 | Mary C. Daly | 旧金山联储主席（非 2026 票委；2027 轮值票委） | 2026-11-19 longbridge：[External Economy] Fed Governor Waller Suggests a 50-Basis-Point Rate Hike in December; Sa… | 鹰（+0.65/0.89） | （+0.62，投 —，言 +0.62，n=5/样本少） |
+| 阿尔贝托·穆萨莱姆 | Alberto G. Musalem | 圣路易斯联储主席（非 2026 票委；2028 轮值票委） | 2026-11-18 longbridge：Four consecutive rate hikes? This Federal Reserve official signals the most hawkish stance… | 鹰（+0.90/0.51） | （+0.89，投 —，言 +0.89，n=3/样本少） |
+| 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-11-18 telegram:Financial_Express：美联储卡什卡利 | 鹰（+0.71/0.21） | （+0.56，投 +0.16，言 +0.74，n=7/样本少） ⚠️言行不一 |
+| 杰弗里·施密德 | Jeffrey R. Schmid | 堪萨斯城联储主席（非 2026 票委；2028 轮值票委） | 2026-11-16 longbridge：International ／ Kansas City Fed President Schmid: Inflation Remains Overheated, Fed Needs … | 鹰（+0.74/0.42） | （+0.79，投 —，言 +0.78，n=6/样本少） |
+| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.57） | （+0.72，投 +0.16，言 +0.83，n=9/样本少） ⚠️言行不一 |
+| 玛丽·戴利 | Mary C. Daly | 旧金山联储主席（非 2026 票委；2027 轮值票委） | 2026-11-19 longbridge：[External Economy] Fed Governor Waller Suggests a 50-Basis-Point Rate Hike in December; Sa… | 鹰（+0.65/0.87） | （+0.62，投 —，言 +0.62，n=5/样本少） |
 
 ## 候补成员（Alternates）
 
