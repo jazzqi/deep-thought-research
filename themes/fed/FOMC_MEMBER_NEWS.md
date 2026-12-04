@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-03 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-04 20:46 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,14 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
+  来源: longbridge（同日 2 条已合并） | 正文长度: 633 字 | 立场: 鹰 +0.70
+  片段: …President Trump stated he received a call from Fed Chair Kevin Warsh ahead of the Federal Reserve’s interest rate meeting, during which Warsh argued for a rate 
+
+- **Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”**（2026-12-03 20:48）
+  来源: longbridge | 正文长度: 386 字 | 立场: 鸽 -0.30
+  片段: …Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips” President Trump renewed criticism of the Federal Reserve, claiming it suffers f
+
 - **The More AI Booms, the Harder It Is for the Federal Reserve: Warsh Faces Dual Test of Fighting Inflation and Preserving Growth**（2026-11-24 13:04）
   来源: longbridge | 正文长度: 641 字 | 立场: 鹰 +0.57
   片段: …AI investment is boosting U.S. economic growth while adding inflationary pressure, putting Federal Reserve Chair Warsh between tightening policy and preserving 
@@ -43,14 +51,6 @@
 - **Warsh Pushes for Reform of Federal Reserve Meeting Mechanism: Fewer Rate Decisions, More Strategic Discussions**（2026-11-06 12:01）
   来源: longbridge | 正文长度: 617 字
   片段: …Warsh Pushes for Reform of Federal Reserve Meeting Mechanism: Fewer Rate Decisions, More Strategic Discussions Federal Reserve Chair Kevin Warsh is pushing for 
-
-- **US Interest Rate Decision | Fed Holds Rates Steady; Warsh: US Economy Not Overheating**（2026-10-29 01:13）
-  来源: longbridge（同日 2 条已合并） | 正文长度: 644 字 | 立场: 鹰 +0.60
-  片段: …US Interest Rate Decision | Fed Holds Rates Steady; Warsh: US Economy Not Overheating The Federal Reserve kept interest rates unchanged, with Warsh stating that
-
-- **美联储主席沃什**（2026-10-28 19:07）
-  来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 43 字 | 立场: 鹰 +0.39
-  片段: …美联储主席沃什：我们正在收紧金融条件。这表明我们的政策正在发挥作用，对此并不感到不安。
 
 ## 莉萨·库克（Lisa D. Cook）
 
