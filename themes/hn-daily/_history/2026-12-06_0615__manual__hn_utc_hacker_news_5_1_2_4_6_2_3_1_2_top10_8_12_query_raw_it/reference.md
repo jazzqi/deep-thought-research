@@ -1,0 +1,46 @@
+- HN 列表（2026-12-05 UTC 窗口，source=hackernews, published 2026-12-05T00:00:00Z~2026-12-06T00:00:00Z）: query_raw_items(source='hackernews', published_after='2026-12-05T00:00:00Z', published_before='2026-12-06T00:00:00Z', limit=80) 返回 57 条（含 id:853379..852274 等）
+- [id:853306] Yes, P-256 is probably cooked: query_raw_items(...)[id:853306] = https://www.int08h.com/post/how-cooked-are-your-keys/（▲33 💬7，作者 int08h，2026-12-05 17:37:21+00:00）；正文抓取: fetch_url(url='https://www.int08h.com/post/how-cooked-are-your-keys/', max_chars=4000)
+- [id:853241] Joint statement from OpenAI and Anthropic on recent advances in cryptography: query_raw_items(...)[id:853241] = https://openai.com/index/joint-statement-recent-advances-cryptography/（▲38 💬15）；正文抓取: fetch_url(url='https://openai.com/index/joint-statement-recent-advances-cryptography/', max_chars=4000)
+- [id:853240] Joint statement from Anthropic and OpenAI on recent advances in cryptography: query_raw_items(...)[id:853240] = https://www.anthropic.com/news/joint-statement-cryptography（▲29 💬3）；正文抓取: fetch_url(url='https://www.anthropic.com/news/joint-statement-cryptography/', max_chars=4000)
+- [id:853110] OpenSSH: switch default key type generated to ECDSA NISTP384: query_raw_items(...)[id:853110] = https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8（▲38 💬4）；正文抓取: fetch_url(url='https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8', max_chars=4000)
+- [id:853057] Why not rewrite ESLint in Rust?: query_raw_items(...)[id:853057] = https://github.com/eslint/eslint/discussions/21626（▲30 💬21）；正文抓取: fetch_url(url='https://github.com/eslint/eslint/discussions/21626', max_chars=4000)
+- [id:852765] Google Play Integrity locks out alternative operating systems: query_raw_items(...)[id:852765] = https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems（▲24 💬4）；正文抓取: fetch_url(url='https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems', max_chars=4000)
+- [id:853205] Mistral Vibe: The coding agent for chonky codebases: query_raw_items(...)[id:853205] = https://mistral.ai/products/vibe/（▲25 💬2）；正文抓取: fetch_url(url='https://mistral.ai/products/vibe/', max_chars=4000)
+- [id:853376] Show HN: Ibex a C++ engine for Polars and standalone DSL: query_raw_items(...)[id:853376] = https://ibexlang.org/polars.html（▲20 💬7，作者 Bootvis）
+- [id:853152] Show HN: Post-quantum secure boot for the ESP32 and Pico 2: query_raw_items(...)[id:853152] = https://github.com/microtun/microtun-boot（▲25 💬7，作者 dpeckett）
+- [id:853274] Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote: query_raw_items(...)[id:853274] = https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote（▲37 💬2，作者 nickslaughter02）
+- [id:853201] Cryptography changes in OpenSSH (in OpenBSD -current): query_raw_items(...)[id:853201] = https://www.undeadly.org/cgi?action=article;sid=20261205121940（▲39 💬2，作者 upofadown）
+- [id:853198] Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic: query_raw_items(...)[id:853198] = https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/（▲25 💬5，作者 mvip）
+- [id:852571] What broke when I enabled PQC for Git and SSH: query_raw_items(...)[id:852571] = https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f（▲36 💬7，作者 tukHelix）
+- [id:852914] Attention Costs $100k: query_raw_items(...)[id:852914] = https://tornikeo.com/your-attention-costs-100k/（▲57 💬10，作者 tornikeo）；抓取失败（ConnectError），未能抓取正文
+- [id:853344] Anthropic is not living up to its ideals (LessWrong): query_raw_items(...)[id:853344] = https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals（▲40 💬8，作者 eatitraw）
+
+- OpenSSH 默认密钥切换提交: fetch_url(https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) = ssh-keygen.c 默认 DEFAULT_KEY_TYPE_NAME 从 ed25519 改为 ecdsa，DEFAULT_BITS_ECDSA 从 256 改为 384（commit 5b63da2, 2026-12-03）
+- OpenSSH HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50772977) = 492 points, 257 comments（页面快照）；评论提到后续 commit 增加 composite ML-DSA 87 / ECDSA p384 支持
+- Anthropic/OpenAI 密码学联合声明: fetch_url(https://www.anthropic.com/news/joint-statement-cryptography) = 研究人员在测试未发布模型时发现底层数学弱点；不影响 NIST PQC 标准；非即时公众威胁；已向美国政府报告；计划 2027 上半年完成自家系统 PQC 迁移
+- Anthropic/OpenAI 联合声明 HN 讨论: fetch_url(https://news.ycombinator.com/item?id=50775641) = 733 points, 559 comments（页面快照）；评论中出现 N/2->N/3 安全性推测（未证实）
+- MMM-bench 页面: fetch_url(https://andonlabs.com/evals/mmm-bench) = “benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world”（页面正文有限）
+- mcpfs 仓库: fetch_url(https://github.com/openai/mcpfs) = “Expose one or more MCP servers as a read-only filesystem... developer demo and is not production ready”
+- HN 窗口条目: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-05T00:00:00Z', published_before='2026-12-06T00:00:00Z')[id:853110] = OpenSSH 默认密钥切换为 ECDSA NISTP384（▲480 💬248）
+- HN 窗口条目: query_raw_items(...)[id:853240] = Anthropic/OpenAI 密码学联合声明（▲99 💬79）
+- HN 窗口条目: query_raw_items(...)[id:853241] = OpenAI/Anthropic 密码学联合声明（OpenAI 镜像）（▲85 💬2）
+- HN 窗口条目: query_raw_items(...)[id:852276] = OpenAI 数学预印本（光滑四维庞加莱相关）（▲240 💬150）
+- HN 窗口条目: query_raw_items(...)[id:852274] = OpenAI math papers 仓库条目（▲97 💬1）
+- HN 窗口条目: query_raw_items(...)[id:852416] = MMM-bench（▲248 💬169）
+- HN 窗口条目: query_raw_items(...)[id:853153] = OpenAI mcpfs（▲29 💬11）
+- HN 窗口条目: query_raw_items(...)[id:852737] = Caddy PQC/禁用 256-bit ECC 配置实践（▲53 💬3）
+- HN 窗口条目: query_raw_items(...)[id:852803] = NSA/NIST/PQC 博文（▲172 💬19）
+- HN 窗口条目: query_raw_items(...)[id:853020] = Silence at NIST, Panic on X（▲41 💬14）
+- HN 窗口条目: query_raw_items(...)[id:853306] = Yes, P-256 is probably cooked（▲88 💬32）
+- HN 窗口条目: query_raw_items(...)[id:853273] = Google rushed to swap Chrome P-256 key...（▲28 💬1）
+- HN 窗口条目: query_raw_items(...)[id:852571] = What broke when I enabled PQC for Git and SSH（▲199 💬78）
+- HN 窗口条目: query_raw_items(...)[id:853198] = Are Your Hardware Keys Still Safe?（▲26 💬9）
+- HN 窗口条目: query_raw_items(...)[id:853205] = Mistral Vibe（▲95 💬27）
+- HN 窗口条目: query_raw_items(...)[id:852765] = Google Play Integrity locks out alternative OS（▲528 💬236）
+- HN 窗口条目: query_raw_items(...)[id:853344] = Anthropic is not living up to its ideals（▲138 💬80）
+- HN 窗口条目: query_raw_items(...)[id:853128] = Claude refuses to share information on Dario Amodei's wife（▲152 💬76）
+
+- OpenSSH 默认密钥切换提交(ssh-keygen.c DEFAULT_KEY_TYPE_NAME=ecdsa, DEFAULT_BITS_ECDSA=384): fetch_url(https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) = commit 5b63da2 (2026-12-03), +ecdsa/-ed25519, +384/-256
+- Anthropic/OpenAI 联合密码学声明(迁移提前至2027H1, 非NIST PQC影响, 非即时威胁): fetch_url(https://www.anthropic.com/news/joint-statement-cryptography) = 声明确认未发布模型测试发现数学弱点，已向美国政府报告
+- OpenSSH 默认密钥切换 HN 热度: query_raw_items(source='hackernews', keyword='OpenSSH', published_after='2026-12-05T00:00:00Z', published_before='2026-12-06T00:00:00Z')[id:853110] = ▲480 💬248 (2026-12-05 12:51:07Z)
+- OpenBSD/OpenSSH 密码学变更补充条目: query_raw_items(source='hackernews', keyword='OpenSSH', published_after='2026-12-05T00:00:00Z', published_before='2026-12-06T00:00:00Z')[id:853201] = ▲40 💬1 (2026-12-05 15:44:25Z)
