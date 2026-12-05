@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-05T00:41:58.387966+00:00",
+  "window": {
+    "after": "2026-12-04T00:00:00+00:00",
+    "before": "2026-12-05T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "848425",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "author": "Philpax",
+      "points": 963,
+      "comments": 236,
+      "published_at": "2026-12-04T02:12:12+00:00"
+    },
+    {
+      "id": "848148",
+      "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "author": "James_Stryker_D",
+      "points": 827,
+      "comments": 433,
+      "published_at": "2026-12-04T00:55:48+00:00"
+    },
+    {
+      "id": "851403",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "author": "cbeuw",
+      "points": 711,
+      "comments": 508,
+      "published_at": "2026-12-04T16:00:11+00:00"
+    },
+    {
+      "id": "850984",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "author": "DeepLogin",
+      "points": 594,
+      "comments": 232,
+      "published_at": "2026-12-04T12:37:52+00:00"
+    },
+    {
+      "id": "851208",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "author": "afavour",
+      "points": 546,
+      "comments": 400,
+      "published_at": "2026-12-04T14:37:23+00:00"
+    },
+    {
+      "id": "850973",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "author": "sheep1165",
+      "points": 510,
+      "comments": 300,
+      "published_at": "2026-12-04T13:35:38+00:00"
+    },
+    {
+      "id": "849053",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "author": "arwt",
+      "points": 473,
+      "comments": 247,
+      "published_at": "2026-12-04T05:16:56+00:00"
+    },
+    {
+      "id": "849530",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "author": "theanonymousone",
+      "points": 434,
+      "comments": 322,
+      "published_at": "2026-12-04T07:24:44+00:00"
+    },
+    {
+      "id": "849980",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "author": "tornikeo",
+      "points": 432,
+      "comments": 249,
+      "published_at": "2026-12-04T07:29:18+00:00"
+    },
+    {
+      "id": "851402",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "author": "kls0e",
+      "points": 374,
+      "comments": 139,
+      "published_at": "2026-12-04T15:44:29+00:00"
+    },
+    {
+      "id": "848869",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "author": "ryan_j_naughton",
+      "points": 346,
+      "comments": 315,
+      "published_at": "2026-12-04T04:14:12+00:00"
+    },
+    {
+      "id": "850058",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "author": "hannob",
+      "points": 341,
+      "comments": 68,
+      "published_at": "2026-12-04T09:15:31+00:00"
+    },
+    {
+      "id": "850954",
+      "title": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "author": "tdermendjiev",
+      "points": 322,
+      "comments": 455,
+      "published_at": "2026-12-04T13:21:58+00:00"
+    },
+    {
+      "id": "851432",
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "author": "rzk",
+      "points": 290,
+      "comments": 165,
+      "published_at": "2026-12-04T15:57:57+00:00"
+    },
+    {
+      "id": "850905",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "author": "owenthejumper",
+      "points": 267,
+      "comments": 142,
+      "published_at": "2026-12-04T11:50:20+00:00"
+    },
+    {
+      "id": "850216",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "author": "ingve",
+      "points": 237,
+      "comments": 120,
+      "published_at": "2026-12-04T09:34:13+00:00"
+    },
+    {
+      "id": "851161",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "author": "jcolot",
+      "points": 231,
+      "comments": 139,
+      "published_at": "2026-12-04T13:52:04+00:00"
+    },
+    {
+      "id": "848090",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "author": "alwillis",
+      "points": 202,
+      "comments": 199,
+      "published_at": "2026-12-04T00:23:05+00:00"
+    },
+    {
+      "id": "849662",
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "author": "bexxmodd",
+      "points": 200,
+      "comments": 162,
+      "published_at": "2026-12-04T06:34:56+00:00"
+    },
+    {
+      "id": "848868",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "author": "bariumbitmap",
+      "points": 170,
+      "comments": 86,
+      "published_at": "2026-12-04T01:49:01+00:00"
+    },
+    {
+      "id": "851388",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "author": "theanonymousone",
+      "points": 164,
+      "comments": 43,
+      "published_at": "2026-12-04T15:12:21+00:00"
+    },
+    {
+      "id": "850358",
+      "title": "Plain Text Accounting",
+      "url": "https://plaintextaccounting.org/",
+      "author": "saikatsg",
+      "points": 155,
+      "comments": 59,
+      "published_at": "2026-12-04T04:29:23+00:00"
+    },
+    {
+      "id": "848823",
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "author": "FiderHi",
+      "points": 143,
+      "comments": 9,
+      "published_at": "2026-12-04T04:17:06+00:00"
+    },
+    {
+      "id": "851588",
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "author": "speckx",
+      "points": 77,
+      "comments": 27,
+      "published_at": "2026-12-04T18:03:19+00:00"
+    },
+    {
+      "id": "851586",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "author": "rachelshu",
+      "points": 70,
+      "comments": 41,
+      "published_at": "2026-12-04T17:48:54+00:00"
+    },
+    {
+      "id": "851652",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "author": "abraham",
+      "points": 68,
+      "comments": 14,
+      "published_at": "2026-12-04T18:12:51+00:00"
+    },
+    {
+      "id": "850772",
+      "title": "Ask HN: What non-AI products are you working on?",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "author": "simonkk",
+      "points": 62,
+      "comments": 81,
+      "published_at": "2026-12-04T12:52:27+00:00"
+    },
+    {
+      "id": "851401",
+      "title": "US economy unexpectedly loses jobs in November with unemployment rate at 4%",
+      "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
+      "author": "aghuang",
+      "points": 60,
+      "comments": 18,
+      "published_at": "2026-12-04T15:11:15+00:00"
+    },
+    {
+      "id": "851441",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "author": "futurecat",
+      "points": 55,
+      "comments": 14,
+      "published_at": "2026-12-04T16:47:29+00:00"
+    },
+    {
+      "id": "851480",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "author": "deyvium",
+      "points": 54,
+      "comments": 18,
+      "published_at": "2026-12-04T16:03:19+00:00"
+    },
+    {
+      "id": "851587",
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "author": "gnabgib",
+      "points": 53,
+      "comments": 5,
+      "published_at": "2026-12-04T17:56:12+00:00"
+    },
+    {
+      "id": "851750",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "author": "georgehill",
+      "points": 51,
+      "comments": 17,
+      "published_at": "2026-12-04T19:32:35+00:00"
+    },
+    {
+      "id": "848647",
+      "title": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "author": "DASD",
+      "points": 48,
+      "comments": 18,
+      "published_at": "2026-12-04T00:33:40+00:00"
+    },
+    {
+      "id": "851700",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "author": "LubosD",
+      "points": 47,
+      "comments": 4,
+      "published_at": "2026-12-04T18:28:08+00:00"
+    },
+    {
+      "id": "851906",
+      "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "author": "arto",
+      "points": 46,
+      "comments": 9,
+      "published_at": "2026-12-04T21:25:29+00:00"
+    },
+    {
+      "id": "852016",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "author": "lumpa",
+      "points": 43,
+      "comments": 26,
+      "published_at": "2026-12-04T22:28:51+00:00"
+    },
+    {
+      "id": "851550",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "author": "dimonomid",
+      "points": 41,
+      "comments": 22,
+      "published_at": "2026-12-04T16:33:53+00:00"
+    },
+    {
+      "id": "848821",
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "author": "sea-gold",
+      "points": 40,
+      "comments": 3,
+      "published_at": "2026-12-04T01:05:36+00:00"
+    },
+    {
+      "id": "850215",
+      "title": "The Profound Benefits of Disrupting Your Circadian Rhythm",
+      "url": "https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting",
+      "author": "ohohoho",
+      "points": 39,
+      "comments": 29,
+      "published_at": "2026-12-04T05:15:04+00:00"
+    },
+    {
+      "id": "851525",
+      "title": "Icewind Dale",
+      "url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "author": "doppp",
+      "points": 39,
+      "comments": 15,
+      "published_at": "2026-12-04T17:08:25+00:00"
+    },
+    {
+      "id": "851751",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "author": "cyril-crutches",
+      "points": 39,
+      "comments": 10,
+      "published_at": "2026-12-04T19:33:25+00:00"
+    },
+    {
+      "id": "851792",
+      "title": "Rust is being rewritten in C#",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "author": "flykespice",
+      "points": 38,
+      "comments": 28,
+      "published_at": "2026-12-04T18:57:46+00:00"
+    },
+    {
+      "id": "849979",
+      "title": "Is my website post-quantum?",
+      "url": "https://ismywebsitepostquantum.vercel.app/",
+      "author": "minasrc",
+      "points": 35,
+      "comments": 7,
+      "published_at": "2026-12-04T00:14:43+00:00"
+    },
+    {
+      "id": "848822",
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "author": "cobychapple",
+      "points": 32,
+      "comments": 1,
+      "published_at": "2026-12-04T02:55:06+00:00"
+    },
+    {
+      "id": "851698",
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "author": "bpierre",
+      "points": 31,
+      "comments": 16,
+      "published_at": "2026-12-04T17:31:39+00:00"
+    },
+    {
+      "id": "851987",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "author": "waximabbax",
+      "points": 30,
+      "comments": 9,
+      "published_at": "2026-12-04T20:35:27+00:00"
+    },
+    {
+      "id": "851585",
+      "title": "AI Victory Conditions",
+      "url": "https://cottageindustry.ai/p/victory-conditions",
+      "author": "kevinmannix",
+      "points": 29,
+      "comments": 50,
+      "published_at": "2026-12-04T16:42:32+00:00"
+    },
+    {
+      "id": "849052",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "author": "aanet",
+      "points": 28,
+      "comments": 8,
+      "published_at": "2026-12-04T04:27:20+00:00"
+    },
+    {
+      "id": "851699",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "author": "bongoherbert",
+      "points": 28,
+      "comments": 0,
+      "published_at": "2026-12-04T18:01:59+00:00"
+    },
+    {
+      "id": "849374",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "author": "froh",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-04T01:36:36+00:00"
+    },
+    {
+      "id": "851613",
+      "title": "Where Does the Fourier Transform Come From?",
+      "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
+      "author": "fasterik",
+      "points": 26,
+      "comments": 8,
+      "published_at": "2026-12-04T16:03:22+00:00"
+    },
+    {
+      "id": "851651",
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+      "author": "nephihaha",
+      "points": 26,
+      "comments": 5,
+      "published_at": "2026-12-04T17:59:22+00:00"
+    },
+    {
+      "id": "850596",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "author": "Brajeshwar",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2026-12-04T04:38:35+00:00"
+    },
+    {
+      "id": "851795",
+      "title": "OpenAI Discloses P=BQP to Intelligence Community",
+      "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+      "author": "k0mplex",
+      "points": 25,
+      "comments": 8,
+      "published_at": "2026-12-04T20:04:12+00:00"
+    },
+    {
+      "id": "851852",
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "author": "zzzeek",
+      "points": 25,
+      "comments": 11,
+      "published_at": "2026-12-04T18:44:07+00:00"
+    },
+    {
+      "id": "851905",
+      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "author": "nadis",
+      "points": 25,
+      "comments": 30,
+      "published_at": "2026-12-04T19:20:57+00:00"
+    },
+    {
+      "id": "851725",
+      "title": "A 30ft Wall of Trash Looms in the Mojave Desert. Why Won't Anyone Clean It Up?",
+      "url": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
+      "author": "whosthatguy",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-04T16:56:40+00:00"
+    },
+    {
+      "id": "852083",
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "author": "embeng4096",
+      "points": 23,
+      "comments": 9,
+      "published_at": "2026-12-04T21:29:43+00:00"
+    },
+    {
+      "id": "851440",
+      "title": "Earlier this year my 15 year old Google account was also disabled",
+      "url": "https://twitter.com/zmh/status/2127237396366328061",
+      "author": "luu",
+      "points": 22,
+      "comments": 10,
+      "published_at": "2026-12-04T06:03:07+00:00"
+    },
+    {
+      "id": "851831",
+      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
+      "author": "speckx",
+      "points": 22,
+      "comments": 7,
+      "published_at": "2026-12-04T19:11:31+00:00"
+    },
+    {
+      "id": "851942",
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "author": "doener",
+      "points": 22,
+      "comments": 2,
+      "published_at": "2026-12-04T19:23:31+00:00"
+    },
+    {
+      "id": "851306",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
+      "author": "s_weber",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-12-04T09:40:19+00:00"
+    },
+    {
+      "id": "851479",
+      "title": "Corruption and the Fall of the American Empire",
+      "url": "https://paulkrugman.substack.com/p/corruption-and-the-fall-of-the-american",
+      "author": "docshock",
+      "points": 21,
+      "comments": 10,
+      "published_at": "2026-12-04T14:15:49+00:00"
+    },
+    {
+      "id": "851962",
+      "title": "Cloudflare CEO liked a post referencing the P=BQP claim",
+      "url": "https://twitter.com/yuvadm/status/2128951990319210705",
+      "author": "idoco",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-04T21:01:55+00:00"
+    },
+    {
+      "id": "851979",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "author": "recsv-heredoc",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-04T22:12:40+00:00"
+    },
+    {
+      "id": "852108",
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "author": "cybermango",
+      "points": 20,
+      "comments": 4,
+      "published_at": "2026-12-04T20:23:20+00:00"
+    },
+    {
+      "id": "852109",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "author": "MykhailoSailor",
+      "points": 20,
+      "comments": 11,
+      "published_at": "2026-12-04T20:58:12+00:00"
+    },
+    {
+      "id": "852110",
+      "title": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+      "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+      "author": "haunter",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-04T23:20:43+00:00"
+    },
+    {
+      "id": "852042",
+      "title": "美国总统特朗普谈伊朗",
+      "url": "https://t.me/Financial_Express/3677947",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:40:02+00:00"
+    },
+    {
+      "id": "852043",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3677948",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:40:22+00:00"
+    },
+    {
+      "id": "852044",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3677949",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:41:02+00:00"
+    },
+    {
+      "id": "852045",
+      "title": "特朗普谈 F-16",
+      "url": "https://t.me/Financial_Express/3677950",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:42:02+00:00"
+    },
+    {
+      "id": "852046",
+      "title": "特朗普谈 F-16",
+      "url": "https://t.me/Financial_Express/3677951",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:42:03+00:00"
+    },
+    {
+      "id": "852047",
+      "title": "经济日报：莫让不良“短剧口袋书”钻了空子",
+      "url": "https://t.me/Financial_Express/3677952",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:42:42+00:00"
+    },
+    {
+      "id": "852048",
+      "title": "经济日报：别让“国补退场论”搅乱消费节奏",
+      "url": "https://t.me/Financial_Express/3677953",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:43:22+00:00"
+    },
+    {
+      "id": "852049",
+      "title": "经济日报：智能辅助驾驶不是自动驾驶",
+      "url": "https://t.me/Financial_Express/3677954",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:45:22+00:00"
+    },
+    {
+      "id": "852050",
+      "title": "期货业上演“合”聚变 行业格局加速重塑",
+      "url": "https://t.me/Financial_Express/3677955",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:46:02+00:00"
+    },
+    {
+      "id": "852051",
+      "title": "AI 投入回归务实 “国模国芯”双向奔赴",
+      "url": "https://t.me/Financial_Express/3677956",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:48:22+00:00"
+    },
+    {
+      "id": "852054",
+      "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
+      "url": "https://longbridge.cn/news/307803584",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:40:24+00:00"
+    },
+    {
+      "id": "852055",
+      "title": "CITIC Securities Chief Economist Mingming: Risk Appetite in the A-Share Market Is Expected to Continue Improving",
+      "url": "https://longbridge.cn/news/307803669",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:41:34+00:00"
+    },
+    {
+      "id": "852056",
+      "title": "Hang Seng Index CBBC Open Interest Ratio (43:57) | December 5",
+      "url": "https://longbridge.cn/news/307803674",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:42:02+00:00"
+    },
+    {
+      "id": "852057",
+      "title": "Futures Industry Undergoes Consolidation: Accelerated Reshaping of the Competitive Landscape",
+      "url": "https://longbridge.cn/news/307803781",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:47:40+00:00"
+    },
+    {
+      "id": "852058",
+      "title": "美国总统特朗普表示",
+      "url": "https://t.me/Financial_Express/3677957",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:49:02+00:00"
+    },
+    {
+      "id": "852059",
+      "title": "首批 15 只场外股债恒定比例指数基金已上报",
+      "url": "https://t.me/Financial_Express/3677958",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:50:02+00:00"
+    },
+    {
+      "id": "852060",
+      "title": "美国法院文件",
+      "url": "https://t.me/Financial_Express/3677959",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:50:42+00:00"
+    },
+    {
+      "id": "852061",
+      "title": "美国议员公布了英伟达首席执行官黄仁勋周二闭门作证的记录。",
+      "url": "https://t.me/Financial_Express/3677960",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:53:42+00:00"
+    },
+    {
+      "id": "852062",
+      "title": "英伟达 CEO 黄仁勋闭门作证记录显示，他在作证期间共说了 138 次“我不记得”和 122 次“我不知道”。",
+      "url": "https://t.me/Financial_Express/3677961",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:54:42+00:00"
+    },
+    {
+      "id": "852063",
+      "title": "美国议员公布英伟达(NVDA.O)CEO 黄仁勋于周二所作闭门作证的记录稿。",
+      "url": "https://t.me/Financial_Express/3677962",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:55:22+00:00"
+    },
+    {
+      "id": "852064",
+      "title": "英伟达 CEO 黄仁勋闭门作证记录显示，他经常删除自己的信息。",
+      "url": "https://t.me/Financial_Express/3677963",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:56:02+00:00"
+    },
+    {
+      "id": "852065",
+      "title": "一架美 F-16 战机在霍尔木兹海峡附近坠毁",
+      "url": "https://t.me/Financial_Express/3677964",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:56:22+00:00"
+    },
+    {
+      "id": "852066",
+      "title": "国家级、省级三大新能源实验室龙华基地揭牌",
+      "url": "https://t.me/Financial_Express/3677965",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:58:02+00:00"
+    },
+    {
+      "id": "852067",
+      "title": "特朗普称美军 F-16 战机在霍尔木兹海峡附近坠毁，飞行员状况良好",
+      "url": "https://t.me/Financial_Express/3677966",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:58:22+00:00"
+    },
+    {
+      "id": "852068",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:45:38+00:00"
+    },
+    {
+      "id": "852069",
+      "title": "应急管理领域人工智能应用对接大会举行",
+      "url": "https://t.me/Financial_Express/3677967",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:59:42+00:00"
+    },
+    {
+      "id": "852072",
+      "title": "Overnight US Stocks | Three Major Indices Fall, Bitcoin Briefly Drops Below $42,000, Arm Falls Over 10%",
+      "url": "https://longbridge.cn/news/307803679",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:43:02+00:00"
+    },
+    {
+      "id": "852073",
+      "title": "Bitcoin Falls Below $48,000 to Hit Over Two-Year Low; Investors Under Collective Pressure as Trump Media's $200 Million Loan May Have Triggered Liquidation Threshold",
+      "url": "https://longbridge.cn/news/307803763",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:46:02+00:00"
+    },
+    {
+      "id": "852074",
+      "title": "Tesla's Annual Shareholder Meeting Proves It Needs a Rescue from SpaceX",
+      "url": "https://longbridge.cn/news/307804096",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:48:42+00:00"
+    },
+    {
+      "id": "852075",
+      "title": "One Wave After Another! NVIDIA Faces Escalating Compliance Pressure: Intensified Congressional Scrutiny and Internal Investigation Expanded to Former Sales Chief",
+      "url": "https://longbridge.cn/news/307803804",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:49:04+00:00"
+    },
+    {
+      "id": "852084",
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:47:16+00:00"
+    },
+    {
+      "id": "852086",
+      "title": "Bitcoin Falls Below $43,000, Down Nearly 50% Year-to-Date; Nearly 500,000 Liquidations",
+      "url": "https://longbridge.cn/news/307804121",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-04T23:46:43+00:00"
+    }
+  ]
+}
