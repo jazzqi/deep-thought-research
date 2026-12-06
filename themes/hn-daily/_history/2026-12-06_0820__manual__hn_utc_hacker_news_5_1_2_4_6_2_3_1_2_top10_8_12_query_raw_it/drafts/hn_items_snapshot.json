@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-06T00:50:16.415323+00:00",
+  "window": {
+    "after": "2026-12-05T00:00:00+00:00",
+    "before": "2026-12-06T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "852914",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "author": "tornikeo",
+      "points": 871,
+      "comments": 395,
+      "published_at": "2026-12-05T10:41:53+00:00"
+    },
+    {
+      "id": "852201",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "author": "maplet",
+      "points": 790,
+      "comments": 408,
+      "published_at": "2026-12-05T00:32:42+00:00"
+    },
+    {
+      "id": "852765",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "author": "DeepLogin",
+      "points": 780,
+      "comments": 403,
+      "published_at": "2026-12-05T06:44:19+00:00"
+    },
+    {
+      "id": "852883",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "author": "DeepLogin",
+      "points": 493,
+      "comments": 304,
+      "published_at": "2026-12-05T08:00:58+00:00"
+    },
+    {
+      "id": "853110",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "author": "throw0101d",
+      "points": 480,
+      "comments": 248,
+      "published_at": "2026-12-05T12:51:07+00:00"
+    },
+    {
+      "id": "852802",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "author": "jhack",
+      "points": 365,
+      "comments": 168,
+      "published_at": "2026-12-05T05:29:40+00:00"
+    },
+    {
+      "id": "852276",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "author": "xhevahir",
+      "points": 252,
+      "comments": 157,
+      "published_at": "2026-12-05T01:56:13+00:00"
+    },
+    {
+      "id": "852416",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "author": "lukaspetersson",
+      "points": 248,
+      "comments": 169,
+      "published_at": "2026-12-05T01:02:50+00:00"
+    },
+    {
+      "id": "852572",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "author": "zdw",
+      "points": 236,
+      "comments": 89,
+      "published_at": "2026-12-05T04:52:49+00:00"
+    },
+    {
+      "id": "853127",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "author": "thunderbong",
+      "points": 213,
+      "comments": 70,
+      "published_at": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "id": "852571",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "author": "tukHelix",
+      "points": 199,
+      "comments": 78,
+      "published_at": "2026-12-05T04:34:53+00:00"
+    },
+    {
+      "id": "852803",
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "author": "frostbyte64",
+      "points": 193,
+      "comments": 23,
+      "published_at": "2026-12-05T06:29:36+00:00"
+    },
+    {
+      "id": "852915",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "author": "siguiriya",
+      "points": 185,
+      "comments": 99,
+      "published_at": "2026-12-05T10:43:18+00:00"
+    },
+    {
+      "id": "853057",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "author": "ksec",
+      "points": 179,
+      "comments": 182,
+      "published_at": "2026-12-05T13:19:55+00:00"
+    },
+    {
+      "id": "852302",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "author": "auraham",
+      "points": 172,
+      "comments": 61,
+      "published_at": "2026-12-05T01:48:41+00:00"
+    },
+    {
+      "id": "853178",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "author": "gavinray",
+      "points": 154,
+      "comments": 48,
+      "published_at": "2026-12-05T14:34:08+00:00"
+    },
+    {
+      "id": "853128",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "author": "mgh2",
+      "points": 152,
+      "comments": 76,
+      "published_at": "2026-12-05T14:04:26+00:00"
+    },
+    {
+      "id": "853379",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "author": "DeepLogin",
+      "points": 147,
+      "comments": 54,
+      "published_at": "2026-12-05T21:37:19+00:00"
+    },
+    {
+      "id": "853344",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "author": "eatitraw",
+      "points": 138,
+      "comments": 80,
+      "published_at": "2026-12-05T20:43:01+00:00"
+    },
+    {
+      "id": "853126",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "author": "ersinesen",
+      "points": 115,
+      "comments": 40,
+      "published_at": "2026-12-05T12:37:21+00:00"
+    },
+    {
+      "id": "853153",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "author": "tosh",
+      "points": 105,
+      "comments": 54,
+      "published_at": "2026-12-05T13:06:08+00:00"
+    },
+    {
+      "id": "853240",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "author": "aghuang",
+      "points": 99,
+      "comments": 79,
+      "published_at": "2026-12-05T17:22:31+00:00"
+    },
+    {
+      "id": "852274",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "author": "acossta",
+      "points": 97,
+      "comments": 1,
+      "published_at": "2026-12-05T01:08:51+00:00"
+    },
+    {
+      "id": "853205",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "author": "doener",
+      "points": 95,
+      "comments": 27,
+      "published_at": "2026-12-05T15:38:36+00:00"
+    },
+    {
+      "id": "853378",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "author": "gnabgib",
+      "points": 94,
+      "comments": 25,
+      "published_at": "2026-12-05T21:20:56+00:00"
+    },
+    {
+      "id": "853306",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "author": "int08h",
+      "points": 88,
+      "comments": 32,
+      "published_at": "2026-12-05T17:37:21+00:00"
+    },
+    {
+      "id": "853241",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "author": "robbiet480",
+      "points": 85,
+      "comments": 2,
+      "published_at": "2026-12-05T17:24:50+00:00"
+    },
+    {
+      "id": "853184",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "author": "ClearwayLaw",
+      "points": 77,
+      "comments": 11,
+      "published_at": "2026-12-05T15:34:07+00:00"
+    },
+    {
+      "id": "853152",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "author": "dpeckett",
+      "points": 76,
+      "comments": 25,
+      "published_at": "2026-12-05T12:50:49+00:00"
+    },
+    {
+      "id": "853393",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "author": "starkparker",
+      "points": 73,
+      "comments": 8,
+      "published_at": "2026-12-05T21:31:51+00:00"
+    },
+    {
+      "id": "853198",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "author": "mvip",
+      "points": 68,
+      "comments": 43,
+      "published_at": "2026-12-05T14:00:02+00:00"
+    },
+    {
+      "id": "852431",
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "author": "hliyan",
+      "points": 64,
+      "comments": 85,
+      "published_at": "2026-12-05T03:53:54+00:00"
+    },
+    {
+      "id": "852737",
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+      "author": "reader9274",
+      "points": 60,
+      "comments": 3,
+      "published_at": "2026-12-05T02:33:21+00:00"
+    },
+    {
+      "id": "853274",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "author": "nickslaughter02",
+      "points": 59,
+      "comments": 6,
+      "published_at": "2026-12-05T17:09:04+00:00"
+    },
+    {
+      "id": "853292",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "author": "robinpie",
+      "points": 52,
+      "comments": 0,
+      "published_at": "2026-12-05T19:12:56+00:00"
+    },
+    {
+      "id": "853377",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "author": "brazukadev",
+      "points": 51,
+      "comments": 33,
+      "published_at": "2026-12-05T19:30:07+00:00"
+    },
+    {
+      "id": "853021",
+      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
+      "url": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+      "author": "cromka",
+      "points": 48,
+      "comments": 81,
+      "published_at": "2026-12-05T11:57:53+00:00"
+    },
+    {
+      "id": "853199",
+      "title": "Pond – A Linux Operating System",
+      "url": "https://www.butterfly.so/pond",
+      "author": "qifzer",
+      "points": 48,
+      "comments": 27,
+      "published_at": "2026-12-05T15:08:20+00:00"
+    },
+    {
+      "id": "853200",
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "author": "mgh2",
+      "points": 48,
+      "comments": 18,
+      "published_at": "2026-12-05T15:16:06+00:00"
+    },
+    {
+      "id": "853224",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "author": "jonbaer",
+      "points": 45,
+      "comments": 2,
+      "published_at": "2026-12-05T14:18:04+00:00"
+    },
+    {
+      "id": "853201",
+      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+      "author": "upofadown",
+      "points": 43,
+      "comments": 1,
+      "published_at": "2026-12-05T15:44:25+00:00"
+    },
+    {
+      "id": "853020",
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "author": "hellcow",
+      "points": 41,
+      "comments": 14,
+      "published_at": "2026-12-05T10:19:11+00:00"
+    },
+    {
+      "id": "852429",
+      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "author": "hydrolox",
+      "points": 40,
+      "comments": 4,
+      "published_at": "2026-12-05T01:54:12+00:00"
+    },
+    {
+      "id": "852275",
+      "title": "Millennium Prize Problems Update",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+      "author": "jonbaer",
+      "points": 38,
+      "comments": 15,
+      "published_at": "2026-12-05T01:15:34+00:00"
+    },
+    {
+      "id": "852852",
+      "title": "Pipedream Cybersecurity Incident",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "author": "xishi",
+      "points": 38,
+      "comments": 6,
+      "published_at": "2026-12-05T05:43:42+00:00"
+    },
+    {
+      "id": "853392",
+      "title": "I'm Archiving the GTK Bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "author": "ht_th",
+      "points": 38,
+      "comments": 15,
+      "published_at": "2026-12-05T21:14:57+00:00"
+    },
+    {
+      "id": "853390",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "author": "christophetd",
+      "points": 37,
+      "comments": 20,
+      "published_at": "2026-12-05T20:59:58+00:00"
+    },
+    {
+      "id": "853391",
+      "title": "Science Fiction for People Who Hate Science Fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "author": "rdmuser",
+      "points": 36,
+      "comments": 39,
+      "published_at": "2026-12-05T21:10:19+00:00"
+    },
+    {
+      "id": "853228",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "author": "rbanffy",
+      "points": 35,
+      "comments": 6,
+      "published_at": "2026-12-05T14:23:49+00:00"
+    },
+    {
+      "id": "853225",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "author": "helaoban",
+      "points": 30,
+      "comments": 24,
+      "published_at": "2026-12-05T14:21:32+00:00"
+    },
+    {
+      "id": "853409",
+      "title": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "url": "https://openidea.sh/en",
+      "author": "sagacity",
+      "points": 30,
+      "comments": 25,
+      "published_at": "2026-12-05T18:35:59+00:00"
+    },
+    {
+      "id": "853273",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "author": "sdko",
+      "points": 28,
+      "comments": 1,
+      "published_at": "2026-12-05T17:04:27+00:00"
+    },
+    {
+      "id": "853171",
+      "title": "I'm Done Playing with My Python",
+      "url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+      "author": "grandimam",
+      "points": 26,
+      "comments": 32,
+      "published_at": "2026-12-05T11:21:20+00:00"
+    },
+    {
+      "id": "853267",
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "author": "edward",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-05T13:46:02+00:00"
+    },
+    {
+      "id": "852862",
+      "title": "Cannabis smoking probably causes cancer, WHO research agency says",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
+      "author": "geox",
+      "points": 24,
+      "comments": 13,
+      "published_at": "2026-12-05T03:03:37+00:00"
+    },
+    {
+      "id": "853160",
+      "title": "Smoking cannabis probably causes cancer, says World Health Organization",
+      "url": "https://www.theguardian.com/society/2026/dec/04/smoking-cannabis-probably-causes-cancer-says-world-health-organization",
+      "author": "YeGoblynQueenne",
+      "points": 24,
+      "comments": 20,
+      "published_at": "2026-12-05T10:16:51+00:00"
+    },
+    {
+      "id": "853249",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "author": "learner_yearner",
+      "points": 24,
+      "comments": 7,
+      "published_at": "2026-12-05T13:36:57+00:00"
+    },
+    {
+      "id": "853250",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "author": "gwu78",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-05T15:23:40+00:00"
+    },
+    {
+      "id": "853406",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "author": "gnabgib",
+      "points": 24,
+      "comments": 1,
+      "published_at": "2026-12-05T21:37:08+00:00"
+    },
+    {
+      "id": "853410",
+      "title": "All-Attention Transformer",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "author": "E-Reverance",
+      "points": 24,
+      "comments": 8,
+      "published_at": "2026-12-05T20:52:00+00:00"
+    },
+    {
+      "id": "853223",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "author": "gaojiamin",
+      "points": 23,
+      "comments": 1,
+      "published_at": "2026-12-05T12:25:26+00:00"
+    },
+    {
+      "id": "853376",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "author": "Bootvis",
+      "points": 22,
+      "comments": 7,
+      "published_at": "2026-12-05T18:37:56+00:00"
+    },
+    {
+      "id": "853349",
+      "title": "China is defying the laws of economics to manufacture ever more",
+      "url": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
+      "author": "marojejian",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-05T18:43:00+00:00"
+    },
+    {
+      "id": "853420",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "author": "ilamont",
+      "points": 21,
+      "comments": 0,
+      "published_at": "2026-12-05T20:43:13+00:00"
+    },
+    {
+      "id": "853357",
+      "title": "Vagueposting Is Fueling Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "author": "N19PEDL2",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-05T18:11:54+00:00"
+    },
+    {
+      "id": "853394",
+      "title": "美国环保署认定艾奥瓦州爆炸事件不构成铅沉积事件。",
+      "url": "https://t.me/Financial_Express/3678775",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:39:22+00:00"
+    },
+    {
+      "id": "853395",
+      "title": "美国环保署",
+      "url": "https://t.me/Financial_Express/3678776",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:39:23+00:00"
+    },
+    {
+      "id": "853396",
+      "title": "美国环保署",
+      "url": "https://t.me/Financial_Express/3678777",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:39:23+00:00"
+    },
+    {
+      "id": "853397",
+      "title": "美国环保署",
+      "url": "https://t.me/Financial_Express/3678778",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:40:42+00:00"
+    },
+    {
+      "id": "853399",
+      "title": "美国国防部长赫格塞思指责拜登政府未能阻止俄罗斯在乌克兰的特别军事行动，并在未采取措施加速国内武器生产的情况下耗尽了美国的关键弹药库存。",
+      "url": "https://t.me/Financial_Express/3678779",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:47:22+00:00"
+    },
+    {
+      "id": "853400",
+      "title": "Bitcoin ETFs Record $715.6 Million in Daily Outflows as Institutional Caution Grows",
+      "url": "https://longbridge.cn/news/307842323",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:39:53+00:00"
+    },
+    {
+      "id": "853401",
+      "title": "美国国防部长赫格塞思",
+      "url": "https://t.me/Financial_Express/3678780",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:52:42+00:00"
+    },
+    {
+      "id": "853402",
+      "title": "伊朗革命卫队海军司令",
+      "url": "https://t.me/Financial_Express/3678781",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:54:22+00:00"
+    },
+    {
+      "id": "853403",
+      "title": "伊朗拒绝“非战非和” 特朗普考虑恢复打击 美民众不愿战事扩大",
+      "url": "https://t.me/Financial_Express/3678782",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:55:22+00:00"
+    },
+    {
+      "id": "853404",
+      "title": "How Google Maps is failing Palestinians",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:38:26+00:00"
+    },
+    {
+      "id": "853405",
+      "title": "大批休眠比特币出现异动 价值 12 亿美元资产转移震动市场",
+      "url": "https://t.me/Financial_Express/3678783",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:59:22+00:00"
+    },
+    {
+      "id": "853407",
+      "title": "五角大楼官员称弹药缺口资金需求达 450 亿美元",
+      "url": "https://t.me/Financial_Express/3678784",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:05:22+00:00"
+    },
+    {
+      "id": "853408",
+      "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括：",
+      "url": "https://t.me/Financial_Express/3678785",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:07:03+00:00"
+    },
+    {
+      "id": "853411",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "author": "Jewel Bright",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:48:43+00:00"
+    },
+    {
+      "id": "853412",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T22:59:01+00:00"
+    },
+    {
+      "id": "853413",
+      "title": "美国中央情报局局长拉特克利夫",
+      "url": "https://t.me/Financial_Express/3678786",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:17:02+00:00"
+    },
+    {
+      "id": "853415",
+      "title": "Surge in Activity Among Dormant Bitcoin: $1.2 Billion Asset Transfer Shakes Market",
+      "url": "https://longbridge.cn/news/307842422",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:00:10+00:00"
+    },
+    {
+      "id": "853416",
+      "title": "Tesla x Airstream? Franz von Holzhausen Says “Let’s Talk!”",
+      "url": "https://longbridge.cn/news/307842524",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:08:35+00:00"
+    },
+    {
+      "id": "853417",
+      "title": "美国中央情报局局长拉特克利夫",
+      "url": "https://t.me/Financial_Express/3678787",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:21:22+00:00"
+    },
+    {
+      "id": "853418",
+      "title": "中东冲突持续 第 24 届多哈论坛聚焦全球互信与地区安全合作",
+      "url": "https://t.me/Financial_Express/3678788",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:24:22+00:00"
+    },
+    {
+      "id": "853419",
+      "title": "财通证券与吉林省柳河县人民政府签署战略合作协议",
+      "url": "https://t.me/Financial_Express/3678789",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:28:22+00:00"
+    },
+    {
+      "id": "853421",
+      "title": "施小琳听取院士专家企业家对四川人工智能发展意见建议：汇聚更多智慧力量、联动促进创新发展，加快培育新质生产力、打造智能经济新形态",
+      "url": "https://t.me/Financial_Express/3678790",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:31:22+00:00"
+    },
+    {
+      "id": "853422",
+      "title": "JPMorgan Chase (JPM) Names Bregje De Best As Next CFO",
+      "url": "https://longbridge.cn/news/307842604",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:22:23+00:00"
+    },
+    {
+      "id": "853423",
+      "title": "Bitmine Immersion Technologies (BMNR) Stock Still Seems Undervalued Despite Its 82% Five Year Fall",
+      "url": "https://longbridge.cn/news/307842608",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:22:23+00:00"
+    },
+    {
+      "id": "853424",
+      "title": "全球首座百吨级“稻米造血”工厂投产",
+      "url": "https://t.me/Financial_Express/3678791",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:39:02+00:00"
+    },
+    {
+      "id": "853425",
+      "title": "土耳其国库与财政部长穆罕默德・希姆谢克表示，这场涉及美国、以色列和伊朗的战争对全球能源供应造成的冲击，是俄乌冲突的七倍。如果没有这场战争，土耳其今年的通胀率至少会低 7 个百分点。",
+      "url": "https://t.me/Financial_Express/3678792",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:42:02+00:00"
+    },
+    {
+      "id": "853426",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:34:18+00:00"
+    },
+    {
+      "id": "853427",
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:39:45+00:00"
+    },
+    {
+      "id": "853428",
+      "title": "特斯拉美国两款车型涨价",
+      "url": "https://t.me/Financial_Express/3678793",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:44:22+00:00"
+    },
+    {
+      "id": "853429",
+      "title": "6 名以色列团结党议员将加入正直党",
+      "url": "https://t.me/Financial_Express/3678794",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:46:42+00:00"
+    },
+    {
+      "id": "853430",
+      "title": "《复仇者联盟 5》预售票房突破一亿元",
+      "url": "https://t.me/Financial_Express/3678795",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:47:22+00:00"
+    },
+    {
+      "id": "853431",
+      "title": "国家海洋预报台根据《海洋灾害应急预案》发布海浪黄色警报",
+      "url": "https://t.me/Financial_Express/3678796",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:56:42+00:00"
+    },
+    {
+      "id": "853434",
+      "title": "OpenAI and Anthropic Issue Rare Joint Statement: AI Discovers Underlying Cryptographic Weaknesses on the Internet, Poses No Immediate Threat",
+      "url": "https://longbridge.cn/news/307842808",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:50:02+00:00"
+    },
+    {
+      "id": "853436",
+      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:47:47+00:00"
+    },
+    {
+      "id": "853439",
+      "title": "Tesla Raises Prices for Two Models in the United States",
+      "url": "https://longbridge.cn/news/307842773",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-05T23:45:45+00:00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+- HN window 2026-12-05T00:00:00Z~2026-12-06T12:00:00Z: query_raw_items(source=hackernews, published_after=2026-12-05T00:00:00Z, published_before=2026-12-06T12:00:00Z, limit=100) = 65 items returned
+- Attention Costs $100k: query_raw_items(...)[id:852914] = ▲871 💬395 @tornikeo https://tornikeo.com/your-attention-costs-100k/
+- My OpenAI Dot made a discovery without me asking: query_raw_items(...)[id:852201] = ▲790 💬408 @maplet https://echo.ls/dots-cwc/
+- Google Play Integrity locks out alternative operating systems: query_raw_items(...)[id:852765] = ▲780 💬403 @DeepLogin https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+- California to require businesses to provide customers with human support: query_raw_items(...)[id:852883] = ▲493 💬304 @DeepLogin https://calmatters.digitaldemocracy.org/bills/b-29278
+- OpenSSH: "switch default key type generated to ECDSA NISTP384": query_raw_items(...)[id:853110] = ▲480 💬248 @throw0101d https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+- FreeHand: query_raw_items(...)[id:852802] = ▲365 💬168 @jhack https://microsoft.github.io/FreeHand/
+- Make Me a Million-Bench: query_raw_items(...)[id:852416] = ▲248 💬169 @lukaspetersson https://andonlabs.com/evals/mmm-bench
+- OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]: query_raw_items(...)[id:852276] = ▲252 💬157 @xhevahir https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+- BetterSPICE is a free, open-source SPICE circuit simulator: query_raw_items(...)[id:852572] = ▲236 💬89 @zdw https://bspicesim.com/
+- Why not rewrite ESLint in Rust?: query_raw_items(...)[id:853057] = ▲179 💬182 @ksec https://github.com/eslint/eslint/discussions/21626
+- Show HN: Post-quantum secure boot for the ESP32 and Pico 2: query_raw_items(...)[id:853152] = ▲76 💬25 @dpeckett https://github.com/microtun/microtun-boot
+- Ask HN: How do I reach a human being at Microsoft to fix a problem?: query_raw_items(...)[id:853225] = ▲30 💬24 @helaoban https://news.ycombinator.com/item?id=50773852
+- Joint statement from OpenAI and Anthropic on recent advances in cryptography: query_raw_items(...)[id:853241] = ▲85 💬2 @robbiet480 https://openai.com/index/joint-statement-recent-advances-cryptography/
+- Joint statement from Anthropic and OpenAI on recent advances in cryptography: query_raw_items(...)[id:853240] = ▲99 💬79 @aghuang https://www.anthropic.com/news/joint-statement-cryptography
+- Yes, P-256 is probably cooked: query_raw_items(...)[id:853306] = ▲88 💬32 @int08h https://www.int08h.com/post/how-cooked-are-your-keys/
+- 正文抓取: fetch_url(https://tornikeo.com/your-attention-costs-100k/) = 成功，提取 Doomers AI 定价/流程
+- 正文抓取: fetch_url(https://echo.ls/dots-cwc/) = 成功，提取 Dot 自主发现常权重码细节
+- 正文抓取: fetch_url(https://andonlabs.com/evals/mmm-bench) = 部分抓取（页面动态内容，摘要基于可见文本）
+- 正文抓取: fetch_url(https://microsoft.github.io/FreeHand/) = 部分抓取（页面动态内容，摘要基于可见文本）
+- 正文抓取: fetch_url(https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) = 成功
+- 正文抓取: fetch_url(https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) = 成功，确认默认密钥改为 ECDSA NISTP384
+- 正文抓取: fetch_url(https://github.com/microtun/microtun-boot) = 成功
+- 正文抓取: fetch_url(https://github.com/eslint/eslint/discussions/21626) = 成功（部分）
+- 正文抓取: fetch_url(https://news.ycombinator.com/item?id=50773852) = 成功
+- HN评论抓取: fetch_url(https://news.ycombinator.com/item?id=50772169) = 成功
+- HN评论抓取: fetch_url(https://news.ycombinator.com/item?id=50768834) = 成功
+- HN评论抓取: fetch_url(https://news.ycombinator.com/item?id=50772977) = 成功
