@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-06T22:39:46.458322+00:00",
+  "window": {
+    "after": "2026-12-06T00:00:00+00:00",
+    "before": "2026-12-07T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "854086",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "author": "supermatt",
+      "points": 533,
+      "comments": 242,
+      "published_at": "2026-12-06T13:36:11+00:00"
+    },
+    {
+      "id": "853451",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "author": "tosh",
+      "points": 519,
+      "comments": 164,
+      "published_at": "2026-12-06T00:06:28+00:00"
+    },
+    {
+      "id": "854074",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "author": "potluri",
+      "points": 451,
+      "comments": 379,
+      "published_at": "2026-12-06T12:32:50+00:00"
+    },
+    {
+      "id": "853688",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "author": "weeha",
+      "points": 376,
+      "comments": 122,
+      "published_at": "2026-12-06T05:37:18+00:00"
+    },
+    {
+      "id": "853613",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "author": "gmays",
+      "points": 364,
+      "comments": 117,
+      "published_at": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "id": "853580",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "author": "rexbee",
+      "points": 286,
+      "comments": 106,
+      "published_at": "2026-12-06T02:14:12+00:00"
+    },
+    {
+      "id": "854181",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "author": "iamjs",
+      "points": 227,
+      "comments": 32,
+      "published_at": "2026-12-06T16:04:41+00:00"
+    },
+    {
+      "id": "853533",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "author": "gregsadetsky",
+      "points": 220,
+      "comments": 72,
+      "published_at": "2026-12-06T02:03:12+00:00"
+    },
+    {
+      "id": "853840",
+      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "author": "lucamark",
+      "points": 210,
+      "comments": 103,
+      "published_at": "2026-12-06T07:53:47+00:00"
+    },
+    {
+      "id": "854373",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "author": "cdrnsf",
+      "points": 187,
+      "comments": 91,
+      "published_at": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "id": "853490",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "author": "hochmartinez",
+      "points": 173,
+      "comments": 45,
+      "published_at": "2026-12-06T00:37:45+00:00"
+    },
+    {
+      "id": "853784",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "author": "chmaynard",
+      "points": 149,
+      "comments": 19,
+      "published_at": "2026-12-06T06:49:14+00:00"
+    },
+    {
+      "id": "853552",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "author": "flawn",
+      "points": 115,
+      "comments": 76,
+      "published_at": "2026-12-06T00:06:27+00:00"
+    },
+    {
+      "id": "853592",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "author": "tomrod",
+      "points": 103,
+      "comments": 34,
+      "published_at": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "id": "854379",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "author": "AviannaPetty",
+      "points": 101,
+      "comments": 0,
+      "published_at": "2026-12-06T20:59:31+00:00"
+    },
+    {
+      "id": "853638",
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "author": "gwu78",
+      "points": 71,
+      "comments": 13,
+      "published_at": "2026-12-06T04:38:39+00:00"
+    },
+    {
+      "id": "854250",
+      "title": "How fast can *you* break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "author": "grittygrease",
+      "points": 69,
+      "comments": 15,
+      "published_at": "2026-12-06T17:44:04+00:00"
+    },
+    {
+      "id": "854374",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "author": "vinni2",
+      "points": 69,
+      "comments": 14,
+      "published_at": "2026-12-06T20:48:15+00:00"
+    },
+    {
+      "id": "854179",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "author": "martin_hansen",
+      "points": 51,
+      "comments": 17,
+      "published_at": "2026-12-06T14:28:54+00:00"
+    },
+    {
+      "id": "854141",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "author": "Noaidi",
+      "points": 50,
+      "comments": 23,
+      "published_at": "2026-12-06T14:46:23+00:00"
+    },
+    {
+      "id": "853677",
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "author": "jv22222",
+      "points": 48,
+      "comments": 42,
+      "published_at": "2026-12-06T03:01:19+00:00"
+    },
+    {
+      "id": "853750",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "author": "GrumpySciGuy",
+      "points": 48,
+      "comments": 63,
+      "published_at": "2026-12-06T03:58:28+00:00"
+    },
+    {
+      "id": "853942",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "author": "sucuri2",
+      "points": 45,
+      "comments": 29,
+      "published_at": "2026-12-06T06:12:48+00:00"
+    },
+    {
+      "id": "854182",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "author": "thetrustworthy",
+      "points": 43,
+      "comments": 0,
+      "published_at": "2026-12-06T16:20:37+00:00"
+    },
+    {
+      "id": "854378",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "author": "m-hodges",
+      "points": 40,
+      "comments": 36,
+      "published_at": "2026-12-06T20:29:13+00:00"
+    },
+    {
+      "id": "853559",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "author": "aanet",
+      "points": 37,
+      "comments": 72,
+      "published_at": "2026-12-06T02:29:31+00:00"
+    },
+    {
+      "id": "853783",
+      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+      "author": "snvzz",
+      "points": 35,
+      "comments": 1,
+      "published_at": "2026-12-06T05:23:21+00:00"
+    },
+    {
+      "id": "854248",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "author": "issei",
+      "points": 35,
+      "comments": 22,
+      "published_at": "2026-12-06T16:38:31+00:00"
+    },
+    {
+      "id": "854234",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "author": "jruohonen",
+      "points": 34,
+      "comments": 7,
+      "published_at": "2026-12-06T16:32:32+00:00"
+    },
+    {
+      "id": "853814",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "author": "Bitvexel",
+      "points": 33,
+      "comments": 26,
+      "published_at": "2026-12-06T03:58:14+00:00"
+    },
+    {
+      "id": "854294",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+      "author": "kkk4seis",
+      "points": 33,
+      "comments": 52,
+      "published_at": "2026-12-06T17:06:56+00:00"
+    },
+    {
+      "id": "854249",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "author": "gmays",
+      "points": 32,
+      "comments": 9,
+      "published_at": "2026-12-06T17:08:35+00:00"
+    },
+    {
+      "id": "854377",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "author": "konnora",
+      "points": 31,
+      "comments": 6,
+      "published_at": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "id": "854372",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "author": "mushstory",
+      "points": 29,
+      "comments": 36,
+      "published_at": "2026-12-06T18:38:33+00:00"
+    },
+    {
+      "id": "854128",
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "author": "jkly",
+      "points": 28,
+      "comments": 5,
+      "published_at": "2026-12-06T12:57:20+00:00"
+    },
+    {
+      "id": "853961",
+      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "author": "matanyall",
+      "points": 25,
+      "comments": 8,
+      "published_at": "2026-12-06T05:32:56+00:00"
+    },
+    {
+      "id": "854256",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "author": "modinfo",
+      "points": 25,
+      "comments": 5,
+      "published_at": "2026-12-06T16:35:19+00:00"
+    },
+    {
+      "id": "854297",
+      "title": "There was no briefing. They lied",
+      "url": "https://twitter.com/mikebelshe/status/2129320672166101406",
+      "author": "dmitrygr",
+      "points": 25,
+      "comments": 1,
+      "published_at": "2026-12-06T18:24:00+00:00"
+    },
+    {
+      "id": "854233",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "url": "https://rootbar.app/",
+      "author": "IanXavier",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-12-06T14:23:59+00:00"
+    },
+    {
+      "id": "854405",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "author": "stingrae",
+      "points": 24,
+      "comments": 1,
+      "published_at": "2026-12-06T21:36:50+00:00"
+    },
+    {
+      "id": "854232",
+      "title": "TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "author": "PaulHoule",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-06T13:12:36+00:00"
+    },
+    {
+      "id": "853888",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "author": "aanet",
+      "points": 22,
+      "comments": 2,
+      "published_at": "2026-12-06T02:04:16+00:00"
+    },
+    {
+      "id": "854198",
+      "title": "Counterintelligence asks why FBI and CIA didn't stop Jensen Huang's entanglement",
+      "url": "https://theconversation.com/im-a-counterintelligence-expert-and-im-wondering-why-the-fbi-and-cia-didnt-stop-jensen-huangs-entanglement-with-a-suspected-spy-and-why-congress-isnt-investigating-that-298212",
+      "author": "nephihaha",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-12-06T10:53:16+00:00"
+    },
+    {
+      "id": "854332",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "author": "6bR35",
+      "points": 22,
+      "comments": 13,
+      "published_at": "2026-12-06T17:20:26+00:00"
+    },
+    {
+      "id": "853815",
+      "title": "Pioneer Head Unit Animations",
+      "url": "https://github.com/youxufkhan/carozerra",
+      "author": "kakadu",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-06T05:08:43+00:00"
+    },
+    {
+      "id": "854197",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "author": "davidest",
+      "points": 21,
+      "comments": 25,
+      "published_at": "2026-12-06T04:08:14+00:00"
+    },
+    {
+      "id": "854402",
+      "title": "US stock exchanges begin 23/5 trading, moving closer to continuous equity market",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "author": "mikhael",
+      "points": 21,
+      "comments": 12,
+      "published_at": "2026-12-06T19:16:58+00:00"
+    },
+    {
+      "id": "854403",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "author": "gok",
+      "points": 21,
+      "comments": 2,
+      "published_at": "2026-12-06T19:50:02+00:00"
+    },
+    {
+      "id": "854265",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "author": "charlie42",
+      "points": 20,
+      "comments": 12,
+      "published_at": "2026-12-06T09:03:28+00:00"
+    },
+    {
+      "id": "854266",
+      "title": "US stock market 23/5 trading begins tonight",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "author": "sahilsingla47",
+      "points": 20,
+      "comments": 8,
+      "published_at": "2026-12-06T17:07:41+00:00"
+    },
+    {
+      "id": "854355",
+      "title": "美国南方司令部称在加勒比海袭击一“毒品走私船”",
+      "url": "https://t.me/Financial_Express/3679407",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:43:42+00:00"
+    },
+    {
+      "id": "854356",
+      "title": "美国五角大楼首席发言人帕内尔",
+      "url": "https://t.me/Financial_Express/3679408",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:45:22+00:00"
+    },
+    {
+      "id": "854357",
+      "title": "美国国家安全局考虑对 AI 密码学研究实施广泛限制",
+      "url": "https://t.me/Financial_Express/3679409",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:46:22+00:00"
+    },
+    {
+      "id": "854359",
+      "title": "美国五角大楼首席发言人帕内尔透露，五角大楼将不再使用“友军误击”这一表述。相关停用安排此前已征询过特朗普的意见。",
+      "url": "https://t.me/Financial_Express/3679410",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:51:02+00:00"
+    },
+    {
+      "id": "854360",
+      "title": "美军证实此前坠毁的 F-16 战机遭己方错误瞄准",
+      "url": "https://t.me/Financial_Express/3679411",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:51:42+00:00"
+    },
+    {
+      "id": "854361",
+      "title": "据以色列 i24 新闻台",
+      "url": "https://t.me/Financial_Express/3679412",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:52:02+00:00"
+    },
+    {
+      "id": "854362",
+      "title": "五角大楼弃用“友军误击”，改用“目标判定失误”",
+      "url": "https://t.me/Financial_Express/3679413",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:54:22+00:00"
+    },
+    {
+      "id": "854363",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "author": "Itay Stern",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:46:57+00:00"
+    },
+    {
+      "id": "854364",
+      "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+      "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+      "author": "The New York Times",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T20:56:11+00:00"
+    },
+    {
+      "id": "854365",
+      "title": "以色列总理内塔尼亚胡",
+      "url": "https://t.me/Financial_Express/3679414",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:00:02+00:00"
+    },
+    {
+      "id": "854366",
+      "title": "消息人士称，加拿大总理卡尼可能出席 12 月 11 日在多伦多举行的印度总理莫迪的集会。",
+      "url": "https://t.me/Financial_Express/3679415",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:00:03+00:00"
+    },
+    {
+      "id": "854367",
+      "title": "消息人士称，加拿大总理卡尼可能于 12 月 11 日出席印度总理莫迪在多伦多举行的集会。",
+      "url": "https://t.me/Financial_Express/3679416",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:01:02+00:00"
+    },
+    {
+      "id": "854368",
+      "title": "新西兰经济研究所",
+      "url": "https://t.me/Financial_Express/3679417",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:01:42+00:00"
+    },
+    {
+      "id": "854369",
+      "title": "美军弃用“友军误击”一词，改用“目标识别错误”",
+      "url": "https://t.me/Financial_Express/3679418",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:02:22+00:00"
+    },
+    {
+      "id": "854370",
+      "title": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。",
+      "url": "https://t.me/Financial_Express/3679419",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:07:42+00:00"
+    },
+    {
+      "id": "854371",
+      "title": "沙特领导的联军",
+      "url": "https://t.me/Financial_Express/3679420",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:07:43+00:00"
+    },
+    {
+      "id": "854375",
+      "title": "英国海上贸易行动办公室（UKMTO）",
+      "url": "https://t.me/Financial_Express/3679421",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:18:22+00:00"
+    },
+    {
+      "id": "854376",
+      "title": "美国纳斯达克等 5 家交易所今起开启“23/5”交易  全球交易所为何竞相“加时”？",
+      "url": "https://t.me/Financial_Express/3679422",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:27:22+00:00"
+    },
+    {
+      "id": "854380",
+      "title": "Eisenkot announces new government in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:05:56+00:00"
+    },
+    {
+      "id": "854381",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:27:27+00:00"
+    },
+    {
+      "id": "854383",
+      "title": "CATL Stock And BYD Shares Under New Tariff Pressure",
+      "url": "https://longbridge.cn/news/307865401",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:17:00+00:00"
+    },
+    {
+      "id": "854384",
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:07:38+00:00"
+    },
+    {
+      "id": "854385",
+      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:14:16+00:00"
+    },
+    {
+      "id": "854386",
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:17:08+00:00"
+    },
+    {
+      "id": "854387",
+      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:19:03+00:00"
+    },
+    {
+      "id": "854388",
+      "title": "沃尔茨驳斥特朗普对俄软弱说法，称特朗普意在结束冲突",
+      "url": "https://t.me/Financial_Express/3679423",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:35:22+00:00"
+    },
+    {
+      "id": "854389",
+      "title": "市场资讯",
+      "url": "https://t.me/Financial_Express/3679424",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:37:02+00:00"
+    },
+    {
+      "id": "854390",
+      "title": "美国媒体",
+      "url": "https://t.me/Financial_Express/3679425",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:43:42+00:00"
+    },
+    {
+      "id": "854391",
+      "title": "NSA 限制 AI 密码学幕后：算力够多或已破解 曾禁用若干模型",
+      "url": "https://t.me/Financial_Express/3679426",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:46:42+00:00"
+    },
+    {
+      "id": "854392",
+      "title": "印度总理莫迪将于 12 月 11 日访问加拿大多伦多，12 月 12 日访问渥太华。",
+      "url": "https://t.me/Financial_Express/3679427",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:47:42+00:00"
+    },
+    {
+      "id": "854393",
+      "title": "伊朗外长：伊方从未离开谈判桌",
+      "url": "https://t.me/Financial_Express/3679428",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:48:22+00:00"
+    },
+    {
+      "id": "854394",
+      "title": "英国首相伯纳姆准备提议削减 BBC 牌照费。",
+      "url": "https://t.me/Financial_Express/3679429",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:50:22+00:00"
+    },
+    {
+      "id": "854395",
+      "title": "NSA 深度介入 AI 安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
+      "url": "https://t.me/Financial_Express/3679430",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:50:42+00:00"
+    },
+    {
+      "id": "854396",
+      "title": "英国首相伯纳姆拟下调 BBC 电视牌照费，计划新增约 600 万户缴费。",
+      "url": "https://t.me/Financial_Express/3679431",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:58:02+00:00"
+    },
+    {
+      "id": "854397",
+      "title": "美联储本周加息 25 个基点的概率为 96.6%",
+      "url": "https://t.me/Financial_Express/3679432",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:02:02+00:00"
+    },
+    {
+      "id": "854398",
+      "title": "US Attorney General: No Evidence Suggests NVIDIA or Jensen Huang Involved in Criminal Activity",
+      "url": "https://longbridge.cn/news/307865632",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:37:06+00:00"
+    },
+    {
+      "id": "854399",
+      "title": "Behind the NSA's Restrictions on AI Cryptography: Sufficient Computing Power May Have Already Cracked Encryption; Several Models Previously Banned",
+      "url": "https://longbridge.cn/news/307865740",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T21:46:31+00:00"
+    },
+    {
+      "id": "854400",
+      "title": "沙特主导多国联军称也门胡塞武装袭击沙特一发电站",
+      "url": "https://t.me/Financial_Express/3679433",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:04:42+00:00"
+    },
+    {
+      "id": "854401",
+      "title": "美联储本周加息 25 个基点的概率为 96.6%",
+      "url": "https://t.me/Financial_Express/3679434",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:07:22+00:00"
+    },
+    {
+      "id": "854404",
+      "title": "伊朗革命卫队海军",
+      "url": "https://t.me/Financial_Express/3679435",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:22:22+00:00"
+    },
+    {
+      "id": "854406",
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:07:48+00:00"
+    },
+    {
+      "id": "854407",
+      "title": "以色列方面消息",
+      "url": "https://t.me/Financial_Express/3679436",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:31:02+00:00"
+    },
+    {
+      "id": "854408",
+      "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+      "url": "https://longbridge.cn/news/307866458",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:18:05+00:00"
+    },
+    {
+      "id": "854409",
+      "title": "What Does Critical Metals (CRML) Pilot Plant Milestone Change At Tanbreez?",
+      "url": "https://longbridge.cn/news/307866620",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:22:08+00:00"
+    },
+    {
+      "id": "854410",
+      "title": "This Week's Focus: Super Central Bank Week, US CPI, and 23-Hour Trading for US Stocks",
+      "url": "https://longbridge.cn/news/307866610",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:23:12+00:00"
+    },
+    {
+      "id": "854411",
+      "title": "GTHT: AI Industry Chain Lifts Expectations for the Communications Sector; Overseas High-Speed Connectivity Chips and Optical Network Orders Enter a Window of Expansion",
+      "url": "https://longbridge.cn/news/307866808",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:33:02+00:00"
+    },
+    {
+      "id": "854412",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:19:56+00:00"
+    },
+    {
+      "id": "854413",
+      "title": "周一重要财经信息提醒（以下均为北京时间）",
+      "url": "https://t.me/Financial_Express/3679437",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:34:22+00:00"
+    },
+    {
+      "id": "854414",
+      "title": "上证报头版文章：稳市政策效果持续显现，多路资金加力入市",
+      "url": "https://t.me/Financial_Express/3679438",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:35:02+00:00"
+    },
+    {
+      "id": "854415",
+      "title": "美国议员质疑卢特尼克在英伟达事件中的监管职责",
+      "url": "https://t.me/Financial_Express/3679439",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T22:36:02+00:00"
+    }
+  ]
+}

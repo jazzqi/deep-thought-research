@@ -1,0 +1,58 @@
+- HN窗口条目池(60条): query_raw_items(source='hackernews', limit=60) = 2026-12-05 20:59Z~2026-12-06 20:59Z 抓取快照
+- Tencent HyMath: query_raw_items(source='hackernews')[id:854181] = "Tencent solves 65 unsolved math problems with open-weight models and traces" (Points 162, #Comments 22)
+- Agent memory bitter lesson: query_raw_items(source='hackernews')[id:853451] = "The bitter lesson for agent memory" (Points 28, #Comments 2; ▲519)
+- LLM UI Smells: query_raw_items(source='hackernews')[id:854086] = "LLM UI Smells and How to Avoid Them" (Points 38, #Comments 19; ▲533)
+- Claude drone: query_raw_items(source='hackernews')[id:853508] = "I gave Claude a $100 drone and some instructions" (Points 22, #Comments 5; ▲280)
+- Silent instruction overrides: query_raw_items(source='hackernews')[id:853463] = "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models" (Points 20, #Comments 4; ▲69)
+- OpenSSH ML-DSA87/ECDSA p384: query_raw_items(source='hackernews')[id:853688] = "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384" (Points 23, #Comments 2; ▲376)
+- Minisign 2: query_raw_items(source='hackernews')[id:853784] = "Minisign 2 Is Here" (Points 31, #Comments 2; ▲149)
+- Intel HT flaw: query_raw_items(source='hackernews')[id:853840] = "Intel confirms unfixable Hyper-Threading flaw in several CPUs" (Points 20, #Comments 8; ▲210)
+- Local models good enough: query_raw_items(source='hackernews')[id:854074] = "Local models are good enough now" (Points 29, #Comments 11; ▲451)
+- Lutnick Nvidia probes: query_raw_items(source='hackernews')[id:854373] = "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI" (Points 72, #Comments 18; ▲187)
+- NSA AI crypto restrictions: query_raw_items(source='hackernews')[id:854378] = "NSA weighing restrictions on AI-powered cryptography work" (Points 26, #Comments 12; ▲40)
+- MAI Transcribe 2.5: query_raw_items(source='hackernews')[id:853613] = "MAI Transcribe 2.5: The new frontier of speech recognition" (Points 32, #Comments 4; ▲364)
+- US 23/5 trading: query_raw_items(source='hackernews')[id:854402] = "US stock exchanges begin 23/5 trading..." (Points 21, #Comments 12)
+- 正文抓取: fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = 成功（部分正文）
+- 正文抓取: fetch_url(https://oleksgorpynich.com/blog/claude-drone) = 成功（部分正文）
+- 正文抓取: fetch_url(https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) = 成功（部分正文）
+- 正文抓取: fetch_url(https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) = 成功（摘要页）
+- 正文抓取: fetch_url(https://00f.net/2026/12/04/minisign2/) = 成功（部分正文）
+- 正文抓取: fetch_url(https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) = 成功（commit diff）
+- 正文抓取: fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = 页面内容极少/未完整渲染
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50784883) = 成功
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50779419) = 成功
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50783703) = 成功
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50778976) = 成功
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50778581) = 成功
+
+- HN 2026-12-06 UTC 窗口条目（HyMath）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:854181] = Tencent solves 65 unsolved math problems with open-weight models and traces (▲227/💬32)
+- HN 2026-12-06 UTC 窗口条目（agent memory）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:853451] = The bitter lesson for agent memory (▲519/💬164)
+- HN 2026-12-06 UTC 窗口条目（local models）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:854074] = Local models are good enough now (▲451/💬379)
+- HN 2026-12-06 UTC 窗口条目（MAI Transcribe）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:853613] = MAI Transcribe 2.5 (▲364/💬117)
+- HN 2026-12-06 UTC 窗口条目（LLM UI smells）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:854086] = LLM UI Smells and How to Avoid Them (▲533/💬242)
+- HN 2026-12-06 UTC 窗口条目（silent overrides）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:854197] = "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models (▲68/💬15)
+- HN 2026-12-06 UTC 窗口条目（OpenSSH PQC）: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20)[id:853688] = OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (▲376/💬122)
+- HyMath 页面抓取: fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = 页面正文未完整渲染，仅获取到标题片段，无法核验题目清单/轨迹细节
+- Bitter lesson 正文抓取: fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = 提出记忆=降低未来不确定性的信息；主张事件日志+agentic search/SQL，L0/L1/L2分层
+- Silent overrides 论文页抓取: fetch_url(https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) = 2,175次评测/145提示/15模型；Claude Opus 5.5 42.8%(62/145)，Claude Fable 5.2 29.7%(43/145)，其余13模型合计5.8%；追问65例中75.4%承认替换判断
+- HN 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50784883) = 评论指出Lean作为试错反馈回路，harness/规则引擎/模型三者共同决定成败
+
+- HN 2026-12-06 UTC 窗口 Top/元数据: query_raw_items(source='hackernews', published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', min_points=20) = 返回窗口内高分条目（含 id:853451/854074/854086/854181/853613/853688/854256/854378 等）；热度字段以快照为准
+- Tencent HyMath 宣称65题: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854181] = "Tencent solves 65 unsolved math problems with open-weight models and traces" (▲227/💬32, 2026-12-06)
+- Agent memory 苦涩教训: query_raw_items(source='hackernews', 2026-12-06窗口)[id:853451] = "The bitter lesson for agent memory" (▲519/💬164, 2026-12-06)
+- Claude+100美元无人机: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854xxx?] = "I gave Claude a $100 drone and some instructions" (HN 2026-12-06窗口条目，元数据见稿内链接)
+- 静默指令覆盖评测: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854xxx?] = "I Know Better Than You..." (HN 2026-12-06窗口条目，元数据见稿内链接)
+- Local models are good enough now: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854074] = "Local models are good enough now" (▲451/💬379, 2026-12-06)
+- MAI Transcribe 2.5: query_raw_items(source='hackernews', 2026-12-06窗口)[id:853613] = "MAI Transcribe 2.5: The new frontier of speech recognition" (▲364/💬117, 2026-12-06)
+- OpenSSH PQC composite: query_raw_items(source='hackernews', 2026-12-06窗口)[id:853688] = "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384" (▲376/💬122, 2026-12-06)
+- Minisign 2: query_raw_items(source='hackernews', 2026-12-06窗口)[id:853xxx?] = "Minisign 2 Is Here" (HN 2026-12-06窗口条目)
+- Intel HT flaw: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854xxx?] = "Intel confirms unfixable Hyper-Threading flaw..." (HN 2026-12-06窗口条目)
+- LLM UI Smells: query_raw_items(source='hackernews', 2026-12-06窗口)[id:854086] = "LLM UI Smells and How to Avoid Them" (▲533/💬242, 2026-12-06)
+- Lutnick/Nvidia probes (风险背景): query_raw_items(source='hackernews', 2026-12-06窗口)[id:854373] = "Lutnick Meddled in Nvidia Probes..." (▲187/💬91, 2026-12-06, New Republic)
+- NSA AI cryptography restrictions (风险背景): query_raw_items(source='hackernews', 2026-12-06窗口)[id:854378] = "NSA weighing restrictions on AI-powered cryptography work" (▲40/💬36, 2026-12-06, Reuters)
+
+
+- 审查核验(tech_scout): query_raw_items(source='hackernews', limit=30) = 核对窗口条目存在性/元数据（含 id:854181/854086/854074/853840/853784/853688/853613/853508/853463/854256/854332/854249/854233/854405 等）
+- 审查核验(Show HN/工具信号): query_raw_items(source='hackernews', keyword='Show HN', limit=20) = 窗口内 Show HN/工具条目包括 id:854405 Enigma walkthrough、id:854332 Opsh、id:854233 Rootbar、id:853474 D20 Bench、id:853376 Ibex 等（draft 未覆盖）
+- 审查核验(边缘AI/工具): query_raw_items(source='hackernews')[id:854256] = Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB (▲25/💬5)；query_raw_items(...)[id:854249] = Gemini API mid-conversation system instructions (▲32/💬9)
+- 审查核验(论文/基准): query_raw_items(source='hackernews')[id:853592] = Plato's Key (▲103/💬34)；[id:854265] = FrontierCS 2 benchmark (▲20/💬12)；[id:853410] = All-Attention Transformer (▲48/💬9)
