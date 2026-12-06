@@ -1,0 +1,18 @@
+actions:
+- confidence: 0.7
+  priority: P2
+  summary: 验证中国11月活动数据（工业增加值/社零/地产投资）是否确认内需走弱与生产韧性分化
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-15'
+- confidence: 0.65
+  priority: P2
+  summary: 验证美国11月零售销售与当周初请失业金是否显示消费降温或劳动力市场再走软
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-17'
+- priority: P2
+  recurrence: weekly
+  summary: 跟踪英央行与欧央行12月利率决议措辞对2027年降息路径与美元/欧元定价的影响
+  target_flow_params: {}
+  type: monitoring
