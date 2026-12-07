@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-06 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-07 20:46 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -136,6 +136,10 @@
 
 ## 约翰·威廉姆斯（John C. Williams）
 
+- **Fed's Williams Says Consecutive Rate Hikes Not Ruled Out If Needed**（2026-12-07 07:47）
+  来源: longbridge | 正文长度: 359 字 | 立场: 鹰 +0.52
+  片段: …Fed official Williams stated that consecutive interest rate hikes remain possible if economic conditions warrant, signaling a potentially more aggressive tighte
+
 - **Williams Signals Inflation Fight Continues; Market Has Fully Priced in December 25bp Rate Hike**（2026-11-24 13:25）
   来源: longbridge（同日 2 条已合并） | 正文长度: 549 字 | 立场: 鹰 +0.67
   片段: …New York Fed President Williams said the inflation fight continues, requiring gradual policy tightening to curb imported inflation even as the economy expands. 
@@ -151,10 +155,6 @@
 - **New York Fed President Williams Opposes Aggressive Interest Rate Hikes but Emphasizes Need for Further Monetary Tightening**（2026-11-17 22:22）
   来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 563 字 | 立场: 鹰 +0.46
   片段: …New York Fed President Williams opposes aggressive interest rate hikes but says further monetary tightening is needed because the U.S. economy remains strong an
-
-- **Fed's Williams says central bank has 'work to do' to get inflation back on target**（2026-11-13 00:05）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 81 字 | 立场: 鹰 +0.55
-  片段: …Fed's Williams says central bank has 'work to do' to get inflation back on target
 
 ## 安娜·保尔森（Anna Paulson）
 
