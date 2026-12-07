@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-07T00:51:44.161695+00:00",
+  "window": {
+    "after": "2026-12-06T00:00:00+00:00",
+    "before": "2026-12-07T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "854181",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "author": "iamjs",
+      "points": 735,
+      "comments": 280,
+      "published_at": "2026-12-06T16:04:41+00:00"
+    },
+    {
+      "id": "854086",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "author": "supermatt",
+      "points": 533,
+      "comments": 242,
+      "published_at": "2026-12-06T13:36:11+00:00"
+    },
+    {
+      "id": "853451",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "author": "tosh",
+      "points": 519,
+      "comments": 164,
+      "published_at": "2026-12-06T00:06:28+00:00"
+    },
+    {
+      "id": "854074",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "author": "potluri",
+      "points": 451,
+      "comments": 379,
+      "published_at": "2026-12-06T12:32:50+00:00"
+    },
+    {
+      "id": "854182",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "author": "thetrustworthy",
+      "points": 388,
+      "comments": 67,
+      "published_at": "2026-12-06T16:20:37+00:00"
+    },
+    {
+      "id": "853688",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "author": "weeha",
+      "points": 376,
+      "comments": 122,
+      "published_at": "2026-12-06T05:37:18+00:00"
+    },
+    {
+      "id": "853613",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "author": "gmays",
+      "points": 364,
+      "comments": 117,
+      "published_at": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "id": "854141",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "author": "Noaidi",
+      "points": 326,
+      "comments": 191,
+      "published_at": "2026-12-06T14:46:23+00:00"
+    },
+    {
+      "id": "853840",
+      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "author": "lucamark",
+      "points": 294,
+      "comments": 140,
+      "published_at": "2026-12-06T07:53:47+00:00"
+    },
+    {
+      "id": "853580",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "author": "rexbee",
+      "points": 286,
+      "comments": 106,
+      "published_at": "2026-12-06T02:14:12+00:00"
+    },
+    {
+      "id": "853533",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "author": "gregsadetsky",
+      "points": 246,
+      "comments": 89,
+      "published_at": "2026-12-06T02:03:12+00:00"
+    },
+    {
+      "id": "854179",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "author": "martin_hansen",
+      "points": 235,
+      "comments": 165,
+      "published_at": "2026-12-06T14:28:54+00:00"
+    },
+    {
+      "id": "853784",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "author": "chmaynard",
+      "points": 200,
+      "comments": 21,
+      "published_at": "2026-12-06T06:49:14+00:00"
+    },
+    {
+      "id": "854373",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "author": "cdrnsf",
+      "points": 187,
+      "comments": 91,
+      "published_at": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "id": "853490",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "author": "hochmartinez",
+      "points": 183,
+      "comments": 50,
+      "published_at": "2026-12-06T00:37:45+00:00"
+    },
+    {
+      "id": "853552",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "author": "flawn",
+      "points": 126,
+      "comments": 83,
+      "published_at": "2026-12-06T00:06:27+00:00"
+    },
+    {
+      "id": "853592",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "author": "tomrod",
+      "points": 103,
+      "comments": 34,
+      "published_at": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "id": "854379",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "author": "AviannaPetty",
+      "points": 101,
+      "comments": 0,
+      "published_at": "2026-12-06T20:59:31+00:00"
+    },
+    {
+      "id": "853638",
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "author": "gwu78",
+      "points": 71,
+      "comments": 13,
+      "published_at": "2026-12-06T04:38:39+00:00"
+    },
+    {
+      "id": "854250",
+      "title": "How fast can *you* break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "author": "grittygrease",
+      "points": 69,
+      "comments": 15,
+      "published_at": "2026-12-06T17:44:04+00:00"
+    },
+    {
+      "id": "854374",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "author": "vinni2",
+      "points": 69,
+      "comments": 14,
+      "published_at": "2026-12-06T20:48:15+00:00"
+    },
+    {
+      "id": "854128",
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "author": "jkly",
+      "points": 65,
+      "comments": 12,
+      "published_at": "2026-12-06T12:57:20+00:00"
+    },
+    {
+      "id": "854486",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "author": "bennydog224",
+      "points": 57,
+      "comments": 15,
+      "published_at": "2026-12-06T22:53:09+00:00"
+    },
+    {
+      "id": "854450",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "author": "robrain",
+      "points": 49,
+      "comments": 14,
+      "published_at": "2026-12-06T21:26:22+00:00"
+    },
+    {
+      "id": "853677",
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "author": "jv22222",
+      "points": 48,
+      "comments": 42,
+      "published_at": "2026-12-06T03:01:19+00:00"
+    },
+    {
+      "id": "853750",
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "author": "GrumpySciGuy",
+      "points": 48,
+      "comments": 63,
+      "published_at": "2026-12-06T03:58:28+00:00"
+    },
+    {
+      "id": "854451",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "author": "mateusz6768",
+      "points": 48,
+      "comments": 3,
+      "published_at": "2026-12-06T21:33:36+00:00"
+    },
+    {
+      "id": "854405",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "author": "stingrae",
+      "points": 47,
+      "comments": 5,
+      "published_at": "2026-12-06T21:36:50+00:00"
+    },
+    {
+      "id": "853942",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "author": "sucuri2",
+      "points": 45,
+      "comments": 29,
+      "published_at": "2026-12-06T06:12:48+00:00"
+    },
+    {
+      "id": "854557",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "author": "MrBuddyCasino",
+      "points": 43,
+      "comments": 5,
+      "published_at": "2026-12-06T22:32:45+00:00"
+    },
+    {
+      "id": "854378",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "author": "m-hodges",
+      "points": 40,
+      "comments": 36,
+      "published_at": "2026-12-06T20:29:13+00:00"
+    },
+    {
+      "id": "853559",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "author": "aanet",
+      "points": 38,
+      "comments": 76,
+      "published_at": "2026-12-06T02:29:31+00:00"
+    },
+    {
+      "id": "853814",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "author": "Bitvexel",
+      "points": 37,
+      "comments": 32,
+      "published_at": "2026-12-06T03:58:14+00:00"
+    },
+    {
+      "id": "853783",
+      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+      "author": "snvzz",
+      "points": 35,
+      "comments": 1,
+      "published_at": "2026-12-06T05:23:21+00:00"
+    },
+    {
+      "id": "854248",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "author": "issei",
+      "points": 35,
+      "comments": 22,
+      "published_at": "2026-12-06T16:38:31+00:00"
+    },
+    {
+      "id": "854234",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "author": "jruohonen",
+      "points": 34,
+      "comments": 7,
+      "published_at": "2026-12-06T16:32:32+00:00"
+    },
+    {
+      "id": "854294",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+      "author": "kkk4seis",
+      "points": 33,
+      "comments": 52,
+      "published_at": "2026-12-06T17:06:56+00:00"
+    },
+    {
+      "id": "854452",
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "author": "gjvc",
+      "points": 33,
+      "comments": 4,
+      "published_at": "2026-12-06T21:36:40+00:00"
+    },
+    {
+      "id": "854249",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "author": "gmays",
+      "points": 32,
+      "comments": 9,
+      "published_at": "2026-12-06T17:08:35+00:00"
+    },
+    {
+      "id": "854601",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "author": "gnabgib",
+      "points": 32,
+      "comments": 1,
+      "published_at": "2026-12-06T23:06:06+00:00"
+    },
+    {
+      "id": "854377",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "author": "konnora",
+      "points": 31,
+      "comments": 6,
+      "published_at": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "id": "854403",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "author": "gok",
+      "points": 31,
+      "comments": 4,
+      "published_at": "2026-12-06T19:50:02+00:00"
+    },
+    {
+      "id": "854372",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "author": "mushstory",
+      "points": 29,
+      "comments": 36,
+      "published_at": "2026-12-06T18:38:33+00:00"
+    },
+    {
+      "id": "853961",
+      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "author": "matanyall",
+      "points": 25,
+      "comments": 8,
+      "published_at": "2026-12-06T05:32:56+00:00"
+    },
+    {
+      "id": "854256",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "author": "modinfo",
+      "points": 25,
+      "comments": 5,
+      "published_at": "2026-12-06T16:35:19+00:00"
+    },
+    {
+      "id": "854297",
+      "title": "There was no briefing. They lied",
+      "url": "https://twitter.com/mikebelshe/status/2129320672166101406",
+      "author": "dmitrygr",
+      "points": 25,
+      "comments": 1,
+      "published_at": "2026-12-06T18:24:00+00:00"
+    },
+    {
+      "id": "854402",
+      "title": "US stock exchanges begin 23/5 trading, moving closer to continuous equity market",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "author": "mikhael",
+      "points": 25,
+      "comments": 13,
+      "published_at": "2026-12-06T19:16:58+00:00"
+    },
+    {
+      "id": "854233",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "url": "https://rootbar.app/",
+      "author": "IanXavier",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-12-06T14:23:59+00:00"
+    },
+    {
+      "id": "854232",
+      "title": "TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "author": "PaulHoule",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-06T13:12:36+00:00"
+    },
+    {
+      "id": "853888",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "author": "aanet",
+      "points": 22,
+      "comments": 2,
+      "published_at": "2026-12-06T02:04:16+00:00"
+    },
+    {
+      "id": "854198",
+      "title": "Counterintelligence asks why FBI and CIA didn't stop Jensen Huang's entanglement",
+      "url": "https://theconversation.com/im-a-counterintelligence-expert-and-im-wondering-why-the-fbi-and-cia-didnt-stop-jensen-huangs-entanglement-with-a-suspected-spy-and-why-congress-isnt-investigating-that-298212",
+      "author": "nephihaha",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-12-06T10:53:16+00:00"
+    },
+    {
+      "id": "854332",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://opsh.dev/",
+      "author": "6bR35",
+      "points": 22,
+      "comments": 13,
+      "published_at": "2026-12-06T17:20:26+00:00"
+    },
+    {
+      "id": "853815",
+      "title": "Pioneer Head Unit Animations",
+      "url": "https://github.com/youxufkhan/carozerra",
+      "author": "kakadu",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-06T05:08:43+00:00"
+    },
+    {
+      "id": "854197",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "author": "davidest",
+      "points": 21,
+      "comments": 25,
+      "published_at": "2026-12-06T04:08:14+00:00"
+    },
+    {
+      "id": "854485",
+      "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
+      "url": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
+      "author": "turtlegrids",
+      "points": 21,
+      "comments": 1,
+      "published_at": "2026-12-06T21:01:17+00:00"
+    },
+    {
+      "id": "854265",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "author": "charlie42",
+      "points": 20,
+      "comments": 12,
+      "published_at": "2026-12-06T09:03:28+00:00"
+    },
+    {
+      "id": "854266",
+      "title": "US stock market 23/5 trading begins tonight",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "author": "sahilsingla47",
+      "points": 20,
+      "comments": 8,
+      "published_at": "2026-12-06T17:07:41+00:00"
+    },
+    {
+      "id": "854497",
+      "title": "从“看天”到“算天” AI 气象模型探索应用空间",
+      "url": "https://t.me/Financial_Express/3679500",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:41:02+00:00"
+    },
+    {
+      "id": "854498",
+      "title": "算力需求支撑 覆铜板供需紧张格局有望持续",
+      "url": "https://t.me/Financial_Express/3679501",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:42:42+00:00"
+    },
+    {
+      "id": "854499",
+      "title": "“工业维生素”年内涨幅近五成 供给刚性支撑钼价高位运行",
+      "url": "https://t.me/Financial_Express/3679502",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:42:43+00:00"
+    },
+    {
+      "id": "854500",
+      "title": "均衡多元成关键词 基金公司“开门红”打法生变",
+      "url": "https://t.me/Financial_Express/3679503",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:42:44+00:00"
+    },
+    {
+      "id": "854501",
+      "title": "沃伯格撤回 15 亿美元收购要约 澳大利亚 Ingenia 股价暴跌 13%",
+      "url": "https://t.me/Financial_Express/3679504",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:43:02+00:00"
+    },
+    {
+      "id": "854502",
+      "title": "华泰证券：短期市场或进入震荡整固，配置由超跌弹性转向逻辑强化方向",
+      "url": "https://t.me/Financial_Express/3679505",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:43:22+00:00"
+    },
+    {
+      "id": "854504",
+      "title": "光大证券：国内托底与海外扰动交织 市场或震荡蓄势 结构上建议沿三条主线布局",
+      "url": "https://t.me/Financial_Express/3679506",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:45:22+00:00"
+    },
+    {
+      "id": "854505",
+      "title": "本周隔夜逆回购到期总规模为 2230 亿元，周一将有 5000 亿元 3 个月期买断式逆回购到期。周五将有 1000 亿元 1 个月期国库现金定存到期。",
+      "url": "https://t.me/Financial_Express/3679507",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:45:42+00:00"
+    },
+    {
+      "id": "854506",
+      "title": "日经 225 指数期货早盘上涨 0.3%。",
+      "url": "https://t.me/Financial_Express/3679508",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:46:02+00:00"
+    },
+    {
+      "id": "854507",
+      "title": "基准 10 年期日本国债期货早盘上涨 0.09 点。",
+      "url": "https://t.me/Financial_Express/3679509",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:46:03+00:00"
+    },
+    {
+      "id": "854508",
+      "title": "保济元和通过港交所上市聆讯",
+      "url": "https://t.me/Financial_Express/3679510",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:46:03+00:00"
+    },
+    {
+      "id": "854509",
+      "title": "国盛证券发布研报称，11 月资金价格较上月边际上升，同业存款利率调降下，12 月资金或再度宽松。往后看，同业存款利率调降或带动存单利率跌至 1.35%左右，短端利率下行，资金价格宽松，将为收益率整体曲线下移打开新的空间。",
+      "url": "https://t.me/Financial_Express/3679511",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:46:22+00:00"
+    },
+    {
+      "id": "854510",
+      "title": "第十六届中国航展今日开幕 多款新型运输装备亮相",
+      "url": "https://t.me/Financial_Express/3679512",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:46:42+00:00"
+    },
+    {
+      "id": "854511",
+      "title": "多只基金增设 T 类份额 公募备战投顾新阶段",
+      "url": "https://t.me/Financial_Express/3679513",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:47:22+00:00"
+    },
+    {
+      "id": "854512",
+      "title": "中信建投：通用模型入场，具身大脑由动作智能进入系统智能阶段",
+      "url": "https://t.me/Financial_Express/3679514",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:47:42+00:00"
+    },
+    {
+      "id": "854513",
+      "title": "华泰证券港股策略：以调结构应对震荡筑底期",
+      "url": "https://t.me/Financial_Express/3679515",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:48:02+00:00"
+    },
+    {
+      "id": "854520",
+      "title": "HTSC: Short-term market may enter a period of consolidation; allocation shifts from oversold rebound to strengthened logic",
+      "url": "https://longbridge.cn/news/307869036",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:43:03+00:00"
+    },
+    {
+      "id": "854521",
+      "title": "HTSC Hong Kong Stock Strategy: Adjusting Structure to Navigate the Volatile Bottoming Phase",
+      "url": "https://longbridge.cn/news/307869083",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:48:01+00:00"
+    },
+    {
+      "id": "854522",
+      "title": "美股交易将与 A 股重合 3.5 小时",
+      "url": "https://t.me/Financial_Express/3679516",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:49:02+00:00"
+    },
+    {
+      "id": "854523",
+      "title": "标普 500 指数期货上涨 0.3%，纳斯达克 100 指数期货上涨 0.6%。",
+      "url": "https://t.me/Financial_Express/3679517",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:49:42+00:00"
+    },
+    {
+      "id": "854524",
+      "title": "日本 11 月外汇储备 11685 亿美元，前值 11791 亿美元。",
+      "url": "https://t.me/Financial_Express/3679518",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:50:22+00:00"
+    },
+    {
+      "id": "854525",
+      "title": "特朗普：随时准备协助纽约市打击犯罪",
+      "url": "https://t.me/Financial_Express/3679519",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:50:23+00:00"
+    },
+    {
+      "id": "854526",
+      "title": "日本财务省",
+      "url": "https://t.me/Financial_Express/3679520",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:50:23+00:00"
+    },
+    {
+      "id": "854527",
+      "title": "中信建投：通用模型切入决策层 机器人迈入系统智能时代",
+      "url": "https://t.me/Financial_Express/3679521",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:50:42+00:00"
+    },
+    {
+      "id": "854528",
+      "title": "美国拒绝了日本在国内生产更多“爱国者”导弹的请求。",
+      "url": "https://t.me/Financial_Express/3679522",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:51:02+00:00"
+    },
+    {
+      "id": "854529",
+      "title": "现货白银突破 47 美元/盎司，日内涨 1.53%。",
+      "url": "https://t.me/Financial_Express/3679523",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:52:02+00:00"
+    },
+    {
+      "id": "854530",
+      "title": "纽约期金突破 3840 美元/盎司，日内涨 1.50%。",
+      "url": "https://t.me/Financial_Express/3679524",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:53:02+00:00"
+    },
+    {
+      "id": "854531",
+      "title": "乌军总司令称已制定俄境内纵深打击目标清单",
+      "url": "https://t.me/Financial_Express/3679525",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:53:42+00:00"
+    },
+    {
+      "id": "854532",
+      "title": "乌军总司令称已制定俄境内纵深打击目标清单",
+      "url": "https://t.me/Financial_Express/3679526",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:54:22+00:00"
+    },
+    {
+      "id": "854533",
+      "title": "特朗普喊话纽约市长：只要开口求援，联邦政府立即出手整治纽约及地铁犯罪",
+      "url": "https://t.me/Financial_Express/3679527",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:55:03+00:00"
+    },
+    {
+      "id": "854534",
+      "title": "下修超 70% 多家公募下调港股停牌股估值",
+      "url": "https://t.me/Financial_Express/3679528",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:57:42+00:00"
+    },
+    {
+      "id": "854535",
+      "title": "据悉美国拒绝日本扩大爱国者导弹国产化请求，优先保障自身库存",
+      "url": "https://t.me/Financial_Express/3679529",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:58:02+00:00"
+    },
+    {
+      "id": "854537",
+      "title": "不看 BBC 也得交钱？英政府考虑调整电视牌照费制度 英国民众炸锅",
+      "url": "https://t.me/Financial_Express/3679530",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:59:22+00:00"
+    },
+    {
+      "id": "854538",
+      "title": "中信建投：国内储能边际改善 2027 年新增装机有望达 250GWh 以上",
+      "url": "https://t.me/Financial_Express/3679531",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:59:42+00:00"
+    },
+    {
+      "id": "854548",
+      "title": "US Stock Market to Launch First 23-Hour Trading Session During Asian Hours on Monday, Ushering in a New Era of Continuous Trading",
+      "url": "https://longbridge.cn/news/307868992",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:42:26+00:00"
+    },
+    {
+      "id": "854549",
+      "title": "CHINASOFT INT'L Wins Bid for HarmonyOS + AI R&D and Scenario Implementation Project in the Gas Industry",
+      "url": "https://longbridge.cn/news/307868847",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:43:03+00:00"
+    },
+    {
+      "id": "854550",
+      "title": "Gold, Silver, and U.S. Stocks Surge! Latest on Jensen Huang! Iranian FM: Iran Has Never Left the Negotiating Table! Trump Urges Fed to Cut Rates Aggressively!",
+      "url": "https://longbridge.cn/news/307869314",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:51:34+00:00"
+    },
+    {
+      "id": "854551",
+      "title": "Musk Says First Batch of SpaceX Shares to Be Distributed in About a Week, Another Share Next June",
+      "url": "https://longbridge.cn/news/307869291",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:51:34+00:00"
+    },
+    {
+      "id": "854552",
+      "title": "\"Stock Connect\": MiniMax Tops List of Top 10 Most Active Stocks in Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/307869711",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:52:00+00:00"
+    },
+    {
+      "id": "854553",
+      "title": "[Mainland Funds Trading Watch] Net inflow of HK$3.781 billion; buying TRACKER FUND, selling SMIC",
+      "url": "https://longbridge.cn/news/307869700",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:52:00+00:00"
+    },
+    {
+      "id": "854569",
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:48:53+00:00"
+    },
+    {
+      "id": "854579",
+      "title": "Guojin Headlines: Nasdaq rises 0.2% for the week, NVIDIA drops nearly 8%, Bitcoin rebounds after falling to near $40,000",
+      "url": "https://longbridge.cn/news/307869869",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:56:00+00:00"
+    },
+    {
+      "id": "854580",
+      "title": "HK Stocks Target 26,000 Points in First Half of 2027 | Wu Lixian",
+      "url": "https://longbridge.cn/news/307869633",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-06T23:56:56+00:00"
+    }
+  ]
+}

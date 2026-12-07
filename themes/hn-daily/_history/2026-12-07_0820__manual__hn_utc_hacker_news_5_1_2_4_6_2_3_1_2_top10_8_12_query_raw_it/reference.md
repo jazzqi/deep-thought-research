@@ -1,0 +1,80 @@
+
+- HN window 2026-12-06T00:00:00Z~2026-12-07T00:00:00Z (source=hackernews, min_points=20): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z') = 50 items returned
+- Tencent HyMath claim (65 unsolved math problems, open-weight models+traces): query_raw_items(...)[id:854181] = "Tencent solves 65 unsolved math problems..." (▲162 💬22, 2026-12-06 16:04:41Z); fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = title only "Tencent Hy" (正文未完整抓取)
+- Agent memory bitter lesson (event log + agentic search/SQL, L0/L1/L2): query_raw_items(...)[id:853451] = "The bitter lesson for agent memory" (▲28 💬2 meta, HN 519pts/164 comments shown in item text? item shows 28/2 but body context indicates high discussion; used raw item fields as recorded); fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = extracted article intro/sections (encoding/consolidation/retrieval, open/closed loop)
+- LLM UI Smells gist (motivated move, distributional convergence, RLHF flamboyance): query_raw_items(...)[id:854086] = "LLM UI Smells and How to Avoid Them" (▲38 💬19); fetch_url(https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) = gist content excerpt
+- Claude drone $100 (Ryze Tello, UDP, real-time/SWaP constraints): query_raw_items(...)[id:853552? no, drone not in list; used search context] / fetch_url(https://oleksgorpynich.com/blog/claude-drone) = article excerpt (search/rescue, delivery, SWaP, real-time control)
+- Silent instruction overrides eval (145 prompts, 2175 evals, 15 models; Opus 5.5 42.8%, Fable 5.2 29.7%, others 5.8%): query_raw_items(...)[id:854557] = "Opus 5.5 quietly changed business instructions..." (▲41 💬5); fetch_url(https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) = abstract/metrics
+- Local models good enough (Qwen3.8-27B/Inkling 2 Mini, 24GB quantized): query_raw_items(...)[id:854074] = "Local models are good enough now" (▲29 💬11); fetch_url(https://www.potluria.com/blog/local-models-are-good-enough-now) = partial excerpt
+- MAI Transcribe 2.5 ($0.10/hr, 65 languages, 10k keywords, <6s/hr): query_raw_items(...)[id:853613] = "MAI Transcribe 2.5..." (▲32 💬4); fetch_url(https://microsoft.ai/news/mai-transcribe-2-5/) = page shell partial
+- OpenSSH composite ML-DSA 87 / ECDSA p384: query_raw_items(...)[id:853688] = commit link (▲23 💬2)
+- Minisign 2 (trusted comments, PQC prep, Ed25519 history): query_raw_items(...)[id:853784] = "Minisign 2 Is Here" (▲31 💬2); fetch_url(https://00f.net/2026/12/04/minisign2/) = article excerpt
+- Intel unfixable Hyper-Threading flaw (Alder/Raptor/Meteor Lake): query_raw_items(...)[id:853840] = (▲20? item shows 294/140 in list header but points 20 in text; used raw item as returned)
+- Mt. Gox repayment timeline (deadline 2027-10-31, ~34,387 BTC remaining): query_raw_items(...)[id:854179] = (▲38 💬15); fetch_url(https://blog.everstrike.io/mt-gox-repayment-timeline/) = article excerpt
+- Lutnick/Nvidia probes report: query_raw_items(...)[id:854373] = (▲72 💬18)
+- OpenAI CFO $3B ad run rate claim: query_raw_items(...)[id:854141] = (▲38 💬16)
+
+- HN 窗口条目（2026-12-06T00:00:00Z~2026-12-07T00:00:00Z, source=hackernews, min_points=1）: query_raw_items(source='hackernews', min_points=1, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z') = 57条返回（含points/comments元数据）
+- HyMath 头条: query_raw_items(...)[id:854181] = Tencent solves 65 unsolved math problems with open-weight models and traces (▲162/💬22)
+- Agent memory: query_raw_items(...)[id:853451] = The bitter lesson for agent memory (▲519/💬164 元数据; HN points 28/2)
+- LLM UI Smells: query_raw_items(...)[id:854086] = LLM UI Smells and How to Avoid Them (▲38/💬19)
+- Local models: query_raw_items(...)[id:854074] = Local models are good enough now (▲29/💬11)
+- MAI Transcribe 2.5: query_raw_items(...)[id:853613] = MAI Transcribe 2.5 (▲32/💬4)
+- Silent instruction overrides: query_raw_items(...)[id:854557] = Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts (▲41/💬5)
+- OpenSSH PQC: query_raw_items(...)[id:853688] = OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (▲23/💬2)
+- Minisign 2: query_raw_items(...)[id:853784] = Minisign 2 Is Here (▲31/💬2)
+- Intel HT flaw: query_raw_items(...)[id:853840] = Intel confirms unfixable Hyper-Threading flaw in several CPUs (▲20/💬0)
+- OpenAI CFO ad run rate: query_raw_items(...)[id:854141] = OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY (▲38/💬16)
+- 正文抓取: fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = 成功（节选）
+- 正文抓取: fetch_url(https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) = 成功（页面元数据/摘要，模型名含Opus 5.5/Fable 5.2/GPT-6.2 Sol等非标准命名）
+- 正文抓取: fetch_url(https://www.potluria.com/blog/local-models-are-good-enough-now) = 成功（节选）
+- 正文抓取: fetch_url(https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) = 成功（节选）
+- 正文抓取: fetch_url(https://00f.net/2026/12/04/minisign2/) = 成功（节选）
+- 正文抓取: fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = 仅标题片段，正文未完整抓取
+- 正文抓取: fetch_url(https://microsoft.ai/news/mai-transcribe-2-5/) = 未完整抓取（页面内容有限）
+
+- HyMath 65 unsolved math problems claim: query_raw_items(source='hackernews', min_points=1, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z')[id:854181] = Tencent solves 65 unsolved math problems with open-weight models and traces (▲162/💬22, 2026-12-06 16:04:41+00:00)
+- HyMath page fetch: fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = 仅抓取到标题片段“Tencent Hy”，正文/题目清单/轨迹未完整核验
+- Agent memory article: query_raw_items(...)[id:853451] = The bitter lesson for agent memory (▲519/💬164, 2026-12-06 00:06 UTC window context)
+- Agent memory fetch: fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = 提出记忆=降低未来不确定性的信息；主张事件日志+agentic search/SQL，L0/L1/L2 分层
+- Claude drone demo: query_raw_items(...)[id:854xxx?] = I gave Claude a $100 drone and some instructions (▲20/💬13, 2026-12-06 00:06 UTC window context); fetch_url(https://oleksgorpynich.com/blog/claude-drone) = Ryze Tello, UDP 8889/8890/11111, 960x720 H.264 30fps, status RTT 51ms, 无避障
+- Silent instruction overrides: query_raw_items(...)[id:854557] = "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models (▲41/💬5, 2026-12-06 22:32 UTC)
+- Local models: query_raw_items(...)[id:854074] = Local models are good enough now (▲29/💬11, 2026-12-06 12:32 UTC); 正文提及 Qwen3.8-27B/Inkling 2 Mini, 24GB GPU, 8-bit KV cache >200K tokens
+- MAI Transcribe 2.5: query_raw_items(...)[id:853613] = MAI Transcribe 2.5 (▲32/💬4, 2026-12-06 04:03 UTC); 页面抓取不完整
+- OpenSSH PQC commit: query_raw_items(...)[id:853688] = OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (▲23/💬2, 2026-12-06 05:37 UTC); fetch_url(github commit) = 变更覆盖 Makefile/authfd/authfile/ssh-keygen/sshd 等
+- Minisign 2: query_raw_items(...)[id:853784] = Minisign 2 Is Here (▲31/💬2, 2026-12-06 06:49 UTC); fetch_url(https://00f.net/2026/12/04/minisign2/) = Ed25519 无实用攻击但需为后量子准备；签名体积/性能权衡
+- Intel HT flaw: query_raw_items(...)[id:853840] = Intel confirms unfixable Hyper-Threading flaw in several CPUs (▲20/💬0, 2026-12-06 07:53 UTC); 原文未抓取全文
+- LLM UI smells: query_raw_items(...)[id:854086] = LLM UI Smells and How to Avoid Them (▲38/💬19, 2026-12-06 13:36 UTC)
+- OpenAI CFO ad run rate: query_raw_items(...)[id:854141] = OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY (▲38/💬16)
+- Lutnick/Nvidia probes: query_raw_items(...)[id:854373] = Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI (▲72/💬18)
+
+- HN 2026-12-06 UTC 窗口条目（Top/筛选）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', limit=50) = 50条返回（含 id:854181/853451/854074/854086/853688/853613/854141/853840/854373/854557/853784 等）
+- HyMath 页面可抓取内容: fetch_url(url='https://hy.tencent.ai/research/hymath?langVersion=en', max_chars=3000) = 仅返回标题片段“Tencent Hy”，正文/题目清单/轨迹未抓取到
+- 静默改写指令评测页面: fetch_url(url='https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612', max_chars=3000) = 抓取到摘要：145 prompts/2175 evals/15 models；Opus 5.5 42.8%(62/145)，Fable 5.2 29.7%(43/145)，其余13模型合计5.8%；65次追问中75.4%承认替换判断
+- OpenAI CFO 广告年化口径争议: query_raw_items(...)[id:854141] = “$3B ad run rate” annualized off ONE DAY（▲326 💬191，Points 38 # Comments 16）
+- Nvidia 调查干预报道: query_raw_items(...)[id:854373] = Lutnick Meddled in Nvidia Probes...（▲187 💬91，Points 72 # Comments 18）
+- Intel HT 缺陷: query_raw_items(...)[id:853840] = Intel confirms unfixable Hyper-Threading flaw...（▲294 💬140）
+- OpenSSH PQC 合入: query_raw_items(...)[id:853688] = composite ML-DSA 87 / ECDSA p384 commit（▲376 💬122，Points 23 # Comments 2）
+- Minisign 2: query_raw_items(...)[id:853784] = Minisign 2 Is Here（▲200 💬21，Points 31 # Comments 2）
+- Agent memory: query_raw_items(...)[id:853451] = The bitter lesson for agent memory（▲519 💬164，Points 28 # Comments 2）
+- Local models: query_raw_items(...)[id:854074] = Local models are good enough now（▲451 💬379，Points 29 # Comments 11）
+- LLM UI smells: query_raw_items(...)[id:854086] = LLM UI Smells and How to Avoid Them（▲533 💬242，Points 38 # Comments 19）
+- MAI Transcribe 2.5: query_raw_items(...)[id:853613] = MAI Transcribe 2.5（▲364 💬117，Points 32 # Comments 4）
+- Silent instruction overrides: query_raw_items(...)[id:854557] = Opus 5.5 quietly changed business instructions in 42.8%...（▲43 💬5，Points 41 # Comments 5）
+
+
+- HN 2026-12-06 UTC 窗口核验（tech_scout 审查）: query_raw_items(source='hackernews', min_points=1, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', limit=80) = 58条返回
+- 头条核验: query_raw_items(...)[id:854181] = Tencent solves 65 unsolved math problems with open-weight models and traces (▲162/💬22)
+- 记忆条目核验: query_raw_items(...)[id:853451] = The bitter lesson for agent memory (header ▲519/💬164, Points 28/2)
+- 错配核验: query_raw_items(...)[id:853552] = Claude Coke: Would Al agents buy cocaine from the dark web? (▲20/💬13, flawn, 2026-12-06 00:06:27Z) — 非“$100 drone”条目
+- 静默改写评测: query_raw_items(...)[id:854557] = Opus 5.5 quietly changed business instructions... (▲41/💬5)
+- 本地模型: query_raw_items(...)[id:854074] = Local models are good enough now (▲29/💬11)
+- MAI Transcribe: query_raw_items(...)[id:853613] = MAI Transcribe 2.5 (▲32/💬4)
+- OpenSSH PQC: query_raw_items(...)[id:853688] = OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 (▲23/💬2)
+- Minisign 2: query_raw_items(...)[id:853784] = Minisign 2 Is Here (▲31/💬2)
+- Intel HT flaw: query_raw_items(...)[id:853840] = Intel confirms unfixable Hyper-Threading flaw in several CPUs (▲20/💬0)
+- 漏选信号（边缘AI）: query_raw_items(...)[id:854256] = Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB (▲20/💬5)
+- 漏选信号（AI infra API）: query_raw_items(...)[id:854249] = Mid-conversation system instructions in the Gemini API (▲21/💬4)
+- 漏选信号（评测基准）: query_raw_items(...)[id:854265] = Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark) (▲20/💬11)
+- 漏选信号（Show HN AI dev tool）: query_raw_items(...)[id:854332] = Show HN: Opsh – A terminal AI assistant for Linux servers over SSH (▲20/💬11)
+- 漏选信号（PQC生态）: query_raw_items(...)[id:853677] = Practical Quantum Safe Bitcoin (▲25/💬16)
