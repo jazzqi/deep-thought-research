@@ -1,0 +1,88 @@
+
+## 2026-12-07 增量补丁（Lead: tech_generalist）
+
+- HN 2026-12-06 UTC 窗口候选: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-06T00:00:00Z', published_before='2026-12-07T00:00:00Z', limit=50) = 50条返回（基线）
+- HN 2026-12-07 UTC 窗口候选: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z', limit=50) = 50条返回（新增扫描）
+- HyMath 页面: fetch_url(https://hy.tencent.ai/research/hymath?langVersion=en) = 仅抓到标题片段，未获题目清单/轨迹（基线）
+- Agent memory 正文: fetch_url(https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) = 已抓取（基线，见前版）
+- LoRA alpine hut: fetch_url(https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) = 成功抓取；3km 视距、EBYTE E32 868MHz、ESP32-C3、ESP-NOW+MQTT 架构
+- Space DC 反驳: fetch_url(https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/) = 成功抓取；指出轨道热力学/工程不可行，Starcloud $34M seed/$170M Series A $1.1B 估值背景
+- Mat Duggan "software free as in money": fetch_url(https://matduggan.com/so-all-software-is-free-as-in-money-now/) = 成功抓取；Adobe 工作流/字体许可/AI 复刻叙事反思
+- TeamViewer bulletin: fetch_url(https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) = 抓取受限（页面片段），仅确认公告存在
+- Bhatt resolutions: fetch_url(https://www.math.ias.edu/~bhatt/resolutions/index.html) = 403 Forbidden，未能抓取正文
+- HN 评论(Algolia): fetch_url(https://hn.algolia.com/api/v1/items/50795676) = Materia-UI 评论摘录可用
+- HN 评论(Algolia): fetch_url(https://hn.algolia.com/api/v1/items/50790089) = Bhatt 证明帖评论摘录可用
+- HN 评论(Algolia): fetch_url(https://hn.algolia.com/api/v1/items/50792816) = matduggan 帖评论摘录可用
+- 【新增】id:855084 Anonymous Lean proof of resolution of singularities: query_raw_items[hackernews][id:855084] = ▲450 💬315 @fireflysentinel 2026-12-07T01:58:58Z
+- 【新增】id:857201 So all software is free as in money now?: query_raw_items[hackernews][id:857201] = ▲360 💬294 @self 2026-12-07T08:43:46Z
+- 【新增】id:857202 No Internet, No Problem: LoRA for an Off-Grid Alpine Hut: query_raw_items[hackernews][id:857202] = ▲422 💬147 @quintussss 2026-12-07T10:46:20Z
+- 【新增】id:854602 Data Centers in Space Don't Work: query_raw_items[hackernews][id:854602] = ▲129 💬221 @MaysonL 2026-12-07T00:02:37Z
+- 【新增】id:857203 RCE Exploit in TeamViewer: query_raw_items[hackernews][id:857203] = ▲473 💬125 @gaybees 2026-12-07T11:35:17Z
+- 【新增】id:857798 Ask HN: DoorDash 274M-account data breach?: query_raw_items[hackernews][id:857798] = ▲484 💬144 @jamesdwilson 2026-12-07T14:06:55Z
+- 【新增】id:858380 Thank You HN: Six Years of Mathematics: query_raw_items[hackernews][id:858380] = ▲241 💬37 @susam 2026-12-07T18:46:09Z
+- 【基线】id:854181 Tencent HyMath: query_raw_items[hackernews][id:854181] = ▲965 💬339 @iamjs 2026-12-06T16:04:41Z
+- 【基线】id:853451 The bitter lesson for agent memory: query_raw_items[hackernews][id:853451] = ▲677 💬202 @tosh 2026-12-06T00:06:28Z
+- 【基线】id:854557 Opus 5.5 silent instruction overrides: query_raw_items[hackernews][id:854557] = ▲297 💬119 @MrBuddyCasino 2026-12-06T22:32:45Z
+- 【基线】id:853688 OpenSSH composite ML-DSA 87 / ECDSA p384: query_raw_items[hackernews][id:853688] = ▲425 💬171 @weeha 2026-12-06T05:37:18Z
+
+- wasmdroid (Android 17 in browser via WASM/unkernel): query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857263] = ▲269 💬52 Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
+- wasmdroid page: fetch_url(https://wasmdroid.dev/) = 页面需 JS，正文未能抓取（仅加载提示）
+- wasmdroid HN comments: fetch_url(https://news.ycombinator.com/item?id=50792971) = 评论提到1.2GB下载、免费额度限制、WebTorrent/IPFS分发讨论
+- Maxwell/DoubleAI GB300 speed on B200: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857142] = ▲103 💬34 Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s
+- Maxwell article: fetch_url(https://www.doubleai.com/research/gb300-speed-on-b200-hardware) = Maxwell优化DeepSeek-V4.1-Flash在B200上端到端服务，宣称比可比GB300设置更快、3x vLLM峰值吞吐、128并发下约2x单用户速度
+- Maxwell HN comments: fetch_url(https://news.ycombinator.com/item?id=50792703) = 评论质疑是优化软件栈还是改模型；DoubleAI称Maxwell是代码执行优化模型，做形式化验证式等价变换
+- Cohere Transcribe 2: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858382] = ▲74 💬25 Cohere Transcribe 2: Open-Weight Speech Recognition
+- Cohere Transcribe 2 blog: fetch_url(https://cohere.com/blog/transcribe-2) = 开源权重ASR，Transcribe 2与Nano(450M)，Apache 2.0，宣称Open ASR Leaderboard最低WER，支持词级时间戳/语言检测
+- Cohere HN comments: fetch_url(https://news.ycombinator.com/item?id=50799662) = 用户报告日常使用准确；也有评论指出ASR基准与真实长音频幻觉仍有差距
+- MFlashKV: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858054] = ▲23 💬0 Sparse attention offload to SSD from MiniMax
+- MFlashKV repo: fetch_url(https://github.com/MiniMax-AI/MFlashKV) = 让加速器内核直接读写NVMe SSD 4KiB块，支持CUDA/Ascend，面向稀疏注意力KV offload
+- GitHub moderation primitives: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858193] = ▲50 💬7 GitHub needs collective moderation primitives
+- GitHub moderation article: fetch_url(https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) = 主张共享封禁/协作审核原语应对AI spam PR
+- GitHub moderation HN comments: fetch_url(https://news.ycombinator.com/item?id=50797440) = 讨论跨仓库PR频率与限流/机器人注册
+- TeamViewer RCE: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857203] = ▲473 💬125 RCE Exploit in TeamViewer
+- TeamViewer HN comments: fetch_url(https://news.ycombinator.com/item?id=50793983) = 10.0 CVSS链，已修复；评论关注遗留/内网系统风险
+- DoorDash breach: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857798] = ▲484 💬144 Ask HN: Were you notified by DoorDash about its 274M-account data breach?
+- DoorDash HN thread: fetch_url(https://news.ycombinator.com/item?id=50795410) = 多名用户称收到HIBP通知但未收到DoorDash直接通知
+- P-256 obituary: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858347] = ▲107 💬22 P-256, Workhorse Elliptic Curve, Dies at 29
+- P-256 article: fetch_url(https://www.int08h.com/post/p-256-obituary/) = 讽刺体“讣告”讨论P-256安全边际/迁移压力与后量子/替代曲线语境
+- LoRA off-grid alpine hut: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857202] = ▲422 💬147 No Internet, No Problem: LoRA for an Off-Grid Alpine Hut
+- LoRA article: fetch_url(https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) = 3km视距LoRa链路传感器回传，ESP32+EBYTE E32+MQTT方案
+- Thank You HN math: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858380] = ▲241 💬37 Thank You HN: Six Years of Mathematics
+- Thank You HN thread: fetch_url(https://news.ycombinator.com/item?id=50798828) = 作者受2019年HN评论启发完成OU数学硕士
+- Ask HN AI skill irrelevant: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:858417] = ▲48 💬44 Ask HN: Is AI "Skill" Irrelevant?
+- Ask HN AI skill thread: fetch_url(https://news.ycombinator.com/item?id=50796504) = 讨论AI工作流价值边界，观点分歧在领域知识/模型能力/流程技能
+- So all software is free as in money now: query_raw_items(source=hackernews, published_after=2026-12-07T00:00:00Z)[id:857201] = ▲360 💬294 So all software is free as in money now?
+- Software free article: fetch_url(https://matduggan.com/so-all-software-is-free-as-in-money-now/) = 讨论AI降低复制软件成本对Adobe类套件与软件商业模式的冲击
+
+- DoubleAI Maxwell/DeepSeek-V4.1-Flash serving claims (3x vLLM peak throughput, ~2x per-user at 128 concurrent, 30% faster single agent, AgentX end-to-end latency): fetch_url(https://www.doubleai.com/research/gb300-speed-on-b200-hardware) = 页面声明基于 AgentX 多轮 agent 工作负载，端到端延迟含首 token 等待；B200 上优于已公开可比 GB300 配置（厂商自报，未见第三方复现脚本）
+- HN 条目 Maxwell/DeepSeek-V4.1-Flash: query_raw_items(source='hackernews', keyword='Maxwell DeepSeek B200', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:857142] = ▲103 💬34，2026-12-07 08:28:33Z
+- HN 条目 wasmdroid: query_raw_items(source='hackernews', keyword='wasmdroid Android WebAssembly', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:857263] = ▲269 💬52，2026-12-07 09:06:27Z
+- Cohere Transcribe 2 发布细节（Apache 2.0, 450M Nano, Open ASR Leaderboard 最低 WER 声称, 词级时间戳/语言检测/逐字或清洁转写, vLLM 吞吐）: fetch_url(https://cohere.com/blog/transcribe-2) = 官方博客自述
+- HN 条目 Cohere Transcribe 2: query_raw_items(source='hackernews', keyword='Cohere Transcribe', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:858382] = ▲74 💬25，2026-12-07 19:49:54Z
+- HN 条目 Cohere Transcribe 2.0 HF: query_raw_items(source='hackernews', keyword='Cohere Transcribe', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:858471] = ▲22 💬5，2026-12-07 14:58:09Z
+- TeamViewer TV-2026-1017 公告页: fetch_url(https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) = 页面可访问但正文抽取受导航干扰；HN 讨论称 CVSS 10.0、已发布修复版本、无已知利用证据（需以厂商公告为准）
+- HN 条目 TeamViewer RCE: query_raw_items(source='hackernews', keyword='TeamViewer RCE', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:857203] = ▲473 💬125，2026-12-07 11:35:17Z
+- HN 评论页 TeamViewer: fetch_url(https://news.ycombinator.com/item?id=50793983) = 评论提及 10.0 CVSS、无已知利用、遗留/内网横向移动风险
+- DoorDash 泄露 HN 讨论（274M, 2026-10 泄露, HIBP 通知, 字段含姓名/邮箱/电话/地址, 用户称未收到 DoorDash 直接通知）: fetch_url(https://news.ycombinator.com/item?id=50795410) = Ask HN 帖与评论
+- HN 条目 DoorDash breach: query_raw_items(source='hackernews', keyword='DoorDash breach 274M', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:857798] = ▲484 💬144，2026-12-07 14:06:55Z
+- P-256 讣告文章（讽刺体，回顾 secp256r1/prime256v1 历史、SafeCurves 批评、ECDSA nonce/RFC6979、迁移语境）: fetch_url(https://www.int08h.com/post/p-256-obituary/) = 原文
+- HN 条目 P-256: query_raw_items(source='hackernews', keyword='P-256 elliptic curve', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:858347] = ▲107 💬22，2026-12-07 13:02:00Z
+- MFlashKV 仓库（NVMe 4KiB 块、IoLink、CUDA/Ascend、接管 NVMe 控制器风险提示）: fetch_url(https://github.com/MiniMax-AI/MFlashKV) = README
+
+- DoubleAI Maxwell/DeepSeek-V4.1-Flash B200 vs GB300 声称（3× vLLM峰值吞吐、128并发2×、单agent快30%）: query_raw_items(source='hackernews', published_after='2026-12-07T00:00:00Z', published_before='2026-12-08T00:00:00Z')[id:857142] = https://www.doubleai.com/research/gb300-speed-on-b200-hardware
+- wasmdroid Android 17 in browser (WASM/unkernel, 1.2GB demo): query_raw_items(...)[id:857263] = https://wasmdroid.dev/ ; HN comments https://news.ycombinator.com/item?id=50792971
+- Cohere Transcribe 2 开源权重 ASR (Apache 2.0, 450M Nano): query_raw_items(...)[id:858382] = https://cohere.com/blog/transcribe-2
+- TeamViewer TV-2026-1017 RCE bulletin: query_raw_items(...)[id:857203] = https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ ; fetch_url(同URL) 页面JS渲染未提取到正文细节
+- DoorDash 274M 泄露通知争议: query_raw_items(...)[id:857798] = https://news.ycombinator.com/item?id=50795410 ; fetch_url(HN thread) 显示多名用户称仅收到HIBP通知、未收到DoorDash通知
+- P-256 讣告/迁移讨论: query_raw_items(...)[id:858347] = https://www.int08h.com/post/p-256-obituary/ ; fetch_url(同URL) 提取到正文（讽刺文，讨论P-256历史/迁移）
+- MiniMax MFlashKV 稀疏注意力KV offload到SSD: query_raw_items(...)[id:858054] = https://github.com/MiniMax-AI/MFlashKV
+- LoRa 离网山屋 MQTT: query_raw_items(...)[id:857202] = https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
+- GitHub 集体审核原语: query_raw_items(...)[id:858193] = https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
+- Ask HN: Is AI "Skill" Irrelevant?: query_raw_items(...)[id:858417] = https://news.ycombinator.com/item?id=50796504
+- CNAS Sovereign Agents: query_raw_items(...)[id:855303] = https://www.cnas.org/publications/reports/sovereign-agents
+- Nvidia/China 报道: query_raw_items(...)[id:858218] = https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
+- TechPolicy Jensen Huang 评论: query_raw_items(...)[id:858243] = https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/
+- NYC Schools 关闭Google Search AI功能: query_raw_items(...)[id:858309] = https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/
+
+
+- 审查核验(tech_scout): query_raw_items(source='hackernews', min_points=20, limit=50) = 返回50条（本次调用未加时间窗，结果混入历史高分条目；窗口核验以reference中已记录的2026-12-07 UTC查询为准）
