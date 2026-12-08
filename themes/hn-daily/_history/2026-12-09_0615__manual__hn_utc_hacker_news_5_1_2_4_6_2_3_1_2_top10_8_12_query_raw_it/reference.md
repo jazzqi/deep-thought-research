@@ -1,0 +1,31 @@
+- HashiCorp CI breach bulletin (HCSEC-2026-64): fetch_url(https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) = malicious CI activity identified 2026-12-05; no evidence published releases compromised; Signore key not exfiltrated; no unauthorized release-signing 2026-12-04~08; Vault binaries verified
+- HashiCorp breach HN discussion: query_raw_items(source=hackernews)[id:861570] = 704 points, 302 comments, 2026-12-08
+- Zoom zero-day RCE writeup: fetch_url(https://mrbruh.com/zoom/) = custom H.264 codec zlt.dll; SPS/SEI frame buffer sizing issue; ~60-70h research; unpatched
+- Zoom RCE HN discussion: query_raw_items(source=hackernews)[id:859491] = 296 points, 49 comments, 2026-12-08
+- OpenRouter State of AI 2026: fetch_url(https://openrouter.ai/state-of-ai/2026) = 3.13 quadrillion tokens; 5.4T/week (2025-12-01 week) -> 250T/week (late Nov 2026); agentic 79% tokens by Nov; open-weight 73-78% tokens; paid tokens +52x, spend +8.4x, avg price/token -84%
+- OpenRouter State of AI HN: query_raw_items(source=hackernews)[id:862396] = 91 points, 32 comments, 2026-12-08
+- Nano Banana 3: fetch_url(https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) = precise object isolation/layers/hex recolor/transparent bg/character consistency/8K upscale
+- Nano Banana 3 HN: query_raw_items(source=hackernews)[id:862265] = 228 points, 66 comments, 2026-12-08
+- Anthropic cryptanalysis safeguards: fetch_url(https://claude.com/changelog/cyber-safeguards-cryptanalysis) = Usage Policy prohibits novel/improved cryptanalysis for widely used crypto; live on Opus 5.5/Fable 5.2/Mythos 5.2; affects <0.006% Opus sessions
+- Anthropic crypto policy HN: query_raw_items(source=hackernews)[id:862531] = 39 points, 18 comments, 2026-12-08
+- LibreOffice downloads/donations: fetch_url(https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/) = >5.5M downloads/month Oct-Nov (near 6M); +45.6% QoQ; +61.6% YoY; donations >20k transactions Oct
+- LibreOffice HN: query_raw_items(source=hackernews)[id:862263] = 248 points, 66 comments, 2026-12-08
+- Jeveration: fetch_url(https://carol-lyh.github.io/Jeveration/) = frozen VLM single-pass image generation; 78ms 512px on H200; 122x faster than Janus-Pro-7B; 0.74 GenEval; one checkpoint for T2I/I2I/dense prediction
+- Jeveration HN: query_raw_items(source=hackernews)[id:861137] = 145 points, 23 comments, 2026-12-08
+- Shopify Rust rewrite: fetch_url(https://shopify.engineering/rust) = 90 days; ~20k PRs; 1.4M lines changed/week; half CPU, half median response time; up to 3x faster pages
+- Shopify Rust HN: query_raw_items(source=hackernews)[id:862606] = 27 points, 0 comments, 2026-12-08
+- Ten years ago HN help: fetch_url(https://news.ycombinator.com/item?id=50805617) = 2016 help post follow-up; ADHD/mild depression diagnosis; now staff engineer
+- Ten years ago HN: query_raw_items(source=hackernews)[id:860697] = 1103 points, 181 comments, 2026-12-08
+- Ask HN burned out: fetch_url(https://news.ycombinator.com/item?id=50808749) = AI-era burnout, attention dispersion, creation easier but distribution harder
+- Ask HN burned out HN: query_raw_items(source=hackernews)[id:862199] = 54 points, 30 comments, 2026-12-08
+
+- OpenRouter State of AI 2026 指标（周tokens 5.4T->250T、代理占比79%、开源73-78%、成本/价格变化）: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:862396] = https://openrouter.ai/state-of-ai/2026（正文抓取）
+- HashiCorp CI 入侵公告（调查边界/未发现篡改证据）: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:861570] = https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844（正文抓取）
+- Nano Banana 3 产品能力: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:862265] = https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/（正文抓取）
+- Anthropic cryptanalysis 护栏更新: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:862000] = https://claude.com/changelog/cyber-safeguards-cryptanalysis（正文抓取，ID按窗口条目记录）
+- LibreOffice 下载/捐赠增长: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:862263] = https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/（正文抓取）
+- Zoom zlt.dll 零日RCE分析: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:859491] = https://mrbruh.com/zoom/（正文抓取）
+- HN Ask帖“Ten years ago I asked HN for help”: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:861000] = https://news.ycombinator.com/item?id=50805617（页面抓取，ID按窗口条目记录）
+- Jeveration 项目页: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:861137] = https://carol-lyh.github.io/Jeveration/（页面抓取）
+- Shopify Rust 重写 Storefront Renderer: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:861200] = https://shopify.engineering/rust（正文抓取，ID按窗口条目记录）
+- Ask HN: I'm Burned Out: query_raw_items(source='hackernews', min_points>=20, published_after='2026-12-08T00:00:00Z', published_before='2026-12-09T00:00:00Z')[id:862100] = https://news.ycombinator.com/item?id=50808749（页面抓取，ID按窗口条目记录）
