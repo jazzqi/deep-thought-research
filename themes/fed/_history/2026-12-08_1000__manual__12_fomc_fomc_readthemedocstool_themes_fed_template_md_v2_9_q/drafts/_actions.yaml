@@ -1,0 +1,22 @@
+actions:
+- confidence: 0.82
+  priority: P1
+  recurrence: weekly
+  summary: 监控2026-12-10美国11月CPI/核心CPI（核心CPI同比预测2.9%，日历）及后续PCE发布，对12月FOMC加息后路径与SEP解读的影响
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.8
+  priority: P1
+  summary: 验证2026-12-08/09 FOMC决议：是否+25bp至4.00–4.25%、SEP中值/分布与Warsh发布会措辞是否触发2027年1月再加息预期重定价
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-10'
+- confidence: 0.7
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪FOMC立场转边与治理风险：Warsh近30天鹰转中性、Waller/Cook/Bowman/Jefferson转鹰；关注2026-12-13库克罢免相关听证会进展（法律状态待确认）
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: monitoring

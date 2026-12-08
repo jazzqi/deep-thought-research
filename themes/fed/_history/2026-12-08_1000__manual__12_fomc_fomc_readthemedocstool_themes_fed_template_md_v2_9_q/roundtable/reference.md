@@ -1,0 +1,29 @@
+# Reference (dalio relay turn 1, 2026-12-08)
+
+- Fed funds target range 3.75-4.00% (effective 2026-10-29), Oct 2026 FOMC hold 10-2 (Cook/Hammack dissented for hike): query_fomc(lookback_days=120,lookahead_days=365) = statement 2026-10-28
+- Sep 2026 FOMC +25bp to 3.75-4.00%, vote 12-0, SEP median 4.1%: query_fomc() = statement 2026-09-16 / SEP table
+- Next meeting 2026-12-08/09 (SEP meeting, decision pending): query_fomc() = meeting calendar
+- Polymarket Dec 2026 decision pricing (asof 2026-12-07): hike 25bp 97.3% norm (delta_1d +0.45pct, delta_7d +2.1pct), hold 1.65%, hike 50bp+ 0.75%, cut 0.30%; expected +24.6bp; dissent 0 persons 66.8% norm: query_fomc_market(meeting=2026-12-08,days=30,source=polymarket)
+- US 10Y Treasury 5.08% (2026-12-03), 2Y 4.86% (2026-12-03), 2s10s +0.22% (2026-12-04): query_indicators(country=us) / openbb
+- Fed balance sheet 6,737,773 (mil USD, 2026-12-02): query_indicators(country=us)
+- HY OAS 3.48% (2026-12-03), IG/corporate spread 0.93% (2026-12-03), VIX 18.46 (2026-12-03): query_indicators(country=us)
+- USD index 123.9881 (2026-11-27, stale 11d): query_indicators(country=us)
+- CPI m/m (Oct, US) actual 0.4% vs forecast 0.3% prev 0.6% (2026-11-10): query_calendar_events(country=US,importance=high,medium)
+- Core CPI m/m (Oct, US) actual 0.3% vs forecast 0.2% prev 0.3% (2026-11-10): query_calendar_events()
+- PPI YoY (Oct, US) actual 6.5% vs forecast 6.6% prev 6.3% (2026-11-13): query_calendar_events()
+- PCE YoY (US) actual 3.8% vs forecast 3.8% prev 3.6% (2026-11-25 release): query_calendar_events()
+- Core PCE YoY (US) actual 3.3% vs forecast 3.2% prev 3.1% (2026-11-25): query_calendar_events()
+- Core PCE m/m actual 0.3% vs forecast 0.3% prev 0.3% (2026-11-25): query_calendar_events()
+- Nonfarm payrolls (Nov) actual -6k vs forecast +90k prev +165k (2026-12-04): query_calendar_events()
+- Unemployment rate (Nov) actual 4.0% vs forecast 4.1% prev 4.1% (2026-12-04): query_calendar_events()
+- Avg hourly earnings m/m (Nov) actual 0.2% vs forecast 0.3% prev 0.4%; y/y 3.0% (2026-12-04): query_calendar_events()
+- JOLTS job openings (Oct) actual 7.739m vs forecast 7.45m prev 7.523m (2026-12-01): query_calendar_events()
+- ADP employment (Nov) actual +76k vs forecast +80k prev +86k (2026-12-02): query_calendar_events()
+- Initial claims (week to 2026-11-28) actual 181k vs forecast 195k prev 189k (2026-12-03): query_calendar_events()
+- ISM Manufacturing (Nov) actual 55.4 vs forecast 55.0 prev 55.5 (2026-12-01): query_calendar_events()
+- ISM Services (Nov) actual 55.8 vs forecast 54.6 prev 54.5 (2026-12-03): query_calendar_events()
+- Retail sales m/m (Oct) actual 0.2% vs forecast 0.1% prev 0.8% (2026-11-17): query_calendar_events()
+- Michigan sentiment prelim (Dec) 55.7 vs 53.0 prev 51.5; 1y inflation expectations 3.5% prev 3.7% (2026-12-04): query_calendar_events()
+- 10Y Treasury auction high yield 5.02% (2026-11-10) vs prior 5.30%, bid-to-cover 2.46 vs 2.77: query_calendar_events()
+- FOMC members/stance/scorecard/stance_changes_30d: query_fomc_members() (D136/D137/D138 snapshot 2026-12-08)
+- US macro backdrop reference: read_skill(shared/us-macro-backdrop.md) (updated 2026-12-01)
