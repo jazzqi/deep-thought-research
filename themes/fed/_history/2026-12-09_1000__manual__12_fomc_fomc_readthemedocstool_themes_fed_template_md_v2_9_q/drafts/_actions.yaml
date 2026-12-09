@@ -1,0 +1,20 @@
+actions:
+- confidence: 0.78
+  priority: P1
+  summary: 验证2026-12-10美国11月核心CPI同比与FOMC 12/08-09决议/SEP点阵图是否打破“加息25bp已定价”共识
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-10'
+- confidence: 0.7
+  priority: P2
+  recurrence: weekly
+  summary: 持续监控初请/续请失业金、非农与核心PCE环比，判断就业裂缝是否迫使Fed反应函数转向
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.65
+  priority: P1
+  summary: 若FOMC声明/SEP或Powell表态暗示暂停/降息路径而市场仍定价连续加息，提示利率与风险资产反身性反转风险
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: alert
