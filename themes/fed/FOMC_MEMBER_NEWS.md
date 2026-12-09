@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-09 20:46 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-09 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -33,7 +33,7 @@
 ## 凯文·沃什（Kevin Warsh）
 
 - **Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth**（2026-12-09 20:13）
-  来源: longbridge / telegram:Financial_Express（同日 16 条已合并） | 正文长度: 550 字 | 立场: 鹰 +0.62
+  来源: longbridge / telegram:Financial_Express（同日 15 条已合并） | 正文长度: 550 字 | 立场: 鹰 +0.62
   片段: …Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth Fed Chair Warsh stated that although job growth has slowed, inflation remains 
 
 - **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
