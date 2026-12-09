@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-08 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-09 20:40 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -23,20 +23,10 @@
 
 | 口径 | 综合 | 投票轴 | 言论轴 | 票委数 |
 |------|------|--------|--------|--------|
-| 近期（180d/τ45） | 0.527 | 0.155 | 0.645 | 12 |
-| 长期（730d） | 0.175 | 0.017 | 0.412 | 12 |
+| 近期（180d/τ45） | 0.379 | 0.192 | 0.416 | 1 |
+| 长期（730d） | 0.249 | 0.13 | 0.428 | 1 |
 
-### 言行不一（投票 vs 言论）
-
-| 成员 | 投票轴 | 言论轴 | 差值 | 判定 |
-|------|--------|--------|------|------|
-| 洛里·洛根 | +0.16 | +0.83 | -0.67 | 言论比投票更鹰（表态强于行动） |
-| 迈克尔·巴尔 | +0.08 | +0.78 | -0.70 | 言论比投票更鹰（表态强于行动） |
-| 安娜·保尔森 | +0.08 | +0.69 | -0.60 | 言论比投票更鹰（表态强于行动） |
-| 克里斯托弗·沃勒 | +0.08 | +0.63 | -0.54 | 言论比投票更鹰（表态强于行动） |
-| 尼尔·卡什卡利 | +0.16 | +0.74 | -0.58 | 言论比投票更鹰（表态强于行动） |
-| 约翰·威廉姆斯 | +0.08 | +0.55 | -0.47 | 言论比投票更鹰（表态强于行动） |
-| 米歇尔·鲍曼 | +0.08 | +0.57 | -0.49 | 言论比投票更鹰（表态强于行动） |
+> 未检测到显著「言行不一」（两轴差 < 0.30 或样本不足）。
 
 ## 当前委员会成员
 
@@ -44,12 +34,12 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-08 longbridge：Rate Hike Already Expected: How Will Fed’s December Meeting Impact 2027 S&P 500 Earnings a… | 鹰（+0.48/0.99） ⚠️shift_to_neutral | （+0.33，投 +0.08，言 +0.35，n=9） |
+| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-09 telegram:Financial_Express：沃什：美联储今年已两次撤回宽松措施 | 鹰（+0.50/1.00） ⚠️shift_to_neutral | （+0.38，投 +0.19，言 +0.42，n=11） |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-11-19 telegram:Financial_Express：11 月 20 日隔夜要闻一览 | 鹰（+0.49/0.39） ⚠️shift_to_hawk | （+0.41，投 +0.08，言 +0.50，n=9/样本少） |
 | 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-08 longbridge：FOMC Expected to Raise Rates at December Meeting; Focus on Summary of Economic Projections | 鹰（+0.47/0.20） ⚠️shift_to_hawk | （+0.50，投 +0.08，言 +0.57，n=8/样本少） ⚠️言行不一 |
-| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-08 longbridge：FOMC Expected to Raise Rates at December Meeting; Focus on Summary of Economic Projections | 鹰（+0.67/0.77） ⚠️flip_dove_to_hawk | （+0.59，投 +0.08，言 +0.63，n=13） ⚠️言行不一 |
-| 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-12-08 longbridge：Morgan Stanley: Any Sell-Off After Fed Meeting Is a Buying Opportunity; Bullish on Semicon… | — | （+0.12，投 +0.08，言 —，n=4/样本少） |
-| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-08 longbridge：FOMC Expected to Raise Rates at December Meeting; Focus on Summary of Economic Projections | 鹰（+0.67/0.27） ⚠️shift_to_hawk | （+0.63，投 +0.40，言 +0.70，n=10/样本少） |
+| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-09 telegram:Financial_Express：纽约时报评论：可能是疲软非农让沃勒放弃大幅加息 | 鹰（+0.67/0.77） ⚠️flip_dove_to_hawk | （+0.59，投 +0.08，言 +0.63，n=13） ⚠️言行不一 |
+| 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-12-09 telegram:Financial_Express：CNBC 调查：受访者对沃什的整体货币政策表现给予 C+评价 | — | （+0.12，投 +0.08，言 —，n=4/样本少） |
+| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-09 telegram:Financial_Express：库克与特朗普政府正面交锋 美联储独立性悬而未决 | 鹰（+0.67/0.27） ⚠️shift_to_hawk | （+0.63，投 +0.40，言 +0.70，n=10/样本少） |
 | 迈克尔·巴尔 | Michael S. Barr | 理事 / Board of Governors（常任票委） | 2026-11-19 longbridge：Fed's Barr worried regulatory changes may increase financial sector risks | 鹰（+0.81/0.38） | （+0.64，投 +0.08，言 +0.78，n=8/样本少） ⚠️言行不一 |
 | 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-08 longbridge：FOMC Expected to Raise Rates at December Meeting; Focus on Summary of Economic Projections | 鹰（+0.55/1.00） | （+0.51，投 +0.08，言 +0.55，n=10） ⚠️言行不一 |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.92） | （+0.62，投 +0.08，言 +0.69，n=9） ⚠️言行不一 |
