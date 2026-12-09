@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-09T00:42:56.163872+00:00",
+  "window": {
+    "after": "2026-12-08T00:00:00+00:00",
+    "before": "2026-12-09T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "860697",
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "author": "throwAwayXYZ69",
+      "points": 1402,
+      "comments": 236,
+      "published_at": "2026-12-08T08:17:34+00:00"
+    },
+    {
+      "id": "861570",
+      "title": "HashiCorp Has Been Breached",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "author": "Arqu",
+      "points": 704,
+      "comments": 302,
+      "published_at": "2026-12-08T12:57:15+00:00"
+    },
+    {
+      "id": "862147",
+      "title": "Donald Knuth, Near the End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "author": "encyclopedism",
+      "points": 605,
+      "comments": 455,
+      "published_at": "2026-12-08T14:48:53+00:00"
+    },
+    {
+      "id": "862199",
+      "title": "Ask HN: I'm Burned Out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "author": "allanmacgregor",
+      "points": 584,
+      "comments": 314,
+      "published_at": "2026-12-08T14:25:02+00:00"
+    },
+    {
+      "id": "862522",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "author": "yogthos",
+      "points": 491,
+      "comments": 224,
+      "published_at": "2026-12-08T18:09:27+00:00"
+    },
+    {
+      "id": "859304",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "author": "wglb",
+      "points": 347,
+      "comments": 223,
+      "published_at": "2026-12-08T01:43:08+00:00"
+    },
+    {
+      "id": "862200",
+      "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+      "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+      "author": "speckx",
+      "points": 317,
+      "comments": 80,
+      "published_at": "2026-12-08T16:11:31+00:00"
+    },
+    {
+      "id": "859491",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "author": "mtlynch",
+      "points": 315,
+      "comments": 57,
+      "published_at": "2026-12-08T01:32:55+00:00"
+    },
+    {
+      "id": "862399",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "author": "yogthos",
+      "points": 292,
+      "comments": 110,
+      "published_at": "2026-12-08T18:09:27+00:00"
+    },
+    {
+      "id": "861569",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "author": "DeepLogin",
+      "points": 277,
+      "comments": 195,
+      "published_at": "2026-12-08T12:29:24+00:00"
+    },
+    {
+      "id": "862263",
+      "title": "Record number of downloads and donations for LibreOffice",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "author": "speckx",
+      "points": 248,
+      "comments": 66,
+      "published_at": "2026-12-08T16:11:31+00:00"
+    },
+    {
+      "id": "862265",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "author": "ollin",
+      "points": 228,
+      "comments": 105,
+      "published_at": "2026-12-08T17:03:55+00:00"
+    },
+    {
+      "id": "862148",
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "author": "esnard",
+      "points": 193,
+      "comments": 97,
+      "published_at": "2026-12-08T15:11:58+00:00"
+    },
+    {
+      "id": "859305",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "author": "lnyan",
+      "points": 167,
+      "comments": 22,
+      "published_at": "2026-12-08T02:03:23+00:00"
+    },
+    {
+      "id": "861824",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "author": "danybittel",
+      "points": 152,
+      "comments": 24,
+      "published_at": "2026-12-08T12:47:49+00:00"
+    },
+    {
+      "id": "862149",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "author": "armcat",
+      "points": 151,
+      "comments": 76,
+      "published_at": "2026-12-08T15:15:31+00:00"
+    },
+    {
+      "id": "861137",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "author": "Naracion",
+      "points": 145,
+      "comments": 23,
+      "published_at": "2026-12-08T07:54:20+00:00"
+    },
+    {
+      "id": "862150",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "author": "girish_r",
+      "points": 142,
+      "comments": 95,
+      "published_at": "2026-12-08T15:34:23+00:00"
+    },
+    {
+      "id": "861466",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "author": "mpweiher",
+      "points": 120,
+      "comments": 163,
+      "published_at": "2026-12-08T11:43:29+00:00"
+    },
+    {
+      "id": "862646",
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "author": "maxall4",
+      "points": 112,
+      "comments": 24,
+      "published_at": "2026-12-08T20:58:32+00:00"
+    },
+    {
+      "id": "862264",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "author": "iamnothere",
+      "points": 104,
+      "comments": 47,
+      "published_at": "2026-12-08T16:59:41+00:00"
+    },
+    {
+      "id": "862396",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "author": "vinhnx",
+      "points": 91,
+      "comments": 32,
+      "published_at": "2026-12-08T17:00:16+00:00"
+    },
+    {
+      "id": "861703",
+      "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "author": "gwu78",
+      "points": 87,
+      "comments": 94,
+      "published_at": "2026-12-08T12:56:20+00:00"
+    },
+    {
+      "id": "859073",
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "author": "FrickHazard",
+      "points": 85,
+      "comments": 33,
+      "published_at": "2026-12-08T00:30:19+00:00"
+    },
+    {
+      "id": "861825",
+      "title": "Ask HN: How do I make less mistakes?",
+      "url": "https://news.ycombinator.com/item?id=50808369",
+      "author": "codingrightnow",
+      "points": 76,
+      "comments": 109,
+      "published_at": "2026-12-08T13:59:44+00:00"
+    },
+    {
+      "id": "859555",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "author": "pavelevst",
+      "points": 75,
+      "comments": 19,
+      "published_at": "2026-12-08T01:55:52+00:00"
+    },
+    {
+      "id": "858886",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "author": "gmays",
+      "points": 58,
+      "comments": 88,
+      "published_at": "2026-12-08T00:08:07+00:00"
+    },
+    {
+      "id": "862644",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "author": "tptacek",
+      "points": 55,
+      "comments": 20,
+      "published_at": "2026-12-08T19:57:30+00:00"
+    },
+    {
+      "id": "862218",
+      "title": "The Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "author": "bryan0",
+      "points": 51,
+      "comments": 76,
+      "published_at": "2026-12-08T16:16:49+00:00"
+    },
+    {
+      "id": "861552",
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "author": "nvmdbljstm",
+      "points": 48,
+      "comments": 20,
+      "published_at": "2026-12-08T07:52:09+00:00"
+    },
+    {
+      "id": "862395",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "author": "rafaelc",
+      "points": 46,
+      "comments": 7,
+      "published_at": "2026-12-08T16:36:12+00:00"
+    },
+    {
+      "id": "859554",
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "url": "https://www.sidewalkarchive.com",
+      "author": "benbreen",
+      "points": 45,
+      "comments": 6,
+      "published_at": "2026-12-08T00:42:03+00:00"
+    },
+    {
+      "id": "862398",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "author": "gmays",
+      "points": 45,
+      "comments": 18,
+      "published_at": "2026-12-08T17:50:55+00:00"
+    },
+    {
+      "id": "862262",
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "author": "sam",
+      "points": 39,
+      "comments": 23,
+      "published_at": "2026-12-08T16:04:57+00:00"
+    },
+    {
+      "id": "862531",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "author": "meetpateltech",
+      "points": 39,
+      "comments": 18,
+      "published_at": "2026-12-08T17:19:39+00:00"
+    },
+    {
+      "id": "862359",
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "author": "toomanyrichies",
+      "points": 37,
+      "comments": 4,
+      "published_at": "2026-12-08T17:15:28+00:00"
+    },
+    {
+      "id": "862532",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "author": "gmays",
+      "points": 35,
+      "comments": 51,
+      "published_at": "2026-12-08T19:15:16+00:00"
+    },
+    {
+      "id": "862523",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "author": "lnivlac",
+      "points": 34,
+      "comments": 5,
+      "published_at": "2026-12-08T19:19:10+00:00"
+    },
+    {
+      "id": "862146",
+      "title": "US Navy: 14 suicides, 124 suicide attempts on carriers since Iran war began",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "author": "Betelbuddy",
+      "points": 32,
+      "comments": 21,
+      "published_at": "2026-12-08T13:44:41+00:00"
+    },
+    {
+      "id": "862495",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "author": "teledream",
+      "points": 31,
+      "comments": 5,
+      "published_at": "2026-12-08T14:01:33+00:00"
+    },
+    {
+      "id": "862645",
+      "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+      "url": "https://www.slcyber.io/research/nemesiis",
+      "author": "praseodym",
+      "points": 29,
+      "comments": 4,
+      "published_at": "2026-12-08T20:40:56+00:00"
+    },
+    {
+      "id": "862691",
+      "title": "What are OnlyFans creators really selling?",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "author": "the-needful",
+      "points": 29,
+      "comments": 56,
+      "published_at": "2026-12-08T20:38:55+00:00"
+    },
+    {
+      "id": "862929",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "author": "qainsights",
+      "points": 29,
+      "comments": 1,
+      "published_at": "2026-12-08T20:39:37+00:00"
+    },
+    {
+      "id": "862577",
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "author": "hashtag42",
+      "points": 27,
+      "comments": 31,
+      "published_at": "2026-12-08T18:55:56+00:00"
+    },
+    {
+      "id": "862606",
+      "title": "90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust",
+      "url": "https://shopify.engineering/rust",
+      "author": "feyman_r",
+      "points": 27,
+      "comments": 0,
+      "published_at": "2026-12-08T15:26:44+00:00"
+    },
+    {
+      "id": "862261",
+      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "author": "meetpateltech",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2026-12-08T15:56:08+00:00"
+    },
+    {
+      "id": "862710",
+      "title": "Anthropic bans cryptography research using Claude",
+      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+      "author": "yasoob",
+      "points": 25,
+      "comments": 7,
+      "published_at": "2026-12-08T20:59:19+00:00"
+    },
+    {
+      "id": "862260",
+      "title": "Ask HN: What is your personal infosec setup?",
+      "url": "https://news.ycombinator.com/item?id=50807868",
+      "author": "refrigerator",
+      "points": 23,
+      "comments": 17,
+      "published_at": "2026-12-08T13:19:56+00:00"
+    },
+    {
+      "id": "862690",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "author": "penneyd",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-08T19:08:47+00:00"
+    },
+    {
+      "id": "862397",
+      "title": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "author": "amacneil",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-08T17:23:30+00:00"
+    },
+    {
+      "id": "862403",
+      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+      "author": "mfrw",
+      "points": 22,
+      "comments": 37,
+      "published_at": "2026-12-08T14:45:02+00:00"
+    },
+    {
+      "id": "862766",
+      "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+      "url": "https://iis2bleed.com/",
+      "author": "praseodym",
+      "points": 22,
+      "comments": 2,
+      "published_at": "2026-12-08T20:40:13+00:00"
+    },
+    {
+      "id": "862299",
+      "title": "Nvidia lawyer contradicted Jensen Huang on Megaspeed sales",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "author": "Betelbuddy",
+      "points": 21,
+      "comments": 4,
+      "published_at": "2026-12-08T13:07:47+00:00"
+    },
+    {
+      "id": "862496",
+      "title": "Kite Gas/Fuel Ship",
+      "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+      "author": "usrusr",
+      "points": 21,
+      "comments": 18,
+      "published_at": "2026-12-08T16:33:59+00:00"
+    },
+    {
+      "id": "862849",
+      "title": "美众议院提出包含芯片出口管制措施的国防法案。",
+      "url": "https://t.me/Financial_Express/3685365",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:44:02+00:00"
+    },
+    {
+      "id": "862850",
+      "title": "险企积极布局私募股权基金 投向养老、人工智能等领域",
+      "url": "https://t.me/Financial_Express/3685366",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:45:02+00:00"
+    },
+    {
+      "id": "862851",
+      "title": "空客中国：中国市场销售量保持稳定，为实现增产将提升在华采购维度",
+      "url": "https://t.me/Financial_Express/3685367",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:45:22+00:00"
+    },
+    {
+      "id": "862852",
+      "title": "Lululemon 据悉将退出鞋类业务并裁撤相关员工",
+      "url": "https://t.me/Financial_Express/3685368",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:45:42+00:00"
+    },
+    {
+      "id": "862853",
+      "title": "日经 225 指数期货早盘下跌 1.1%。",
+      "url": "https://t.me/Financial_Express/3685369",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:46:22+00:00"
+    },
+    {
+      "id": "862854",
+      "title": "债券交易员两手策略：押注美联储升息、对冲转向风险",
+      "url": "https://t.me/Financial_Express/3685370",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:47:02+00:00"
+    },
+    {
+      "id": "862855",
+      "title": "消息人士",
+      "url": "https://t.me/Financial_Express/3685371",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:47:22+00:00"
+    },
+    {
+      "id": "862856",
+      "title": "基准 10 年期日本国债期货 12 月合约早盘下跌 0.09 点。",
+      "url": "https://t.me/Financial_Express/3685372",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:47:23+00:00"
+    },
+    {
+      "id": "862857",
+      "title": "印度公司将与加拿大公司共同投资，在渥太华附近建设一座价值 50 亿加元的数据中心。",
+      "url": "https://t.me/Financial_Express/3685373",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:48:02+00:00"
+    },
+    {
+      "id": "862867",
+      "title": "First-instance Liability for JTL's Financial Fraud: HUAXI Securities, EB SECURITIES, and Sealand Securities Ordered to Bear Joint Compensation",
+      "url": "https://longbridge.cn/news/308129914",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:44:16+00:00"
+    },
+    {
+      "id": "862868",
+      "title": "委内瑞拉临时总统德尔西·罗德里格斯任命里卡多·戈麦斯为新任电力部长。",
+      "url": "https://t.me/Financial_Express/3685374",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:02+00:00"
+    },
+    {
+      "id": "862869",
+      "title": "中信建投：国产白蛋白批签发占比提升 多家企业布局重组白蛋白研发",
+      "url": "https://t.me/Financial_Express/3685375",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:03+00:00"
+    },
+    {
+      "id": "862870",
+      "title": "美国参议院阻止一项旨在叫停特朗普政府与沙特民用核能合作协议的提案。",
+      "url": "https://t.me/Financial_Express/3685376",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:22+00:00"
+    },
+    {
+      "id": "862871",
+      "title": "标普",
+      "url": "https://t.me/Financial_Express/3685377",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:50:42+00:00"
+    },
+    {
+      "id": "862872",
+      "title": "标普",
+      "url": "https://t.me/Financial_Express/3685378",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:50:43+00:00"
+    },
+    {
+      "id": "862873",
+      "title": "标普",
+      "url": "https://t.me/Financial_Express/3685379",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:50:43+00:00"
+    },
+    {
+      "id": "862874",
+      "title": "日本 11 月 M3 货币供应量同比增长 0.7%。",
+      "url": "https://t.me/Financial_Express/3685380",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:51:02+00:00"
+    },
+    {
+      "id": "862875",
+      "title": "标普",
+      "url": "https://t.me/Financial_Express/3685381",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:51:22+00:00"
+    },
+    {
+      "id": "862876",
+      "title": "日本 11 月货币供应 M2 年率 1.5%，前值 1.70%。",
+      "url": "https://t.me/Financial_Express/3685382",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:51:43+00:00"
+    },
+    {
+      "id": "862877",
+      "title": "香港天文台发布黄色暴雨警告。",
+      "url": "https://t.me/Financial_Express/3685383",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:51:43+00:00"
+    },
+    {
+      "id": "862878",
+      "title": "印度驻加大使披露多项经贸动向：涵盖长期投资承诺及关税调整等",
+      "url": "https://t.me/Financial_Express/3685384",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:51:44+00:00"
+    },
+    {
+      "id": "862879",
+      "title": "日本 11 月货币供应 M3 年率 0.7%，前值 0.90%。",
+      "url": "https://t.me/Financial_Express/3685385",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:52:02+00:00"
+    },
+    {
+      "id": "862880",
+      "title": "日本 11 月广义货币流动性年率 3.9%，前值 4.1%。",
+      "url": "https://t.me/Financial_Express/3685386",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:52:03+00:00"
+    },
+    {
+      "id": "862881",
+      "title": "中信建投：持续看好国产大模型与国产算力产业链",
+      "url": "https://t.me/Financial_Express/3685387",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:53:22+00:00"
+    },
+    {
+      "id": "862882",
+      "title": "华泰证券：AI 资产反弹中分化关注国产算力与网络安全",
+      "url": "https://t.me/Financial_Express/3685388",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:54:02+00:00"
+    },
+    {
+      "id": "862883",
+      "title": "中金 2027 年美元展望：强美元或逐步退坡",
+      "url": "https://t.me/Financial_Express/3685389",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:55:42+00:00"
+    },
+    {
+      "id": "862884",
+      "title": "特朗普财富降至 2026 年最低水平 受旗下公司股价及加密货币下跌拖累",
+      "url": "https://t.me/Financial_Express/3685390",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:55:43+00:00"
+    },
+    {
+      "id": "862885",
+      "title": "通用汽车 CEO 回应退休传闻：现在还不是卸任的时候",
+      "url": "https://t.me/Financial_Express/3685392",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:56:22+00:00"
+    },
+    {
+      "id": "862886",
+      "title": "花旗下调韩国股市 Kospi 指数目标 指盈利增长不确定性加剧",
+      "url": "https://t.me/Financial_Express/3685393",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:57:02+00:00"
+    },
+    {
+      "id": "862887",
+      "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+      "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:34+00:00"
+    },
+    {
+      "id": "862888",
+      "title": "华泰证券：2027 年乘用车内需处于恢复期，出口仍然是主要增量来源",
+      "url": "https://t.me/Financial_Express/3685394",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:58:42+00:00"
+    },
+    {
+      "id": "862889",
+      "title": "BOSS 直聘溢价 20%发行 4.95 亿美元可转债，同步回购 1.8 亿美元股份",
+      "url": "https://t.me/Financial_Express/3685395",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:59:42+00:00"
+    },
+    {
+      "id": "862901",
+      "title": "\"Red Packet Rain\" Arrives Early! 26 Listed Banks Distribute RMB 298.4 Billion in Interim Dividends; China Merchants Bank Leads with 35% Payout Ratio, While State-Owned Giants Concentrate Year-End Payouts",
+      "url": "https://longbridge.cn/news/308129899",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:44:17+00:00"
+    },
+    {
+      "id": "862902",
+      "title": "Bond Traders Adopt Two-Pronged Strategy: Betting on Federal Reserve Rate Hikes While Hedging Against Policy Pivot Risk",
+      "url": "https://longbridge.cn/news/308130156",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:48:59+00:00"
+    },
+    {
+      "id": "862903",
+      "title": "Ask ChatGPT and Gemini First for Product Selection! AI Shopping Assistants Vie for Search Entry Points, Threatening Amazon's $80 Billion Ad Revenue?",
+      "url": "https://longbridge.cn/news/308130162",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:03+00:00"
+    },
+    {
+      "id": "862904",
+      "title": "Nasdaq reclaims 24,000 points; Microsoft rises nearly 4%, SpaceX up 5.4%; Nvidia falls for fifth straight session",
+      "url": "https://longbridge.cn/news/308130226",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:49:19+00:00"
+    },
+    {
+      "id": "862905",
+      "title": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+      "url": "https://longbridge.cn/news/308130230",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:50:35+00:00"
+    },
+    {
+      "id": "862906",
+      "title": "Daily Tech News Briefing (December 9)",
+      "url": "https://longbridge.cn/news/308130513",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:55:04+00:00"
+    },
+    {
+      "id": "862907",
+      "title": "CSC Financial: Maintains Bullish Outlook on Domestic Large Language Models and Domestic Computing Power Supply Chain",
+      "url": "https://longbridge.cn/news/308130512",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:55:04+00:00"
+    },
+    {
+      "id": "862908",
+      "title": "CICC's Investment Outlook for the '15th Five-Year Plan' Period: 'Six Networks' Shift from Scale Expansion to Structural Optimization",
+      "url": "https://longbridge.cn/news/308130533",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:56:04+00:00"
+    },
+    {
+      "id": "862909",
+      "title": "393 Hong Kong-listed Companies Repurchased 12.181 Billion Shares Worth Over HK$140 Billion This Year",
+      "url": "https://longbridge.cn/news/308130556",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:57:06+00:00"
+    },
+    {
+      "id": "862910",
+      "title": "CICC's 2027 USD Outlook: Strong Dollar May Gradually Fade",
+      "url": "https://longbridge.cn/news/308130699",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:58:07+00:00"
+    },
+    {
+      "id": "862938",
+      "title": "HTSC: Differentiation Amid AI Asset Rebound; Focus on Domestic Computing Power and Cybersecurity",
+      "url": "https://longbridge.cn/news/308131315",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:53:50+00:00"
+    },
+    {
+      "id": "862939",
+      "title": "Panoramic View of AI Computing Power Supply and Demand in the Internet Industry: From Model ARR and Capital Expenditure to Revaluation of AI Hardware Profitability",
+      "url": "https://longbridge.cn/news/308131063",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:57:30+00:00"
+    },
+    {
+      "id": "862940",
+      "title": "Will the Last Buyer Become the First Seller? Goldman Sachs: MicroStrategy's Bitcoin Premium Near Zero, Equity Issuance for Bitcoin Purchases No Longer Accretive",
+      "url": "https://longbridge.cn/news/308130664",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:57:52+00:00"
+    },
+    {
+      "id": "862959",
+      "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-08T23:57:03+00:00"
+    }
+  ]
+}
