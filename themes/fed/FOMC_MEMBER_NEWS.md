@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-08 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-09 20:46 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth**（2026-12-09 20:13）
+  来源: longbridge / telegram:Financial_Express（同日 16 条已合并） | 正文长度: 550 字 | 立场: 鹰 +0.62
+  片段: …Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth Fed Chair Warsh stated that although job growth has slowed, inflation remains 
+
 - **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
   来源: longbridge（同日 2 条已合并） | 正文长度: 633 字 | 立场: 鹰 +0.70
   片段: …President Trump stated he received a call from Fed Chair Kevin Warsh ahead of the Federal Reserve’s interest rate meeting, during which Warsh argued for a rate 
@@ -47,10 +51,6 @@
 - **美联储推演 AI 对经济潜在影响 主席沃什称涵盖多重情景**（2026-11-16 17:35）
   来源: federalreserve.gov / longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 274 字
   片段: …美联储主席凯文·沃什表示，美联储工作人员已启动对AI加速普及影响美国经济的多情景推演。三种情景包括：AI提振增长与生产率并带来共享繁荣；经济活动增加但被大规模失业抵消；技术未达预期导致股市下跌和经济放缓。沃什强调这些并非预测，美联储的角色是中性评估这一最大未知因素。
-
-- **Warsh Pushes for Reform of Federal Reserve Meeting Mechanism: Fewer Rate Decisions, More Strategic Discussions**（2026-11-06 12:01）
-  来源: longbridge | 正文长度: 617 字
-  片段: …Warsh Pushes for Reform of Federal Reserve Meeting Mechanism: Fewer Rate Decisions, More Strategic Discussions Federal Reserve Chair Kevin Warsh is pushing for 
 
 ## 莉萨·库克（Lisa D. Cook）
 
