@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-10T00:43:39.002201+00:00",
+  "window": {
+    "after": "2026-12-09T00:00:00+00:00",
+    "before": "2026-12-10T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "863541",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "author": "droidjj",
+      "points": 745,
+      "comments": 206,
+      "published_at": "2026-12-09T03:30:24+00:00"
+    },
+    {
+      "id": "866005",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "author": "blackcatsec",
+      "points": 701,
+      "comments": 668,
+      "published_at": "2026-12-09T14:23:33+00:00"
+    },
+    {
+      "id": "863977",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "author": "datruck",
+      "points": 453,
+      "comments": 227,
+      "published_at": "2026-12-09T05:08:06+00:00"
+    },
+    {
+      "id": "866087",
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta/",
+      "author": "goatley",
+      "points": 449,
+      "comments": 155,
+      "published_at": "2026-12-09T14:59:58+00:00"
+    },
+    {
+      "id": "863156",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "author": "mrkn1",
+      "points": 299,
+      "comments": 208,
+      "published_at": "2026-12-09T00:32:14+00:00"
+    },
+    {
+      "id": "863043",
+      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
+      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "author": "mrkn1",
+      "points": 297,
+      "comments": 207,
+      "published_at": "2026-12-09T00:32:14+00:00"
+    },
+    {
+      "id": "864162",
+      "title": "Building a networking switch ASIC chip",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "author": "TanZeng",
+      "points": 215,
+      "comments": 27,
+      "published_at": "2026-12-09T03:59:54+00:00"
+    },
+    {
+      "id": "866133",
+      "title": "Hetzner threatened to lock out BetterStack",
+      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+      "author": "Liriel",
+      "points": 190,
+      "comments": 181,
+      "published_at": "2026-12-09T15:41:11+00:00"
+    },
+    {
+      "id": "864167",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "author": "signa11",
+      "points": 160,
+      "comments": 37,
+      "published_at": "2026-12-09T06:28:47+00:00"
+    },
+    {
+      "id": "865312",
+      "title": "Ask HN: What are the best resources/examples for writing well",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "author": "mobiuscog",
+      "points": 142,
+      "comments": 126,
+      "published_at": "2026-12-09T10:29:58+00:00"
+    },
+    {
+      "id": "865761",
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "author": "fbrusch",
+      "points": 123,
+      "comments": 104,
+      "published_at": "2026-12-09T12:34:13+00:00"
+    },
+    {
+      "id": "867263",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "author": "ceejayoz",
+      "points": 122,
+      "comments": 58,
+      "published_at": "2026-12-09T21:16:45+00:00"
+    },
+    {
+      "id": "866958",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "author": "gsky",
+      "points": 115,
+      "comments": 19,
+      "published_at": "2026-12-09T19:55:07+00:00"
+    },
+    {
+      "id": "865954",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "author": "gwu78",
+      "points": 114,
+      "comments": 165,
+      "published_at": "2026-12-09T14:33:33+00:00"
+    },
+    {
+      "id": "863976",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "author": "mr_person",
+      "points": 111,
+      "comments": 13,
+      "published_at": "2026-12-09T04:05:02+00:00"
+    },
+    {
+      "id": "863298",
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "author": "mrkn1",
+      "points": 109,
+      "comments": 124,
+      "published_at": "2026-12-09T00:33:18+00:00"
+    },
+    {
+      "id": "863155",
+      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "author": "emot",
+      "points": 108,
+      "comments": 51,
+      "published_at": "2026-12-09T00:03:49+00:00"
+    },
+    {
+      "id": "866980",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "author": "bigwheels",
+      "points": 107,
+      "comments": 45,
+      "published_at": "2026-12-09T18:43:50+00:00"
+    },
+    {
+      "id": "867264",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "author": "akka47",
+      "points": 101,
+      "comments": 46,
+      "published_at": "2026-12-09T21:29:44+00:00"
+    },
+    {
+      "id": "866529",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "author": "jbrunclik",
+      "points": 93,
+      "comments": 20,
+      "published_at": "2026-12-09T17:01:47+00:00"
+    },
+    {
+      "id": "866701",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "author": "privacyishuman",
+      "points": 81,
+      "comments": 55,
+      "published_at": "2026-12-09T18:48:27+00:00"
+    },
+    {
+      "id": "865168",
+      "title": "We Are All Playable Characters",
+      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "author": "theanonymousone",
+      "points": 71,
+      "comments": 55,
+      "published_at": "2026-12-09T08:25:08+00:00"
+    },
+    {
+      "id": "867214",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "author": "tedsanders",
+      "points": 64,
+      "comments": 59,
+      "published_at": "2026-12-09T21:02:22+00:00"
+    },
+    {
+      "id": "866643",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "author": "benrutter",
+      "points": 62,
+      "comments": 13,
+      "published_at": "2026-12-09T18:22:51+00:00"
+    },
+    {
+      "id": "867127",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "author": "kristianp",
+      "points": 59,
+      "comments": 34,
+      "published_at": "2026-12-09T21:04:49+00:00"
+    },
+    {
+      "id": "866601",
+      "title": "The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian)",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "author": "charlieok",
+      "points": 58,
+      "comments": 8,
+      "published_at": "2026-12-09T18:16:47+00:00"
+    },
+    {
+      "id": "866700",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "author": "giuliomagnifico",
+      "points": 57,
+      "comments": 21,
+      "published_at": "2026-12-09T18:24:12+00:00"
+    },
+    {
+      "id": "865311",
+      "title": "SQLite 3.55.0",
+      "url": "https://www.sqlite.org/changes.html",
+      "author": "Cilan798",
+      "points": 56,
+      "comments": 4,
+      "published_at": "2026-12-09T04:42:14+00:00"
+    },
+    {
+      "id": "863645",
+      "title": "Apple launches iPhone which can be restricted remotely for missed payments",
+      "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+      "author": "negura",
+      "points": 55,
+      "comments": 64,
+      "published_at": "2026-12-09T03:39:24+00:00"
+    },
+    {
+      "id": "864166",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "author": "goloroden",
+      "points": 55,
+      "comments": 4,
+      "published_at": "2026-12-09T06:18:25+00:00"
+    },
+    {
+      "id": "865703",
+      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "author": "OccamsMirror",
+      "points": 54,
+      "comments": 51,
+      "published_at": "2026-12-09T13:08:53+00:00"
+    },
+    {
+      "id": "866360",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "author": "geox",
+      "points": 53,
+      "comments": 33,
+      "published_at": "2026-12-09T17:06:21+00:00"
+    },
+    {
+      "id": "866224",
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "author": "Brajeshwar",
+      "points": 51,
+      "comments": 53,
+      "published_at": "2026-12-09T16:43:20+00:00"
+    },
+    {
+      "id": "867126",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "author": "lordnikon001",
+      "points": 51,
+      "comments": 16,
+      "published_at": "2026-12-09T20:56:23+00:00"
+    },
+    {
+      "id": "866275",
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "author": "frizlab",
+      "points": 50,
+      "comments": 7,
+      "published_at": "2026-12-09T13:57:57+00:00"
+    },
+    {
+      "id": "867348",
+      "title": "Last Boring Slide",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "author": "surprisetalk",
+      "points": 47,
+      "comments": 42,
+      "published_at": "2026-12-09T22:02:28+00:00"
+    },
+    {
+      "id": "866602",
+      "title": "Trump is using a children's privacy payout to build a monument to himself",
+      "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
+      "author": "hn_acker",
+      "points": 43,
+      "comments": 20,
+      "published_at": "2026-12-09T18:18:31+00:00"
+    },
+    {
+      "id": "867044",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "author": "vquemener",
+      "points": 41,
+      "comments": 10,
+      "published_at": "2026-12-09T19:05:35+00:00"
+    },
+    {
+      "id": "867215",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "author": "mikestew",
+      "points": 40,
+      "comments": 8,
+      "published_at": "2026-12-09T21:12:15+00:00"
+    },
+    {
+      "id": "867366",
+      "title": "In software, anime tits are a good sign",
+      "url": "https://blog.vaxry.net/articles/2026-animeTits",
+      "author": "haunter",
+      "points": 38,
+      "comments": 16,
+      "published_at": "2026-12-09T22:28:01+00:00"
+    },
+    {
+      "id": "867432",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "author": "testemailfordg2",
+      "points": 38,
+      "comments": 11,
+      "published_at": "2026-12-09T21:03:04+00:00"
+    },
+    {
+      "id": "863644",
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "author": "harscoat",
+      "points": 37,
+      "comments": 10,
+      "published_at": "2026-12-09T00:45:55+00:00"
+    },
+    {
+      "id": "866405",
+      "title": "Fourteen US sailors took their lives during Iran war, Navy confirms",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+      "author": "Jimmc414",
+      "points": 35,
+      "comments": 0,
+      "published_at": "2026-12-09T17:17:44+00:00"
+    },
+    {
+      "id": "866276",
+      "title": "HashiCorp has identified unauthorized access within the Terraform Cloud",
+      "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+      "author": "shrikant",
+      "points": 34,
+      "comments": 2,
+      "published_at": "2026-12-09T16:22:52+00:00"
+    },
+    {
+      "id": "866406",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "author": "pierreneter",
+      "points": 33,
+      "comments": 18,
+      "published_at": "2026-12-09T17:39:04+00:00"
+    },
+    {
+      "id": "867287",
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "author": "speckx",
+      "points": 33,
+      "comments": 1,
+      "published_at": "2026-12-09T20:29:36+00:00"
+    },
+    {
+      "id": "865847",
+      "title": "Crypto world turns on Cloudflare's CEO",
+      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "author": "bazzouka",
+      "points": 32,
+      "comments": 4,
+      "published_at": "2026-12-09T11:24:19+00:00"
+    },
+    {
+      "id": "867125",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "author": "coryalthoff",
+      "points": 30,
+      "comments": 10,
+      "published_at": "2026-12-09T20:34:25+00:00"
+    },
+    {
+      "id": "866132",
+      "title": "YC alum needs help after being pushed out of her startup",
+      "url": "https://twitter.com/inferredbylisa/status/2130210665017303193",
+      "author": "hiddenGuy",
+      "points": 28,
+      "comments": 1,
+      "published_at": "2026-12-09T15:39:56+00:00"
+    },
+    {
+      "id": "867349",
+      "title": "Nvidia 10Q",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "author": "irthomasthomas",
+      "points": 28,
+      "comments": 5,
+      "published_at": "2026-12-09T22:07:02+00:00"
+    },
+    {
+      "id": "866359",
+      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+      "author": "ohjeez",
+      "points": 27,
+      "comments": 6,
+      "published_at": "2026-12-09T15:06:36+00:00"
+    },
+    {
+      "id": "867321",
+      "title": "Ask HN: Is there is any open source Hacker News alternative?",
+      "url": "https://news.ycombinator.com/item?id=50826155",
+      "author": "DeepLogin",
+      "points": 27,
+      "comments": 32,
+      "published_at": "2026-12-09T18:07:15+00:00"
+    },
+    {
+      "id": "867470",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "author": "rbinv",
+      "points": 27,
+      "comments": 23,
+      "published_at": "2026-12-09T22:38:06+00:00"
+    },
+    {
+      "id": "867537",
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "url": "https://nearauth.ai/continuous-authentication",
+      "author": "blue2factor",
+      "points": 26,
+      "comments": 18,
+      "published_at": "2026-12-09T21:57:34+00:00"
+    },
+    {
+      "id": "867365",
+      "title": "Spaceballs: The New One – Teaser Trailer [video]",
+      "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+      "author": "hackerbeat",
+      "points": 23,
+      "comments": 8,
+      "published_at": "2026-12-09T21:28:45+00:00"
+    },
+    {
+      "id": "866600",
+      "title": "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
+      "url": "https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/",
+      "author": "djha-skin",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-09T16:46:25+00:00"
+    },
+    {
+      "id": "866883",
+      "title": "Microsoft enabling surveillance of Palestinians via Dutch data center",
+      "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+      "author": "cdrnsf",
+      "points": 21,
+      "comments": 2,
+      "published_at": "2026-12-09T16:40:31+00:00"
+    },
+    {
+      "id": "866358",
+      "title": "Be the Best Version",
+      "url": "https://r.search.yahoo.com/_ylt=A2RSaUi2JRlr9gIAkGnrFAx.;_ylu=Y29sbwNldS13ZXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1798019767/RO=10/RU=https%3a%2f%2fthestrive.co%2fmotivational-quotes%2f/RK=2/RS=Fa7.aaT4IUdtAjdtLThMgZIzxwI-",
+      "author": "moghit",
+      "points": 20,
+      "comments": 4,
+      "published_at": "2026-12-09T09:56:38+00:00"
+    },
+    {
+      "id": "867016",
+      "title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+      "author": "rndsignals",
+      "points": 20,
+      "comments": 2,
+      "published_at": "2026-12-09T16:37:34+00:00"
+    },
+    {
+      "id": "867536",
+      "title": "We recreated a climate map DOGE took down last year with public data",
+      "url": "https://fulton-ring.github.io/nri-future-risk/",
+      "author": "herzo175",
+      "points": 20,
+      "comments": 2,
+      "published_at": "2026-12-09T20:05:33+00:00"
+    },
+    {
+      "id": "867429",
+      "title": "新股提示：优邦科技今日申购",
+      "url": "https://t.me/Financial_Express/3688705",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:40:42+00:00"
+    },
+    {
+      "id": "867431",
+      "title": "Millennium 据悉从对冲基金 Taula 撤回部分资金 后者今年以来录得亏损",
+      "url": "https://t.me/Financial_Express/3688707",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:40:43+00:00"
+    },
+    {
+      "id": "867434",
+      "title": "黎巴嫩真主党支持者持续举行抗议活动",
+      "url": "https://t.me/Financial_Express/3688708",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:43:02+00:00"
+    },
+    {
+      "id": "867435",
+      "title": "美国证券交易委员会宣布指控大卫·桑福德和杰森·穆尔布鲁克，并与他们达成和解协议，原因是他们涉嫌在 2022 年 1 月微软收购动视暴雪的消息公布前进行内幕交易。",
+      "url": "https://t.me/Financial_Express/3688709",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:43:22+00:00"
+    },
+    {
+      "id": "867436",
+      "title": "南通大学辟谣“师生互扇巴掌”",
+      "url": "https://t.me/Financial_Express/3688710",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:44:02+00:00"
+    },
+    {
+      "id": "867437",
+      "title": "经济日报评多地交易所开启“加时赛”：更应聚精会神“练内功”",
+      "url": "https://t.me/Financial_Express/3688711",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:45:42+00:00"
+    },
+    {
+      "id": "867438",
+      "title": "日经 225 指数期货早盘上涨 2.1%。",
+      "url": "https://t.me/Financial_Express/3688712",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:45:42+00:00"
+    },
+    {
+      "id": "867439",
+      "title": "年内新发基金约 1700 只 总规模突破万亿元",
+      "url": "https://t.me/Financial_Express/3688713",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:46:02+00:00"
+    },
+    {
+      "id": "867440",
+      "title": "基准 10 年期日本国债期货早盘上涨 0.18 点。",
+      "url": "https://t.me/Financial_Express/3688714",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:46:02+00:00"
+    },
+    {
+      "id": "867441",
+      "title": "美国针对外资肉企展开行动，JBS 与 National Beef 遭调查",
+      "url": "https://t.me/Financial_Express/3688715",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:46:42+00:00"
+    },
+    {
+      "id": "867449",
+      "title": "Fed and NVIDIA Drop Major News! Phones Blew Up in the Early Hours",
+      "url": "https://longbridge.cn/news/308263966",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:44:36+00:00"
+    },
+    {
+      "id": "867450",
+      "title": "Nvidia Says Some Regions May Face Product Limits While Evaluating Misuse, Diversion Risk",
+      "url": "https://longbridge.cn/news/308263975",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:44:47+00:00"
+    },
+    {
+      "id": "867451",
+      "title": "Warsh's Press Conference Releases Three Major Signals! Dot Plot May Undergo Major Overhaul Next Year, Global Synchronized Rate Hikes Resume, Direct Response to Trump's Email Pressure",
+      "url": "https://longbridge.cn/news/308263983",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:44:57+00:00"
+    },
+    {
+      "id": "867452",
+      "title": "经济日报：交易“加时赛”更需练内功",
+      "url": "https://t.me/Financial_Express/3688716",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:48:22+00:00"
+    },
+    {
+      "id": "867453",
+      "title": "人民日报金社平：风浪再大，以“和”为舟就能靠岸",
+      "url": "https://t.me/Financial_Express/3688717",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:49:22+00:00"
+    },
+    {
+      "id": "867454",
+      "title": "因融资问题 Nscale 将暂停建设一个为 Anthropic 提供算力的大型数据中心",
+      "url": "https://t.me/Financial_Express/3688718",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:02+00:00"
+    },
+    {
+      "id": "867455",
+      "title": "日本至 12 月 4 日当周买进外国债券 -7896 亿日元，前值由-371 亿日元修正为-368 亿日元。",
+      "url": "https://t.me/Financial_Express/3688719",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:22+00:00"
+    },
+    {
+      "id": "867456",
+      "title": "日本至 12 月 4 日当周外资买进日股 -2608 亿日元，前值由-4684 亿日元修正为-4670 亿日元。",
+      "url": "https://t.me/Financial_Express/3688720",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:22+00:00"
+    },
+    {
+      "id": "867457",
+      "title": "日本 11 月国内企业商品物价指数月率 0.6%，预期 0.40%，前值 0.70%。",
+      "url": "https://t.me/Financial_Express/3688721",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:23+00:00"
+    },
+    {
+      "id": "867458",
+      "title": "日本 11 月国内企业商品物价指数年率 7.7%，预期 7.2%，前值 7.10%。",
+      "url": "https://t.me/Financial_Express/3688722",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:23+00:00"
+    },
+    {
+      "id": "867459",
+      "title": "日本 11 月生产者价格同比增长 7.7%，预估为+7.1%。日本 11 月生产者价格环比增长 0.6%，预估为+0.4%。",
+      "url": "https://t.me/Financial_Express/3688723",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:50:42+00:00"
+    },
+    {
+      "id": "867460",
+      "title": "日本至 12 月 4 日当周外资买进日债 19403 亿日元，前值由 1286 亿日元修正为 1302 亿日元。",
+      "url": "https://t.me/Financial_Express/3688724",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:51:02+00:00"
+    },
+    {
+      "id": "867461",
+      "title": "日本至 12 月 4 日当周买进外国股票 6826 亿日元，前值由 3055 亿日元修正为 2405 亿日元。",
+      "url": "https://t.me/Financial_Express/3688725",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:51:02+00:00"
+    },
+    {
+      "id": "867462",
+      "title": "日本 12 月 4 日当周净买进国外债券 -7896 亿日元，前值 -371 亿日元。日本 12 月 4 日当周外资净买进日本股票 -2608 亿日元，前值 -4684 亿日元。日本 12 月 4 日当周净买进国外股票 6826 亿日元，前",
+      "url": "https://t.me/Financial_Express/3688726",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:51:03+00:00"
+    },
+    {
+      "id": "867463",
+      "title": "美国参议院未能推进避免政府停摆的拨款法案，这对共和党希望在年底通过大规模法案的期望造成打击。",
+      "url": "https://t.me/Financial_Express/3688727",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:51:42+00:00"
+    },
+    {
+      "id": "867464",
+      "title": "日本第四季度 BSI 大型制造业信心指数 7.5，前值 7.6。",
+      "url": "https://t.me/Financial_Express/3688728",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:52:22+00:00"
+    },
+    {
+      "id": "867465",
+      "title": "人民日报：财政政策，“有效”二字有深意",
+      "url": "https://t.me/Financial_Express/3688729",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:53:02+00:00"
+    },
+    {
+      "id": "867466",
+      "title": "美国参议院未能推进政府拨款议案以避免停摆，共和党年底通过\"大型综合法案\"的希望受挫。",
+      "url": "https://t.me/Financial_Express/3688730",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:53:42+00:00"
+    },
+    {
+      "id": "867467",
+      "title": "日本第四季度 BSI 大型非制造业信心指数 4.3，前值 4.2。",
+      "url": "https://t.me/Financial_Express/3688731",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:54:42+00:00"
+    },
+    {
+      "id": "867468",
+      "title": "国网巴电 CPFL 公司中标巴西首个储能项目",
+      "url": "https://t.me/Financial_Express/3688732",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:54:42+00:00"
+    },
+    {
+      "id": "867469",
+      "title": "墨西哥国家石油公司(PEMEX)",
+      "url": "https://t.me/Financial_Express/3688733",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:56:22+00:00"
+    },
+    {
+      "id": "867472",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+      "author": "John Ruwitch",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:47:39+00:00"
+    },
+    {
+      "id": "867473",
+      "title": "国家发改委批复新建永州至清远至广州铁路项目建议书",
+      "url": "https://t.me/Financial_Express/3688734",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:59:22+00:00"
+    },
+    {
+      "id": "867487",
+      "title": "CMSC: Rate Hikes Enter the Second Half; The Strongest Shock Has Passed",
+      "url": "https://longbridge.cn/news/308263901",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:44:02+00:00"
+    },
+    {
+      "id": "867488",
+      "title": "NVIDIA Submits Quarterly Report at the Last Minute: Core Financial Data Intact, but Massive Off-Balance-Sheet Commitments, Export Penalties, and Year-Old Grand Jury Subpoena Surface",
+      "url": "https://longbridge.cn/news/308264446",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:53:39+00:00"
+    },
+    {
+      "id": "867489",
+      "title": "JPMorgan Chase CEO Warns: Hasty System Upgrades to Counter AI Threats May Lead to More Errors",
+      "url": "https://longbridge.cn/news/308264567",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:55:20+00:00"
+    },
+    {
+      "id": "867491",
+      "title": "Canada PM Mark Carney to skip Modi rally in Toronto",
+      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:55:30+00:00"
+    },
+    {
+      "id": "867513",
+      "title": "Fed Raises Interest Rates by 25 Basis Points; Walsh Says Forward-Looking Inflation Indicators Show Positive Changes",
+      "url": "https://longbridge.cn/news/308264951",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:52:19+00:00"
+    },
+    {
+      "id": "867514",
+      "title": "Horizon Robotics Releases HWM-0 Embodied Foundation World Model",
+      "url": "https://longbridge.cn/news/308265218",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:56:34+00:00"
+    },
+    {
+      "id": "867515",
+      "title": "Analysts: Asian Stock Markets Remain Optimistic After Fed Rate Hike",
+      "url": "https://longbridge.cn/news/308265455",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-09T23:58:15+00:00"
+    }
+  ]
+}

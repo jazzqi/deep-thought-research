@@ -1,0 +1,33 @@
+- HN窗口条目(2026-12-09T00:00:00Z~2026-12-10T00:00:00Z, source=hackernews, min_points>=20): query_raw_items(source='hackernews', published_after='2026-12-09T00:00:00Z', limit=30)[id:863541] = Anneal – Formal verification for Rust programs in Lean 4 (▲745 💬206)
+- HN窗口条目: query_raw_items(...)[id:866700] = Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (▲57 💬21)
+- HN窗口条目: query_raw_items(...)[id:866087] = Theta. The first foundation model of neural networks (▲449 💬155)
+- HN窗口条目: query_raw_items(...)[id:864162] = Building a networking switch ASIC chip (▲215 💬27)
+- HN窗口条目: query_raw_items(...)[id:865761] = Quantum attacks on ECC within the block times of most cryptocurrencies (▲123 💬104)
+- HN窗口条目: query_raw_items(...)[id:866529] = HashiCorp has identified unauthorized access to HCP Terraform (▲93 💬20)
+- HN窗口条目: query_raw_items(...)[id:866133] = Hetzner threatened to lock out BetterStack (▲190 💬181)
+- HN窗口条目: query_raw_items(...)[id:866958] = LibreOffice downloads and donations surge as Europe grows wary of US tech (▲115 💬19)
+- HN窗口条目: query_raw_items(...)[id:863977] = Kodak Revives Microfilm for Long-Term Records Preservation (▲453 💬227)
+- Anneal README: fetch_url(https://github.com/google/anneal) = alpha质量；输入程序/规范/证明，输出可读回执；目标扩展到unsafe Rust与更广义正确性
+- AISI博客: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = Kimi K3.1 Pro(2026-10发布/11月开权重)在DL/DL Advanced/Zero Energy三靶场与Claude Mythos 5(2026-06闭源前沿)相当；均未完成最难靶场；未拒绝任务、无需越狱
+- HashiCorp安全通告: fetch_url(https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) = 2026-12-05发现CI系统恶意活动；HCP Terraform环境存在未授权访问，服务暂停；自托管Vault/Terraform等及已发布制品核验未受影响（调查中）
+- Kodak新闻稿: fetch_url(https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) = 2027年全球恢复微缩胶片产品线（Genus独家分销）；定位为与数字并行的混合归档，标称500年保存
+- Theta页面: fetch_url(https://weightspacelabs.ai/theta/) = 3B权重空间自编码器；5万模型训练；声称可嵌入/重建/精炼/latent优化（页面部分内容）
+
+- HN窗口条目(2026-12-09T00:00:00Z~2026-12-10T00:00:00Z,min_points>=20): query_raw_items(source='hackernews',published_after='2026-12-09T00:00:00Z',published_before='2026-12-10T00:00:00Z',min_points=20) = 60条
+- Anneal 热度/元数据: query_raw_items(...)[id:863541] = ▲745 💬206 @droidjj 2026-12-09 03:30:24+00:00
+- Kimi K3.1 Pro vs Claude Mythos 5: query_raw_items(...)[id:866700] = ▲57 💬21 @giuliomagnifico 2026-12-09 18:24:12+00:00
+- Theta 权重空间模型: query_raw_items(...)[id:866087] = ▲449 💬155 @goatley 2026-12-09 14:59:58+00:00
+- Expresso ASIC: query_raw_items(...)[id:864162] = ▲215 💬27 @TanZeng 2026-12-09 03:59:54+00:00
+- 量子攻击ECC论文: query_raw_items(...)[id:865761] = ▲123 💬104 @fbrusch 2026-12-09 12:34:13+00:00
+- Kodak微缩胶片: query_raw_items(...)[id:863977] = ▲453 💬227 @datruck 2026-12-09 05:08:06+00:00
+- Zed GPUI: query_raw_items(...)[id:867044] = ▲41 💬10 @vquemener 2026-12-09 19:05:35+00:00
+- SwiftCrossUI: query_raw_items(...)[id:866275] = ▲50 💬7 @frizlab 2026-12-09 13:57:57+00:00
+- SQLite 3.55.0: query_raw_items(...)[id:865311] = ▲56 💬4 @Cilan798 2026-12-09 04:42:14+00:00
+- HashiCorp HCP Terraform未授权访问: query_raw_items(...)[id:866529] = ▲93 💬20 @jbrunclik 2026-12-09 17:01:47+00:00
+- HashiCorp状态页事件: query_raw_items(...)[id:866276] = ▲34 💬2 @shrikant 2026-12-09 16:22:52+00:00
+- Hetzner/BetterStack争议: query_raw_items(...)[id:866133] = ▲190 💬181 @Liriel 2026-12-09 15:41:11+00:00
+- LibreOffice下载与捐赠激增: query_raw_items(...)[id:866958] = ▲115 💬19 @gsky 2026-12-09 19:55:07+00:00
+- Anneal仓库说明: fetch_url(https://github.com/google/anneal) = README显示alpha/快速迭代、receipt(已证明/假设正确/不正确)
+- AISI评测细节: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = Kimi K3.1 Pro与Claude Mythos 5在三靶场表现相当，均未完成最难靶场；标准ReAct+Kali
+- HashiCorp HN评论: fetch_url(https://news.ycombinator.com/item?id=50825254) = 高赞评论反映暂停服务导致无法apply/无法访问审计日志与state
+- Theta HN评论页: fetch_url(https://news.ycombinator.com/item?id=50823377) = 评论质疑“foundation model/可替代训练”表述（VAE泛化边界）

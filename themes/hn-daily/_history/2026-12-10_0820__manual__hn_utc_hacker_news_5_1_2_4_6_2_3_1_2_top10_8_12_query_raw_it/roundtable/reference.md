@@ -1,0 +1,21 @@
+- HN窗口条目（2026-12-09T00:00:00Z~2026-12-10T00:00:00Z, source=hackernews, min_points>=20）: query_raw_items(source='hackernews', published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z', min_points=20) = 50条
+- Anneal（Google Rust形式化验证）: query_raw_items(...)[id:863541] = Anneal – Formal verification for Rust programs in Lean 4 (▲745/💬206, 27pts/5cmt in snippet)
+- Anneal 项目页: fetch_url(https://github.com/google/anneal) = Rust验证器，输入program/spec/proof，产出正确/假设/错误回执；alpha阶段
+- Anneal HN讨论: fetch_url(https://news.ycombinator.com/item?id=50818064) = joshlf_（开发者）称提前曝光；讨论spec-driven development与“规范是否匹配意图”难题
+- Theta（权重空间基础模型）: query_raw_items(...)[id:866087] = Theta. The first foundation model of neural networks (▲449/💬155, 59pts/18cmt)
+- Theta 页面: fetch_url(https://weightspacelabs.ai/theta/) = 3B VAE，50k开源模型训练（来自3.2M池）；latent优化CIFAR-10达66%较Adam少2.8倍步骤；ResNet-50重建60.4%/10步精炼67.4%（原76.3%）
+- Theta HN讨论: fetch_url(https://news.ycombinator.com/item?id=50823377) = 质疑“foundation model/autoencoder”命名与采样可替代训练的说法
+- Expresso ASIC: query_raw_items(...)[id:864162] = Building a networking switch ASIC chip (▲215/💬27, 22pts/0cmt)
+- Expresso 博客: fetch_url(https://essenceia.github.io/projects/expresso/) = 4天solo设计100Mbps cut-through以太网交换机ASIC，GF180nm wafer.space run#2，开源
+- 量子攻击ECC论文: query_raw_items(...)[id:865761] = Quantum attacks on ECC within the block times of most cryptocurrencies (▲123/💬104, 29pts/17cmt)
+- 量子ECC论文摘要: fetch_url(https://arxiv.org/abs/2612.13694) = 13台量子联网或37台经典联网可将secp256k1私钥恢复后密钥阶段降至~21秒；需预置primed状态
+- 量子ECC HN讨论: fetch_url(https://news.ycombinator.com/item?id=50821821) = 评论指出需1450逻辑量子比特/机，现有记录48逻辑量子比特，快时钟架构工程门槛高
+- AISI Kimi K3.1 Pro评测: query_raw_items(...)[id:866700] = Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (▲57/💬21, 20pts/0cmt)
+- AISI 博客: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = 新cyber ranges（DL/DL Advanced/Zero Energy）；Kimi K3.1 Pro（开源权重）与Claude Mythos 5（2026-06闭源前沿）表现相当；Kimi未拒绝任务
+- AISI HN讨论: fetch_url(https://news.ycombinator.com/item?id=50826435) = 讨论聚焦网络武器化与国家级滥用风险
+- Hetzner/BetterStack争议: query_raw_items(...)[id:866133] = Hetzner threatened to lock out BetterStack (▲190/💬181, 20pts/7cmt)
+- GameStop出售BTC: query_raw_items(...)[id:863156] = GameStop exits its entire Bitcoin position at below purchase price (▲299/💬208, 79pts/36cmt)
+- AI高管质疑讨论: query_raw_items(...)[id:866005] = Why are we taking AI executives seriously? (▲701/💬668, snippet无Points行但条目显示高热度)
+- SQLite 3.55.0: query_raw_items(...)[id:865311] = SQLite 3.55.0 (▲56/💬4, 21pts/1cmt)
+- SwiftCrossUI: query_raw_items(...)[id:866275] = SwiftCrossUI (▲50/💬7, 24pts/3cmt)
+- GPUI独立仓库: query_raw_items(...)[id:867044] = GPUI Has Its Own Repository (▲41/💬10, 27pts/9cmt)
