@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-14T22:45:15.041772+00:00",
+  "window": {
+    "after": "2026-12-14T00:00:00+00:00",
+    "before": "2026-12-15T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "881356",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "author": "dares2573",
+      "points": 1610,
+      "comments": 703,
+      "published_at": "2026-12-14T12:40:17+00:00"
+    },
+    {
+      "id": "881268",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "author": "tadhglewis",
+      "points": 1505,
+      "comments": 234,
+      "published_at": "2026-12-14T11:52:31+00:00"
+    },
+    {
+      "id": "879162",
+      "title": "Young viewers are rapidly losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "author": "randycupertino",
+      "points": 563,
+      "comments": 783,
+      "published_at": "2026-12-14T01:37:28+00:00"
+    },
+    {
+      "id": "881619",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "author": "Atreiden",
+      "points": 480,
+      "comments": 308,
+      "published_at": "2026-12-14T12:58:59+00:00"
+    },
+    {
+      "id": "881846",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "author": "JacquesLRB",
+      "points": 472,
+      "comments": 597,
+      "published_at": "2026-12-14T14:50:12+00:00"
+    },
+    {
+      "id": "881199",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "author": "paulgdp",
+      "points": 413,
+      "comments": 176,
+      "published_at": "2026-12-14T10:40:24+00:00"
+    },
+    {
+      "id": "882457",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "author": "amima",
+      "points": 325,
+      "comments": 278,
+      "published_at": "2026-12-14T19:02:44+00:00"
+    },
+    {
+      "id": "878944",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "author": "cyphar",
+      "points": 323,
+      "comments": 111,
+      "published_at": "2026-12-14T00:31:21+00:00"
+    },
+    {
+      "id": "881908",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "author": "rmedaer",
+      "points": 234,
+      "comments": 97,
+      "published_at": "2026-12-14T15:21:29+00:00"
+    },
+    {
+      "id": "882372",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "author": "tech234a",
+      "points": 215,
+      "comments": 19,
+      "published_at": "2026-12-14T18:28:49+00:00"
+    },
+    {
+      "id": "881892",
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "author": "twoquestions",
+      "points": 162,
+      "comments": 42,
+      "published_at": "2026-12-14T14:04:36+00:00"
+    },
+    {
+      "id": "881895",
+      "title": "Algorithmic Wage Experiments Destabilize Nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "author": "50kIters",
+      "points": 160,
+      "comments": 170,
+      "published_at": "2026-12-14T15:22:01+00:00"
+    },
+    {
+      "id": "879319",
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "author": "dherbst",
+      "points": 142,
+      "comments": 45,
+      "published_at": "2026-12-14T00:33:06+00:00"
+    },
+    {
+      "id": "879102",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "author": "Eric_Gullichsen",
+      "points": 121,
+      "comments": 14,
+      "published_at": "2026-12-14T00:45:48+00:00"
+    },
+    {
+      "id": "882349",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "author": "asdfologist",
+      "points": 103,
+      "comments": 72,
+      "published_at": "2026-12-14T17:12:31+00:00"
+    },
+    {
+      "id": "881267",
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "author": "PortableCode",
+      "points": 100,
+      "comments": 30,
+      "published_at": "2026-12-14T11:23:15+00:00"
+    },
+    {
+      "id": "881907",
+      "title": "If Lisp and C made a super-baby",
+      "url": "https://x2c-lang.dev/",
+      "author": "gwf",
+      "points": 97,
+      "comments": 96,
+      "published_at": "2026-12-14T15:14:48+00:00"
+    },
+    {
+      "id": "881865",
+      "title": "Has the tech industry just gone mad?",
+      "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+      "author": "slissner",
+      "points": 92,
+      "comments": 117,
+      "published_at": "2026-12-14T13:26:22+00:00"
+    },
+    {
+      "id": "882264",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "author": "bhrlady",
+      "points": 90,
+      "comments": 7,
+      "published_at": "2026-12-14T17:30:31+00:00"
+    },
+    {
+      "id": "879907",
+      "title": "TortillaGit: TortoiseGit for Everyone!",
+      "url": "https://tortillagit.org",
+      "author": "manuevans",
+      "points": 77,
+      "comments": 81,
+      "published_at": "2026-12-14T05:10:43+00:00"
+    },
+    {
+      "id": "879833",
+      "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "author": "coolandsmartrr",
+      "points": 75,
+      "comments": 1,
+      "published_at": "2026-12-14T06:06:12+00:00"
+    },
+    {
+      "id": "881294",
+      "title": "DeepSeek-v4.1-Flash-1214 is out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "bananaquant",
+      "points": 72,
+      "comments": 17,
+      "published_at": "2026-12-14T12:06:02+00:00"
+    },
+    {
+      "id": "882220",
+      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "author": "bilsbie",
+      "points": 70,
+      "comments": 2,
+      "published_at": "2026-12-14T16:32:17+00:00"
+    },
+    {
+      "id": "881673",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "author": "surprisetalk",
+      "points": 67,
+      "comments": 46,
+      "published_at": "2026-12-14T12:20:10+00:00"
+    },
+    {
+      "id": "882703",
+      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "author": "daRealDodo",
+      "points": 67,
+      "comments": 19,
+      "published_at": "2026-12-14T20:43:21+00:00"
+    },
+    {
+      "id": "880252",
+      "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
+      "url": "https://metastatus.com/",
+      "author": "vickyonit",
+      "points": 66,
+      "comments": 40,
+      "published_at": "2026-12-14T05:34:22+00:00"
+    },
+    {
+      "id": "879908",
+      "title": "High Disruption WhatsApp Business API",
+      "url": "https://metastatus.com/whatsapp-business-api",
+      "author": "vickyonit",
+      "points": 65,
+      "comments": 40,
+      "published_at": "2026-12-14T05:34:22+00:00"
+    },
+    {
+      "id": "878943",
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
+      "author": "thewillander",
+      "points": 60,
+      "comments": 127,
+      "published_at": "2026-12-14T00:24:34+00:00"
+    },
+    {
+      "id": "879161",
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "url": "https://stass.github.io/webcadr/",
+      "author": "oumua_don17",
+      "points": 58,
+      "comments": 5,
+      "published_at": "2026-12-14T00:25:12+00:00"
+    },
+    {
+      "id": "882299",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "author": "james_impliu",
+      "points": 58,
+      "comments": 7,
+      "published_at": "2026-12-14T17:25:06+00:00"
+    },
+    {
+      "id": "882702",
+      "title": "Ant Colony Simulation",
+      "url": "https://antcolonysimulation.com/",
+      "author": "mutexkid",
+      "points": 53,
+      "comments": 11,
+      "published_at": "2026-12-14T20:04:48+00:00"
+    },
+    {
+      "id": "880723",
+      "title": "An Update from Woolworths Group",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "author": "geoffbp",
+      "points": 50,
+      "comments": 46,
+      "published_at": "2026-12-14T08:18:11+00:00"
+    },
+    {
+      "id": "879320",
+      "title": "Blood: A memory-safe systems language",
+      "url": "https://blood-lang.org/",
+      "author": "ravenical",
+      "points": 46,
+      "comments": 41,
+      "published_at": "2026-12-14T00:34:02+00:00"
+    },
+    {
+      "id": "881587",
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "url": "https://clackety.hunvreus.workers.dev/",
+      "author": "hunvreus",
+      "points": 46,
+      "comments": 20,
+      "published_at": "2026-12-14T12:19:32+00:00"
+    },
+    {
+      "id": "882041",
+      "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+      "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+      "author": "w3ll_w3ll_w3ll",
+      "points": 46,
+      "comments": 5,
+      "published_at": "2026-12-14T15:32:14+00:00"
+    },
+    {
+      "id": "882370",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "author": "ohy",
+      "points": 44,
+      "comments": 9,
+      "published_at": "2026-12-14T18:00:33+00:00"
+    },
+    {
+      "id": "879239",
+      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
+      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+      "author": "Anon84",
+      "points": 43,
+      "comments": 20,
+      "published_at": "2026-12-14T01:18:15+00:00"
+    },
+    {
+      "id": "881781",
+      "title": "Opus 5.5 tops ReverseBench. Citing memorized answers to benchmarks",
+      "url": "https://github.com/nagisanzenin/ReverseBench",
+      "author": "irthomasthomas",
+      "points": 41,
+      "comments": 20,
+      "published_at": "2026-12-14T12:19:50+00:00"
+    },
+    {
+      "id": "881989",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "author": "adamisnotroman",
+      "points": 41,
+      "comments": 16,
+      "published_at": "2026-12-14T13:59:18+00:00"
+    },
+    {
+      "id": "882489",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "author": "nwienert",
+      "points": 41,
+      "comments": 3,
+      "published_at": "2026-12-14T18:45:56+00:00"
+    },
+    {
+      "id": "882371",
+      "title": "No Home.",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "author": "mikhael",
+      "points": 40,
+      "comments": 4,
+      "published_at": "2026-12-14T18:15:13+00:00"
+    },
+    {
+      "id": "882173",
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "author": "surprisetalk",
+      "points": 37,
+      "comments": 19,
+      "published_at": "2026-12-14T15:00:08+00:00"
+    },
+    {
+      "id": "882221",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "author": "rbanffy",
+      "points": 36,
+      "comments": 18,
+      "published_at": "2026-12-14T16:41:25+00:00"
+    },
+    {
+      "id": "882222",
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "author": "gmays",
+      "points": 36,
+      "comments": 12,
+      "published_at": "2026-12-14T16:45:03+00:00"
+    },
+    {
+      "id": "882456",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "author": "ilamont",
+      "points": 36,
+      "comments": 57,
+      "published_at": "2026-12-14T18:25:33+00:00"
+    },
+    {
+      "id": "881803",
+      "title": "Falsehoods programmers believe about fonts (2018)",
+      "url": "https://github.com/RoelN/Font-Falsehoods",
+      "author": "robin_reala",
+      "points": 35,
+      "comments": 31,
+      "published_at": "2026-12-14T13:47:14+00:00"
+    },
+    {
+      "id": "880055",
+      "title": "Bloomberg: The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faithful-losing-religion-cashing-140000026.html",
+      "author": "MilnerRoute",
+      "points": 32,
+      "comments": 24,
+      "published_at": "2026-12-14T03:14:37+00:00"
+    },
+    {
+      "id": "880955",
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "url": "https://github.com/JustDashboard/Just-Dashboard",
+      "author": "Wayy10",
+      "points": 32,
+      "comments": 11,
+      "published_at": "2026-12-14T04:45:40+00:00"
+    },
+    {
+      "id": "881988",
+      "title": "AI Wealth Is Transforming Philanthropy",
+      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "author": "FinnLobsien",
+      "points": 31,
+      "comments": 44,
+      "published_at": "2026-12-14T13:32:39+00:00"
+    },
+    {
+      "id": "882106",
+      "title": "Why birth rates are falling",
+      "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+      "author": "mooreds",
+      "points": 31,
+      "comments": 80,
+      "published_at": "2026-12-14T16:33:46+00:00"
+    },
+    {
+      "id": "882298",
+      "title": "Selected design of future euro banknotes",
+      "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "author": "vrganj",
+      "points": 30,
+      "comments": 18,
+      "published_at": "2026-12-14T16:57:57+00:00"
+    },
+    {
+      "id": "882348",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "author": "bbodi",
+      "points": 30,
+      "comments": 47,
+      "published_at": "2026-12-14T15:18:16+00:00"
+    },
+    {
+      "id": "882803",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "author": "steveklabnik",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-14T19:25:33+00:00"
+    },
+    {
+      "id": "881492",
+      "title": "AI Is Not Intelligent",
+      "url": "https://firstthings.com/ai-is-not-intelligent/",
+      "author": "danielam",
+      "points": 29,
+      "comments": 68,
+      "published_at": "2026-12-14T12:19:32+00:00"
+    },
+    {
+      "id": "882105",
+      "title": "What I found inside Vectorworks, Archicad and AutoCAD files",
+      "url": "https://github.com/rodeobuild/rodeo",
+      "author": "callydev",
+      "points": 29,
+      "comments": 1,
+      "published_at": "2026-12-14T16:02:56+00:00"
+    },
+    {
+      "id": "882454",
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "author": "notfried",
+      "points": 29,
+      "comments": 5,
+      "published_at": "2026-12-14T17:23:32+00:00"
+    },
+    {
+      "id": "882174",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "author": "4architmehta",
+      "points": 28,
+      "comments": 11,
+      "published_at": "2026-12-14T15:50:47+00:00"
+    },
+    {
+      "id": "882516",
+      "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+      "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
+      "author": "mobiusenginejob",
+      "points": 27,
+      "comments": 22,
+      "published_at": "2026-12-14T18:43:02+00:00"
+    },
+    {
+      "id": "882042",
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "author": "magoghm",
+      "points": 26,
+      "comments": 11,
+      "published_at": "2026-12-14T15:39:14+00:00"
+    },
+    {
+      "id": "882172",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "author": "gnawbit",
+      "points": 26,
+      "comments": 1,
+      "published_at": "2026-12-14T14:10:09+00:00"
+    },
+    {
+      "id": "882612",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "author": "MrLokans",
+      "points": 26,
+      "comments": 9,
+      "published_at": "2026-12-14T19:14:50+00:00"
+    },
+    {
+      "id": "882040",
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "author": "torutofu",
+      "points": 24,
+      "comments": 11,
+      "published_at": "2026-12-14T14:00:42+00:00"
+    },
+    {
+      "id": "881032",
+      "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+      "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+      "author": "berkeleyjunk",
+      "points": 23,
+      "comments": 2,
+      "published_at": "2026-12-14T03:53:43+00:00"
+    },
+    {
+      "id": "882805",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "author": "LelouBil",
+      "points": 23,
+      "comments": 3,
+      "published_at": "2026-12-14T21:12:33+00:00"
+    },
+    {
+      "id": "882104",
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "author": "mkeeter",
+      "points": 22,
+      "comments": 0,
+      "published_at": "2026-12-14T14:47:50+00:00"
+    },
+    {
+      "id": "882369",
+      "title": "Europe, China Hit Major EV Milestones",
+      "url": "https://e360.yale.edu/digest/europe-china-evs",
+      "author": "speckx",
+      "points": 22,
+      "comments": 0,
+      "published_at": "2026-12-14T16:21:41+00:00"
+    },
+    {
+      "id": "882804",
+      "title": "Show HN: SVG that boots Linux",
+      "url": "https://svglinux.pages.dev",
+      "author": "adtac",
+      "points": 22,
+      "comments": 10,
+      "published_at": "2026-12-14T20:42:31+00:00"
+    },
+    {
+      "id": "881672",
+      "title": "Companies got workers to use AI. Now they're wondering where the return is",
+      "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+      "author": "odig",
+      "points": 21,
+      "comments": 5,
+      "published_at": "2026-12-14T02:02:03+00:00"
+    },
+    {
+      "id": "882219",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+      "author": "geox",
+      "points": 21,
+      "comments": 7,
+      "published_at": "2026-12-14T15:29:52+00:00"
+    },
+    {
+      "id": "882263",
+      "title": "Yup, it's DNS. Azure DNS experiencing issues",
+      "url": "https://azure.status.microsoft/en-gb/status",
+      "author": "spawnthink",
+      "points": 21,
+      "comments": 2,
+      "published_at": "2026-12-14T14:59:43+00:00"
+    },
+    {
+      "id": "882506",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "author": "MadrasThorn",
+      "points": 21,
+      "comments": 0,
+      "published_at": "2026-12-14T16:25:42+00:00"
+    },
+    {
+      "id": "882745",
+      "title": "Apple Is Delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "author": "sanderhovden",
+      "points": 21,
+      "comments": 1,
+      "published_at": "2026-12-14T19:12:57+00:00"
+    },
+    {
+      "id": "880251",
+      "title": "AI boom drives record rise in computer prices",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "author": "hannakrause",
+      "points": 20,
+      "comments": 17,
+      "published_at": "2026-12-14T01:14:40+00:00"
+    },
+    {
+      "id": "881266",
+      "title": "MIT professors envision a new university to address engineer shortage",
+      "url": "https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57",
+      "author": "Anechoic",
+      "points": 20,
+      "comments": 12,
+      "published_at": "2026-12-14T03:58:33+00:00"
+    },
+    {
+      "id": "882455",
+      "title": "New version of Monica, the personal CRM",
+      "url": "https://www.monicahq.com/en/blog/open-to-everyone/",
+      "author": "robinhood",
+      "points": 20,
+      "comments": 13,
+      "published_at": "2026-12-14T18:01:20+00:00"
+    },
+    {
+      "id": "882802",
+      "title": "甲骨文公司首席财务官表示，将在 10-Q 文件中披露 157 亿美元的供应商融资协议。",
+      "url": "https://t.me/Financial_Express/3699573",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:28:22+00:00"
+    },
+    {
+      "id": "882808",
+      "title": "马斯克旗下 SpaceX 因 AI 生成儿童性虐待图像面临大规模诉讼。",
+      "url": "https://t.me/Financial_Express/3699574",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:29:42+00:00"
+    },
+    {
+      "id": "882809",
+      "title": "巴菲特为家人和员工留下遗产",
+      "url": "https://t.me/Financial_Express/3699575",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:31:42+00:00"
+    },
+    {
+      "id": "882810",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699576",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:32:42+00:00"
+    },
+    {
+      "id": "882822",
+      "title": "Goldman Sachs Cuts Growth Forecast Just Over a Month After Releasing 2027 Outlook: Risks of Cooling AI Investment Emerge, Recession Probability Raised to 20%",
+      "url": "https://longbridge.cn/news/308721398",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:28:02+00:00"
+    },
+    {
+      "id": "882823",
+      "title": "Hong Kong Stocks' ADRs Generally Decline",
+      "url": "https://longbridge.cn/news/308721616",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:30:01+00:00"
+    },
+    {
+      "id": "882824",
+      "title": "澳洲联储助理主席肯特",
+      "url": "https://t.me/Financial_Express/3699577",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:33:42+00:00"
+    },
+    {
+      "id": "882825",
+      "title": "甲骨文公司首席财务官",
+      "url": "https://t.me/Financial_Express/3699578",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:33:42+00:00"
+    },
+    {
+      "id": "882826",
+      "title": "澳洲联储助理主席肯特",
+      "url": "https://t.me/Financial_Express/3699579",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:34:02+00:00"
+    },
+    {
+      "id": "882827",
+      "title": "甲骨文首席财务官表示，对向 OpenAI 提供算力有信心。",
+      "url": "https://t.me/Financial_Express/3699580",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:34:02+00:00"
+    },
+    {
+      "id": "882828",
+      "title": "比特币跌破 46000 美元，日内跌 4.03%。",
+      "url": "https://t.me/Financial_Express/3699581",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:34:42+00:00"
+    },
+    {
+      "id": "882829",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699582",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:35:02+00:00"
+    },
+    {
+      "id": "882830",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699583",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:35:02+00:00"
+    },
+    {
+      "id": "882831",
+      "title": "甲骨文(ORCL.N)CFO",
+      "url": "https://t.me/Financial_Express/3699584",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:35:42+00:00"
+    },
+    {
+      "id": "882832",
+      "title": "Meta 首席 AI 官 Alexandr Wang",
+      "url": "https://t.me/Financial_Express/3699585",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:36:42+00:00"
+    },
+    {
+      "id": "882833",
+      "title": "美国截获伊朗无人机，该无人机当时正瞄准科威特境内的美军。",
+      "url": "https://t.me/Financial_Express/3699586",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:37:02+00:00"
+    },
+    {
+      "id": "882834",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699587",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:40:42+00:00"
+    },
+    {
+      "id": "882835",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699588",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:40:42+00:00"
+    },
+    {
+      "id": "882836",
+      "title": "澳洲联储出售 36 吨黄金，以维持黄金在外汇储备中的占比",
+      "url": "https://t.me/Financial_Express/3699589",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:41:02+00:00"
+    },
+    {
+      "id": "882837",
+      "title": "澳大利亚央行官员肯特",
+      "url": "https://t.me/Financial_Express/3699590",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:41:02+00:00"
+    },
+    {
+      "id": "882838",
+      "title": "国际货币基金组织批准与亚美尼亚的韧性与可持续性基金协议，金额为 2.58 亿美元。",
+      "url": "https://t.me/Financial_Express/3699591",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:41:03+00:00"
+    },
+    {
+      "id": "882839",
+      "title": "甲骨文首席财务官",
+      "url": "https://t.me/Financial_Express/3699592",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:41:22+00:00"
+    },
+    {
+      "id": "882840",
+      "title": "习近平会见法国总统马克龙",
+      "url": "https://t.me/Financial_Express/3699593",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:41:42+00:00"
+    },
+    {
+      "id": "882841",
+      "title": "习近平会见法国总统马克龙",
+      "url": "https://t.me/Financial_Express/3699594",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:42:02+00:00"
+    },
+    {
+      "id": "882842",
+      "title": "墨西哥冻结与两名州长相关的账户。",
+      "url": "https://t.me/Financial_Express/3699595",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-14T22:42:22+00:00"
+    }
+  ]
+}

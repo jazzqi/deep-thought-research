@@ -1,0 +1,23 @@
+- 当前政策基准（联邦基金目标区间 4.00–4.25%，2026-12-09 生效）: query_fomc(lookback_days=120,lookahead_days=365) = 2026-12-09 FOMC利率决议 target_range 4.00–4.25% vote 12-0 SEP median 4.1
+- 上次两次会议决议（2026-09-16 3.75–4.00% 12-0；2026-10-28 3.75–4.00% 10-2 Cook/Hammack prefer raise）: query_fomc(lookback_days=120,lookahead_days=365) = meetings 2026-09/10/12
+- 下一次FOMC会议: query_fomc() = 2027-01-26~27 FOMC会议（January 2027），无决议信息
+- FOMC成员立场/委员会综合/转边: query_fomc_members(include_presidents=true,include_statements=false) = committee composite_recent 0.3805 (vote 0.1917/speech 0.4173,n=1)；stance_changes_30d 含 Waller dove->hawk(2026-11-16,high), Warsh hawk->neutral(2026-12-03,medium) 等
+- FOMC成员名单/票委轮值: ReadThemeDocsTool(themes/fed/FOMC_MEMBERS.md) = 2026票委12人、2027-2029轮换表
+- 市场定价（Polymarket 2027-01-26）: query_fomc_market(days=30) = hike_25 62.10% hold 35.27% cut_25 0.84% cut_50 0.65% hike_50 1.14% expected +15.6bp；dissent_0 50.29%（流动性~$4.3k，薄）
+- 市场定价（Polymarket 2027-03-16/2027-04-27）: query_fomc_market(days=30) = Mar hike_25 60.86% hold 35.13% expected +14.7bp；Apr hold 65.34% hike_25 20.45% expected +2.7bp
+- 美国宏观日历（CPI/PCE/非农/失业率/JOLTS/零售/ISM/密歇根）: query_calendar_events(country=US,days=60,lookback_days=30,importance=high,medium) = 11月核心CPI同比 actual 2.9%(2026-12-10)；10月PCE YoY 3.8% core 3.3%(2026-11-25)；11月非农 -6k 失业率4.0% 时薪YoY3.0% MoM0.2%(2026-12-04)；JOLTS 7.739m(2026-12-01)；初请19.3万(2026-12-10周) 续请169.7万(2026-11-28周)；11月零售环比 forecast 0.0 prev 0.2(2026-12-16待公布)；ISM制造业55.4/非制造业55.8(2026-12-01/03)；密歇根初值55.7 1Y通胀预期3.5%(2026-12-04)
+- 美国市场指标快照: query_indicators(country=us,time_range=7d) = 10Y 5.01% 2Y 4.79% 2s10s 0.22% DXY 124.5892 VIX 21.67 HY spread 3.55% corp spread 0.94% fed_funds_rate 3.88%(2026-11-01) fed balance sheet 6.74T(2026-12-02) unemployment 4.0%(2026-11-01)
+- Trump批评Warsh/美联储加息（市场叙事）: query_raw_items(keyword="FOMC OR Powell OR Warsh OR rate hike")[id:872338] = Trump指责Fed加息“扼杀市场”，白宫与央行政策拉扯
+- 美股下跌与加息归因（市场反应）: query_raw_items(...)[id:872334] = 道指跌1586点失守50000，Trump归咎加息，AI融资担忧放大风险资产抛售
+- 美元连涨/加息押注（市场定价语境）: query_raw_items(...)[id:872241] = 美元势创2024年11月以来最长连周上涨，通胀数据强化加息押注
+- Fed路径“追涨杀跌”评论（业界观点）: query_raw_items(...)[id:872419] = 12月会议后Fed路径被市场解读为“追涨杀跌”
+- 财富效应/消费韧性（行为背景）: query_raw_items(...)[id:872345] = 股票占美国家庭财富35%高于房产27%，财富效应支撑消费
+- 日本干预/美联储沟通信号风险（外溢）: query_raw_items(...)[id:872328] = 道富称若美数据强/ Fed鹰派信号或推USDJPY至160中段，日本或用FIMA回购工具干预
+
+- FOMC会议/政策基准/SEP中值/投票: query_fomc(lookback_days=120,lookahead_days=365) = 2026-12-09目标区间4.00–4.25% effective 2026-12-10, vote 12-0, SEP median 4.1%; 2026-10-28 3.75–4.00% 10-2 (Cook/Hammack prefer hike); next 2027-01-26/27
+- FOMC成员立场/转边/scorecard: query_fomc_members / ReadThemeDocsTool(themes/fed/FOMC_MEMBERS.md) = 近30天转边 Waller dove->hawk +1.36 high 2026-11-16; Warsh hawk->neutral -0.36 medium 2026-12-03; Cook neutral->hawk +0.48 medium 2026-11-20; Bowman/Jefferson neutral->hawk medium 2026-11-16; committee recent +0.381 (vote +0.192, speech +0.417, n=1) long-term +0.25
+- 市场定价: query_fomc_market(days=30) = 2027-01-26 hike25 62.096% norm / hold 35.271% / expected +15.6bp (asof 2026-12-10, Polymarket retail); dissent_0 liquidity ~$4.28k (thin)
+- 宏观日历: query_calendar_events(country=US,days=30,lookback_days=14,importance=high,medium) = Core CPI YoY 2026-12-10 actual 2.9% forecast 2.9%; NFP 2026-12-04 actual -6k forecast 90k prev 165k; Unemp 4.0%; AHE m/m 0.2%; Initial claims 2026-12-10 193k; PPI 2026-11-13 6.5%; PCE 2026-11-25 3.8% core 3.3%; Retail sales 2026-12-16 forecast 0.0% pending
+- 宏观指标快照: query_indicators(country=us,category=macro,time_range=30d) = fed_balance_sheet 6,737,773 (2026-12-02, openbb); core_cpi index 339.9 (2026-10-01, 71d stale); cpi_yoy_us 337.476 index (2026-10-01 stale) — stale items not used for current judgment
+- 利率/美元/波动率(沿用稿内已核验值): query_indicators/openbb引用 = 2Y 4.79% / 10Y 5.01% / 2s10s +0.22% (2026-12-04/07), DXY 124.5892 (2026-12-04), VIX 21.67 (per current draft)
+- 政治/市场叙事引用: query_raw_items(keyword="Fed OR FOMC")[id:872338] Trump批评Fed加息; [id:872334] 道指跌1586点; [id:872241] 美元连涨; [id:872419] Fed追涨杀跌叙事; [id:872345] 家庭股票财富占比35%; [id:872172] Trump称加息扼杀市场

@@ -4,8 +4,8 @@ slug: podcast-digest
 status: active
 lead_agent: tech_generalist
 created: 2026-08-16
-updated: 2026-12-05T12:20:54+08:00
-revision: 2026-12-05T12:20:54+08:00
+updated: 2026-12-17T10:21:01+08:00
+revision: 2026-12-17T10:21:01+08:00
 sources: []
 ---
 # 播客/访谈学习文档（Podcast Digest）
@@ -21,10 +21,12 @@ sources: []
 
 ## 最新一期
 
-- [Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy —— All-In Podcast（Chamath Palihapitiya / Jason Calacanis / David Sacks / David Friedberg） · 2026-12-05](./all-in/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buf.md)
+- [Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight —— Andy Jassy / All-In（2026-12-16）](./all-in/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-ama.md)
 
 ## 往期
 
+- [Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight —— Andy Jassy / All-In（2026-12-16）](./all-in/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-ama.md)
+- [Anthropic 进军华盛顿、监管恐慌与开源承压、加息与衰退风险 —— All-In Podcast（Chamath Palihapitiya / Jason Calacanis / David Sacks / David Friedberg）· 2026-12-12](./all-in/anthropic-captures-washington-regulatory-panic-open-source-t.md)
 - [Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy —— All-In Podcast（Chamath Palihapitiya / Jason Calacanis / David Sacks / David Friedberg） · 2026-12-05](./all-in/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buf.md)
 - [What's Still Valuable When Intelligence Is Free —— ILTB Podcast · 2026-10-27](./iltb/whats-still-valuable-when-intelligence-is-free.md)
 - [WHOOP CEO Will Ahmed：500 亿小时健康数据、400 万会员数据护城河与 FDA 之战 —— Will Ahmed（WHOOP CEO）· All In · 2026-10-29](./all-in/whoop-ceo-will-ahmed-50b-hours-of-health-data-a-4-million-me.md)

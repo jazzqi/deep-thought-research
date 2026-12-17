@@ -1,0 +1,21 @@
+actions:
+- confidence: 0.78
+  priority: P1
+  summary: 核验2026-12-10美国11月CPI完整发布（总体/核心同比与环比、服务分项）及市场反应，判断是否推翻“1月暂停/评估”基线
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-11'
+- confidence: 0.72
+  priority: P2
+  recurrence: weekly
+  summary: 每周跟踪初请/续请失业金、非农修正与核心PCE环比，评估就业降温是否触发Fed反应函数从抗通胀转向平衡
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.64
+  priority: P2
+  summary: 若Polymarket 1月加息概率维持>60%但CPI/PCE未再超预期，提示前端利率与美元的拥挤再定价风险
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: alert

@@ -1,0 +1,69 @@
+- HN 窗口条目（2026-12-14T00:00:00Z~2026-12-15T00:00:00Z, source=hackernews, limit=100）: query_raw_items(source='hackernews', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z', limit=100) = 77 items returned
+- [id:881268] GitHub Sponsors 未付款问题: query_raw_items(...)[id:881268] = 1505pts/234c (meta) / HN page 1648pts/258c; full_text fetched via fetch_url(https://tadhglewis.dev/github-sponsors-not-paid/) = 作者称2025年A$750被扣131天，追踪13人共A$5,553未付/迟付，GitHub ToS承诺60天付款
+- [id:881356] DeepSeek V4.1 Flash 1214: query_raw_items(...)[id:881356] = 1610pts/703c (meta) / HN 1822pts/790c; fetch_url(https://api-docs.deepseek.com/zh-cn/updates/) = 2026-12-14更新，Terminal Bench 4.1 61.1、SWE-sweep 13.1、OSWorld V2.1 83.3*等，强化Agent/Computer Use
+- [id:882457] OpenAI Skydive: query_raw_items(...)[id:882457] = 325pts/278c (meta) / HN 946pts/896c; fetch_url(https://openai.com/index/meet-skydive/) = 2026-12-14发布，macOS桌面ChatGPT可语音/文本控制电脑，Pro/Business Premium逐步开放
+- [id:879162] 青少年对AI内容兴趣下降: query_raw_items(...)[id:879162] = 563pts/783c (meta) / HN 566pts/786c; fetch_url(kidscreen.com) = 403未能抓取正文，仅依据HN条目与评论页摘要
+- [id:881846] Ask HN AI焦虑: query_raw_items(...)[id:881846] = 472pts/597c / HN 499pts/627c; fetch_url(https://news.ycombinator.com/item?id=50890747) = 讨论帖正文与评论摘录
+- [id:881199] Antigravity CLI 287GB日志重写: query_raw_items(...)[id:881199] = 413pts/176c / HN 480pts/203c; fetch_url(https://github.com/google-antigravity/antigravity-cli/issues/1641) = issue报告~3.5h写入287GB、25MB日志被每秒全量重写
+- [id:882703] keytremor MacBook按键侧信道: query_raw_items(...)[id:882703] = 67pts/19c; fetch_url(https://github.com/ds-kimi/keytremor) = README称加速度计+陀螺仪800Hz读取按键振动，已知按键时机字符恢复87.9%，仅传感器39%，无权限提示
+- [id:882264] Kryptos Logic为Predator提供代码: query_raw_items(...)[id:882264] = 90pts/7c; fetch_url(https://www.lighthousereports.com/investigation/hidden-exploits/) = Lighthouse Reports调查称Kryptos Logic提供Intellexa Predator间谍软件代码
+- [id:882803] Oxide技术评审RFD 801: query_raw_items(...)[id:882803] = 73pts/16c; fetch_url(https://rfd.shared.oxide.computer/rfd/0801) = 强调artifact审查与责任/协作价值
+- [id:882042] 重新计算WebAssembly使用方式: query_raw_items(...)[id:882042] = 101pts/47c; fetch_url(https://sarah.dev/blog/recalculating-how-we-use-webassembly/) = 主张AI降低WASM工具链摩擦，强调可移植沙箱与冷启动优势
+- [id:882104] Koch Snowflake O(N)隐式表示: query_raw_items(...)[id:882104] = 62pts/2c; fetch_url(https://www.mattkeeter.com/blog/2026-11-23-snowflake/) = 用域重复构造线性复杂度隐式分形函数
+- [id:878944] Dropbear SSH timing leak CVE: query_raw_items(...)[id:878944] = 323pts/111c; NVD详情页fetch未返回有效内容（返回首页），仅依据HN标题/条目
+- [id:881619] HashiCorp HCP Terraform仍宕机: query_raw_items(...)[id:881619] = 480pts/308c; fetch_url(https://status.hashicorp.com) = 状态页显示HCP Terraform未授权访问后恢复中等问题
+- [id:881908] Microsoft 365服务降级: query_raw_items(...)[id:881908] = 234pts/97c (HN条目)
+- [id:879833] Meta产品宕机: query_raw_items(...)[id:879833] = 75pts/1c (HN条目)
+
+- DeepSeek-V4.1-Flash-1214 更新（联合训练/基准/agent能力）: fetch_url(https://api-docs.deepseek.com/zh-cn/updates/) = 2026-12-14 更新；Nvidia GPU+昇腾950DT联合训练；Terminal Bench 4.1 61.1、OSWorld V2.1 83.3*、SWE-sweep 13.1；并行工具调用缩短端到端耗时；强化Computer Use；API仍用 deepseek-flash
+- OpenAI Skydive 产品发布: fetch_url(https://openai.com/index/meet-skydive/) = 2026-12-14 发布；ChatGPT桌面macOS；语音/文本控制电脑，宣称比既有computer use快10x+；Pro/Business Premium分批开放；有用量限制
+- GitHub Sponsors 延迟/未付款问题: fetch_url(https://tadhglewis.dev/github-sponsors-not-paid/) = 作者称2025年A$750被扣留131天；列举多起公开讨论累计A$5,553+未付/晚付；指控手动审核/手动打款bug未修
+- Google Antigravity CLI 日志重写bug: fetch_url(https://github.com/google-antigravity/antigravity-cli/issues/1641) = issue报告后台任务日志每秒全量重写；~3.5h写287GB对应25MB日志；附进程IO与采样证据
+- WASM 使用再评估（组件模型/冷启动/安全边界）: fetch_url(https://sarah.dev/blog/recalculating-how-we-use-webassembly/) = 2026-12-12文；举Fermyon/Spin冷启动约0.5ms；提Wasm 3.0/WASI 0.3；引用USENIX 2022线性内存仍可内存破坏
+- 算法工资实验扰动护理劳动力: fetch_url(https://ainowinstitute.org/publications/research/same-gig-different-pay) = 2026-12-14发布；103人参与审计；88%班次出现同班次不同工资；最高观察到48个唯一工资；反向拍卖最低报价比最高低27.59%
+- keytremor 侧信道项目: fetch_url(https://github.com/ds-kimi/keytremor) = README称Apple Silicon MacBook运动传感器800Hz可被无权限读取；模型在已知按键时间条件下字符恢复87.9%、仅传感器39%、首猜68%；需3-15分钟用户打字数据
+- grad 开源后训练栈: fetch_url(https://github.com/gradiated/grad) = README称面向任务专用小模型后训练/评估/部署；支持本地/K8s/托管；示例用Qwen3.5-0.8B SFT
+- Radio Ga Ga 概念设备: fetch_url(https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/) = Harvard GSD团队设计；实体旋钮+e-ink+Raspberry Pi 5；NFC token配对；强调共享家居AI音频界面
+- HN评论（DeepSeek）: fetch_url(https://news.ycombinator.com/item?id=50889013) = 评论提到DeepSeek缓存命中与Claude Code断点缓存不匹配、建议Pi/dsh提升命中率
+- HN评论（Skydive）: fetch_url(https://news.ycombinator.com/item?id=50895017) = 评论讨论语音控制电脑的可用性与社交/办公场景限制
+- HN评论（GitHub Sponsors）: fetch_url(https://news.ycombinator.com/item?id=50888574) = 评论聚焦延迟付款机会成本与平台应审计自动赔付
+- HN评论（Antigravity）: fetch_url(https://news.ycombinator.com/item?id=50888073) = 评论反映AI编码工具可靠性与开发者审查负担
+- HN评论（AI焦虑）: fetch_url(https://news.ycombinator.com/item?id=50890747) = 高赞评论主张世界会调整、非工程用户不愿维护系统
+- HN评论（算法工资）: fetch_url(https://news.ycombinator.com/item?id=50891230) = 评论对比码头日工/临时工与平台算法定价
+- HN评论（keytremor）: fetch_url(https://news.ycombinator.com/item?id=50896804) = 评论提及(sp)iPhone等加速度计侧信道先例
+- HN条目元数据: query_raw_items(source=hackernews,published_after=2026-12-14T00:00:00Z,published_before=2026-12-15T00:00:00Z,min_points>=20)[id:881356] = DeepSeek-v4.1-Flash-1214 (83pts,10cmt)
+- HN条目元数据: query_raw_items(...)[id:882457] = Meet Skydive (114pts,62cmt)
+- HN条目元数据: query_raw_items(...)[id:881268] = GitHub Sponsors is still not paying... (129pts,3cmt)
+- HN条目元数据: query_raw_items(...)[id:881199] = Google Antigravity CLI 287GB issue (20pts,1cmt)
+- HN条目元数据: query_raw_items(...)[id:882042] = Recalculating How We Use WebAssembly (23pts,5cmt)
+- HN条目元数据: query_raw_items(...)[id:881895] = Algorithmic Wage Experiments Destabilize Nursing (24pts,4cmt)
+- HN条目元数据: query_raw_items(...)[id:882703] = MacBook can feel what you type (20pts,6cmt)
+- HN条目元数据: query_raw_items(...)[id:882299] = Grad post-training stack (20pts,0cmt?)
+- HN条目元数据: query_raw_items(...)[id:881846] = Ask HN: How do you deal with AI anxiety? (27pts,8cmt in raw list; HN page shows 500pts/629cmt)
+- HN条目元数据: query_raw_items(...)[id:881673] = Radio ga ga (22pts,21cmt)
+
+- DeepSeek V4.1-Flash-1214 发布与基准（Terminal Bench 4.1=61.1, OSWorld V2.1=83.3*, SWE-sweep=13.1, THU-ResearchMath=65.7；英伟达GPU+昇腾950DT联合训练；API名/价格不变）：fetch_url(https://api-docs.deepseek.com/zh-cn/updates/) = 2026-12-14 更新日志原文
+- OpenAI Skydive 发布信息（macOS桌面内置；10x faster than existing computer use；Pro/Business Premium首发；额度Pro100=5h/week, Pro500 Default=25h/week, Fastest=2.7h/week）：fetch_url(https://openai.com/index/meet-skydive/) = 2026-12-14 产品页原文
+- Grad 开源后训练栈定位（task-specific small models 100M-27B；trace->SFT；支持Langfuse/Braintrust/PostHog导入；示例Qwen3.5-0.8B ~$0.02；Beta）：fetch_url(https://github.com/gradiated/grad) = README摘录
+- DeepSeek-v4.1-Flash-1214 HN热度/时间：query_raw_items(source='hackernews', keyword='DeepSeek', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z')[id:881356] = ▲1610 💬703 @dares2573 2026-12-14 12:40:17Z
+- Meet Skydive HN热度/时间：query_raw_items(source='hackernews', keyword='Skydive', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z')[id:882457] = ▲325 💬278 @amima 2026-12-14 19:02:44Z
+- Antigravity CLI 287GB日志事故 HN条目：query_raw_items(source='hackernews', keyword='Antigravity', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z')[id:881199] = ▲413 💬176 @paulgdp 2026-12-14 10:40:24Z
+- Grad Show HN条目：query_raw_items(source='hackernews', keyword='Grad', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z')[id:882299] = ▲58 💬7 @james_impliu 2026-12-14 17:25:06Z
+
+- HN窗口(2026-12-14T00:00:00Z~2026-12-15T00:00:00Z, source=hackernews, min_points>=20): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-14T00:00:00Z', limit=50) = 返回50条；Top热度含 DeepSeek-v4.1-Flash-1214 ▲1610/💬703、GitHub Sponsors拖欠 ▲1505/💬234、Ask HN AI anxiety ▲472/💬597 等
+- DeepSeek-v4.1-Flash-1214: query_raw_items(...)[id:881356] = 2026-12-14 12:40:17Z, ▲1610/💬703, https://api-docs.deepseek.com/zh-cn/updates/
+- GitHub Sponsors未付款: query_raw_items(...)[id:881268] = 2026-12-14 11:52:31Z, ▲1505/💬234, https://tadhglewis.dev/github-sponsors-not-paid/
+- Young viewers losing interest in AI-made content: query_raw_items(...)[id:879162] = 2026-12-14 01:37:28Z, ▲563/💬783
+- HashiCorp HCP Terraform down: query_raw_items(...)[id:881619] = 2026-12-14 12:58:59Z, ▲480/💬308
+- Ask HN: How do you deal with AI anxiety?: query_raw_items(...)[id:881846] = 2026-12-14 14:50:12Z, ▲472/💬597
+- Antigravity CLI 287GB日志: query_raw_items(...)[id:881199] = 2026-12-14 10:40:24Z, ▲413/💬176
+- Meet Skydive: query_raw_items(...)[id:882457] = 2026-12-14 19:02:44Z, ▲325/💬278
+- Algorithmic Wage Experiments Destabilize Nursing: query_raw_items(...)[id:881895] = 2026-12-14 15:22:01Z, ▲160/💬170
+- Gemini Agent: query_raw_items(...)[id:882349] = 2026-12-14 17:12:31Z, ▲103/💬72
+- keytremor: query_raw_items(...)[id:882703] = 2026-12-14 20:43:21Z, ▲67/💬19
+- Recalculating How We Use WebAssembly: query_raw_items(...)[id:882042] = 2026-12-14 15:39:14Z, ▲101/💬47
+- Grad post-training stack: query_raw_items(...)[id:882299] = 2026-12-14 17:25:06Z, ▲58/💬7
+- Radio ga ga: query_raw_items(...)[id:881673] = 2026-12-14 12:20:10Z, ▲67/💬46
+- Has the tech industry just gone mad?: query_raw_items(...)[id:881865] = 2026-12-14 13:26:22Z, ▲92/💬117
+- Kryptos Logic/Predator spyware: query_raw_items(...)[id:882264] = 2026-12-14 17:30:31Z, ▲90/💬7
+- Microsoft 365 degradation: query_raw_items(...)[id:881908] = 2026-12-14 15:21:29Z, ▲234/💬97

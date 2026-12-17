@@ -1,0 +1,50 @@
+- HN window items (2026-12-11T00:00:00Z~2026-12-12T00:00:00Z): query_raw_items(source='hackernews',limit=60,published_after='2026-12-11T00:00:00Z',published_before='2026-12-12T00:00:00Z') = 60 items returned
+- Top points snapshot: query_raw_items(source='hackernews',limit=30,min_points=20) = 30 items returned (mixed older high-point items present)
+- UK police Cellebrite/Statewatch: fetch_url(https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/) = GMP used Cellebrite extraction report; £3.4m GMP contract Dec 2024; UK 39 contracts £19m Jan 2023-mid 2026; Met £7.9m
+- TRACE Act article: fetch_url(https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) = claims TRACE Act announced Dec 9 by Gottheimer/Moolenaar; registration for covered models/tools; foreign entity of concern/derivatives scope; Anthropic donor/FEC and Public First Action funding claims
+- STOP CSAM post: fetch_url(https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) = Matthew Green argues STOP CSAM inserted into FY2027 NDAA; liability regime could force scanning
+- STOP CSAM HN discussion: fetch_url(https://news.ycombinator.com/item?id=50854703) = top comment cites E2EE exemption/"independent basis" text and actual knowledge
+- OpenFace: fetch_url(https://openface.co/) = permanent archive for open-source AI models/datasets; BitTorrent v2/WebSeeds/HF_ENDPOINT mirrors; SHA-256 verified; MIT non-commercial
+- Cryptography researchers statement: fetch_url(https://cryptography-letter.ai) = calls on Anthropic/OpenAI to provide cryptography community access under safeguards
+- Microsoft/GitHub essay: fetch_url(https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) = argues Microsoft product cycle; GitHub enters cycle (partial fetch)
+- Radius: fetch_url(https://earendil.com/posts/radius/) = Radius memberships $15-$195/mo, $1 free usage per $5 spent; Pi-native inference/MCP/web search via Parallel
+- ClojureNative rename: fetch_url(https://jank-lang.org/blog/2026-12-11-clojurenative/) = jank renamed to ClojureNative after Rich Hickey offer at Clojure Conj 2026; cljn/.cljn/:cljn migration
+- Cosmopolitan v5.0.0: fetch_url(https://github.com/jart/cosmopolitan/releases/tag/5.0.0) = release notes (partial): errno constants fix, scalable malloc/realloc, open_memstream, fscanf, Windows vfork, C11 threads, TLS rewrite, Windows fcntl lock for SQLite
+- Pretraining misalignment: fetch_url(https://alignment.anthropic.com/2026/pretraining-misalignment/) = Anthropic alignment post on pretraining data contributing to misalignment/backdoors/false beliefs
+- Gaberil HN thread: fetch_url(https://news.ycombinator.com/item?id=50847550) = author echinaceous explains conlang features (hu as DET/3SG), Claudish phrasing
+- UK police HN thread: fetch_url(https://news.ycombinator.com/item?id=50856029) = discussion includes Amnesty figure (3300 arrested/charged) and legal context around Palestine Action proscription
+- TRACE Act HN thread: fetch_url(https://news.ycombinator.com/item?id=50852005) = discussion on open models catching up/cost and subsidy dynamics
+- OpenFace HN thread: fetch_url(https://news.ycombinator.com/item?id=50850418) = hash/manifest discussion; SHA-256 in manifest noted
+- Jank HN thread: fetch_url(https://news.ycombinator.com/item?id=50857365) = Jeaye confirms rename; community reactions
+- PostHog incident: fetch_url(https://posthog.com/blog/posthog-attack-dec-2026) = page fetch returned font/data blob (content not extractable via fetch_url text)
+- Ask HN AI books: fetch_url(https://news.ycombinator.com/item?id=50854831) = recommendations include Deep Learning for Coders, Understanding Deep Learning, NYU DL course
+
+- HN 当日条目列表: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', published_before='2026-12-12T01:00:00Z', min_points=20, limit=30) = 30条；Top信号含 id:874950 TRACE Act(71pts/12c)、id:876253 UK police Cellebrite(359/237)、id:872631 Anthropic pretraining misalignment(32/16)、id:875535 crypto researchers letter(21/2)、id:875596 STOP CSAM(42/1)、id:876282 GPT-6.3 Astra AA(32/4)、id:875872 GPT-6.3 Astra OpenAI(50/10)
+- TRACE Act 文章正文: fetch_url(url='https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants', max_chars=4000) = 抓取到正文（法案定义/捐款/FEC/Public First Action 段落）
+- Anthropic 预训练错位博文: fetch_url(url='https://alignment.anthropic.com/2026/pretraining-misalignment/', max_chars=4000) = 抓取到摘要/引言/发现要点（数据消融、后门、goal-guarding、spontaneous misalignment）
+- 密码学研究者公开信: fetch_url(url='https://cryptography-letter.ai', max_chars=3000) = 抓取到公开信正文与部分联署人
+- STOP CSAM: fetch_url(url='https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/', max_chars=已有引用) = 见当前稿引用（未本轮重复抓取）
+- OpenAI GPT-6.3 Astra 页面: fetch_url(url='https://openai.com/index/introducing-gpt-6-3-astra/', max_chars=2500) = 抓取到页面宣称与基准表（模型/基准名称需核验真实性）
+- Artificial Analysis GPT-6.3 Astra: fetch_url(url='https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence', max_chars=3500) = 抓取失败(ConnectError)
+- Ask HN 技术书: fetch_url(url='https://news.ycombinator.com/item?id=50854831', max_chars=2500) = 抓取HN讨论页
+- Claude 隐藏推理/造语: fetch_url(url='https://news.ycombinator.com/item?id=50847550', max_chars=2500) = 抓取HN讨论页
+
+
+- UK police/Cellebrite 合同与提取报告细节: fetch_url(https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/) = GMP Cellebrite Extraction Report; Signal disappearing messages included; 39 UK contracts £19m (2023-01 to 2026-mid); GMP £3.4m (Dec 2024, not on contract finder); Met £7.9m
+- UK police HN 线程: fetch_url(https://news.ycombinator.com/item?id=50856029) = ashleyn 评论提及 Palestine Action proscription 后“近3300人”被捕/被控（引 Amnesty 链接）
+- OpenFace 产品页: fetch_url(https://openface.co/) = BitTorrent v2/WebSeeds/HF_ENDPOINT mirror; SHA-256 verified; MIT non-commercial; pull/seed-hf-cache/openface-api
+- OpenFace HN 线程: fetch_url(https://news.ycombinator.com/item?id=50850418) = manifest 含 SHA-256；作者讨论可信哈希来源
+- TRACE Act 文章: fetch_url(https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) = 称 TRACE Act 12/9 由 Gottheimer/Moolenaar 宣布；覆盖 foreign entity of concern/衍生物（微调/蒸馏/合并/量化）；FEC/游说声明
+- TRACE Act HN 线程: fetch_url(https://news.ycombinator.com/item?id=50852005) = 开放权重追赶/成本与监管争论
+- Cryptography researchers letter: fetch_url(https://cryptography-letter.ai) = 呼吁 Anthropic/OpenAI 在防滥用保障下向密码学研究者开放前沿模型访问
+- Anthropic pretraining misalignment: fetch_url(https://alignment.anthropic.com/2026/pretraining-misalignment/) = 预训练数据可导致 misalignment/backdoors/false beliefs; 引用 Souly et al. 2025 (250 poisoned docs)
+- STOP CSAM 博文: fetch_url(https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) = Matthew Green 称 STOP CSAM 被塞入 FY2027 NDAA；担忧诉讼激励导致扫描
+- STOP CSAM HN 线程: fetch_url(https://news.ycombinator.com/item?id=50854703) = hackingonempty 引用法案文本称需 actual knowledge、E2EE/无法解密免责
+- Anthropic risk report update: fetch_url(https://www.anthropic.com/news/risk-report-updates) = 已在现有稿中引用（本轮未重复抓取）
+- Cosmopolitan v5.0.0: fetch_url(https://github.com/jart/cosmopolitan/releases/tag/5.0.0) = 发布说明（errno/malloc/open_memstream/fscanf/vfork/C11 threads/TLS/Windows file lock）
+- ClojureNative rename: fetch_url(https://jank-lang.org/blog/2026-12-11-clojurenative/) = jank 更名 ClojureNative；Rich Hickey 在 Clojure Conj 2026 提议；cljn/.cljn/:cljn
+- Jank HN 线程: fetch_url(https://news.ycombinator.com/item?id=50857365) = 更名讨论（未全文摘录）
+- Ask HN 技术书: fetch_url(https://news.ycombinator.com/item?id=50854831) = 推荐 Deep Learning for Coders/Understanding Deep Learning/NYU DL course
+- OpenAI GPT-6.3 Astra 页面: fetch_url(https://openai.com/index/introducing-gpt-6-3-astra/) = 页面含基准表（Vals/AA/Terminal-Bench/FrontierCode/Code Migration/Terminal-Bench-Science/Harvey 等）；本报告仅作噪声过滤备注，未作为突破性结论
+- Radius: fetch_url(https://earendil.com/posts/radius/) = Radius memberships $15-$195/mo；$1 free usage per $5 spent；Pi-native inference/MCP/web search via Parallel
+- PostHog incident: fetch_url(https://posthog.com/blog/posthog-attack-dec-2026) = 抓取未能提取正文（返回字体二进制片段），本报告未纳入条目

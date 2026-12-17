@@ -2,9 +2,21 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-09 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-16 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
+
+- **Fed Governor Waller: A 25-basis-point rate hike in December followed by another 25 basis points in January would be more effective than a single larger hike in December**（2026-12-11 19:16）
+  来源: longbridge / telegram:Financial_Express（同日 10 条已合并） | 正文长度: 514 字 | 立场: 鹰 +0.65
+  片段: …Fed Governor Waller supports a 25-basis-point interest rate hike in December followed by another 25-basis-point increase in January, favoring this gradual appro
+
+- **"Fed Whisperer": Waller Faces Tough Choices Next Year; Further Rate Hikes Could Trigger Stock Market and Credit Risks**（2026-12-10 10:27）
+  来源: longbridge | 正文长度: 656 字
+  片段: …"Fed Whisperer": Waller Faces Tough Choices Next Year; Further Rate Hikes Could Trigger Stock Market and Credit Risks Timiraos pointed out that AI data center i
+
+- **US raises interest rates by 0.25 percentage points; Fed Chair Waller: Inflation remains too high, closely monitoring AI's impact on the financial system**（2026-12-09 23:30）
+  来源: longbridge | 正文长度: 306 字 | 立场: 鹰 +0.70
+  片段: …The U.S. Federal Reserve raised interest rates by 0.25 percentage points. Fed Chair Waller stated that inflation remains too high, signaling continued concern o
 
 - **[External Economy] Fed Governor Waller Suggests a 50-Basis-Point Rate Hike in December; San Francisco Fed President Daly Calls for Cautious and Gradual Increases**（2026-11-19 00:47）
   来源: longbridge（同日 3 条已合并） | 正文长度: 557 字 | 立场: 鹰 +0.87
@@ -14,27 +26,19 @@
   来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 592 字 | 立场: 鹰 +0.83
   片段: …Fed minutes showed FOMC participants favor further hikes and a December increase of more than 25 basis points is possible if inflation disappoints; Fed’s Waller
 
-- **美联储理事沃勒**（2026-11-17 14:10）
-  来源: telegram:Financial_Express | 正文长度: 26 字
-  片段: …美联储理事沃勒：市场仍处于创建新支付系统的早期阶段。
-
-- **The Economic Outlook and Some Thoughts on Labor Market Dynamism**（2026-11-10 04:00）
-  来源: federalreserve.gov / longbridge / telegram:Financial_Express（同日 12 条已合并） | 正文长度: 20378 字 | 立场: 鹰 +0.90
-  片段: …Thank you, Paul, and welcome to Bank of England watchers, who I suspect are watching the Federal Reserve as well. 1 My subject today is the outlook for the U.S.
-
-- **Waller: Strong Economy, Excellent Job Market, Fed’s Focus Remains on Controlling Inflation**（2026-10-28 19:11）
-  来源: longbridge | 正文长度: 870 字 | 立场: 鹰 +0.45
-  片段: …Waller: Strong Economy, Excellent Job Market, Fed’s Focus Remains on Controlling Inflation Federal Reserve Governor Waller stated that the Fed’s discussions in 
-
 ## 杰罗姆·鲍威尔（Jerome H. Powell）
 
 数据缺失（近 45 天无可靠归属的讲话/表态）
 
 ## 凯文·沃什（Kevin Warsh）
 
-- **Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth**（2026-12-09 20:13）
-  来源: longbridge / telegram:Financial_Express（同日 15 条已合并） | 正文长度: 550 字 | 立场: 鹰 +0.62
-  片段: …Fed Chair Warsh Says Inflation Remains Primary Concern Despite Slowing Job Growth Fed Chair Warsh stated that although job growth has slowed, inflation remains 
+- **U.S. Stock Market Cap Evaporates $2.3 Trillion; Trump Blames the Fed: Warsh Lacks Courage to Challenge Colleagues and Lead an Interest Rate Cut**（2026-12-11 00:34）
+  来源: longbridge | 正文长度: 655 字
+  片段: …U.S. equities fell sharply, erasing $2.3 trillion in market capitalization across the three major indices, pressured by CPI data and reports of internal control
+
+- **Fed Raises Rates by 25 Basis Points; Warsh: US Inflation Too High but Economy Strong**（2026-12-09 23:19）
+  来源: longbridge / telegram:Financial_Express / youtube:@fortune（同日 18 条已合并） | 正文长度: 652 字 | 立场: 鹰 +0.62
+  片段: …The U.S. Federal Reserve raised interest rates by 25 basis points, with Chair Warsh citing inflation as "too high" while describing the economy as strong and re
 
 - **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
   来源: longbridge（同日 2 条已合并） | 正文长度: 633 字 | 立场: 鹰 +0.70
@@ -48,11 +52,11 @@
   来源: longbridge | 正文长度: 641 字 | 立场: 鹰 +0.57
   片段: …AI investment is boosting U.S. economic growth while adding inflationary pressure, putting Federal Reserve Chair Warsh between tightening policy and preserving 
 
-- **美联储推演 AI 对经济潜在影响 主席沃什称涵盖多重情景**（2026-11-16 17:35）
-  来源: federalreserve.gov / longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 274 字
-  片段: …美联储主席凯文·沃什表示，美联储工作人员已启动对AI加速普及影响美国经济的多情景推演。三种情景包括：AI提振增长与生产率并带来共享繁荣；经济活动增加但被大规模失业抵消；技术未达预期导致股市下跌和经济放缓。沃什强调这些并非预测，美联储的角色是中性评估这一最大未知因素。
-
 ## 莉萨·库克（Lisa D. Cook）
+
+- **Fed Governor Cook: Inflation Has Broadened to Wider Sectors; At Least Two to Three More Rate Hikes Needed**（2026-12-11 20:10）
+  来源: longbridge / telegram:Financial_Express（同日 13 条已合并） | 正文长度: 776 字 | 立场: 鹰 +0.79
+  片段: …Federal Reserve Governor Lisa Cook stated that inflation has broadened across more sectors, signaling that at least two to three additional interest rate hikes 
 
 - **白宫国家经济委员会主任哈塞特谈美联储理事库克**（2026-11-25 15:16）
   来源: telegram:Financial_Express | 正文长度: 34 字
@@ -90,6 +94,14 @@
 
 ## 米歇尔·鲍曼（Michelle W. Bowman）
 
+- **Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes**（2026-12-16 14:33）
+  来源: longbridge / telegram:Financial_Express（同日 14 条已合并） | 正文长度: 768 字 | 立场: 鹰 +0.52
+  片段: …Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes Federal Reserve Governor Bowman stated that she supp
+
+- **美联储理事鲍曼**（2026-12-14 21:00）
+  来源: telegram:Financial_Express | 正文长度: 37 字
+  片段: …美联储理事鲍曼：美联储正在制定一项提案，以更新固定美元资产银行的监管门槛。
+
 - **美联储理事鲍曼**（2026-12-01 15:54）
   来源: telegram:Financial_Express | 正文长度: 27 字
   片段: …美联储理事鲍曼：预计将在年底前敲定巴塞尔银行资本规则。
@@ -101,10 +113,6 @@
 - **Fed's Bowman Assessment: Inflation is Widening, Another Rate Hike Possible This Year; US Stocks May See Sharp Correction Due to AI!**（2026-11-11 00:05）
   来源: longbridge | 正文长度: 598 字 | 立场: 鹰 +0.85
   片段: …Fed's Bowman Assessment: Inflation is Widening, Another Rate Hike Possible This Year; US Stocks May See Sharp Correction Due to AI! Federal Reserve Vice Chair B
-
-- **The U.S. Economy and Considerations for Monetary Policy**（2026-11-10 15:30）
-  来源: federalreserve.gov / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 21387 字 | 立场: 鹰 +0.60
-  片段: …Fed’s Bowman supported holding the federal funds target range at 3.75%–4% at the recent FOMC meeting, citing persistent and broadening inflation and the need to
 
 ## 菲利普·杰斐逊（Philip N. Jefferson）
 
@@ -136,6 +144,14 @@
 
 ## 约翰·威廉姆斯（John C. Williams）
 
+- **[US Rate Hikes] Fed's Williams: Further Rate Hikes May Be Needed Next Year**（2026-12-16 00:18）
+  来源: longbridge | 正文长度: 518 字 | 立场: 鹰 +0.71
+  片段: …New York Fed President John Williams signaled that further U.S. interest rate hikes may be needed next year, citing persistent inflation, a strengthening econom
+
+- **Fed's Williams: Further Policy Tightening Needed to Curb Inflation**（2026-12-15 18:22）
+  来源: longbridge / telegram:Financial_Express（同日 24 条已合并） | 正文长度: 459 字 | 立场: 鹰 +0.68
+  片段: …Fed's Williams: Further Policy Tightening Needed to Curb Inflation The Federal Reserve's Williams stated that the U.S. central bank needs to raise interest rate
+
 - **Fed's Williams Says Consecutive Rate Hikes Not Ruled Out If Needed**（2026-12-07 07:47）
   来源: longbridge | 正文长度: 359 字 | 立场: 鹰 +0.52
   片段: …Fed official Williams stated that consecutive interest rate hikes remain possible if economic conditions warrant, signaling a potentially more aggressive tighte
@@ -147,14 +163,6 @@
 - **美联储威廉姆斯表示，高通胀正被证明具有持续性。**（2026-11-23 21:01）
   来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 23 字 | 立场: 鹰 +0.47
   片段: …美联储官员威廉姆斯表示，高通胀正被证明具有持续性。这一表态凸显了物价压力的顽固性，可能加剧市场对美联储维持紧缩货币政策及利率路径的预期。
-
-- **美联储威廉姆斯在纽约联储活动上讲话。**（2026-11-18 19:37）
-  来源: telegram:Financial_Express（同日 2 条已合并） | 正文长度: 18 字
-  片段: …美联储威廉姆斯在纽约联储活动上发表讲话。现有内容未披露其具体政策立场、经济数据或市场相关表态，因此暂无可用于投资判断的实质性事实。
-
-- **New York Fed President Williams Opposes Aggressive Interest Rate Hikes but Emphasizes Need for Further Monetary Tightening**（2026-11-17 22:22）
-  来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 563 字 | 立场: 鹰 +0.46
-  片段: …New York Fed President Williams opposes aggressive interest rate hikes but says further monetary tightening is needed because the U.S. economy remains strong an
 
 ## 安娜·保尔森（Anna Paulson）
 
@@ -198,6 +206,18 @@
 
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
+- **美联储巴尔金警告美国经济面临网络风险**（2026-12-15 10:13）
+  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 131 字
+  片段: …美联储巴尔金警告美国经济面临网络风险 "我就是不太确信我们已经建立起足够的韧性去承受一次技术性中断，" 里士满联储行长汤姆・巴尔金（Tom Barkin）在接受采访时表示。巴尔金称，他正 "力推在美联储以及美联储监管的银行中，对网络防御和恢复保持非常强的警惕"。
+
+- **Fed's Barkin Warns of Potential Inflation Resurgence in Q1 Next Year**（2026-12-12 13:23）
+  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 438 字 | 立场: 鹰 +0.53
+  片段: …Richmond Fed President Thomas Barkin cautioned that inflation could resurface in Q1 2025 as widespread cost pressures lead companies to attempt price hikes. He 
+
+- **Fed's Barkin: Favors Gradual Rate Hikes; Market Performance Insufficient to Reverse Previous Hike Decision**（2026-12-11 17:14）
+  来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 792 字 | 立场: 鹰 +0.56
+  片段: …Richmond Fed President Barkin signaled support for a gradual approach to further rate hikes, citing widespread business cost pressures that are expected to be p
+
 - **Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Runaway Inflation"**（2026-11-09 22:23）
   来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 716 字 | 立场: 鹰 +0.61
   片段: …Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Ru
@@ -206,15 +226,15 @@
   来源: longbridge（同日 2 条已合并） | 正文长度: 424 字 | 立场: 鹰 +0.85
   片段: …Fed's Barkin: I Believe Gradual Rate Hikes Are Reasonable In his latest remarks, the Federal Reserve's Barkin stated, "Demand in the economy is robust, although
 
-- **美联储传声筒转发巴尔金讲话**（2026-10-30 14:16）
-  来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 192 字 | 立场: 鸽 +0.09
-  片段: …美联储传声筒转发巴尔金讲话 里士满联储主席汤姆·巴尔金说：“我认为前进的方向非常明确。不过，我想问题是节奏。因此，我们在九月会议上表示，我们发出了渐进式方法的信号。我认为，当你没有太落后于形势时，渐进式方法是有意义的，因为你希望有时间学习，既从经济环境，也从外部环境。因此，自那时以来，我们没有看到太多变化。我认为渐进式
-
 ## 谢丽尔·维纳布尔（Cheryl Venable）
 
 数据缺失（近 45 天无可靠归属的讲话/表态）
 
 ## 奥斯坦·古尔斯比（Austan D. Goolsbee）
+
+- **Goolsbee: Supports Rate Hikes as Inflation May Be Moving in the Wrong Direction**（2026-12-11 14:49）
+  来源: longbridge / telegram:Financial_Express（同日 12 条已合并） | 正文长度: 554 字 | 立场: 鹰 +0.71
+  片段: …Federal Reserve official Goolsbee voiced support for interest rate hikes, citing robust U.S. economic growth and a stable labor market but persistent inflation 
 
 - **[External Economy] Fed's Goolsbee: Inflation has been worryingly high for several consecutive months; does not rule out larger interest rate hikes**（2026-11-20 06:37）
   来源: longbridge | 正文长度: 615 字 | 立场: 鹰 +0.74
@@ -232,11 +252,11 @@
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 214 字 | 立场: 鹰 +0.49
   片段: …Fed's Goolsbee: Inflation has been well-above target AI investment looks like a form of stimulusWorth being 'sober minded' about inflation an Fed responseThe ma
 
-- **Fed's Goolsbee Calls Inflation Report 'Almost Alarming' as Central Bank Weighs Further Rate Hikes**（2026-11-11 14:27）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 424 字 | 立场: 鹰 +0.69
-  片段: …Fed's Goolsbee Calls Inflation Report 'Almost Alarming' as Central Bank Weighs Further Rate Hikes Chicago Fed President Goolsbee described the latest inflation 
-
 ## 阿尔贝托·穆萨莱姆（Alberto G. Musalem）
+
+- **美联储穆萨莱姆呼吁继续加息至 2027 年春季**（2026-12-14 13:38）
+  来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 253 字 | 立场: 鹰 +0.81
+  片段: …美联储穆萨莱姆呼吁继续加息至 2027 年春季 金十数据 12 月 14 日讯，美联储官员穆萨莱姆表示，美联储仍需进一步加息数次，以推动通胀率在 2028 年上半年回落至接近 2%的水平。穆萨莱姆表示，目前核心通胀率接近 3.5%，且通胀压力广泛存在，与此同时，美国经济依然强劲，劳动力市场保持供需平衡。他认为，目前金融
 
 - **Fed's Musalem: May Need "Several" Rate Hikes Before Spring**（2026-11-17 12:35）
   来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 447 字 | 立场: 鹰 +0.94
@@ -246,11 +266,11 @@
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 28 字
   片段: …美联储穆萨莱姆：美联储良好的沟通有助于政策传导更加顺畅。
 
-- **美联储穆萨莱姆：很快有必要再次加息**（2026-10-30 16:57）
-  来源: longbridge / telegram:Financial_Express（同日 4 条已合并） | 正文长度: 186 字 | 立场: 鹰 +0.83
-  片段: …美联储穆萨莱姆：很快有必要再次加息 金十数据 10 月 31 日讯，圣路易斯联储主席穆萨莱姆在影子公开市场委员会会议前发表有关美国经济和货币政策的讲话，他表示：“我认为有必要进一步收紧货币政策，而且很快就需要采取行动。”穆萨莱姆认为，美国通胀水平仍然过高，如果美联储不进一步加息，通胀风险仍偏向上行。与此同时，美国整体经
-
 ## 尼尔·卡什卡利（Neel Kashkari）
+
+- **Fed's Kashkari Reiterates Inflation Remains Too High; Central Bank to Fulfill Its Duty to Curb Inflation**（2026-12-13 17:33）
+  来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 665 字 | 立场: 鹰 +0.50
+  片段: …Minneapolis Fed President Neel Kashkari reiterated the Federal Reserve's commitment to curbing inflation, which remains above its 2% target for nearly six years
 
 - **美联储卡什卡利**（2026-11-18 21:18）
   来源: telegram:Financial_Express | 正文长度: 21 字 | 立场: 鹰 +0.50
@@ -283,14 +303,6 @@
 - **美联储洛根：美联储至少还需加息两次 每次 25 个基点**（2026-11-10 15:53）
   来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 257 字 | 立场: 鹰 +0.87
   片段: …美联储洛根：美联储至少还需加息两次 每次 25 个基点 金十数据 11 月 10 日讯，美联储洛根最新发表讲话：“过度通胀是不可接受的。今年冬季美联储可能以比迄今为止更快的速度加息。明显美联储至少还需加息两次，每次 25 个基点。再加息两次后，暂停并评估可能需要采取的进一步行动是合理的。目前美联储政策利率至少比适度限制
-
-- **Federal Reserve Officials Turn Hawkish in Succession: Logan Forecasts at Least Two More Rate Hikes, Musalem Urges Swift Action**（2026-10-31 00:06）
-  来源: longbridge | 正文长度: 666 字 | 立场: 鹰 +0.90
-  片段: …Federal Reserve Officials Turn Hawkish in Succession: Logan Forecasts at Least Two More Rate Hikes, Musalem Urges Swift Action Following the Federal Reserve's d
-
-- **美联储洛根：美联储至少还需加息两次、累计 50 个基点**（2026-10-30 17:42）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 493 字 | 立场: 鹰 +0.90
-  片段: …美联储洛根：美联储至少还需加息两次、累计 50 个基点 金十数据 10 月 31 日讯，达拉斯联储主席洛根周五表示，当前经济前景下，美联储至少还需要两次各 25 个基点的加息，使政策利率累计提高 50 个基点，随后暂停加息并评估经济及金融形势，以决定下一步行动。洛根本周参与美联储 10 比 2 的投票，支持维持联邦基金
 
 ## 玛丽·戴利（Mary C. Daly）
 

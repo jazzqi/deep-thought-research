@@ -1,0 +1,14 @@
+actions:
+- confidence: 0.72
+  priority: P2
+  summary: 验证 OpenAI Skydive 的实际速度/可靠性与权限边界（宣称较现有 computer use 快10x+）
+  target_flow: thesis_propose
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-21'
+- priority: P2
+  recurrence: weekly
+  summary: 跟踪 GitHub Sponsors 少付/延付审计与补偿进展（公开案例与维护者对账透明度）
+  target_flow: monitoring
+  target_flow_params: {}
+  type: monitoring

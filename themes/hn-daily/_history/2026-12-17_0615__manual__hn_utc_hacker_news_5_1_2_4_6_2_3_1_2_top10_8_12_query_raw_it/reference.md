@@ -1,0 +1,74 @@
+# Reference (2026-12-17 hn-daily, window 2026-12-16T00:00:00Z..2026-12-17T00:00:00Z)
+
+- HN candidate set (2026-12-16 UTC window, source=hackernews, min_points>=20): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-16T00:00:00Z', published_before='2026-12-17T00:00:00Z', limit=50) = 50 items returned (top by recency in tool output; includes ids 887643/887609/888355/891067/889703/888161/889631/889984/889321/890085/888417/887720/890439/890725/890966/887990/890723/891207/888264/887606/888470/889540/890638/889539/889827/890089/888743/890944/887864/891199/890932/890662/887594/890801/890722/890899/891109/890931/891277/891141/890247/891066/891065/891290/891140/891003/889700/890813/891227/891180)
+- HN previous window check (2026-12-15 UTC): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-15T00:00:00Z', published_before='2026-12-16T00:00:00Z', limit=50) = 50 items returned (used for context/dedup awareness)
+- RadAI Bench article: fetch_url(https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) = benchmark of 8 AI models on 356 scans (70 paired chest/abdomen CT full-report test); GPT-6.3 Astra 81.4% major error rate (13/70 clean), Claude Fable 5.2 88.6%, GPT-6.2 Astra 90.0%, Gemini 4 Neon 92.9%, NV-Reason-CT 95.7%; checklist AUC up to 0.860 but full-report failures high.
+- Anna's Archive notice: fetch_url(https://annas-archive.gl/) = site states locked out of servers due to apparent enforcement action; team fine but cannot continue operations; donations mostly locked; data mostly backed up by volunteers/companies; PGP key and attestation chain posted.
+- Krebs on AI attack tools: fetch_url(https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) = FBI warning on ARTEX/copycats (CyberStrikeAI, Cairn); tools chain low-level misconfig/vulns/exposed creds; exploit tech debt/peripheral systems; lowers attacker skill/cost barrier.
+- Open Intelligence Foundation letter: fetch_url(https://openintelligence.foundation/protect-open-models/) = petition to Congress defending open/open-weight AI; cites TRACE Act (H.R. 11301) identity requirements concerns, First Amendment precedents (Lamont, Bernstein/Junger, Sorrell, McIntyre).
+- Jay Wamsted classroom phones: fetch_url(https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) = teacher reports "phone hotel" works when teacher also parks own phone; invitation + modeling, not enforcement.
+- Voyage AI ilogs: fetch_url(https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) = ilogs LLM-based lossless compression; co-optimizes model+engine; evaluates on agent logs/Wikipedia; claims pareto improvements over baselines (details in article charts/methods).
+- Unix dynamic linker paper: fetch_url(https://arxiv.org/abs/2612.23815) = arXiv:2612.23815 (15 Dec 2026), Rui Ueyama & Takahiro Shinagawa; proposes small loader/libc interface; reorganized glibc/musl/FreeBSD libc; built loader from scratch.
+- Gemini Titanium blog: fetch_url(https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) = Google DeepMind announced Gemini Titanium for cyber defense; Fairwind Beacon tier; claims 5x more verified Chromium vulns than competing models in class, 140 previously unknown vulns; Wiz Red Agent pentest example.
+- HN comments (Anna's Archive): fetch_url(https://news.ycombinator.com/item?id=50924202) = discussion highlights torrent categorization/seeding challenges and BitTorrent v2/per-file hash wishes.
+- HN comments (RadAI Bench): fetch_url(https://news.ycombinator.com/item?id=50917761) = critique of benchmark methodology (missing prior reports/history, LLM-as-judge may penalize misses differently), some defend real-world relevance.
+- HN comments (Krebs/AI attack tools): fetch_url(https://news.ycombinator.com/item?id=50914441) = analogy to 2000s worms; debate on patching/WAF/internet exposure.
+- HN comments (Open models letter): fetch_url(https://news.ycombinator.com/item?id=50913048) = debate on incentives, regulation, open weights.
+- HN Ask mood tense: fetch_url(https://news.ycombinator.com/item?id=50914832) = thread on identity crisis/AI-driven tension in dev culture; top comments cite skill identity erosion and adaptation.
+- Pwned Rewind: fetch_url(https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) = Troy Hunt launched Pwned Rewind (client-side, Cloudflare Pages, breach list encoded in URL hash fragment, no PII sent to server).
+- Elliptic curve preprint repo: fetch_url(https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) = claims L[1/2] ECDLP algorithms; Theorem 1.1 Lean-checked machine claim stated, Theorem 1.2 sqrt(12) constant; full algo no end-to-end Lean verification (per README). Extraordinary claim, needs expert review.
+- YouTube (Rtings): fetch_url(https://www.youtube.com/watch?v=1Lka-hNXP74) = metadata/page text not extractable via fetch;正文未能抓取（视频）。
+- UniFi Remote: fetch_url(https://blog.ui.com/article/introducing-unifi-remote) = page returned mostly CSS/JS shell; 正文未能抓取。
+- Reuters Google $1B schools/FTC: fetch_url(https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) = 401 Forbidden, 未能抓取。
+- UPI North Korea crypto theft: fetch_url(...) = ConnectError, 未能抓取。
+- Cloud Lab demo: fetch_url(https://cloud-lab-lovis.vercel.app/) = interactive WebGL2 volumetric clouds demo; controls described (orbit/fly/record PNG).
+
+- HN Top10 2026-12-16 UTC: query_raw_items(source=hackernews, min_points=20, published_after=2026-12-16T00:00:00Z, published_before=2026-12-17T00:00:00Z, limit=50) = 50条返回；Top10按▲为 1140/981/600/573/552/448/386/381/269/251
+- Protect Open Models: fetch_url(https://openintelligence.foundation/protect-open-models/) + query_raw_items[id:887643] = TRACE Act (H.R.11301) 要求上传/下载指定境外AI模型需实名登记；援引 Lamont/Bernstein/Junger/Sorrell/McIntyre 等判例主张宪法保护
+- RadAIBench radiology: fetch_url(https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) + query_raw_items[id:889703] = 8模型356扫描；70份胸腹CT全报告：GPT-6.3 Astra 13/70无重大错误(81.4%有重大错误)，Claude Fable 5.2 11.4%无重大错误，Gemini 4 Neon 7.1%，NV-Reason-CT 4.3%
+- AI attack tools tech debt: fetch_url(https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) + query_raw_items[id:888161] = ARTEX/CyberStrikeAI/Cairn 等AI自动化渗透工具利用配置错误/暴露凭证/未打补丁系统链式入侵
+- Gemini Titanium: fetch_url(https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) + query_raw_items[id:890725] = Fairwind Beacon 受限层；Chrome团队发现140个未知漏洞；Wiz 15分钟完成链式利用；Mandiant 9机37漏洞测试2小时内完成全部已知提权路径
+- OpenAI Dynamic Weird Machine Programming: fetch_url(https://openai.com/index/dynamic-weird-machine-programming/) + query_raw_items[id:890722] = 模型在循环中按运行时堆状态定制payload；NGINX HTTP/2漏洞测试中GPT-6 Cyber每次试验均实现代码执行
+- DeepSeek V4.1 Flash 1214 benchmark: fetch_url(https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) + query_raw_items[id:890899] = Requesty 129个Go后端任务87.6%(113/129)并列第4/36；$0.13/解题；xhard 83.3%
+- HN comments: fetch_url(https://news.ycombinator.com/item?id=50917761) = 放射科医生aabajian指出缺少既往影像/报告；jefftk批评基准用Opus 5.5当裁判且无金标准
+- HN comments: fetch_url(https://news.ycombinator.com/item?id=50913048) = 讨论开源模型与监管/言论自由边界
+- HN comments: fetch_url(https://news.ycombinator.com/item?id=50914832) + query_raw_items[id:888743] = Ask HN "Is the mood tense?" 社区讨论AI时代开发者焦虑
+- HN comments: fetch_url(https://news.ycombinator.com/item?id=50922488) + query_raw_items[id:890944] = Ask HN 讨论对AI取代人类的态度分歧
+
+- HN窗口条目（2026-12-16T00:00:00Z~2026-12-17T00:00:00Z, source=hackernews, min_points>=20）: query_raw_items(source='hackernews', published_after='2026-12-16T00:00:00Z', published_before='2026-12-17T00:00:00Z', min_points=20) = 50条；Top含 id:887643(▲1140/💬386/Points41), id:887609(▲981/💬311/Points24), id:891067(▲573/💬118/Points115), id:889703(▲552/💬331/Points38), id:888161(▲448/💬266/Points33)
+- Ask HN: Is the mood tense? 正文/评论: fetch_url(https://news.ycombinator.com/item?id=50914832) + query_raw_items(id:888743) = 作者 asdfsa32；评论含 xorvoid(身份危机/LLM时代技能贬值)、Unproven4275(艺术/开发者情绪)、water-data-dude(不平等担忧)、yogurt-male(生计焦虑)
+- LocalGPT 项目页: fetch_url(https://github.com/yazinsai/localgpt) + query_raw_items(id:889700) = iOS/Android 本地LLM聊天客户端，支持Ollama/llama.cpp/LM Studio/vLLM，QR配对
+- Undertone 项目页: fetch_url(https://sparkyniner.github.io/undertone/) + query_raw_items(id:888470) = 近超声波离线消息/本地广播，浏览器运行，设备签名
+- LoomNano 项目页: fetch_url(https://github.com/kaicianflone/LoomNano) + query_raw_items(id:891065) = 3个从零训练小Transformer（含98,112参数数字模型），离线浏览器demo
+- RadAIBench 原文条目: query_raw_items(id:889703) = 10 years after "stop training radiologists"...
+- Open Intelligence Foundation 条目: query_raw_items(id:887643) = Protect Open Models...
+- Krebs AI attack tools 条目: query_raw_items(id:888161) = AI attack tools are making margin calls on tech debt
+- OpenAI Dynamic Weird Machine Programming 条目: query_raw_items(id:890722) = Dynamic Weird Machine Programming
+- Anna's Archive 条目: query_raw_items(id:891067) = The End of Anna's Archive
+- Rtings TV firmware 条目: query_raw_items(id:887609) = Rtings discovers TV firmware mentioning their name...
+- Gemini Titanium 条目: query_raw_items(id:890725) = Gemini Titanium
+- DeepSeek Flash benchmark 条目: query_raw_items(id:890899) = New DeepSeek Flash beats Sonnet 5.5...
+- Gemini Live 1/Duplex 1 条目: query_raw_items(id:891199) = Gemini Live 1 and Gemini Live Duplex 1
+
+
+- tech_generalist 接力复核（2026-12-16 UTC窗口）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-16T00:00:00Z', published_before='2026-12-17T00:00:00Z', limit=50)[id:889703,887643,888161,890725,890722,891067,888743,890899,887609] = 用于本稿头条/雷达/社区信号综合判断；正文/评论依据见本文件既有 fetch_url 记录（RadAIBench/Krebs/OpenIntelligence/Gemini Titanium/OpenAI DWMP/Requesty/Anna's Archive/HN评论页）；YouTube/Reuters等未抓取项保持“未能抓取”标注。
+
+- Google FTC 和解（$1B/学校可退出 AI mode，▲157）: query_raw_items(keyword='FTC OR Google settlement OR antitrust', source=hackernews, published 2026-12-14~12-17)[id:890723] = Google to pay $1B, let schools opt out of AI mode in FTC settlement (2026-12-16 15:54 UTC)
+- TRACE 公开信热度核验（▲1140 当日最高）: query_raw_items(keyword='Protect Open Models OR openintelligence', source=hackernews)[id:887643] = Protect Open Models 公开信，2026-12-16 00:36 UTC
+- RadAIBench 热度核验（▲552 💬331）: query_raw_items(keyword="Anna's Archive OR TRACE OR Rtings OR RadAIBench", source=hackernews)[id:889703] = AI fails 81-93% of full CT reports (2026-12-16 11:02 UTC)
+- Anna's Archive 热度核验（▲573 💬118）: query_raw_items(keyword="Anna's Archive OR TRACE OR Rtings OR RadAIBench", source=hackernews)[id:891067] = The End of Anna's Archive (2026-12-16 18:58 UTC)
+- Krebs AI 攻击工具（▲448）: query_raw_items(keyword='Show HN', source=hackernews)[id:888161] = AI attack tools are making margin calls on tech debt (2026-12-16 03:26 UTC)
+- OpenAI Dynamic Weird Machine（▲52）: query_raw_items(keyword='Gemini OR DeepSeek OR weird machine OR openai', min_points=30)[id:890722] = OpenAI: Dynamic Weird Machine Programming (2026-12-16 13:05 UTC)
+- Gemini Titanium（▲193）: query_raw_items(keyword='Gemini OR DeepSeek OR weird machine OR openai', min_points=30)[id:890725] = Gemini Titanium frontier cyber defense (2026-12-16 16:03 UTC)
+- DeepSeek V4.1 Flash Requesty 基准（▲51）: query_raw_items(keyword='Gemini OR DeepSeek OR weird machine OR openai', min_points=30)[id:890899] = New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra (2026-12-16 16:53 UTC)
+- DeepSeek 独立佐证 Artificial Analysis +12pts（稿未覆盖）: query_raw_items(keyword='Gemini OR DeepSeek OR weird machine OR openai', min_points=30)[id:889539] = New DeepSeek Flash gains 12 points on AA Coding Agent Index (2026-12-16 09:15 UTC)
+- Gemini Live 1/Duplex 1（▲72）: query_raw_items(keyword='Gemini OR DeepSeek OR weird machine OR openai', min_points=30)[id:891199] = Gemini Live 1 and Gemini Live Duplex 1 (2026-12-16 20:07 UTC)
+- Ask HN mood tense（▲98 💬112）: query_raw_items(keyword='Show HN', source=hackernews)[id:888743] = Ask HN: Is the mood tense? (2026-12-16 04:20 UTC)
+- Rtings 作弊（▲981，当日第二）: query_raw_items(keyword="Anna's Archive OR TRACE OR Rtings OR RadAIBench")[id:887609] = Rtings discovers TV firmware mentioning their name (2026-12-16 00:26 UTC)
+- Show HN Undertone 超声离线加密通信（稿未覆盖）: query_raw_items(keyword='Show HN', source=hackernews)[id:888470] = Undertone – Offline encrypted messaging using near-ultrasonic sound (2026-12-16 04:43 UTC)
+- Opensky 开源替代 OpenAI Skydive（稿未覆盖）: query_raw_items(keyword='Protect Open Models OR openintelligence')[id:890662] = Opensky open-source alternative (2026-12-16 15:19 UTC)
+- Voyage AI LLM 无损压缩（▲182，稿未覆盖）: query_raw_items(keyword='Protect Open Models OR openintelligence')[id:887990] = Way faster lossless compression with LLMs (2026-12-16 01:42 UTC)
+- WebGL2 体积云 demo（▲386，稿未覆盖）: query_raw_items(keyword='Show HN', source=hackernews)[id:889631] = Volumetric clouds in WebGL 2 real-time (2026-12-16 10:14 UTC)
+- 椭圆曲线离散对数 L[1/2] 预印本（▲251，稿未覆盖）: query_raw_items(keyword='Rust OR GitHub OR arXiv OR database OR kernel OR agents OR research', min_points=30)[id:888417] = Elliptic Curve Discrete Logarithms in L[1/2] Time (2026-12-16 03:48 UTC)
+- arXiv Unix 动态链接器与 C 库解耦（▲196，稿未覆盖）: query_raw_items(keyword='Rust OR GitHub OR arXiv OR database OR kernel OR agents OR research', min_points=30)[id:890439] = Decoupling the Unix Dynamic Linker from the C Library (2026-12-16 14:01 UTC)
+- Meta Muse Ember 1.1（▲46，稿未覆盖）: query_raw_items(keyword='Protect Open Models OR openintelligence')[id:891277] = Muse Ember 1.1 (2026-12-16 20:31 UTC)

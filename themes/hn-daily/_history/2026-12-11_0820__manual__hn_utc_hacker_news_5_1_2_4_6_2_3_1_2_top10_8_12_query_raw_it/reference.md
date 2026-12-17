@@ -1,0 +1,77 @@
+# Reference (2026-12-11 HN Daily patch)
+
+- HN window: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z') = 50 items returned (Top by points incl. 2704/879/779/547/484...)
+- [id:870437] GitHub Sponsors $1k fee bug: query_raw_items(...)[id:870437] + fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = $1000 one-time donation charged $1060; $60 paid out (6% fee inverted); personal donations missing ($0 paid, ~$4200 expected); total ~$5400 collected as fees; affected since at least 2024-09 (first one-time sponsorship).
+- [id:869911] Cloudflare 1.1.1.1 Belgium withdrawal: query_raw_items(...)[id:869911] + fetch_url(https://blog.cloudflare.com/1111-withdrawal-from-belgium/) = court order (DAZN/12th Player, French-speaking Commercial Court of Brussels) requires DNS blocking; penalties €100,000/day noncompliance; Cloudflare to stop answering 1.1.1.1 for Belgium-geolocated IPs on 2027-01-02; appeal ongoing.
+- [id:871738] GitLab hidden AI context prompt injection: query_raw_items(...)[id:871738] + fetch_url(https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) = GitLab 19.2+ injects hidden gl-hidden ai-context block on work item pages; instructs agents to read README/AGENTS.md and use glab CLI; links to hard-coded gitlab.com file (ref=HEAD); not in release notes; admins can't turn off; affects all 19.2+ instances.
+- [id:870901] AlphaFold Kinome: query_raw_items(...)[id:870901] + fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) = predicts kinase-protein phosphorylation signaling; >150M predictions across 6 species released in AlphaFold Database; built on AlphaFold 3; known kinase often in top 12 candidates vs peptide-screen baseline top 33 (per earlier index summary).
+- [id:870467] Qwen-SVG: query_raw_items(...)[id:870467] + fetch_url(https://github.com/QwenLM/Qwen-SVG) = SVG-code unified representation for vision/language/audio; uses path/gradient/animate/text/cosine/band; JS decoder reconstructs audio; demo single SVG contains image/video/subtitles/sound.
+- [id:868405] SAFE AI Act draft (HN): query_raw_items(...)[id:868405] = US draft law potentially restricting publication of open-weights AI models [pdf] (sarajacobs.house.gov). PDF not parsed (binary); content未核验正文。
+- [id:870252] Theta Danish nonprofit FB alternative: query_raw_items(...)[id:870252] = passed 2-year user goal in 2 days (maccus.fr). 正文未抓取。
+- [id:867657] Cisco Secure Email Gateway RCE: query_raw_items(...)[id:867657] = unauthenticated root RCE under active exploitation (Cisco advisory). 正文未抓取。
+- [id:867942] Fortinet FortiManager auth bypass: query_raw_items(...)[id:867942] = CVSS 9.6 exploited in the wild. 正文未抓取。
+- [id:870817] orjson critical vulns: query_raw_items(...)[id:870817] = Trail of Bits blog, unpatched critical vulnerabilities. 正文未抓取。
+- [id:871673] Spafford vulnerability flood paper: query_raw_items(...)[id:871673] = "40 Years of Technical Debt" [pdf]. 未抓取。
+- [id:871007] Google Translate engineer resigns: query_raw_items(...)[id:871007] = protest of AI recursive self improvement (whyileftgoogle.ai). 未抓取。
+- [id:868969] macOS analytics despite disabled: query_raw_items(...)[id:868969] = lapcatsoftware report. 未抓取。
+- [id:871333] Anthropic "490k people want from AI": query_raw_items(...)[id:871333] = institute.anthropic.com. 未抓取。
+- OpenAI water/electricity: fetch_url(https://openai.com/index/how-much-water-and-electricity-does-ai-use/) = median 0.33 Wh per query (~TV 15s); study reports direct+indirect water/electricity; July 2026 real requests; full report linked (not fully read).
+- HashiCorp HCSEC-2026-64: fetch_url(https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) = unauthorized access in HCP Terraform environment; investigation ongoing; HCP Terraform services suspended; self-managed products not impacted; releases verified authentic (as of Dec 9 update excerpt).
+- 去重核对: ReadThemeDocsTool(themes/hn-daily/index.md) 显示 2026-12-11 已存在；本次为同日增量补丁，新增/修正以本窗口事实为准。
+
+- HN窗口条目: query_raw_items(source='hackernews', published_after='2026-12-09T00:00:00Z', published_before='2026-12-11T00:00:00Z', min_points=20, limit=50) = 50条（含 id/Points/#Comments/URL）
+- GitHub Sponsors 费用bug: query_raw_items[id:870437] + fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = $1000一次性捐赠实收$60（6%），个人捐赠记为$0；OpenFreeMap称累计约$5400被计为费用
+- AISI Kimi K3.1 Pro网络评测: query_raw_items[id:866700] + fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = Kimi K3.1 Pro在三套新cyber ranges上与Claude Mythos 5表现相当；最难Zero Energy均未完成
+- Theta权重空间基础模型: query_raw_items[id:866087] + fetch_url(https://weightspacelabs.ai/theta/) = 3B参数VAE，训练于5万开源模型权重（池3.2M+）；2x压缩重建ResNet-50后10步latent refinement达67.4% top-1（原76.3%）
+- Cloudflare 1.1.1.1退出比利时: query_raw_items[id:869911] + fetch_url(https://blog.cloudflare.com/1111-withdrawal-from-belgium/) = 2027-01-02起停止向比利时IP响应；因法院要求DNS封锁盗版站点、违约罚€100,000/天
+- HashiCorp HCP Terraform未授权访问: query_raw_items[id:866529] + fetch_url(https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) = 2026-12-05发现CI恶意活动；已暂停HCP Terraform服务；自托管产品/发布签名初步验证未受影响
+- SAFE AI Act草案: query_raw_items[id:868405] + fetch_url(https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) = 草案含frontier模型第三方伤害严格责任条款（Sec.802(a)(2)等）
+- orjson未修补漏洞: query_raw_items[id:870817] + fetch_url(https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) = Trail of Bits+OpenAI报告可致代码执行/缓存投毒；影响3.10.6+至3.13.0；维护者未响应；建议迁移json/pydantic_core/meteorjson
+- AlphaFold Kinome: query_raw_items[id:870901] + fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) = 预测激酶-底物磷酸化连接；发布超1.5亿条跨6物种预测
+- Anneal Rust形式验证: query_raw_items[id:863541] + fetch_url(https://github.com/google/anneal) = Google开源Lean 4中Rust程序形式验证器，alpha阶段
+- Qwen-SVG: query_raw_items[id:870467] + fetch_url(https://github.com/QwenLM/Qwen-SVG) = 以SVG代码统一表示视觉/语言/音频生成
+- Backblaze追踪像素: query_raw_items[id:867215] + fetch_url(Ars Technica 405失败) = 仅基于HN条目元数据；未能抓取正文
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50837118) = GitHub Staff avni5确认one-time payment bug并修复中
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50823377) = orbis-tertius质疑Theta“foundation model”命名与VAE采样边界
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50826435) = athrowaway3z指出AI武器化/滥用风险比“失控”更现实
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50825254) = peterldowns称HCP暂停导致无法apply/state不可达，团队迁移
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50833479) = augment_me质疑SAFE AI Act Sec.802(a)(2)严格责任边界
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50837317) = dguido说明披露时间线与迁移建议
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50836021) = arnemunthekaas/jraph讨论DNS封锁错位与权利边界
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50838361) = baq/NitpickLawyer讨论DeepMind科研导向与细胞模型愿景
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50822944) = gwd提出“如何知道自己错了”框架解读AI高管监管言论
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50818064) = joshlf_（Anneal开发者）回应规格驱动开发与spec正确性挑战
+- HN评论摘录: fetch_url(https://news.ycombinator.com/item?id=50837516) = SwellJoe比较可编辑SVG生成与扩散模型工作流
+- 宏观日历: query_calendar_events(days=1,lookback_days=1,importance='high,medium') = 2026-12-10 美国11月核心CPI同比2.9%（符合预期）等；IEDM 2026列于2026-12-11
+
+- GitHub Sponsors $1k fee bug: query_raw_items(source=hackernews, keyword='GitHub Sponsors $1k')[id:870437] = ▲2704 💬733 (2026-12-10 12:11:35Z)；正文 https://hyperknot.com/blog/github-sponsors-fee-bug/
+- Cloudflare 1.1.1.1 Belgium withdrawal: query_raw_items(source=hackernews, keyword='Cloudflare 1.1.1.1 Belgium')[id:869911] = ▲879 💬543 (2026-12-10 10:10:33Z)；正文 https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+- AISI cyber ranges Kimi K3.1 Pro vs Claude Mythos 5: query_raw_items(source=hackernews, keyword='Kimi K3.1 AISI Mythos')[id:866700] = ▲448 💬153 (2026-12-09 18:24:12Z)；fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
+- HashiCorp HCP Terraform unauthorized access: query_raw_items(source=hackernews, keyword='HashiCorp Terraform HCP')[id:866529] = ▲489 💬181 (2026-12-09 17:01:47Z)；公告 https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+- SAFE AI Act draft (open weights): query_raw_items(source=hackernews, keyword='SAFE AI Act')[id:868405] = ▲413 💬324 (2026-12-10 04:24:35Z)；PDF https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- orjson unpatched vulnerabilities: query_raw_items(source=hackernews, keyword='orjson')[id:870817] = ▲185 💬36 (2026-12-10 12:32:16Z)；fetch_url(https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+- Backblaze tracking pixel sent filenames to LinkedIn: query_raw_items(source=hackernews, keyword='Backblaze LinkedIn pixel')[id:867215] = ▲316 💬74 (2026-12-09 21:12:15Z)；原文 https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/（本轮抓取失败/405）
+- Theta weight-space foundation model: query_raw_items(source=hackernews, keyword='Theta')[id:870252] 邻近检索无直接命中；使用 fetch_url(https://weightspacelabs.ai/theta/) 与 HN 评论页 https://news.ycombinator.com/item?id=50823377（来自稿内链接）
+- Qwen-SVG: query_raw_items(source=hackernews, keyword='Qwen-SVG')[id:870467] = ▲547 💬80 (2026-12-10 12:50:21Z)；fetch_url(https://github.com/QwenLM/Qwen-SVG)
+- AlphaFold Kinome: query_raw_items(source=hackernews, keyword='AlphaFold Kinome')[id:870901] = ▲239 💬37 (2026-12-10 14:04:16Z)；fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+- 社区讨论“Why are we taking AI executives seriously?”: fetch_url(https://news.ycombinator.com/item?id=50822944)（HN 讨论页）；原帖正文截断（作者自述）
+- 宏观背景（仅背景）：query_calendar_events(country='US', days=7, lookback_days=7, importance='high,medium') 含 2026-12-10 US Core CPI y/y 2.9%（actual=forecast）
+
+- 美国 11 月核心 CPI 同比: query_calendar_events(country='US', days=14, lookback_days=14, importance='high,medium') = 2.9%（2026-12-10，符合预期）
+- HN 条目元数据/热度（本期引用条目）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z') = 会话内已取数（draft 中热度字段由快照/流程注入）
+- GitHub Sponsors 计费事故正文: fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = 已抓取（账单反向记账、$1000 实收 $60、累计约 $5400）
+- Cloudflare 1.1.1.1 比利时退出公告: fetch_url(https://blog.cloudflare.com/1111-withdrawal-from-belgium/) = 已抓取（2027-01-02 起停止比利时 IP 解析，€100,000/天罚款）
+- UK AISI Kimi K3.1 Pro 评测: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = 已抓取（与 Claude Mythos 5 相当，Zero Energy 未完成）
+- HashiCorp HCSEC-2026-64 公告: fetch_url(https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) = 已抓取（HCP Terraform 未授权访问，服务暂停）
+- SAFE AI Act 草案: fetch_url(https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) = PDF 未逐条核验，仅确认链接/社区讨论焦点
+- orjson 漏洞披露: fetch_url(https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) = 已抓取（未修补、维护者未响应、受影响版本 3.10.6+）
+- Backblaze 追踪像素报道: fetch_url(https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) = 抓取失败(405)，仅据 HN 标题/评论记录信号
+- Theta 发布页: fetch_url(https://weightspacelabs.ai/theta/) = 已抓取（权重空间 3B VAE、示例实验）
+- Qwen-SVG 仓库: fetch_url(https://github.com/QwenLM/Qwen-SVG) = 已抓取（SVG 代码统一多模态表示）
+- AlphaFold Kinome 博客: fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) = 已抓取（1.5 亿+ 预测，6 物种）
+
+
+- Show HN窗口补核: query_raw_items(source='hackernews', keyword='Show HN', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-11T00:00:00Z', limit=30)[id:871606,id:869116,id:868332,id:867537] = 返回18条；含Cekura语音AI情绪基准(32pts)、UWB原理(64pts)、Canaryfile后量子E2EE文件发送(34pts)、NearAuth近距离二次验证(40pts)等早期工具信号
+- 早期工具信号核对: query_raw_items(...)[id:868332] = Canaryfile (Show HN) 后量子E2EE文件发送，AES-256-GCM + ML-KEM+X25519混合密钥保护，▲34 💬10
+- AI infra/开源模型核对: query_raw_items(...)[id:868251] = Meta Universal Brain Model，一编码器适配五种脑设备/113k小时，▲314 💬193（Top10但正文未展开）
+- 供应链漏洞核对: query_raw_items(...)[id:870817] = orjson未修补关键漏洞（Trail of Bits）▲214 💬79（reference已记录，正文未覆盖）

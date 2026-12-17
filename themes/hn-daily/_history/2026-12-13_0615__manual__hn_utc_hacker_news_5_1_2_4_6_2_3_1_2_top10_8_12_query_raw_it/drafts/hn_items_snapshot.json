@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-12T22:36:31.451557+00:00",
+  "window": {
+    "after": "2026-12-12T00:00:00+00:00",
+    "before": "2026-12-13T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "876821",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "author": "LatentFox",
+      "points": 664,
+      "comments": 193,
+      "published_at": "2026-12-12T06:09:21+00:00"
+    },
+    {
+      "id": "876516",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "author": "jdjxicndkso",
+      "points": 509,
+      "comments": 131,
+      "published_at": "2026-12-12T01:09:04+00:00"
+    },
+    {
+      "id": "877094",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "author": "DeepLogin",
+      "points": 453,
+      "comments": 262,
+      "published_at": "2026-12-12T10:14:16+00:00"
+    },
+    {
+      "id": "876760",
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "author": "neil_macintyre",
+      "points": 320,
+      "comments": 135,
+      "published_at": "2026-12-12T05:16:54+00:00"
+    },
+    {
+      "id": "877096",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "author": "plainprince",
+      "points": 177,
+      "comments": 105,
+      "published_at": "2026-12-12T10:35:10+00:00"
+    },
+    {
+      "id": "877354",
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "author": "asdfologist",
+      "points": 177,
+      "comments": 119,
+      "published_at": "2026-12-12T18:11:14+00:00"
+    },
+    {
+      "id": "876865",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "author": "SamuraiLion",
+      "points": 168,
+      "comments": 166,
+      "published_at": "2026-12-12T07:46:51+00:00"
+    },
+    {
+      "id": "877097",
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "author": "thm",
+      "points": 130,
+      "comments": 78,
+      "published_at": "2026-12-12T11:27:47+00:00"
+    },
+    {
+      "id": "877151",
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "author": "rapnie",
+      "points": 120,
+      "comments": 159,
+      "published_at": "2026-12-12T11:29:24+00:00"
+    },
+    {
+      "id": "876564",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "author": "baursha",
+      "points": 90,
+      "comments": 35,
+      "published_at": "2026-12-12T01:34:36+00:00"
+    },
+    {
+      "id": "877198",
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "author": "ieie3366",
+      "points": 71,
+      "comments": 81,
+      "published_at": "2026-12-12T12:44:34+00:00"
+    },
+    {
+      "id": "877405",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "author": "coryalthoff",
+      "points": 69,
+      "comments": 81,
+      "published_at": "2026-12-12T17:04:55+00:00"
+    },
+    {
+      "id": "877095",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "author": "versionninja",
+      "points": 62,
+      "comments": 15,
+      "published_at": "2026-12-12T10:20:18+00:00"
+    },
+    {
+      "id": "877311",
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "author": "pseudolus",
+      "points": 60,
+      "comments": 52,
+      "published_at": "2026-12-12T15:44:21+00:00"
+    },
+    {
+      "id": "877365",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "author": "throwaway887228",
+      "points": 57,
+      "comments": 9,
+      "published_at": "2026-12-12T17:42:47+00:00"
+    },
+    {
+      "id": "877381",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "author": "yogthos",
+      "points": 48,
+      "comments": 31,
+      "published_at": "2026-12-12T18:43:23+00:00"
+    },
+    {
+      "id": "877263",
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "author": "jonbaer",
+      "points": 46,
+      "comments": 14,
+      "published_at": "2026-12-12T15:10:30+00:00"
+    },
+    {
+      "id": "877399",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "author": "iamnothere",
+      "points": 44,
+      "comments": 9,
+      "published_at": "2026-12-12T19:23:53+00:00"
+    },
+    {
+      "id": "877340",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "author": "coconutrandom",
+      "points": 41,
+      "comments": 1,
+      "published_at": "2026-12-12T17:02:50+00:00"
+    },
+    {
+      "id": "877451",
+      "title": "Is your son giving his computer an allowance?",
+      "url": "https://dennis.text-incubation.com/",
+      "author": "krrishd",
+      "points": 40,
+      "comments": 23,
+      "published_at": "2026-12-12T20:15:32+00:00"
+    },
+    {
+      "id": "877341",
+      "title": "A critical Home Assistant bug",
+      "url": "https://lwn.net/Articles/1113166/",
+      "author": "coryalthoff",
+      "points": 37,
+      "comments": 41,
+      "published_at": "2026-12-12T17:04:55+00:00"
+    },
+    {
+      "id": "877119",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "author": "oakesm9",
+      "points": 36,
+      "comments": 1,
+      "published_at": "2026-12-12T10:24:49+00:00"
+    },
+    {
+      "id": "877369",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "author": "ingve",
+      "points": 36,
+      "comments": 7,
+      "published_at": "2026-12-12T17:52:08+00:00"
+    },
+    {
+      "id": "877473",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "author": "franze",
+      "points": 36,
+      "comments": 22,
+      "published_at": "2026-12-12T21:12:15+00:00"
+    },
+    {
+      "id": "876636",
+      "title": "Railway Websites: host static sites for free",
+      "url": "https://blog.railway.com/p/railway-websites",
+      "author": "4d66ba06",
+      "points": 35,
+      "comments": 8,
+      "published_at": "2026-12-12T00:43:59+00:00"
+    },
+    {
+      "id": "877480",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "author": "momentmaker",
+      "points": 34,
+      "comments": 3,
+      "published_at": "2026-12-12T21:44:48+00:00"
+    },
+    {
+      "id": "877037",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "author": "armcat",
+      "points": 33,
+      "comments": 19,
+      "published_at": "2026-12-12T10:19:00+00:00"
+    },
+    {
+      "id": "877279",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "author": "ranger_danger",
+      "points": 33,
+      "comments": 10,
+      "published_at": "2026-12-12T14:46:13+00:00"
+    },
+    {
+      "id": "876488",
+      "title": "Biology · Left to Solve",
+      "url": "https://lefttosolve.com/biology",
+      "author": "frozenseven",
+      "points": 31,
+      "comments": 16,
+      "published_at": "2026-12-12T01:22:24+00:00"
+    },
+    {
+      "id": "877228",
+      "title": "What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "author": "Rocka24",
+      "points": 31,
+      "comments": 32,
+      "published_at": "2026-12-12T14:19:14+00:00"
+    },
+    {
+      "id": "877258",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "author": "azzurriii",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-12T14:06:24+00:00"
+    },
+    {
+      "id": "877400",
+      "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+      "url": "https://github.com/ch-bas/rocketbox-threejs",
+      "author": "amigo7",
+      "points": 30,
+      "comments": 1,
+      "published_at": "2026-12-12T19:38:48+00:00"
+    },
+    {
+      "id": "876954",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "author": "__natty__",
+      "points": 29,
+      "comments": 46,
+      "published_at": "2026-12-12T07:46:04+00:00"
+    },
+    {
+      "id": "877404",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "author": "LeoStehlik",
+      "points": 27,
+      "comments": 9,
+      "published_at": "2026-12-12T12:34:40+00:00"
+    },
+    {
+      "id": "877478",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "author": "UncleOxidant",
+      "points": 27,
+      "comments": 0,
+      "published_at": "2026-12-12T21:13:04+00:00"
+    },
+    {
+      "id": "877174",
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "author": "TheAlchemist",
+      "points": 26,
+      "comments": 3,
+      "published_at": "2026-12-12T05:36:53+00:00"
+    },
+    {
+      "id": "877417",
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "author": "veeragoni",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-12T17:58:30+00:00"
+    },
+    {
+      "id": "877472",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "author": "tuct",
+      "points": 26,
+      "comments": 6,
+      "published_at": "2026-12-12T18:35:46+00:00"
+    },
+    {
+      "id": "876767",
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "author": "dnetesn",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-12T02:04:11+00:00"
+    },
+    {
+      "id": "877479",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "author": "ColinWright",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-12T21:35:37+00:00"
+    },
+    {
+      "id": "876546",
+      "title": "Hello, I am Dario Amodei's horse",
+      "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+      "author": "MrBuddyCasino",
+      "points": 24,
+      "comments": 5,
+      "published_at": "2026-12-12T00:32:25+00:00"
+    },
+    {
+      "id": "876864",
+      "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+      "url": "https://eprint.iacr.org/2026/3187",
+      "author": "Brajeshwar",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-12T05:16:10+00:00"
+    },
+    {
+      "id": "877418",
+      "title": "Introducing Powercore | Tesla Megapack",
+      "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+      "author": "ksec",
+      "points": 23,
+      "comments": 6,
+      "published_at": "2026-12-12T18:53:49+00:00"
+    },
+    {
+      "id": "877445",
+      "title": "Fi.net is a P2P messenger of new gen",
+      "url": "https://github.com/ficecompany/finet",
+      "author": "desspech",
+      "points": 23,
+      "comments": 18,
+      "published_at": "2026-12-12T18:26:32+00:00"
+    },
+    {
+      "id": "877093",
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "author": "danwills",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-12-12T03:38:42+00:00"
+    },
+    {
+      "id": "877216",
+      "title": "Around 700 injured, others killed in Serbian defence facility blast",
+      "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+      "author": "gvieri",
+      "points": 21,
+      "comments": 7,
+      "published_at": "2026-12-12T11:00:59+00:00"
+    },
+    {
+      "id": "877305",
+      "title": "At least 11 killed and 1600 injured following blast at Serbian explosives plant",
+      "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+      "author": "ThatSava",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-12T13:47:27+00:00"
+    },
+    {
+      "id": "877347",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "author": "hzqtc",
+      "points": 21,
+      "comments": 10,
+      "published_at": "2026-12-12T06:23:05+00:00"
+    },
+    {
+      "id": "877477",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "author": "defly",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-12-12T21:12:56+00:00"
+    },
+    {
+      "id": "877408",
+      "title": "美国副总统万斯将向商界领袖宣告 “全球主义时代已经结束”",
+      "url": "https://t.me/Financial_Express/3695781",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:20:22+00:00"
+    },
+    {
+      "id": "877409",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695782",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:20:42+00:00"
+    },
+    {
+      "id": "877410",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695783",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:21:02+00:00"
+    },
+    {
+      "id": "877411",
+      "title": "加拿大总理卡尼与印度总理莫迪在渥太华发表讲话。",
+      "url": "https://t.me/Financial_Express/3695784",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:21:03+00:00"
+    },
+    {
+      "id": "877412",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695785",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:21:42+00:00"
+    },
+    {
+      "id": "877413",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695786",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:22:02+00:00"
+    },
+    {
+      "id": "877414",
+      "title": "伊朗外长阿拉格齐刚刚抵达利比亚首都的的黎波里。 伊朗代表团包括经济外交副部长、私营部门代表和商会成员，他们将探讨扩大经济合作的机会。",
+      "url": "https://t.me/Financial_Express/3695787",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:22:22+00:00"
+    },
+    {
+      "id": "877421",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "author": "Chandelis Duster",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:20:28+00:00"
+    },
+    {
+      "id": "877422",
+      "title": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:23:25+00:00"
+    },
+    {
+      "id": "877434",
+      "title": "US Vice President Vance to Declare \"The Era of Globalism Is Over\" to Business Leaders",
+      "url": "https://longbridge.cn/news/308568355",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:20:38+00:00"
+    },
+    {
+      "id": "877435",
+      "title": "Critical Metals (CRML) Plans 50 50 Rare Earth Refinery Venture In Romania",
+      "url": "https://longbridge.cn/news/308568408",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:21:45+00:00"
+    },
+    {
+      "id": "877436",
+      "title": "胡塞武装对沙特实施五次精准打击，报复沙特在也门的袭击行动",
+      "url": "https://t.me/Financial_Express/3695788",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:34:02+00:00"
+    },
+    {
+      "id": "877437",
+      "title": "比利时外交大臣",
+      "url": "https://t.me/Financial_Express/3695789",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:35:22+00:00"
+    },
+    {
+      "id": "877438",
+      "title": "加拿大与印度签署防务合作安排。",
+      "url": "https://t.me/Financial_Express/3695790",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:37:42+00:00"
+    },
+    {
+      "id": "877439",
+      "title": "加拿大与印度签署涉密信息交换协议。",
+      "url": "https://t.me/Financial_Express/3695791",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:37:43+00:00"
+    },
+    {
+      "id": "877440",
+      "title": "加拿大和印度签署人才战略联合声明。",
+      "url": "https://t.me/Financial_Express/3695792",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:38:02+00:00"
+    },
+    {
+      "id": "877441",
+      "title": "加拿大与印度签署技能合作谅解备忘录。",
+      "url": "https://t.me/Financial_Express/3695793",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:38:02+00:00"
+    },
+    {
+      "id": "877442",
+      "title": "加拿大外长阿南德与印度外长苏杰生在渥太华会面。",
+      "url": "https://t.me/Financial_Express/3695794",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:38:22+00:00"
+    },
+    {
+      "id": "877443",
+      "title": "据阿拉比亚电视台记者报道，伊拉克中央政府与库尔德自治区政府之间的第二轮对话会议在持续约 5 小时后结束。",
+      "url": "https://t.me/Financial_Express/3695795",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:39:42+00:00"
+    },
+    {
+      "id": "877444",
+      "title": "沙特方面未立即确认胡塞武装的声明。",
+      "url": "https://t.me/Financial_Express/3695796",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:40:42+00:00"
+    },
+    {
+      "id": "877446",
+      "title": "以色列国防军",
+      "url": "https://t.me/Financial_Express/3695797",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:50:22+00:00"
+    },
+    {
+      "id": "877447",
+      "title": "临港集团“基金+基地”加码生物医药 力争 2030 年产业投资达 150 亿元",
+      "url": "https://t.me/Financial_Express/3695798",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:50:23+00:00"
+    },
+    {
+      "id": "877448",
+      "title": "美国社会保障管理局切断与部分州的计算机链路；该举措出台之际，多个州计算机系统正遭遇网络攻击。",
+      "url": "https://t.me/Financial_Express/3695799",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:51:22+00:00"
+    },
+    {
+      "id": "877449",
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:28:26+00:00"
+    },
+    {
+      "id": "877450",
+      "title": "以色列新任外长对英国外长表示",
+      "url": "https://t.me/Financial_Express/3695800",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:09:22+00:00"
+    },
+    {
+      "id": "877452",
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:51:05+00:00"
+    },
+    {
+      "id": "877453",
+      "title": "以色列前国防部长卡茨",
+      "url": "https://t.me/Financial_Express/3695801",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:15:42+00:00"
+    },
+    {
+      "id": "877454",
+      "title": "Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling",
+      "url": "https://longbridge.cn/news/308568884",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:03:51+00:00"
+    },
+    {
+      "id": "877455",
+      "title": "以色列前总理内塔尼亚胡",
+      "url": "https://t.me/Financial_Express/3695802",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:22:02+00:00"
+    },
+    {
+      "id": "877456",
+      "title": "以色列前总理内塔尼亚胡",
+      "url": "https://t.me/Financial_Express/3695803",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:23:42+00:00"
+    },
+    {
+      "id": "877457",
+      "title": "美国的银行股重挫并跌入熊市 为金融市场和经济释放出危险信号",
+      "url": "https://t.me/Financial_Express/3695804",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:24:22+00:00"
+    },
+    {
+      "id": "877458",
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T20:55:33+00:00"
+    },
+    {
+      "id": "877459",
+      "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
+      "url": "https://t.me/Financial_Express/3695805",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:32:42+00:00"
+    },
+    {
+      "id": "877460",
+      "title": "Circle Internet Group (CRCL) Stock Dropped, So What Is Driving Attention Now?",
+      "url": "https://longbridge.cn/news/308569068",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:18:51+00:00"
+    },
+    {
+      "id": "877461",
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:24:37+00:00"
+    },
+    {
+      "id": "877462",
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:35:21+00:00"
+    },
+    {
+      "id": "877463",
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:38:38+00:00"
+    },
+    {
+      "id": "877464",
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:41:21+00:00"
+    },
+    {
+      "id": "877465",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695807",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:46:42+00:00"
+    },
+    {
+      "id": "877466",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695808",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:46:43+00:00"
+    },
+    {
+      "id": "877467",
+      "title": "以色列总理任命新任驻美大使",
+      "url": "https://t.me/Financial_Express/3695809",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:47:02+00:00"
+    },
+    {
+      "id": "877468",
+      "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
+      "url": "https://t.me/Financial_Express/3695810",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:47:22+00:00"
+    },
+    {
+      "id": "877469",
+      "title": "加拿大总理卡尼",
+      "url": "https://t.me/Financial_Express/3695811",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:47:23+00:00"
+    },
+    {
+      "id": "877470",
+      "title": "英国首相伯纳姆将授权部分主体对空置商铺加税。",
+      "url": "https://t.me/Financial_Express/3695812",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:53:42+00:00"
+    },
+    {
+      "id": "877471",
+      "title": "OpenAI CEO 奥特曼",
+      "url": "https://t.me/Financial_Express/3695813",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:58:22+00:00"
+    },
+    {
+      "id": "877474",
+      "title": "美国副总统万斯",
+      "url": "https://t.me/Financial_Express/3695814",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T21:59:22+00:00"
+    },
+    {
+      "id": "877475",
+      "title": "加拿大与印度完成《全面经济伙伴关系协定》（CEPA）贸易谈判，双方目标是到 2030 年双边贸易规模达到 700 亿加元。",
+      "url": "https://t.me/Financial_Express/3695815",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T22:10:02+00:00"
+    },
+    {
+      "id": "877476",
+      "title": "印度政府",
+      "url": "https://t.me/Financial_Express/3695816",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T22:12:22+00:00"
+    },
+    {
+      "id": "877481",
+      "title": "Alphabet Shares Down About 30% From All-Time High: What Will It Take to Return to $400 by 2027?",
+      "url": "https://longbridge.cn/news/308569464",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T22:04:31+00:00"
+    },
+    {
+      "id": "877482",
+      "title": "Is Lumentum Holdings (LITE) Expensive After The All Stock Deal?",
+      "url": "https://longbridge.cn/news/308569695",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T22:17:27+00:00"
+    },
+    {
+      "id": "877483",
+      "title": "Uber Technologies Fell While Sales Rose",
+      "url": "https://longbridge.cn/news/308569683",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-12T22:17:27+00:00"
+    }
+  ]
+}

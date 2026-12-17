@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-14T00:51:17.999740+00:00",
+  "window": {
+    "after": "2026-12-13T00:00:00+00:00",
+    "before": "2026-12-14T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "877833",
+      "title": "Ask HN: What Are You Optimistic About?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "author": "joddystreet",
+      "points": 571,
+      "comments": 1095,
+      "published_at": "2026-12-13T04:16:47+00:00"
+    },
+    {
+      "id": "878130",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "author": "aghuang",
+      "points": 444,
+      "comments": 607,
+      "published_at": "2026-12-13T13:10:05+00:00"
+    },
+    {
+      "id": "878159",
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "author": "sandebert",
+      "points": 353,
+      "comments": 202,
+      "published_at": "2026-12-13T12:37:27+00:00"
+    },
+    {
+      "id": "878188",
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "author": "dalvrosa",
+      "points": 322,
+      "comments": 154,
+      "published_at": "2026-12-13T14:28:14+00:00"
+    },
+    {
+      "id": "878100",
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "author": "hubraumhugo",
+      "points": 315,
+      "comments": 176,
+      "published_at": "2026-12-13T10:33:27+00:00"
+    },
+    {
+      "id": "877805",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "author": "rurban",
+      "points": 314,
+      "comments": 214,
+      "published_at": "2026-12-13T05:21:47+00:00"
+    },
+    {
+      "id": "877581",
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "author": "sandromaglione",
+      "points": 310,
+      "comments": 172,
+      "published_at": "2026-12-13T00:21:40+00:00"
+    },
+    {
+      "id": "877621",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "author": "haunter",
+      "points": 273,
+      "comments": 211,
+      "published_at": "2026-12-13T01:05:38+00:00"
+    },
+    {
+      "id": "878214",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "author": "kotrys_bartas",
+      "points": 272,
+      "comments": 138,
+      "published_at": "2026-12-13T14:14:38+00:00"
+    },
+    {
+      "id": "878238",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "author": "thepirateface",
+      "points": 234,
+      "comments": 39,
+      "published_at": "2026-12-13T14:26:20+00:00"
+    },
+    {
+      "id": "878120",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "author": "giuliomagnifico",
+      "points": 208,
+      "comments": 100,
+      "published_at": "2026-12-13T11:30:43+00:00"
+    },
+    {
+      "id": "877785",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "author": "flotwig",
+      "points": 180,
+      "comments": 23,
+      "published_at": "2026-12-13T04:34:55+00:00"
+    },
+    {
+      "id": "877980",
+      "title": "RScode: A VSCode Clone in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "author": "AbuAssar",
+      "points": 172,
+      "comments": 138,
+      "published_at": "2026-12-13T04:45:00+00:00"
+    },
+    {
+      "id": "877657",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "author": "gmays",
+      "points": 140,
+      "comments": 20,
+      "published_at": "2026-12-13T01:03:29+00:00"
+    },
+    {
+      "id": "878187",
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "author": "adriancooney",
+      "points": 123,
+      "comments": 181,
+      "published_at": "2026-12-13T13:22:22+00:00"
+    },
+    {
+      "id": "878411",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "author": "ADevWithAnIdea",
+      "points": 91,
+      "comments": 29,
+      "published_at": "2026-12-13T19:39:58+00:00"
+    },
+    {
+      "id": "877945",
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "author": "vismit2000",
+      "points": 86,
+      "comments": 54,
+      "published_at": "2026-12-13T06:54:47+00:00"
+    },
+    {
+      "id": "877979",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "author": "romania1",
+      "points": 81,
+      "comments": 56,
+      "published_at": "2026-12-13T03:53:26+00:00"
+    },
+    {
+      "id": "878371",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "author": "theanonymousone",
+      "points": 80,
+      "comments": 81,
+      "published_at": "2026-12-13T19:06:06+00:00"
+    },
+    {
+      "id": "877759",
+      "title": "Where does P-256 live in a passport?",
+      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+      "author": "CircuitSeuss",
+      "points": 74,
+      "comments": 25,
+      "published_at": "2026-12-13T02:51:43+00:00"
+    },
+    {
+      "id": "877981",
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "author": "montag",
+      "points": 68,
+      "comments": 9,
+      "published_at": "2026-12-13T04:45:55+00:00"
+    },
+    {
+      "id": "877784",
+      "title": "SSH-only operating system for the Macintosh SE",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "author": "JojoFatsani",
+      "points": 64,
+      "comments": 13,
+      "published_at": "2026-12-13T03:11:46+00:00"
+    },
+    {
+      "id": "877845",
+      "title": "OriDomi – fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "author": "memalign",
+      "points": 57,
+      "comments": 6,
+      "published_at": "2026-12-13T05:05:25+00:00"
+    },
+    {
+      "id": "878107",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "author": "f00dball",
+      "points": 57,
+      "comments": 0,
+      "published_at": "2026-12-13T08:54:24+00:00"
+    },
+    {
+      "id": "878370",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "author": "Anon84",
+      "points": 53,
+      "comments": 24,
+      "published_at": "2026-12-13T18:47:49+00:00"
+    },
+    {
+      "id": "878376",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "author": "pcvetkovski",
+      "points": 49,
+      "comments": 32,
+      "published_at": "2026-12-13T18:56:23+00:00"
+    },
+    {
+      "id": "878341",
+      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+      "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+      "author": "JumpCrisscross",
+      "points": 48,
+      "comments": 19,
+      "published_at": "2026-12-13T17:06:04+00:00"
+    },
+    {
+      "id": "878265",
+      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+      "url": "https://hackios.appaiproxy.com/",
+      "author": "pelcg",
+      "points": 46,
+      "comments": 23,
+      "published_at": "2026-12-13T14:21:09+00:00"
+    },
+    {
+      "id": "878412",
+      "title": "Ask HN: What Are You Working On? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "author": "david927",
+      "points": 46,
+      "comments": 114,
+      "published_at": "2026-12-13T19:58:37+00:00"
+    },
+    {
+      "id": "877783",
+      "title": "Unblockable Communication with Gravity [pdf]",
+      "url": "https://arxiv.org/abs/2511.16710",
+      "author": "colinprince",
+      "points": 44,
+      "comments": 20,
+      "published_at": "2026-12-13T03:09:09+00:00"
+    },
+    {
+      "id": "877844",
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "author": "mooreds",
+      "points": 39,
+      "comments": 12,
+      "published_at": "2026-12-13T04:10:39+00:00"
+    },
+    {
+      "id": "878045",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "author": "rawsyn",
+      "points": 38,
+      "comments": 60,
+      "published_at": "2026-12-13T09:30:38+00:00"
+    },
+    {
+      "id": "878299",
+      "title": "Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "author": "code-delta-app",
+      "points": 38,
+      "comments": 68,
+      "published_at": "2026-12-13T14:22:07+00:00"
+    },
+    {
+      "id": "878446",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "author": "subtlemuffins",
+      "points": 37,
+      "comments": 6,
+      "published_at": "2026-12-13T21:00:41+00:00"
+    },
+    {
+      "id": "878421",
+      "title": "Global Azure Outage",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "author": "bumblehean",
+      "points": 34,
+      "comments": 5,
+      "published_at": "2026-12-13T19:57:19+00:00"
+    },
+    {
+      "id": "878070",
+      "title": "And now we are Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "author": "d12bb",
+      "points": 33,
+      "comments": 10,
+      "published_at": "2026-12-13T08:27:09+00:00"
+    },
+    {
+      "id": "878150",
+      "title": "EU organizations join forces to advance a resilient open-source alternative",
+      "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative",
+      "author": "giuliomagnifico",
+      "points": 31,
+      "comments": 3,
+      "published_at": "2026-12-13T09:27:10+00:00"
+    },
+    {
+      "id": "878360",
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "author": "emschwartz",
+      "points": 31,
+      "comments": 6,
+      "published_at": "2026-12-13T15:46:35+00:00"
+    },
+    {
+      "id": "878396",
+      "title": "A Language for Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "author": "Tomte",
+      "points": 31,
+      "comments": 10,
+      "published_at": "2026-12-13T16:38:05+00:00"
+    },
+    {
+      "id": "878537",
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "author": "Betelbuddy",
+      "points": 29,
+      "comments": 9,
+      "published_at": "2026-12-13T22:58:35+00:00"
+    },
+    {
+      "id": "878667",
+      "title": "Why I Am Leaving Canonical",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "author": "lumpa",
+      "points": 27,
+      "comments": 4,
+      "published_at": "2026-12-13T23:31:19+00:00"
+    },
+    {
+      "id": "878186",
+      "title": "What AI has taken from my students",
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+      "author": "reasonableklout",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-13T08:22:40+00:00"
+    },
+    {
+      "id": "878382",
+      "title": "Consider the Lobster [pdf]",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "author": "Rygian",
+      "points": 25,
+      "comments": 5,
+      "published_at": "2026-12-13T18:50:14+00:00"
+    },
+    {
+      "id": "878435",
+      "title": "Spain's ISPs block IP addresses a football league picks, every match day",
+      "url": "https://davidpoblador.com/deep-dives/laliga-ip-blocking/",
+      "author": "nirvanis",
+      "points": 25,
+      "comments": 1,
+      "published_at": "2026-12-13T12:35:31+00:00"
+    },
+    {
+      "id": "878332",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.com/news/articles/c6y4jkvm2lkvo",
+      "author": "ghd_",
+      "points": 23,
+      "comments": 1,
+      "published_at": "2026-12-13T16:03:30+00:00"
+    },
+    {
+      "id": "878119",
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "author": "ericrosedev",
+      "points": 22,
+      "comments": 14,
+      "published_at": "2026-12-13T04:48:48+00:00"
+    },
+    {
+      "id": "878449",
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "author": "oever",
+      "points": 21,
+      "comments": 4,
+      "published_at": "2026-12-13T20:14:45+00:00"
+    },
+    {
+      "id": "878392",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "url": "https://news.ycombinator.com/item?id=50879332",
+      "author": "robeotx",
+      "points": 20,
+      "comments": 2,
+      "published_at": "2026-12-13T18:11:13+00:00"
+    },
+    {
+      "id": "878544",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3696493",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:35:02+00:00"
+    },
+    {
+      "id": "878545",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3696494",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:35:03+00:00"
+    },
+    {
+      "id": "878546",
+      "title": "微软",
+      "url": "https://t.me/Financial_Express/3696495",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:35:42+00:00"
+    },
+    {
+      "id": "878547",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3696496",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:36:42+00:00"
+    },
+    {
+      "id": "878548",
+      "title": "澳大利亚证券交易所",
+      "url": "https://t.me/Financial_Express/3696497",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:38:02+00:00"
+    },
+    {
+      "id": "878549",
+      "title": "微软",
+      "url": "https://t.me/Financial_Express/3696498",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:38:03+00:00"
+    },
+    {
+      "id": "878550",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3696499",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:39:22+00:00"
+    },
+    {
+      "id": "878551",
+      "title": "微软 Azure 多区域存储基础设施故障，预计全面恢复至少需 3 小时",
+      "url": "https://t.me/Financial_Express/3696500",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:39:42+00:00"
+    },
+    {
+      "id": "878552",
+      "title": "美债与美股反向联动再现 AI 成为关注焦点",
+      "url": "https://t.me/Financial_Express/3696501",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:40:22+00:00"
+    },
+    {
+      "id": "878553",
+      "title": "违规销售成瘾性处方药，包头：对涉事药店、卫生室已立案调查",
+      "url": "https://t.me/Financial_Express/3696502",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:42:42+00:00"
+    },
+    {
+      "id": "878554",
+      "title": "特朗普证实将与沙特国防大臣会面",
+      "url": "https://t.me/Financial_Express/3696503",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:43:42+00:00"
+    },
+    {
+      "id": "878555",
+      "title": "特朗普称美国“非常接近”与印度达成贸易协议",
+      "url": "https://t.me/Financial_Express/3696504",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:44:22+00:00"
+    },
+    {
+      "id": "878556",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3696505",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:44:42+00:00"
+    },
+    {
+      "id": "878557",
+      "title": "中信建投：美国数据中心审批政策边际回暖，燃机订单有望超预期",
+      "url": "https://t.me/Financial_Express/3696506",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:46:02+00:00"
+    },
+    {
+      "id": "878558",
+      "title": "人民日报：从“机遇清单”看“确定性红利”",
+      "url": "https://t.me/Financial_Express/3696507",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:46:03+00:00"
+    },
+    {
+      "id": "878559",
+      "title": "本周隔夜逆回购到期总规模为 2560 亿元，周二将有 6000 亿元 6 个月期买断式逆回购到期，周四将有 1000 亿元 1 个月期国库现金定存到期。",
+      "url": "https://t.me/Financial_Express/3696508",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:46:42+00:00"
+    },
+    {
+      "id": "878560",
+      "title": "日经 225 指数期货早盘上涨 1.61%。",
+      "url": "https://t.me/Financial_Express/3696509",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:46:42+00:00"
+    },
+    {
+      "id": "878561",
+      "title": "基准 10 年期日本国债期货早盘下跌 0.21 点。",
+      "url": "https://t.me/Financial_Express/3696510",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:47:02+00:00"
+    },
+    {
+      "id": "878568",
+      "title": "Public QDII Funds Cautious About US Stock Night Session: Market Trends for Reference Only, Not Pricing Basis",
+      "url": "https://longbridge.cn/news/308595549",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:35:34+00:00"
+    },
+    {
+      "id": "878569",
+      "title": "Global ETF Flows — Bond Longs Take $328M, METU Volume Hits 2.5x",
+      "url": "https://longbridge.cn/news/308595560",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:36:08+00:00"
+    },
+    {
+      "id": "878570",
+      "title": "Inverse Correlation Between US Treasuries and US Stocks Reemerges as AI Becomes Focus",
+      "url": "https://longbridge.cn/news/308595798",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:41:02+00:00"
+    },
+    {
+      "id": "878571",
+      "title": "Microsoft Azure Multi-Region Storage Infrastructure Failure; Full Recovery Expected to Take at Least 3 Hours",
+      "url": "https://longbridge.cn/news/308595795",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:41:02+00:00"
+    },
+    {
+      "id": "878572",
+      "title": "中信建投：国模迭代持续，国芯与网安响应需求扩容",
+      "url": "https://t.me/Financial_Express/3696511",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:49:22+00:00"
+    },
+    {
+      "id": "878573",
+      "title": "吴克群回应民进党当局罚款：若能促进两岸同胞亲近，“罚再多我都愿意”",
+      "url": "https://t.me/Financial_Express/3696512",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:49:22+00:00"
+    },
+    {
+      "id": "878574",
+      "title": "国金证券：预计 2027 年全年 LNG 市场略微宽松",
+      "url": "https://t.me/Financial_Express/3696513",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:49:23+00:00"
+    },
+    {
+      "id": "878575",
+      "title": "国金证券：预计 2027 年全年 LNG 市场略微宽松",
+      "url": "https://t.me/Financial_Express/3696514",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:49:43+00:00"
+    },
+    {
+      "id": "878576",
+      "title": "日本第四季度短观大型制造业景气判断指数 27，预期 26，前值 24。",
+      "url": "https://t.me/Financial_Express/3696515",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:22+00:00"
+    },
+    {
+      "id": "878577",
+      "title": "日本第四季度短观大型制造业前景指数 23，预期 23，前值 21。",
+      "url": "https://t.me/Financial_Express/3696516",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:22+00:00"
+    },
+    {
+      "id": "878578",
+      "title": "日本第四季度短观大型非制造业景气判断指数 36，预期 35，前值 35。",
+      "url": "https://t.me/Financial_Express/3696517",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:23+00:00"
+    },
+    {
+      "id": "878579",
+      "title": "日本第四季度短观小型非制造业景气判断指数 17，预期 14，前值 15。",
+      "url": "https://t.me/Financial_Express/3696518",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:23+00:00"
+    },
+    {
+      "id": "878580",
+      "title": "日本第四季度短观大型所有行业资本支出 11.4，预期 11.5，前值 11.30。",
+      "url": "https://t.me/Financial_Express/3696519",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:24+00:00"
+    },
+    {
+      "id": "878581",
+      "title": "日本第四季度短观小型制造业景气判断指数 18，预期 15，前值 14。",
+      "url": "https://t.me/Financial_Express/3696520",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:30+00:00"
+    },
+    {
+      "id": "878582",
+      "title": "日本央行短观调查",
+      "url": "https://t.me/Financial_Express/3696521",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:53:42+00:00"
+    },
+    {
+      "id": "878583",
+      "title": "日本央行短观调查",
+      "url": "https://t.me/Financial_Express/3696522",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:54:02+00:00"
+    },
+    {
+      "id": "878584",
+      "title": "日本央行短观调查",
+      "url": "https://t.me/Financial_Express/3696523",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:54:42+00:00"
+    },
+    {
+      "id": "878585",
+      "title": "华泰证券：消费板块或仍有修复空间，关注消费、出海及涨价链中景气改善品种",
+      "url": "https://t.me/Financial_Express/3696524",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:55:22+00:00"
+    },
+    {
+      "id": "878586",
+      "title": "中金 2027 年度电力设备展望：内需有底筑根基，出海有势启新篇",
+      "url": "https://t.me/Financial_Express/3696525",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:56:22+00:00"
+    },
+    {
+      "id": "878587",
+      "title": "国金证券：长期看好 AI 需求，维持 AI 核心配置",
+      "url": "https://t.me/Financial_Express/3696526",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:56:24+00:00"
+    },
+    {
+      "id": "878588",
+      "title": "国金证券：长期看好 AI 需求，维持 AI 核心配置",
+      "url": "https://t.me/Financial_Express/3696527",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:56:42+00:00"
+    },
+    {
+      "id": "878589",
+      "title": "中国生物制药",
+      "url": "https://t.me/Financial_Express/3696528",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:57:23+00:00"
+    },
+    {
+      "id": "878591",
+      "title": "7 year old boy recounts 73 days in ICE detention",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/7-year-old-boy-recounts-73-days-in-ice-detention?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:50:10+00:00"
+    },
+    {
+      "id": "878592",
+      "title": "经济日报头版：治理低价竞争、破除地方壁垒，整治“内卷式”竞争进展积极",
+      "url": "https://t.me/Financial_Express/3696529",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:58:22+00:00"
+    },
+    {
+      "id": "878593",
+      "title": "日本央行关键商业景气指数上升，支持加息预期",
+      "url": "https://t.me/Financial_Express/3696530",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:59:22+00:00"
+    },
+    {
+      "id": "878594",
+      "title": "中金：办公 Agent 竞争转向企业上下文，价值或先在云上兑现",
+      "url": "https://t.me/Financial_Express/3696531",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:59:42+00:00"
+    },
+    {
+      "id": "878604",
+      "title": "CSC: Continuous Iteration of Domestic Models, Domestic Chips and Cybersecurity Respond to Expanding Demand",
+      "url": "https://longbridge.cn/news/308595514",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:34:56+00:00"
+    },
+    {
+      "id": "878605",
+      "title": "US Stocks Face Intense Tests This Week: Hawk Fed and AI Investment Doubts Converge, with Oracle and Micron Tech Earnings and Chip Hearings in Focus",
+      "url": "https://longbridge.cn/news/308596035",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:48:02+00:00"
+    },
+    {
+      "id": "878606",
+      "title": "Weekly Report on Physical AI in the Auto Industry: Robotaxi Accelerates City Expansion, Breakthrough Expected in 2027",
+      "url": "https://longbridge.cn/news/308596158",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:49:24+00:00"
+    },
+    {
+      "id": "878607",
+      "title": "CSC: Focus on Innovative Drugs and Brain-Computer Interface Industry Layout to Seize Opportunities in Innovation and Global Expansion",
+      "url": "https://longbridge.cn/news/308596118",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:51:03+00:00"
+    },
+    {
+      "id": "878608",
+      "title": "\"Stock Connect\" MiniMax Tops the List of Top 10 Most Active Stocks in Shanghai Stock Connect",
+      "url": "https://longbridge.cn/news/308596501",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:52:00+00:00"
+    },
+    {
+      "id": "878609",
+      "title": "CSC Financial: US Data Center Approval Policies Show Marginal Improvement; Gas Turbine Orders Expected to Beat Expectations",
+      "url": "https://longbridge.cn/news/308596280",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:53:02+00:00"
+    },
+    {
+      "id": "878610",
+      "title": "National Standard for Solid-State Lithium Battery Safety Technical Specifications Launched, Clearing Obstacles for Commercial Safety Verification in the Industry Chain",
+      "url": "https://longbridge.cn/news/308596387",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:55:03+00:00"
+    },
+    {
+      "id": "878642",
+      "title": "[Shanghai/Shenzhen Stock Connect] CXMT Tops List of Most Actively Traded Stocks via Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/308596496",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-13T23:52:00+00:00"
+    }
+  ]
+}

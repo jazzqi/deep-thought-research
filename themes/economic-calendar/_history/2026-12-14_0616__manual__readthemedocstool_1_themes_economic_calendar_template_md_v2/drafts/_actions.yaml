@@ -1,0 +1,20 @@
+actions:
+- confidence: 0.72
+  priority: P1
+  recurrence: weekly
+  summary: 跟踪美国三季度实际GDP年化季环比终值与12月19日当周初请失业金（假期周流动性偏薄，意外将放大波动）
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.65
+  priority: P2
+  summary: 验证中国12月1Y/5Y LPR是否维持不变及其对地产与信用修复预期的边际影响
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-21'
+- confidence: 0.6
+  priority: P2
+  summary: 评估美国芯片法案实操期限（12月22日）与对华芯片出口听证对半导体供应链与相关风险溢价的影响
+  target_flow: thesis_propose
+  target_flow_params: {}
+  type: research

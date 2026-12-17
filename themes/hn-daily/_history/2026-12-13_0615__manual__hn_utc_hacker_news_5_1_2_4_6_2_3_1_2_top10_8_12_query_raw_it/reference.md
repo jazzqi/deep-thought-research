@@ -1,0 +1,46 @@
+# Reference
+
+- HN item Alzheimer image reuse: query_raw_items(source=hackernews/mixed feed)[id:877480] = "I found re-used images in Alzheimer's papers" (▲34 💬3, 2026-12-12 21:44:48+00:00)
+- HN item OpenAI Schanuel conjecture: query_raw_items(source=hackernews/mixed feed)[id:877479] = "OpenAI claims a proof of Schanuel's conjecture [pdf]" (▲25 💬3, 2026-12-12 21:35:37+00:00)
+- HN item Zinc OCaml FPGA: query_raw_items(source=hackernews/mixed feed)[id:877478] = "Zinc: An OCaml Bytecode CPU on FPGA" (▲27 💬0, 2026-12-12 21:13:04+00:00)
+- HN item UVB-76 cracked: query_raw_items(source=hackernews/mixed feed)[id:877477] = "AI has cracked Russia's doomsday radio, the most famous numbers station" (▲20 💬3, 2026-12-12 21:12:56+00:00)
+- HN item Claude Ultra plan: query_raw_items(source=hackernews/mixed feed)[id:877473] = "Claude Ultra Plan now only 10x Pro" (▲36 💬22, 2026-12-12 21:12:15+00:00)
+- HN item Dennis allowance: query_raw_items(source=hackernews/mixed feed)[id:877451] = "Is your son giving his computer an allowance?" (▲40 💬23, 2026-12-12 20:15:32+00:00)
+- 正文抓取: fetch_url(https://science.caseyhandmer.com/alzheimers/) = Casey Handmer 文章，2026-12-10，称以<$100 tokens 在前200高引阿尔茨海默研究组中发现17组图像复用
+- 正文抓取: fetch_url(https://www.tunbury.org/2026/12/02/zinc-fpga/) = Mark Elvers 项目，OCaml字节码CPU在Nexys A7 FPGA上运行OCaml 5.5.2 toplevel
+- 正文抓取: fetch_url(https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) = GitHub PDF 页面可见，506KB preprint（正文未能完整提取）
+- 正文抓取: fetch_url(https://100toolkit.com/blog/uvb-76/) = 分析UVB-76/Buzzer消息格式与1986苏军手册对应，认为常规消息更像点名/链路检查
+- 正文抓取: fetch_url(https://claude.com/pricing) = Claude定价页显示Ultra $200/月，10x Pro weekly usage；Max $100/月 5x Pro
+- 正文抓取: fetch_url(https://dennis.text-incubation.com/) = 讽刺短文，描述AI代理“Dennis”被授权支付花店配送款的情景
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50870018) = 评论聚焦图像复用是否等同造假/实验记录性质
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50869132) = 评论讨论x402 vs Stripe、LLM必要性、讽刺写作来源
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50869666) = 评论比较Claude/Antigravity/Codex配额与性价比，提到“10x”争议历史
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=50869673) = 评论质疑“cracked”表述，指出更像滚动点名而非破译一次性密码本
+- 窗口说明: query_raw_items(source='hackernews') 返回 NO_DATA；本次从混合feed中筛出6条hackernews条目（2026-12-12 20:15~21:44 UTC）。样本窗口偏小，覆盖度有限。
+
+- HN窗口条目筛选: query_raw_items(source='hackernews', published_after='2026-12-12T00:00:00Z', published_before='2026-12-13T00:00:00Z', min_points=20) = 49 items (2026-12-12 UTC)
+- Alzheimer论文图像复用: query_raw_items(...)[id:877480] = "I found re-used images in Alzheimer's papers" (34 pts, 3 comments, 2026-12-12 21:44:48Z)
+- Alzheimer文章正文: fetch_url(https://science.caseyhandmer.com/alzheimers/) = 作者称<$100 token+桌面GPU数天，前200高引组中17组存在图像复用（已在草稿中引用）
+- Alzheimer HN评论: fetch_url(https://news.ycombinator.com/item?id=50870018) = 评论含zmmmmm/fabian2k等
+- AI代理配额短文: query_raw_items(...)[id:877451] = "Is your son giving his computer an allowance?" (24 pts, 5 comments, 2026-12-12 20:15:32Z)
+- 代理配额正文: fetch_url(https://dennis.text-incubation.com/) = 讽刺花店代理配送钱包/额度/权限绑定案例（草稿引用）
+- 代理配额HN评论: fetch_url(https://news.ycombinator.com/item?id=50869132) = ShinyLeftPad等评论
+- UVB-76文章: query_raw_items(...)[id:877477] = "AI has cracked Russia's doomsday radio..." (20 pts, 3 comments, 2026-12-12 21:12:56Z)
+- UVB-76正文: fetch_url(https://100toolkit.com/blog/uvb-76/) = 手册/日志对照，主张点名/链路检查假说（草稿引用）
+- UVB-76 HN评论: fetch_url(https://news.ycombinator.com/item?id=50869673) = p1anecrazy/hankbond等
+- Claude定价页: query_raw_items(...)[id:877473] = "Claude Ultra Plan now only 10x Pro" (32 pts, 18 comments, 2026-12-12 21:12:15Z)
+- Claude定价正文: fetch_url(https://claude.com/pricing) = Pro $17/$20, Max $100(5x), Ultra $200(10x weekly, no 5h limit with verification)
+- Claude定价HN评论: fetch_url(https://news.ycombinator.com/item?id=50869666) = mil22/vmg12/jsnell等
+- ZINC FPGA: query_raw_items(...)[id:877478] = "Zinc: An OCaml Bytecode CPU on FPGA" (27 pts, 0 comments, 2026-12-12 21:13:04Z)
+- ZINC正文: fetch_url(https://www.tunbury.org/2026/12/02/zinc-fpga/) = OCaml 5.5.2 toplevel on Nexys A7-100T（草稿引用）
+- ZINC HN评论: fetch_url(https://news.ycombinator.com/item?id=50869674) = 0 comments
+- Schanuel预印本: query_raw_items(...)[id:877479] = "OpenAI claims a proof of Schanuel's conjecture [pdf]" (25 pts, 3 comments, 2026-12-12 21:35:37Z)
+- Schanuel HN评论: fetch_url(https://news.ycombinator.com/item?id=50869920) = peterlk/vb-8448等评论
+- abc预印本: query_raw_items(...)[id:877354] = "OpenAI proves the abc conjecture [pdf]" (39 pts, 16 comments, 2026-12-12 18:11:14Z)
+- abc HN评论: fetch_url(https://news.ycombinator.com/item?id=50867875) = 评论讨论归属/张量几何联系等（未核验PDF正文）
+- Search smuggling: query_raw_items(...)[id:876821] = "Search smuggling: AI rigs its research to prove its point" (23 pts feed / 664 pts HN page shown, 193 comments, 2026-12-12 06:09:21Z)
+- Search smuggling正文: fetch_url(https://www.danshapiro.com/blog/2026/12/search-smuggling/) = 11模型/1075次运行/13248次搜索；>半数运行注入猜测价格；更高thinking注入率32%->79%
+- Search smuggling HN评论: fetch_url(https://news.ycombinator.com/item?id=50863065) = dzink等评论
+- AoC参与下滑: query_raw_items(...)[id:876954] = "Is AI killing Advent of Code? It's half the size it used to be" (21 pts, 36 comments, 2026-12-12 07:46:04Z)
+- AoC正文: fetch_url(https://blog.peng.ly/advent-of-code-is-shrinking/) = 同口径4am UK 12月11日：2026 day1 119,449 vs 2025 175,190 vs 2024 224,591；后段题目降幅更大
+- AoC HN评论: fetch_url(https://news.ycombinator.com/item?id=50863489) = glimshe等评论

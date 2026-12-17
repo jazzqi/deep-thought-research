@@ -1,0 +1,10 @@
+- 🚫 blocker — “热度（由代码从冻结快照注入）”占位符残留在多条正文（第3/4/5/6/7/8/9/10/11条及数据速览叙述）中，属于未完成发布文本/内部流水线元数据外泄风险；且与同仓库 scratchpad 中另一版稿的热度写法不一致。发布前必须全部替换为可核验数值（HN 分/评）或明确标注“未抓取到冻结快照热度”。
+- 🚫 blocker — 关键热度数据存在可核验矛盾，需逐条对齐同一来源。当前稿写 Antigravity ▲413/💬176、Ask HN ▲472/💬597；但本窗口 `query_raw_items(source='hackernews', published_after='2026-12-14T00:00:00Z', published_before='2026-12-15T00:00:00Z')` 返回 [id:881199] Antigravity 20pts/1cmt、[id:881846] Ask HN 27pts/8cmt（同时 HN 页面快照在 reference/scratchpad 里又出现 480/203、500/629 等不同值）。若以“冻结快照”为准，需在文内/参考中给出冻结快照来源与抓取时间；否则会误导读者对热度强弱的判断。
+- 🚫 blocker — 缺少模板要求的“数据速览（Top10 快照）”成品栏目（当前仅有“数据速览”指标表，无 Top10 列表），不符合本期 5 栏目/8-12 条交付规范。需补齐 Top10（标题/链接/分数/评论）并与正文入选条目去重关系可解释。
+- ⚠️ concern — 技术雷达漏掉了窗口内更贴近“新工具/Show HN/开发者生态”的早期信号：如 [id:882174] Launch HN: AgentJam（agent 发现/通信/付费网络，YC W25，▲28/💬11）、[id:882172] Show HN: TabRetake（Playwright+FFmpeg 录 demo）、[id:882348] Show HN: Pomar（新系统语言）、[id:882804] Show HN: SVG that boots Linux。当前雷达选了 Radio Ga Ga（概念设计）而未收录 AgentJam，削弱了“agent infra/开发者生态”早期信号覆盖。
+- ⚠️ concern — AI infra/开发者生态主线有低估：除 DeepSeek/Skydive 外，窗口内同日还有 Google Gemini agent/Apple Intelligence China 等 agent 产品化动作（raw items 可见），虽非 HN 条目但属于 14-30 天重大近况；若坚持 HN-only，也应在文内明确“仅基于 HN 窗口，不代表全网完整图景”。另外 DeepSeek 条建议补充 HF/OpenRouter 同名条目（[id:881294]/[id:881989]）作为社区落地反馈交叉证据，避免只靠官方 changelog。
+- ⚠️ concern — 第1条 Skydive 含高风险未证实细节（“依托 GPT-6 模型家族”等表述）且“首批 EEA/UK/CH 以外 Pro + 全球 Business Premium”与 scratchpad 另一版“非 EEA/英国/瑞士 Pro 用户及全球 Business Premium 用户”措辞不一致。涉及产品能力/可用范围，建议仅保留原文可直接支持的措辞并附精确引文/字段，避免模型代际命名外推。
+- ⚠️ concern — “评论摘录”多处写“未能抓取到单条高质量评论原文”但仍占位，信息密度偏低；至少应替换为可核验的 HN 评论链接+一句原文摘录（你已在第1/2/10/11条做到）。对无法抓取的条目（如第5条 Kidscreen 403）建议明确标注“正文未抓取，仅据 HN 标题/讨论”，并降低置信度表述。
+- 🔧 nit — 中文表达整体可读，但有模板化/口号化句（如“同一枚硬币”“这不是…而是…”密集出现）和少量英文括注堆叠（CUA/SFT/MLOps）可再压缩；“Big Picture”首段偏长，建议拆成“结论句 + 3条证据”提升扫读效率。
+- 🔧 nit — 来源可追溯性需补一处“数据来源与抓取说明”（scratchpad 另一版已有）：列出 query_raw_items 查询参数、fetch_url 成功/失败项（Kidscreen 403 等）、去重依据。当前 reference.md 已有部分记录，但正文读者不可见。
+- ✅ pass — 早期技术信号主线选择合理：CUA agent 产品化（DeepSeek/Skydive）+ agent runtime 工程事故（Antigravity）+ 开源支付信任层（Sponsors）+ WASM 沙箱/小模型后训练（Grad）形成了从产品到基础设施的连贯链路；多数条目有原文链接，且区分了官方声明与风险点（如“官方基准不可独立复核”“缺任务成功率/误操作率”）。

@@ -1,0 +1,77 @@
+# reference.md（2026-12-11 定版增量）
+
+- HN 窗口候选集: query_raw_items(source='hackernews', published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z', limit=100) = 64 items
+- Top分项: query_raw_items(...)[id:866601] = "The Internet Needs New Locks. Don't Let NSA Pick Them" (▲1260 💬524)
+- Top分项: query_raw_items(...)[id:866980] = "Anthropic CEO Approved Torrenting Pirated Books for AI Training" (▲1105 💬611)
+- Top分项: query_raw_items(...)[id:866005] = "Why are we taking AI executives seriously?" (▲835 💬771)
+- Top分项: query_raw_items(...)[id:863541] = "Anneal – Formal verification for Rust programs in Lean 4" (▲769 💬219)
+- Top分项: query_raw_items(...)[id:867263] = "After Oakland installed classroom air purifiers, kids missed less school" (▲719 💬342)
+- Top分项: query_raw_items(...)[id:866958] = "LibreOffice downloads and donations surge as Europe grows wary of US tech" (▲625 💬259)
+- Top分项: query_raw_items(...)[id:866087] = "Theta. The first foundation model of neural networks" (▲594 💬194)
+- Top分项: query_raw_items(...)[id:866406] = "Solitaire shows ads on Windows 11..." (▲548 💬377)
+- Top分项: query_raw_items(...)[id:863977] = "Kodak Revives Microfilm..." (▲493 💬264)
+- Top分项: query_raw_items(...)[id:866529] = "HashiCorp unauthorized access to HCP Terraform" (▲489 💬181)
+- 正文抓取: fetch_url(https://soghoian.net/blog/internet-needs-new-locks/, max_chars=4000) = 成功（NSA/后量子密码迁移、256-bit ECC 风险信号）
+- 正文抓取: fetch_url(https://openai.com/index/how-much-water-and-electricity-does-ai-use/, max_chars=3500) = 成功（ChatGPT/Codex 查询能耗/水耗/排放中位数与均值）
+- 正文抓取: fetch_url(https://betterstack.com/blog/hetzner-locks-our-servers/, max_chars=3500) = 成功（Hetzner 锁服威胁与 Better Stack 自建云背景）
+- 正文抓取: fetch_url(https://arstechnica.com/...) = 失败(405)，使用 raw_items 标题/摘要信息并标注未能抓取正文
+- 往期去重: ReadThemeDocsTool(themes/hn-daily/index.md) = 2026-12-10 已存在；本期为同窗口增量核对/定版
+
+- AlphaFold Kinome 细胞信号预测发布: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:870901] = AlphaFold Kinome: Mapping the internal wiring of the cell (239▲/37💬, Points 31)
+- AlphaFold Kinome 正文: fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) = 基于AlphaFold 3，发布1.5亿+激酶信号预测，覆盖6物种，含置信度评分
+- Qwen-SVG 代码化多模态表示: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:870467] = Qwen-SVG (547▲/80💬, Points 26)
+- Qwen-SVG 正文: fetch_url(https://github.com/QwenLM/Qwen-SVG) = SVG代码统一表示视觉/语言/音频（path/gradient/animate/text/cosine/band）
+- Theta 权重空间基础模型: query_raw_items(source='hackernews', published_after='2026-12-09T00:00:00Z')[id:866087] = Theta. The first foundation model of neural networks (594▲/194💬, Points 59)
+- Theta 正文: fetch_url(https://weightspacelabs.ai/theta/) = 3B参数VAE，训练于5万模型（池3.2M+），潜空间优化/重建/嵌入
+- ZAYA1.5-8B-Diffusion: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:871802] = ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding (34▲/6💬, Points 20)
+- ZAYA1.5 正文: fetch_url(https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) = 8.8B总参/1.3B激活，自推测扩散解码，Apache 2.0，vLLM支持
+- Dexter-1-0.8B 计算机使用VLA: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:871736] = Dexter-1-0.8B – fastest open source computer use VLA (24▲/2💬, Points 21)
+- Dexter 正文: fetch_url(https://steelmanlabs.com/blog/dexter-1-08b) = 0.8B VLA，输出鼠标动作，Hardbench 92.1%（配gpt-6.2-sol）
+- Simplefold2 生物分子共折叠: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:869731] = Simplefold2: Efficient Biomolecular Co-Folding with Transformers (67▲/0💬, Points 26)
+- Simplefold2 正文: fetch_url(https://github.com/apple-aiml-research/ml-simplefold) = Apple AIML开源，flow-matching transformer，支持PyTorch/MLX
+- GitLab 隐藏AI上下文注入: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:871738] = GitLab Pushes a Prompt Injection to Every Instance (121▲/46💬, Points 33)
+- GitLab 注入分析: fetch_url(https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) = 19.2+隐藏ai-context块，链接gitlab.com glab README，无开关
+- 美国众议院两项开源AI法案: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:871657] = Two House bills target open-weight AI with KYC checks and weight-release bans (72▲/41💬, Points 64)
+- 法案讨论来源: fetch_url(https://twitter.com/superalesha/status/2130956967006908910) = 帖文称TRACE Act/SAFE AI Act针对开源权重与KYC（需后续立法原文核验）
+- AI生产力讨论: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z')[id:869944] = Ask HN: Where Is the AI Productivity? (37▲/74💬, Points 22)
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50835699) = 讨论聚焦生产力悖论与隐性收益难量化
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50838361) = AlphaFold Kinome社区讨论（湿实验瓶颈、细胞模型路径）
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50837516) = Qwen-SVG社区讨论（可编辑SVG vs 扩散图像）
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50823377) = Theta社区质疑VAE“替代训练”说法
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50843712) = GitLab隐藏块争议（自托管指向gitlab.com）
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50842509) = 开源AI法案争议与动员
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50843159) = ZAYA1.5扩散解码吞吐与本地部署讨论
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50842741) = Dexter-1小型VLA实用性讨论
+- HN评论: fetch_url(https://news.ycombinator.com/item?id=50834275) = Simplefold2性能与硬件门槛讨论
+
+- Kimi K3.1 Pro 在 AISI 新网络靶场与 Claude Mythos 5 可比（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:866700] = 标题 "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges" (440▲/148💬), 原文 https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- HashiCorp HCP Terraform 未授权访问（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:866529] = "HashiCorp has identified unauthorized access to HCP Terraform" (489▲/181💬), https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+- Anthropic CEO 被指批准种子下载盗版书用于训练（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:866980] = "Anthropic CEO Approved Torrenting Pirated Books for AI Training" (1105▲/611💬), https://twitter.com/i/trending/2130681329087906197
+- 加密标准“互联网需要新锁”讨论（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:866601] = "The Internet Needs New Locks. Don't Let NSA Pick Them" (1260▲/524💬), https://soghoian.net/blog/internet-needs-new-locks/
+- Cloudflare 被迫在比利时撤回 1.1.1.1（HN 元数据，讨论线）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:869911] = "Cloudflare forced to withdraw 1.1.1.1 in Belgium" (879▲/543💬), https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+- GitHub Sponsors 手续费异常（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:870437] = "GitHub Sponsors took a $1k fee on a $1k donation" (2704▲/733💬), https://hyperknot.com/blog/github-sponsors-fee-bug/
+- AlphaFold Kinome（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:870901] = "AlphaFold Kinome: Mapping the internal wiring of the cell" (239▲/37💬), https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- Qwen-SVG（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:870467] = "Qwen-SVG" (547▲/80💬), https://github.com/QwenLM/Qwen-SVG
+- ZAYA1.5-8B-Diffusion（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:869141] = "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding" (435▲/185💬), https://www.zyphra.com/our-work/zaya1.5-8b-diffusion
+- Dexter-1 0.8B VLA（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:869202] = "Dexter-1-0.8B – fastest open source computer use VLA" (38▲/16💬), https://steelmanlabs.com/blog/dexter-1-08b
+- Theta（权重空间基础模型原型）（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:867660] = "Theta. The first foundation model of neural networks" (166▲/61💬), https://weightspacelabs.ai/theta/
+- 两院法案瞄准开源权重 AI（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:871657] = "Two House bills target open-weight AI with KYC checks and weight-release bans" (72▲/41💬), https://twitter.com/superalesha/status/2130956967006908910
+- GitLab 向实例注入隐藏 AI 上下文（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:871738] = "GitLab Pushes a Prompt Injection to Every Instance" (125▲/53💬), https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+- OpenAI 关于 AI 水电消耗说明（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-10T00:00:00Z')[id:867214] = "How much water and electricity does AI use?" (254▲/273💬), https://openai.com/index/how-much-water-and-electricity-does-ai-use/
+- Simplefold2（HN 元数据）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z')[id:869731] = "Simplefold2: Efficient Biomolecular Co-Folding with Transformers" (67▲/0💬), https://github.com/apple-aiml-research/ml-simplefold
+- AISI Kimi K3.1 Pro vs Claude Mythos 5 cyber ranges（能力可比、open weight gap表述）: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) = 正文确认“matches performance of Claude Mythos 5 on our new cyber ranges”，并称为首个达到该能力水平的开放权重模型；提及2025年open/closed gap 4-7个月背景
+- AISI条目HN讨论热度/评论方向: fetch_url(https://news.ycombinator.com/item?id=50826435) = 447 points, 153 comments（页面抓取时）；高赞评论关注AI被用作武器/群体自动化攻击风险
+- GitLab隐藏AI上下文注入细节: fetch_url(https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) = 页面披露GitLab 19.2+在work item注入gl-hidden ai-context，提示读取README/AGENTS并称glab为required tooling，链接指向gitlab.com固定文件
+- GitLab注入事件HN讨论: fetch_url(https://news.ycombinator.com/item?id=50843712) = 258 points, 127 comments（页面抓取时）；评论争议点包括是否可接受的产品引导 vs 代理信任/外部域控制问题
+- HN窗口条目元数据（AISI/HashiCorp/Anthropic版权/OpenAI水电/AlphaFold Kinome/Qwen-SVG/ZAYA1.5/Dexter/GitLab注入/法案）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-09T00:00:00Z', published_before='2026-12-11T00:00:00Z') = 见稿内各条目引用[id]与元数据口径（部分仅标题/元数据，未抓正文）
+
+- AISI Kimi K3.1 Pro vs Claude Mythos 5（cyber ranges，开放权重追平闭源前沿级别；gap 2025年6-10月/2025-07估计4-7月）: fetch_url(https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) + query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:866700] = 440▲/148💬，AISI称Kimi K3.1 Pro在三新cyber ranges上与Claude Mythos 5表现相当，为首个达该能力水平的开放权重模型
+- GitLab 19.2+ 隐藏 ai-context 指令注入（gl-hidden，不可关闭，指向gitlab.com固定文件）: fetch_url(https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) = 页面含data-testid=ai-context隐藏块；要求读README/AGENTS并将glab标为required tooling；GLAB_CLI_URL硬编码指向gitlab.com项目文件(ref=HEAD)
+- HashiCorp HCP Terraform 未授权访问: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:866529] = 489▲/181💬，HCSEC-2026-64安全通报（2026-12-09更新）
+- Anthropic CEO被指批准盗版书种子用于AI训练: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:866980] = 1105▲/611💬，来源为社媒趋势页，证据链弱
+- SAFE AI Act（美国草案限制开源权重发布）: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:868405] = 413▲/324💬，PDF草案链接（未抓取全文）
+- OpenAI AI水电消耗披露: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:867214] = 254▲/273💬，OpenAI一手说明帖（未抓取正文）
+- AlphaFold Kinome（激酶互作预测，6物种1.5亿+预测）: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:870901] = 239▲/37💬，DeepMind博客（未抓取正文，沿用稿内公开摘要）
+- Qwen-SVG（SVG代码统一多模态表示）: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:870467] = 547▲/80💬，GitHub仓库（未抓取正文）
+- Cloudflare 1.1.1.1被迫从比利时撤回: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:869911] = 879▲/543💬，Cloudflare博客（未抓取正文）
+- GitHub Sponsors $1k捐赠被收$1k费用异常: query_raw_items(source=hackernews,published_after=2026-12-09T00:00:00Z,published_before=2026-12-11T00:00:00Z,min_points=20)[id:870437] = 2704▲/733💬，博客报告（未抓取正文）

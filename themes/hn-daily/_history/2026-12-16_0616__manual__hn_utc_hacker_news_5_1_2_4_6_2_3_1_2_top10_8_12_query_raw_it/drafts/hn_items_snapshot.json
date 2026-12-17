@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-15T23:12:22.510102+00:00",
+  "window": {
+    "after": "2026-12-15T00:00:00+00:00",
+    "before": "2026-12-16T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "883207",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "author": "bigwheels",
+      "points": 892,
+      "comments": 417,
+      "published_at": "2026-12-15T00:41:50+00:00"
+    },
+    {
+      "id": "885645",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "author": "goatley",
+      "points": 446,
+      "comments": 301,
+      "published_at": "2026-12-15T11:35:41+00:00"
+    },
+    {
+      "id": "886448",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "author": "edent",
+      "points": 365,
+      "comments": 113,
+      "published_at": "2026-12-15T16:03:32+00:00"
+    },
+    {
+      "id": "883538",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "author": "renehsz",
+      "points": 203,
+      "comments": 105,
+      "published_at": "2026-12-15T01:44:10+00:00"
+    },
+    {
+      "id": "883155",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "author": "slopinthebag",
+      "points": 146,
+      "comments": 135,
+      "published_at": "2026-12-15T00:05:28+00:00"
+    },
+    {
+      "id": "883919",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "author": "vilasa",
+      "points": 117,
+      "comments": 57,
+      "published_at": "2026-12-15T01:24:02+00:00"
+    },
+    {
+      "id": "884952",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "author": "bananaflag",
+      "points": 116,
+      "comments": 108,
+      "published_at": "2026-12-15T08:37:12+00:00"
+    },
+    {
+      "id": "886931",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "author": "aghuang",
+      "points": 112,
+      "comments": 25,
+      "published_at": "2026-12-15T19:14:36+00:00"
+    },
+    {
+      "id": "886402",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "author": "akapadia4",
+      "points": 107,
+      "comments": 119,
+      "published_at": "2026-12-15T15:26:14+00:00"
+    },
+    {
+      "id": "883623",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "author": "renehsz",
+      "points": 105,
+      "comments": 47,
+      "published_at": "2026-12-15T01:41:33+00:00"
+    },
+    {
+      "id": "887188",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "author": "sklargh",
+      "points": 105,
+      "comments": 31,
+      "published_at": "2026-12-15T20:48:44+00:00"
+    },
+    {
+      "id": "884082",
+      "title": "End of the Road for Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "author": "dabinat",
+      "points": 92,
+      "comments": 34,
+      "published_at": "2026-12-15T02:37:39+00:00"
+    },
+    {
+      "id": "886042",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "author": "exploraz",
+      "points": 91,
+      "comments": 24,
+      "published_at": "2026-12-15T11:12:29+00:00"
+    },
+    {
+      "id": "886596",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "author": "technics256",
+      "points": 76,
+      "comments": 5,
+      "published_at": "2026-12-15T14:53:47+00:00"
+    },
+    {
+      "id": "886855",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "author": "ex-aws-dude",
+      "points": 76,
+      "comments": 53,
+      "published_at": "2026-12-15T18:02:09+00:00"
+    },
+    {
+      "id": "884498",
+      "title": "Open 486",
+      "url": "https://open486.com/",
+      "author": "avgp",
+      "points": 72,
+      "comments": 15,
+      "published_at": "2026-12-15T07:16:05+00:00"
+    },
+    {
+      "id": "886306",
+      "title": "There's a difference between a programmer and vibecoder",
+      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+      "author": "speckx",
+      "points": 71,
+      "comments": 126,
+      "published_at": "2026-12-15T15:02:28+00:00"
+    },
+    {
+      "id": "886694",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "author": "rfgplk",
+      "points": 64,
+      "comments": 17,
+      "published_at": "2026-12-15T17:26:23+00:00"
+    },
+    {
+      "id": "886597",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "author": "ksec",
+      "points": 63,
+      "comments": 4,
+      "published_at": "2026-12-15T15:31:05+00:00"
+    },
+    {
+      "id": "886598",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "author": "polyrand",
+      "points": 59,
+      "comments": 38,
+      "published_at": "2026-12-15T16:30:49+00:00"
+    },
+    {
+      "id": "887208",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "author": "ijidak",
+      "points": 57,
+      "comments": 32,
+      "published_at": "2026-12-15T21:02:43+00:00"
+    },
+    {
+      "id": "885834",
+      "title": "The rich world's sexual recession is getting worse",
+      "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "author": "geremiiah",
+      "points": 56,
+      "comments": 160,
+      "published_at": "2026-12-15T12:03:46+00:00"
+    },
+    {
+      "id": "883653",
+      "title": "Young adults are poor despite every metric which suggests otherwise",
+      "url": "https://twitter.com/JohannKurtz/status/2077113148524417439",
+      "author": "ParentiSoundSys",
+      "points": 55,
+      "comments": 48,
+      "published_at": "2026-12-15T01:18:24+00:00"
+    },
+    {
+      "id": "886512",
+      "title": "Amazon is stealing your voice",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "author": "edbltn",
+      "points": 53,
+      "comments": 17,
+      "published_at": "2026-12-15T16:28:08+00:00"
+    },
+    {
+      "id": "885390",
+      "title": "It looks like Oracle VirtualBox is dead and abandoned",
+      "url": "https://twitter.com/lundukejournal/status/2132701120803786964",
+      "author": "taubek",
+      "points": 50,
+      "comments": 10,
+      "published_at": "2026-12-15T07:38:40+00:00"
+    },
+    {
+      "id": "886401",
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "author": "gmays",
+      "points": 49,
+      "comments": 24,
+      "published_at": "2026-12-15T15:13:59+00:00"
+    },
+    {
+      "id": "886693",
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "author": "tosh",
+      "points": 49,
+      "comments": 21,
+      "published_at": "2026-12-15T16:32:53+00:00"
+    },
+    {
+      "id": "886716",
+      "title": "Stellantis to Pause Production at Nine North American Plants",
+      "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+      "author": "luispa",
+      "points": 43,
+      "comments": 45,
+      "published_at": "2026-12-15T17:23:50+00:00"
+    },
+    {
+      "id": "883787",
+      "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+      "url": "https://www.recall.ai/blog/ax-app-access",
+      "author": "davidgu",
+      "points": 42,
+      "comments": 7,
+      "published_at": "2026-12-15T00:00:08+00:00"
+    },
+    {
+      "id": "886480",
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "author": "akyuu",
+      "points": 42,
+      "comments": 22,
+      "published_at": "2026-12-15T15:46:38+00:00"
+    },
+    {
+      "id": "885833",
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "author": "N_Lens",
+      "points": 41,
+      "comments": 11,
+      "published_at": "2026-12-15T07:26:51+00:00"
+    },
+    {
+      "id": "887187",
+      "title": "Pwned Rewind",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "author": "weinzierl",
+      "points": 41,
+      "comments": 10,
+      "published_at": "2026-12-15T19:52:27+00:00"
+    },
+    {
+      "id": "886447",
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "author": "hasheddan",
+      "points": 40,
+      "comments": 3,
+      "published_at": "2026-12-15T14:54:02+00:00"
+    },
+    {
+      "id": "886690",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "author": "danielmillward",
+      "points": 39,
+      "comments": 11,
+      "published_at": "2026-12-15T15:15:41+00:00"
+    },
+    {
+      "id": "885968",
+      "title": "REO reveals three different trucks under $29,000",
+      "url": "https://reotrucks.com/#lineup",
+      "author": "larrydag",
+      "points": 37,
+      "comments": 75,
+      "published_at": "2026-12-15T13:15:48+00:00"
+    },
+    {
+      "id": "885072",
+      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "author": "1659447091",
+      "points": 36,
+      "comments": 58,
+      "published_at": "2026-12-15T06:54:54+00:00"
+    },
+    {
+      "id": "883693",
+      "title": "Vaught's Conjecture Is False",
+      "url": "https://hexagonmath.org/2612.01919v1",
+      "author": "yzydserd",
+      "points": 35,
+      "comments": 28,
+      "published_at": "2026-12-15T00:42:17+00:00"
+    },
+    {
+      "id": "887282",
+      "title": "Apple permanently locked my wife's account without explanation",
+      "url": "https://www.reddit.com/r/DataHoarder/comments/1ylezej/apple_permanently_locked_my_wifes_account_without/",
+      "author": "ValentineC",
+      "points": 35,
+      "comments": 13,
+      "published_at": "2026-12-15T20:38:46+00:00"
+    },
+    {
+      "id": "886854",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "author": "colinmcd",
+      "points": 31,
+      "comments": 7,
+      "published_at": "2026-12-15T16:42:00+00:00"
+    },
+    {
+      "id": "884419",
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "author": "subaelyo",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-15T04:34:04+00:00"
+    },
+    {
+      "id": "886692",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "author": "jo3_l",
+      "points": 30,
+      "comments": 5,
+      "published_at": "2026-12-15T16:19:24+00:00"
+    },
+    {
+      "id": "885854",
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "author": "foohis",
+      "points": 28,
+      "comments": 9,
+      "published_at": "2026-12-15T03:05:37+00:00"
+    },
+    {
+      "id": "886948",
+      "title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "author": "Bender",
+      "points": 28,
+      "comments": 23,
+      "published_at": "2026-12-15T18:44:36+00:00"
+    },
+    {
+      "id": "886896",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "author": "unknownhad",
+      "points": 26,
+      "comments": 17,
+      "published_at": "2026-12-15T17:11:48+00:00"
+    },
+    {
+      "id": "887207",
+      "title": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+      "author": "thm",
+      "points": 26,
+      "comments": 15,
+      "published_at": "2026-12-15T19:29:31+00:00"
+    },
+    {
+      "id": "886126",
+      "title": "TextMate Homepage Is Dead",
+      "url": "https://macromates.com",
+      "author": "jamierumbelow",
+      "points": 25,
+      "comments": 10,
+      "published_at": "2026-12-15T04:10:51+00:00"
+    },
+    {
+      "id": "886897",
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "author": "acossta",
+      "points": 25,
+      "comments": 3,
+      "published_at": "2026-12-15T17:29:55+00:00"
+    },
+    {
+      "id": "886446",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "author": "yonisto",
+      "points": 24,
+      "comments": 19,
+      "published_at": "2026-12-15T10:40:41+00:00"
+    },
+    {
+      "id": "886689",
+      "title": "A Programmable Firewall for Linux",
+      "url": "https://pfw.sh/",
+      "author": "ok_major_9889",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-15T14:53:59+00:00"
+    },
+    {
+      "id": "886691",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "author": "donk8r",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-15T15:44:26+00:00"
+    },
+    {
+      "id": "887281",
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "author": "PaulHoule",
+      "points": 24,
+      "comments": 6,
+      "published_at": "2026-12-15T20:34:56+00:00"
+    },
+    {
+      "id": "886788",
+      "title": "A Spanish judge just gave LaLiga unchecked power to block the internet",
+      "url": "https://proton.me/blog/laliga-appeal",
+      "author": "akyuu",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2026-12-15T16:03:57+00:00"
+    },
+    {
+      "id": "887023",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "author": "aanet",
+      "points": 23,
+      "comments": 14,
+      "published_at": "2026-12-15T18:36:08+00:00"
+    },
+    {
+      "id": "886479",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "author": "opwizardx",
+      "points": 22,
+      "comments": 6,
+      "published_at": "2026-12-15T08:52:19+00:00"
+    },
+    {
+      "id": "887043",
+      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+      "url": "https://pqc.step.toys/",
+      "author": "rcrowley",
+      "points": 21,
+      "comments": 5,
+      "published_at": "2026-12-15T19:40:08+00:00"
+    },
+    {
+      "id": "887022",
+      "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
+      "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+      "author": "vlonemimi",
+      "points": 20,
+      "comments": 8,
+      "published_at": "2026-12-15T16:32:14+00:00"
+    },
+    {
+      "id": "887325",
+      "title": "美国国务卿鲁比奥",
+      "url": "https://t.me/Financial_Express/3702954",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:41:42+00:00"
+    },
+    {
+      "id": "887326",
+      "title": "美国总统特朗普谈及泽连斯基时表示，如果他想要卸任，就让他卸任。",
+      "url": "https://t.me/Financial_Express/3702955",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:42:42+00:00"
+    },
+    {
+      "id": "887329",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702956",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:43:22+00:00"
+    },
+    {
+      "id": "887330",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702957",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:44:42+00:00"
+    },
+    {
+      "id": "887331",
+      "title": "“全球治理之友小组”强调人工智能应服务于人类福祉",
+      "url": "https://t.me/Financial_Express/3702958",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:45:02+00:00"
+    },
+    {
+      "id": "887332",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702959",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:45:22+00:00"
+    },
+    {
+      "id": "887333",
+      "title": "习近平将同美国总统特朗普举行会晤",
+      "url": "https://t.me/Financial_Express/3702960",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:47:02+00:00"
+    },
+    {
+      "id": "887334",
+      "title": "习近平将同美国总统特朗普举行会晤",
+      "url": "https://t.me/Financial_Express/3702961",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:47:22+00:00"
+    },
+    {
+      "id": "887340",
+      "title": "中证报头版文章：强化“三大抓手”，健全稳市机制将打出组合拳",
+      "url": "https://t.me/Financial_Express/3702962",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:48:22+00:00"
+    },
+    {
+      "id": "887341",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702963",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:49:22+00:00"
+    },
+    {
+      "id": "887342",
+      "title": "特朗普将美股年内涨幅回吐归咎于选举",
+      "url": "https://t.me/Financial_Express/3702965",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:51:02+00:00"
+    },
+    {
+      "id": "887343",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702966",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:51:02+00:00"
+    },
+    {
+      "id": "887344",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702967",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:51:42+00:00"
+    },
+    {
+      "id": "887345",
+      "title": "习近平会见巴西总统卢拉",
+      "url": "https://t.me/Financial_Express/3702968",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:52:42+00:00"
+    },
+    {
+      "id": "887346",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702969",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:53:22+00:00"
+    },
+    {
+      "id": "887347",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702970",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:53:22+00:00"
+    },
+    {
+      "id": "887348",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702971",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:53:42+00:00"
+    },
+    {
+      "id": "887349",
+      "title": "美国总统特朗普表示，他相信俄罗斯总统普京希望达成协议，但乌克兰总统泽连斯基达成协议的意愿较低。",
+      "url": "https://t.me/Financial_Express/3702972",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:57:02+00:00"
+    },
+    {
+      "id": "887350",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702973",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:57:22+00:00"
+    },
+    {
+      "id": "887351",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702974",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:57:42+00:00"
+    },
+    {
+      "id": "887352",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702975",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:58:02+00:00"
+    },
+    {
+      "id": "887353",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702976",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:58:22+00:00"
+    },
+    {
+      "id": "887356",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702977",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:58:42+00:00"
+    },
+    {
+      "id": "887357",
+      "title": "五角大楼正寻求从国会获得 500 亿美元的人工智能相关资金。",
+      "url": "https://t.me/Financial_Express/3702978",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:59:42+00:00"
+    },
+    {
+      "id": "887358",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3702979",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:00:02+00:00"
+    },
+    {
+      "id": "887359",
+      "title": "韩国 11 月失业率 2.6%，前值 2.50%。",
+      "url": "https://t.me/Financial_Express/3702980",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:00:22+00:00"
+    },
+    {
+      "id": "887360",
+      "title": "马斯克",
+      "url": "https://t.me/Financial_Express/3702981",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:00:42+00:00"
+    },
+    {
+      "id": "887361",
+      "title": "韩国数据部",
+      "url": "https://t.me/Financial_Express/3702982",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:01:22+00:00"
+    },
+    {
+      "id": "887362",
+      "title": "美国总统特朗普结束新闻发布会。",
+      "url": "https://t.me/Financial_Express/3702983",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:01:42+00:00"
+    },
+    {
+      "id": "887363",
+      "title": "波兰总统纳夫罗茨基在迈阿密表示，他对在美国于波兰设立永久军事基地的前景持乐观态度。",
+      "url": "https://t.me/Financial_Express/3702984",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:01:42+00:00"
+    },
+    {
+      "id": "887364",
+      "title": "澳大利亚标普/ASX 200 指数早盘下跌 1%，报 8750.70 点。",
+      "url": "https://t.me/Financial_Express/3702985",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:02:02+00:00"
+    },
+    {
+      "id": "887365",
+      "title": "马斯克",
+      "url": "https://t.me/Financial_Express/3702986",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:03:22+00:00"
+    },
+    {
+      "id": "887366",
+      "title": "Trump Blames Election for Wiping Out Year-to-Date Gains in US Stocks",
+      "url": "https://longbridge.cn/news/308854457",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:50:57+00:00"
+    },
+    {
+      "id": "887367",
+      "title": "Tekedia Capital sees AI industry shifting toward autonomous agents",
+      "url": "https://longbridge.cn/news/308854475",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:51:42+00:00"
+    },
+    {
+      "id": "887368",
+      "title": "Google Unveils Next-Gen AI Decision Model Gemini Decision 2: Performance Leap, Faster Speed, Same Price",
+      "url": "https://longbridge.cn/news/308854525",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:53:30+00:00"
+    },
+    {
+      "id": "887369",
+      "title": "Dual Threat of AI and Quantum Computing Looms! Bitcoin Holders Urgently \"Move House\" as Proportion of Exposed Public Keys Drops Significantly",
+      "url": "https://longbridge.cn/news/308854602",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T22:55:03+00:00"
+    },
+    {
+      "id": "887370",
+      "title": "三星电子",
+      "url": "https://t.me/Financial_Express/3702987",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:04:22+00:00"
+    },
+    {
+      "id": "887371",
+      "title": "谷歌目前正在调查一起涉及 AI 数据标注独角兽 Mercor 的网络安全事件。",
+      "url": "https://t.me/Financial_Express/3702988",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:05:02+00:00"
+    },
+    {
+      "id": "887372",
+      "title": "马斯克",
+      "url": "https://t.me/Financial_Express/3702989",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:06:02+00:00"
+    },
+    {
+      "id": "887373",
+      "title": "12 月 16 日隔夜要闻一览",
+      "url": "https://t.me/Financial_Express/3702990",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:06:22+00:00"
+    },
+    {
+      "id": "887374",
+      "title": "纽约期银日内跌 1%，现报 42.90 美元/盎司。",
+      "url": "https://t.me/Financial_Express/3702991",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:06:22+00:00"
+    },
+    {
+      "id": "887375",
+      "title": "特朗普：英伟达给经济造成了损害",
+      "url": "https://t.me/Financial_Express/3702992",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:06:23+00:00"
+    },
+    {
+      "id": "887376",
+      "title": "年末不良资产密集挂牌 盯紧处置“时间账” AI 前置赋能清收",
+      "url": "https://t.me/Financial_Express/3702993",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:07:22+00:00"
+    },
+    {
+      "id": "887377",
+      "title": "日本首相高市早苗与特朗普讨论了新国家安全战略。",
+      "url": "https://t.me/Financial_Express/3702994",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-15T23:08:22+00:00"
+    }
+  ]
+}

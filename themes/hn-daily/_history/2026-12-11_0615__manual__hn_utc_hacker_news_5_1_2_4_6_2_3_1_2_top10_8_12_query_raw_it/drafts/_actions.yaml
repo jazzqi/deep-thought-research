@@ -1,0 +1,13 @@
+actions:
+- confidence: 0.78
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪后量子密码迁移与浏览器/证书生态对256-bit ECC的实际处置节奏
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.74
+  priority: P2
+  summary: 验证HashiCorp HCP Terraform入侵事件的最终影响范围、审计日志可用性与客户补偿/控制改进
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-17'

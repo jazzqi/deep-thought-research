@@ -1,0 +1,7 @@
+actions:
+- confidence: 0.75
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪TRACE Act(H.R.11301)立法进展及对模型权重托管合规要求的落地细节
+  target_flow_params: {}
+  type: monitoring

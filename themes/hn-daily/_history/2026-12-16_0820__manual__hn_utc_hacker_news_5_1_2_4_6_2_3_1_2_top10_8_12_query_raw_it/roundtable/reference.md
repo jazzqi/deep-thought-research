@@ -1,0 +1,23 @@
+# Reference (tech_scout relay)
+
+- iOS zero-day hotd0g (1658▲/834💬): query_raw_items(source='hackernews', published_after='2026-12-15T00:00:00Z', published_before='2026-12-16T00:00:00Z')[id:886448] = Researcher releases iOS zero-day after no response from Apple
+- OpenPilot 1.0 (112▲/25💬): query_raw_items(...)[id:886931] = OpenPilot 1.0
+- Nubank MCP (117▲/57💬): query_raw_items(...)[id:883919] = Brazil's Nubank will provide an MCP server for AI agents
+- GPT-6.3 Astra (892▲/417💬): query_raw_items(...)[id:883207] = GPT-6.3 Astra is a beast at video creation and 3D modeling
+- Principles of Loop Engineering (446▲/301💬): query_raw_items(...)[id:885645] = Principles of Loop Engineering
+- Ask HN: How do I stop getting dumber (543▲/397💬): query_raw_items(...)[id:886402] = Ask HN: How do I stop getting dumber
+- Ask HN: vibecoded tools (76▲/53💬): query_raw_items(...)[id:886855] = Ask HN: Are you using your co-workers vibecoded tools?
+- ZRuby (63▲/4💬): query_raw_items(...)[id:886597] = ZRuby: A Ruby Implementation in Zig
+- Fibmalloc (64▲/17💬): query_raw_items(...)[id:886694] = Fibmalloc, the new fastest general-purpose memory allocator
+- Kyber (31▲/7💬): query_raw_items(...)[id:886854] = Kyber – An OSS in-database reactivity engine for live queries in Postgres
+- hotd0g repo content: fetch_url(https://github.com/lostfnm/hotd0g) = sandbox escape iOS 15.0-27.3 (RC), read/write paths under /private/var/mobile/Containers|Media|Library, exploits siriactionsd bookmark resolution + PhotosFileProvider; 0-day as of writing.
+- OpenPilot 1.0 blog: fetch_url(https://blog.comma.ai/openpilot1.0/) = end-to-end model (steer+gas+brakes) trained on 10M minutes human driving; 335 supported cars, 64k GitHub stars, 420M+ miles; sleep detection always on; open source.
+- Nubank MCP page: fetch_url(https://nu-mcp.nubank.com.br/?lang=en) = connect AI to Nubank to query account/card and initiate Pix payments; user approves each payment in app; limits per payment/day; MCP compatible (ChatGPT/Claude/Grok Bot mentioned in FAQ); Brazil, waitlist.
+- Nubank HN comments: fetch_url(https://news.ycombinator.com/item?id=50899739) = mixed reactions; users want API/MCP access but concern about 2FA/authorization, bank denying official APIs historically (per comment).
+- Astra article: fetch_url(https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) = Astra produced 30s animated video via code (C++/Python/JS) + image_gen triptychs; built fluid sim/coin anim/cycling deformation; author notes C++ usage and memory feature injection.
+- Loop Engineering: fetch_url(https://jonathannen.com/principles-of-loop-engineering/) = principles: backpressure, avoid cycles, close loop, one purpose, codebase as harness, subtract, slow feedback unstable, loop cannot rewrite instructions, stop triggers/kill switch.
+- Ask HN dumber: fetch_url(https://news.ycombinator.com/item?id=50906074) = junior dev concern about AI proxying; top comments emphasize curiosity, learning lower layers, practice vs explainers.
+- Ask HN vibecoded tools: fetch_url(https://news.ycombinator.com/item?id=50908326) = many internal vibe-coded tools demoed but little cross-adoption; top comment distinguishes personal/team/public tool support costs.
+- ZRuby: fetch_url(https://github.com/tenderlove/zruby) = Ruby implementation in Zig on Prism+MMTk; register VM, optimizing compiler; targets Ruby 4.1; not 100% CRuby compatible; slower today.
+- Fibmalloc: fetch_url(https://github.com/rfgplk/fibmalloc) = header-only C++23 allocator; per-worker size-class runs + Fibonacci buddy; guard pages/OOB metadata; claims fast general-purpose.
+- Kyber: fetch_url(https://kybersql.com/whitepaper) = Postgres extension for live deterministic SELECT queries; captures read sets, decodes WAL in-process, streams row diffs over standard connections with RLS; bounded subscriptions.

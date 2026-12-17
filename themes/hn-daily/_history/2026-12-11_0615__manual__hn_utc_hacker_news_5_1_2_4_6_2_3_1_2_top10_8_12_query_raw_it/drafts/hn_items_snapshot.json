@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-10T22:54:23.709038+00:00",
+  "window": {
+    "after": "2026-12-10T00:00:00+00:00",
+    "before": "2026-12-11T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "870437",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "author": "hyperknot",
+      "points": 2704,
+      "comments": 733,
+      "published_at": "2026-12-10T12:11:35+00:00"
+    },
+    {
+      "id": "869911",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "author": "janee",
+      "points": 879,
+      "comments": 543,
+      "published_at": "2026-12-10T10:10:33+00:00"
+    },
+    {
+      "id": "870252",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "author": "qznc",
+      "points": 779,
+      "comments": 346,
+      "published_at": "2026-12-10T11:14:54+00:00"
+    },
+    {
+      "id": "870467",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "author": "theanonymousone",
+      "points": 547,
+      "comments": 80,
+      "published_at": "2026-12-10T12:50:21+00:00"
+    },
+    {
+      "id": "868522",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "author": "jeswin",
+      "points": 484,
+      "comments": 166,
+      "published_at": "2026-12-10T04:39:10+00:00"
+    },
+    {
+      "id": "868405",
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "author": "freakynit",
+      "points": 413,
+      "comments": 324,
+      "published_at": "2026-12-10T04:24:35+00:00"
+    },
+    {
+      "id": "868251",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "author": "wondersky",
+      "points": 314,
+      "comments": 193,
+      "published_at": "2026-12-10T02:39:35+00:00"
+    },
+    {
+      "id": "870901",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "author": "acossta",
+      "points": 239,
+      "comments": 37,
+      "published_at": "2026-12-10T14:04:16+00:00"
+    },
+    {
+      "id": "869946",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "author": "walterbell",
+      "points": 234,
+      "comments": 217,
+      "published_at": "2026-12-10T10:00:28+00:00"
+    },
+    {
+      "id": "867942",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "author": "wondersky",
+      "points": 214,
+      "comments": 51,
+      "published_at": "2026-12-10T01:10:32+00:00"
+    },
+    {
+      "id": "867657",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "author": "wondersky",
+      "points": 208,
+      "comments": 87,
+      "published_at": "2026-12-10T00:10:33+00:00"
+    },
+    {
+      "id": "867905",
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "author": "elo2000",
+      "points": 199,
+      "comments": 96,
+      "published_at": "2026-12-10T01:02:39+00:00"
+    },
+    {
+      "id": "870817",
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "author": "ingve",
+      "points": 185,
+      "comments": 36,
+      "published_at": "2026-12-10T12:32:16+00:00"
+    },
+    {
+      "id": "869909",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "author": "romania1",
+      "points": 172,
+      "comments": 64,
+      "published_at": "2026-12-10T08:34:00+00:00"
+    },
+    {
+      "id": "871507",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "author": "anigbrowl",
+      "points": 160,
+      "comments": 91,
+      "published_at": "2026-12-10T18:25:25+00:00"
+    },
+    {
+      "id": "869945",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "author": "mark_undoio",
+      "points": 154,
+      "comments": 146,
+      "published_at": "2026-12-10T09:37:38+00:00"
+    },
+    {
+      "id": "867904",
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "author": "odig",
+      "points": 153,
+      "comments": 75,
+      "published_at": "2026-12-10T00:38:34+00:00"
+    },
+    {
+      "id": "870584",
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "author": "sph",
+      "points": 148,
+      "comments": 38,
+      "published_at": "2026-12-10T12:48:51+00:00"
+    },
+    {
+      "id": "871607",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "author": "theanonymousone",
+      "points": 147,
+      "comments": 81,
+      "published_at": "2026-12-10T19:11:45+00:00"
+    },
+    {
+      "id": "871757",
+      "title": "Worst. Car Rental. Ever.",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "author": "lisper",
+      "points": 137,
+      "comments": 32,
+      "published_at": "2026-12-10T19:44:36+00:00"
+    },
+    {
+      "id": "871805",
+      "title": "Nethanyahu Ousted from Power",
+      "url": "https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/",
+      "author": "illidan1000",
+      "points": 135,
+      "comments": 37,
+      "published_at": "2026-12-10T20:38:34+00:00"
+    },
+    {
+      "id": "868969",
+      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "author": "HotGarbage",
+      "points": 126,
+      "comments": 17,
+      "published_at": "2026-12-10T06:51:04+00:00"
+    },
+    {
+      "id": "871738",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "author": "gwehrli",
+      "points": 121,
+      "comments": 46,
+      "published_at": "2026-12-10T20:13:06+00:00"
+    },
+    {
+      "id": "868148",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "author": "nixass",
+      "points": 110,
+      "comments": 47,
+      "published_at": "2026-12-10T00:34:37+00:00"
+    },
+    {
+      "id": "871673",
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "author": "u1hcw9nx",
+      "points": 101,
+      "comments": 72,
+      "published_at": "2026-12-10T19:17:07+00:00"
+    },
+    {
+      "id": "870251",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "author": "tee-es-gee",
+      "points": 100,
+      "comments": 21,
+      "published_at": "2026-12-10T10:04:07+00:00"
+    },
+    {
+      "id": "871334",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "author": "acossta",
+      "points": 99,
+      "comments": 26,
+      "published_at": "2026-12-10T17:17:34+00:00"
+    },
+    {
+      "id": "868968",
+      "title": "Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+      "url": "https://app.ekkow.com/1503513640285438903",
+      "author": "toss1",
+      "points": 76,
+      "comments": 10,
+      "published_at": "2026-12-10T05:43:32+00:00"
+    },
+    {
+      "id": "871657",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "author": "bigwheels",
+      "points": 72,
+      "comments": 41,
+      "published_at": "2026-12-10T18:59:11+00:00"
+    },
+    {
+      "id": "871737",
+      "title": "Attention (Really) Is All You Need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "author": "nick007",
+      "points": 72,
+      "comments": 34,
+      "published_at": "2026-12-10T20:01:47+00:00"
+    },
+    {
+      "id": "868149",
+      "title": "USDA Hires Palantir to Surveil Its Employees",
+      "url": "https://newrepublic.com/post/218764/usda-palantir-track-employees-without-telling-anyone",
+      "author": "pierreneter",
+      "points": 70,
+      "comments": 11,
+      "published_at": "2026-12-10T00:41:00+00:00"
+    },
+    {
+      "id": "869731",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "author": "ai2l",
+      "points": 67,
+      "comments": 0,
+      "published_at": "2026-12-10T06:20:01+00:00"
+    },
+    {
+      "id": "871333",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "author": "acossta",
+      "points": 65,
+      "comments": 73,
+      "published_at": "2026-12-10T17:04:23+00:00"
+    },
+    {
+      "id": "871007",
+      "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+      "url": "https://whyileftgoogle.ai/",
+      "author": "jklingner",
+      "points": 62,
+      "comments": 95,
+      "published_at": "2026-12-10T14:57:43+00:00"
+    },
+    {
+      "id": "871506",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "author": "Betelbuddy",
+      "points": 56,
+      "comments": 20,
+      "published_at": "2026-12-10T18:03:56+00:00"
+    },
+    {
+      "id": "869116",
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "author": "aaronw122",
+      "points": 54,
+      "comments": 17,
+      "published_at": "2026-12-10T05:26:16+00:00"
+    },
+    {
+      "id": "871005",
+      "title": "FBI hack hit more than 100k people, including judges, White House staff",
+      "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "author": "geox",
+      "points": 53,
+      "comments": 7,
+      "published_at": "2026-12-10T14:31:13+00:00"
+    },
+    {
+      "id": "871780",
+      "title": "Bring Back Netbooks Please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "author": "speckx",
+      "points": 48,
+      "comments": 62,
+      "published_at": "2026-12-10T20:48:43+00:00"
+    },
+    {
+      "id": "871804",
+      "title": "Visualizing Code Helps a Lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "author": "robimoller",
+      "points": 48,
+      "comments": 33,
+      "published_at": "2026-12-10T20:24:57+00:00"
+    },
+    {
+      "id": "871779",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "author": "blacksqr",
+      "points": 46,
+      "comments": 8,
+      "published_at": "2026-12-10T20:06:35+00:00"
+    },
+    {
+      "id": "871397",
+      "title": "GitHub Issues, Again",
+      "url": "https://news.ycombinator.com/item?id=50840975",
+      "author": "swarfield",
+      "points": 44,
+      "comments": 21,
+      "published_at": "2026-12-10T17:14:05+00:00"
+    },
+    {
+      "id": "871656",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "author": "DeepLogin",
+      "points": 43,
+      "comments": 6,
+      "published_at": "2026-12-10T18:55:46+00:00"
+    },
+    {
+      "id": "871778",
+      "title": "German restaurant serves up the full grandma experience",
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+      "author": "NaOH",
+      "points": 43,
+      "comments": 17,
+      "published_at": "2026-12-10T20:05:21+00:00"
+    },
+    {
+      "id": "869017",
+      "title": "Why haven't quantum computers factored 21 yet?",
+      "url": "https://algassert.com/post/2500",
+      "author": "FergusArgyll",
+      "points": 42,
+      "comments": 9,
+      "published_at": "2026-12-10T04:03:30+00:00"
+    },
+    {
+      "id": "869944",
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "author": "ozgrakkurt",
+      "points": 37,
+      "comments": 74,
+      "published_at": "2026-12-10T09:25:20+00:00"
+    },
+    {
+      "id": "871756",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "author": "shorez",
+      "points": 36,
+      "comments": 4,
+      "published_at": "2026-12-10T19:37:37+00:00"
+    },
+    {
+      "id": "870818",
+      "title": "\"Today is my last day at Anthropic\"",
+      "url": "https://twitter.com/RyanRodemoyer2/status/2130823612852523146",
+      "author": "ilumanty",
+      "points": 35,
+      "comments": 6,
+      "published_at": "2026-12-10T13:32:14+00:00"
+    },
+    {
+      "id": "868332",
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "url": "https://canaryfile.com",
+      "author": "flood1980",
+      "points": 34,
+      "comments": 10,
+      "published_at": "2026-12-10T00:56:54+00:00"
+    },
+    {
+      "id": "868967",
+      "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
+      "url": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f",
+      "author": "Jimmc414",
+      "points": 34,
+      "comments": 17,
+      "published_at": "2026-12-10T04:06:18+00:00"
+    },
+    {
+      "id": "869806",
+      "title": "I'm funding my open source CMS with $300K",
+      "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+      "author": "romania1",
+      "points": 34,
+      "comments": 52,
+      "published_at": "2026-12-10T09:45:07+00:00"
+    },
+    {
+      "id": "871802",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "author": "wondersky",
+      "points": 34,
+      "comments": 6,
+      "published_at": "2026-12-10T19:39:30+00:00"
+    },
+    {
+      "id": "871606",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "author": "atarus",
+      "points": 32,
+      "comments": 26,
+      "published_at": "2026-12-10T16:47:56+00:00"
+    },
+    {
+      "id": "871655",
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "author": "ChrisArchitect",
+      "points": 32,
+      "comments": 11,
+      "published_at": "2026-12-10T18:42:38+00:00"
+    },
+    {
+      "id": "871803",
+      "title": "Art is best seen in person",
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "author": "stackbutterflow",
+      "points": 32,
+      "comments": 15,
+      "published_at": "2026-12-10T19:40:09+00:00"
+    },
+    {
+      "id": "868150",
+      "title": "Always the one reaching out? Good. Stay that way.",
+      "url": "https://soonly.com/always-the-one-reaching-out/",
+      "author": "stroz",
+      "points": 29,
+      "comments": 20,
+      "published_at": "2026-12-10T02:15:30+00:00"
+    },
+    {
+      "id": "868199",
+      "title": "Texas lost half of its $10M Bitcoin investment",
+      "url": "https://www.texastribune.org/2026/12/09/texas-bitcoin-fund-loss-hacking-artificial-intelligence/",
+      "author": "toomuchtodo",
+      "points": 27,
+      "comments": 5,
+      "published_at": "2026-12-10T00:31:06+00:00"
+    },
+    {
+      "id": "869639",
+      "title": "I Love the Nvidia Scandal",
+      "url": "https://karlbode.com/i-love-the-nvidia-scandal/",
+      "author": "HotGarbage",
+      "points": 27,
+      "comments": 6,
+      "published_at": "2026-12-10T04:08:17+00:00"
+    },
+    {
+      "id": "871758",
+      "title": "David Fowler has decided to leave Microsoft",
+      "url": "https://twitter.com/davidfowl/status/2131099696584429998",
+      "author": "gpi",
+      "points": 27,
+      "comments": 9,
+      "published_at": "2026-12-10T19:48:39+00:00"
+    },
+    {
+      "id": "869115",
+      "title": "There is growing evidence that the AMOC is weakening",
+      "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/",
+      "author": "pierreneter",
+      "points": 26,
+      "comments": 1,
+      "published_at": "2026-12-10T04:06:10+00:00"
+    },
+    {
+      "id": "871203",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "url": "https://text.npr.org/nx-s1-6070728",
+      "author": "tocs3",
+      "points": 24,
+      "comments": 7,
+      "published_at": "2026-12-10T13:50:06+00:00"
+    },
+    {
+      "id": "871273",
+      "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "author": "ilyaster",
+      "points": 24,
+      "comments": 14,
+      "published_at": "2026-12-10T16:14:23+00:00"
+    },
+    {
+      "id": "871320",
+      "title": "Polymarket Claims Free Speech Protections in 'Hail Mary' Effort to Avoid Ban",
+      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+      "author": "cdrnsf",
+      "points": 24,
+      "comments": 8,
+      "published_at": "2026-12-10T13:25:37+00:00"
+    },
+    {
+      "id": "871736",
+      "title": "Dexter-1-0.8B – fastest open source computer use VLA",
+      "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+      "author": "mpavlov",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-10T19:14:01+00:00"
+    },
+    {
+      "id": "871890",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "author": "frownyface",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2026-12-10T18:28:53+00:00"
+    },
+    {
+      "id": "871272",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "author": "jermaustin1",
+      "points": 22,
+      "comments": 9,
+      "published_at": "2026-12-10T14:25:32+00:00"
+    },
+    {
+      "id": "871605",
+      "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "author": "giuliomagnifico",
+      "points": 21,
+      "comments": 9,
+      "published_at": "2026-12-10T13:11:53+00:00"
+    },
+    {
+      "id": "871672",
+      "title": "\"We formalized the Italian law using Lean and found 1,658 errors\"",
+      "url": "https://twitter.com/dom_gag_96/status/2130686408608162082",
+      "author": "doener",
+      "points": 21,
+      "comments": 15,
+      "published_at": "2026-12-10T17:10:09+00:00"
+    },
+    {
+      "id": "871901",
+      "title": "游戏驿站股价跌幅扩大至 12%。",
+      "url": "https://t.me/Financial_Express/3691939",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:20:02+00:00"
+    },
+    {
+      "id": "871902",
+      "title": "穿越“L”形磨底期，光伏企业重寻增长极",
+      "url": "https://t.me/Financial_Express/3691940",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:20:22+00:00"
+    },
+    {
+      "id": "871903",
+      "title": "内塔尼亚胡表示，即使身处反对派，也会支持对伊朗进行更多打击。",
+      "url": "https://t.me/Financial_Express/3691941",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:22:02+00:00"
+    },
+    {
+      "id": "871904",
+      "title": "美国众议院情报委员会主席克劳福德表示，对英伟达首席执行官黄仁勋无法回答部分问题感到失望。",
+      "url": "https://t.me/Financial_Express/3691942",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:24:02+00:00"
+    },
+    {
+      "id": "871905",
+      "title": "美国众议院情报委员会主席克劳福德",
+      "url": "https://t.me/Financial_Express/3691943",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:25:42+00:00"
+    },
+    {
+      "id": "871907",
+      "title": "小摩和微软向美参议员警告 AI 带来的密码风险",
+      "url": "https://t.me/Financial_Express/3691944",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:31:22+00:00"
+    },
+    {
+      "id": "871908",
+      "title": "12 月 11 日隔夜要闻一览",
+      "url": "https://t.me/Financial_Express/3691945",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:31:42+00:00"
+    },
+    {
+      "id": "871909",
+      "title": "投小投新，险资股权投资流行“组团”",
+      "url": "https://t.me/Financial_Express/3691946",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:33:02+00:00"
+    },
+    {
+      "id": "871921",
+      "title": "Several Blue-Chip ADRs Fall Nearly 1% to Over 2%",
+      "url": "https://longbridge.cn/news/308397279",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:23:41+00:00"
+    },
+    {
+      "id": "871922",
+      "title": "Overnight US Stocks | Dow Jones and Nasdaq Drop Over 3%; US KBW Bank Index Enters Bear Market; NVIDIA Falls Over 5%",
+      "url": "https://longbridge.cn/news/308397267",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:24:05+00:00"
+    },
+    {
+      "id": "871923",
+      "title": "H&R Block Inc. Stock Underperforms Thursday When Compared To Competitors",
+      "url": "https://longbridge.cn/news/308397343",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:24:16+00:00"
+    },
+    {
+      "id": "871924",
+      "title": "Jensen Huang Admits Lapses in Security Judgment; NVIDIA Plans to Adjust Business Model to Strengthen AI Chip Tracking and Compliance Management",
+      "url": "https://longbridge.cn/news/308397362",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:25:07+00:00"
+    },
+    {
+      "id": "871925",
+      "title": "NIO Inc. ADR Rises Thursday, Outperforms Market",
+      "url": "https://longbridge.cn/news/308397557",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:27:23+00:00"
+    },
+    {
+      "id": "871926",
+      "title": "JPMorgan Chase and Microsoft Warn U.S. Senators of AI-Driven Cryptographic Risks",
+      "url": "https://longbridge.cn/news/308398032",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:31:16+00:00"
+    },
+    {
+      "id": "871927",
+      "title": "大行抽身村镇银行",
+      "url": "https://t.me/Financial_Express/3691947",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:38:42+00:00"
+    },
+    {
+      "id": "871928",
+      "title": "美国众议院支持一项限制美国总统特朗普对伊朗动武权力的决议。",
+      "url": "https://t.me/Financial_Express/3691948",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:40:02+00:00"
+    },
+    {
+      "id": "871929",
+      "title": "美国众议院支持限制美国总统特朗普对伊朗动武权力的决议。",
+      "url": "https://t.me/Financial_Express/3691949",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:40:42+00:00"
+    },
+    {
+      "id": "871930",
+      "title": "日本拟将临时国会会期延长至 12 月 23 日。",
+      "url": "https://t.me/Financial_Express/3691950",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:42:22+00:00"
+    },
+    {
+      "id": "871931",
+      "title": "全球资本加码“中国阿尔法”",
+      "url": "https://t.me/Financial_Express/3691951",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:42:42+00:00"
+    },
+    {
+      "id": "871932",
+      "title": "Why is the UK blocking visitor visas for Eritreans?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:19:37+00:00"
+    },
+    {
+      "id": "871933",
+      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+      "author": "Jeanna Smialek",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:41:59+00:00"
+    },
+    {
+      "id": "871934",
+      "title": "微芯科技与 PMC Solutions 加快推进后量子密码迁移。",
+      "url": "https://t.me/Financial_Express/3691952",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:43:42+00:00"
+    },
+    {
+      "id": "871935",
+      "title": "明略科技拟折价 16%配售 募资发展人工智能业务",
+      "url": "https://t.me/Financial_Express/3691953",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:44:02+00:00"
+    },
+    {
+      "id": "871936",
+      "title": "Microchip 与 PMC Solutions 加速向后量子密码学转型。",
+      "url": "https://t.me/Financial_Express/3691954",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:45:22+00:00"
+    },
+    {
+      "id": "871937",
+      "title": "SEALSQ 预计 2026 财年营收至少 2850 万美元，较 2025 财年增长 56%；同时公布 2027 财年初步指引，营收预期在 4500 万至 5500 万美元。",
+      "url": "https://t.me/Financial_Express/3691955",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:46:22+00:00"
+    },
+    {
+      "id": "871938",
+      "title": "Wall Street Fears Aggressive Fed Rate Hikes: US Stocks Plunge Across the Board, Gold and Silver Skid in Tandem!",
+      "url": "https://longbridge.cn/news/308398727",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:23:35+00:00"
+    },
+    {
+      "id": "871939",
+      "title": "Overview of Overnight Headlines on December 11",
+      "url": "https://longbridge.cn/news/308398256",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:33:10+00:00"
+    },
+    {
+      "id": "871940",
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang's return",
+      "url": "https://longbridge.cn/news/308398531",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:41:24+00:00"
+    },
+    {
+      "id": "871941",
+      "title": "GLOBAL MARKETS-Stocks sell off with AI shares, bonds get safe-haven bid",
+      "url": "https://longbridge.cn/news/308398820",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:45:39+00:00"
+    },
+    {
+      "id": "871942",
+      "title": "周五重要财经信息提醒（以下均为北京时间）",
+      "url": "https://t.me/Financial_Express/3691956",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:49:22+00:00"
+    },
+    {
+      "id": "871943",
+      "title": "中国地震台网正式测定",
+      "url": "https://t.me/Financial_Express/3691957",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:49:42+00:00"
+    },
+    {
+      "id": "871944",
+      "title": "美国众议院通过限制特朗普对伊朗动武权力的决议",
+      "url": "https://t.me/Financial_Express/3691958",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:52:22+00:00"
+    },
+    {
+      "id": "871945",
+      "title": "比特币跌破 47000 美元，日内跌 6.81%。",
+      "url": "https://t.me/Financial_Express/3691959",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-10T22:52:23+00:00"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+actions:
+- priority: P1
+  summary: 跟踪 iOS 0-day hotd0g 是否被 Apple 在 27.3 正式版修复，评估企业 MDM/安全影响
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-22'
+- priority: P2
+  recurrence: weekly
+  summary: 监控 Anthropic/OpenAI agent 规模化数据后续披露与 SDK 二进制膨胀类工程质量问题反馈
+  target_flow_params: {}
+  type: monitoring

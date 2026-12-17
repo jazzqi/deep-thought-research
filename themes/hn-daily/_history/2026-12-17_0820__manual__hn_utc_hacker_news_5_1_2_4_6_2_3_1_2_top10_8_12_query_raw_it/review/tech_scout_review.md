@@ -1,0 +1,16 @@
+- 🚫 blocker — **第 6 条“Allstate…”不可溯源且主张无证据支撑**：条目标题/链接格式损坏（`[Allstate has been attacked almost continuously by AI tools]` 后无 URL、仅 `...`），无 HN item id/讨论链接、无评论摘录；正文仅指向 `https://www.allstate.com/serviceupdate`，而稿内自己也写“页面不支持AI攻击归因”。当前写法把“AI 工具持续攻击”当作并列事实，属于证据不足/可能误导，必须补齐原始 HN 条目与可核验来源，或降级为“服务中断公告，归因未证实”。
+- 🚫 blocker — **第 5 条（Google/FTC 和解）关键事实未核验却给出确定性金额/条款**：原文 Reuters 401 未抓取正文，仅凭标题转述“支付 10 亿美元、允许学校退出 AI mode”。虽已注明未核验，但“摘要”仍以确定口吻陈述金额与条款，缺 HN item id/评论链接。需补 FTC/Google 官方公告或可抓取文本作为一手来源；否则应把金额/范围改为“报道声称/标题称”，并避免据此外推机制细节。
+- 🚫 blocker — **文稿被截断，无法完成全篇溯源审查**：当前注入稿在第 6 条中断（“…”）。我尝试用 `ReadThemeDocsTool` 读取 `themes/hn-daily/drafts/current.md`，返回“文件不存在或不是文件”；本次仅能审查注入的前半部分。按规则无法确认后半部分（含后续条目/技术雷达/尾部）是否“每条有真实摘要与原文链接可溯源”。发布前需提供完整稿路径或补全全文。
+- ⚠️ concern — **缺少“技术雷达”栏目，漏掉同日早期技术信号/Show HN**（按审查重点 #1）。同窗（2026-12-16 00:00:00Z~2026-12-17 00:00:00Z, source=hackernews, min_points>=20）可见的早期工具/产品信号至少包括：`Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server`（id:889700）、`Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound`（id:888470）、`Show HN: I made a Gmail extension that finds out the person behind an email`（id:890089）、`Show HN: A relief map you can pour water on`（id:891180）、`Show HN: I'm 80 and built a wisdom playground with AI`（id:891509），以及实时 WebGL 体积云 demo（id:889631）。当前稿只有“值得一读”，没有雷达栏，早期开发者生态/新工具信号被压扁。
+- ⚠️ concern — **AI infra/开发者生态方向覆盖不足**（按审查重点 #2）。同窗高相关但未入稿：`$799-a-month water heater uses two RTX 4090s to heat your shower and run AI`（id:890813，边缘算力/本地推理经济性与“算力回收”基础设施信号，190pts/181cmt）；`Ask HN: Is the mood tense?`（id:888743，开发者情绪与AI采用阻力，98pts/112cmt）。另有 `Volumetric clouds in WebGL 2...`（id:889631）属前端图形/实时渲染技术信号。若今日主线强调“AI进入真实系统”，这些条目能补上算力部署与开发者生态侧证。
+- ⚠️ concern — **Big Picture 提到“厂商评测诚信”但正文无对应条目**。同窗高热度 `Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]`（id:887609，981pts/311cmt）与“评测/对抗评测”主线直接相关；reference 也记录了该条评论核对。正文缺失导致“主线判断”与“选题证据”脱节，建议补入或在 Big Picture 删除该论断。
+- ⚠️ concern — **日期/版本语境可能错位**：稿件标题为 `HN 书摘 · 2026-12-16（周二）`，但任务时间为 2026-12-17 UTC，且 `themes/hn-daily/index.md` 最新一期标为 2026-12-17（周四）。需确认这是 12-16 窗口稿还是 12-17 日刊；标题、文件命名与索引应一致，避免读者误判时效。
+- ⚠️ concern — **第 3/4 条缺 HN 讨论溯源信息**：虽有原文链接与摘要，但“评论摘录”写“未能抓取评论（本轮未抓取该条目 HN 评论页）”，也未给 HN item id/points/评论数。对 HN 日摘而言，社区讨论是核心组成；至少应补 HN 帖子链接与基础元数据（id、分数、评论数），无法抓取时标注原因与时间。
+- ⚠️ concern — **第 2 条（Gemini Titanium）证据边界可再收紧**：稿内已提示“厂商与合作方报告，缺独立复现”，这是好的；但摘要大段复述 Google 博客数字（5x/140/97%/15min/99.05%）易被读成已验证事实。建议在摘要首句加“Google 称/博客披露”统一归因，并补 HN 讨论热度元数据（id:890725，reference 已有）以增强 HN 书摘语境。
+- 🔧 nit — **内部流程语句不宜进入正文**：`分工（接力第1/3…）/补充分工（接力第2/3…第3/3…）` 属生产过程记录，放在正文会打断阅读，也暴露未清理的协作痕迹。建议移到 reference/会话记录或尾注。
+- 🔧 nit — **Big Picture 有轻微重复**：首段已给出三条裂缝与核心矛盾，紧接的“我们判断：2026-12-16（UTC）…”再次概括同一主线，信息重复。可合并为一段，保留一个更锐利的判断句。
+- 🔧 nit — **小格式问题**：第 6 条列表项未闭合（链接断裂、尾部 `...`）；全文 emoji 使用克制（无堆砌），但建议统一“未能抓取/未核验”标签样式，避免读者误解为正文事实。
+- ✅ pass — **第 1/2 条溯源意识较好**：均提供原文链接、关键数字摘要、HN 评论链接与摘录，且批注区分了“信号方向可信”与“量级/方法需复核”；第 1 条明确指出基准缺陷（既往影像、gold standard），没有把 81–93% 过度外推为最终临床错误率。
+- ✅ pass — **语言与克制度总体达标**：中文表达自然、无 emoji 堆砌、无夸张口号；对未抓取内容（Reuters 401、评论未抓取）有披露意识，符合“宁缺勿编”的基线。  
+
+（审查方法说明：已读取 `themes/hn-daily/_history/.../reference.md` 全文与 `themes/hn-daily/index.md`；尝试读取 `drafts/current.md` 失败；并独立用 `query_raw_items` 核对同窗 HN Top/Show HN 信号，用于发现漏选与生态缺口。）

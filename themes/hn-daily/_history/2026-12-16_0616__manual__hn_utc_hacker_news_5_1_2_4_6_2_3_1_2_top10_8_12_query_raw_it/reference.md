@@ -1,0 +1,72 @@
+- HN 当日条目窗口(2026-12-15T00:00:00Z~2026-12-16T00:00:00Z, source=hackernews, min_points>=20): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-15T00:00:00Z', published_before='2026-12-16T00:00:00Z') = 54 items returned
+- hotd0g iOS sandbox escape: query_raw_items(...)[id:886448] + fetch_url(https://github.com/lostfnm/hotd0g) = iOS 15.0-27.3 (RC) sandbox escape via siriactionsd bookmark resolution + PhotosFileProvider chain; read/write mobile Containers/Media/Library roots
+- OpenPilot 1.0: query_raw_items(...)[id:886931] + fetch_url(https://blog.comma.ai/openpilot1.0/) = 10yr after 0.1 alpha; end-to-end steering/gas/brakes from 10M minutes human driving; 335 supported cars; 420M+ miles; 102 releases
+- Anthropic scaling agents evidence: query_raw_items(...)[id:886479] + fetch_url(https://www.anthropic.com/institute/scaling-agents) = ~43,000 agents running at any time vs ~5,300 employees (Oct 2026); ~75% in teams of 10+; week+ tasks grew 4%->70% (Mar-Oct); no-clear-spec sessions 5%->41%
+- Nubank MCP server: query_raw_items(...)[id:883919] + fetch_url(https://nu-mcp.nubank.com.br/?lang=en) = Nubank AI connection for Pix payments/finance queries with app approval; MCP-compatible
+- macOS 27.3 Accessibility permission changes: query_raw_items(...)[id:883787] + fetch_url(https://www.recall.ai/blog/ax-app-access) = macOS 27.3 moves from one-time AX grant to per-target app authorization; impacts automation/recorders/AI agents
+- Principles of Loop Engineering: query_raw_items(...)[id:885645] + fetch_url(https://jonathannen.com/principles-of-loop-engineering/) = 9 principles for autonomous AI loops (backpressure, close loop, stop triggers, etc.)
+- pfw programmable firewall: query_raw_items(...)[id:886689] + fetch_url(https://pfw.sh/) = eBPF/XDP programmable firewall; policy-as-code; shadow mode; Linux kernel >=6.1
+- fibmalloc: query_raw_items(...)[id:886694] + fetch_url(https://github.com/rfgplk/fibmalloc) = header-only C++23 allocator; Fibonacci buddy for large grants, per-worker size-class runs; freestanding
+- Go binary bloat from Anthropic/OpenAI SDKs: query_raw_items(...)[id:886692] + fetch_url(https://jo3-l.dev/posts/chonky-sdk/) = Anthropic+OpenAI Go SDKs added ~75MB to >100MB binary; reflection/DCE limitations discussed
+- Ask HN stop getting dumber: query_raw_items(...)[id:886402] + fetch_url(https://hn.algolia.com/api/v1/items/50906074) = junior dev asks how to learn/grow while using AI agents; 107 pts, 119 comments
+- HN Top10 snapshot (by points, window 2026-12-15 UTC): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-15T00:00:00Z', published_before='2026-12-16T00:00:00Z') top by points = 883207(892),885645(446),886448(365),883538(203),883155(146),883919(117),884952(116),886931(112),886402(107),887188(105)
+
+# 参考来源 · 2026-12-15 HN UTC 窗口
+
+- Skydive 发布（OpenAI 计算机操控界面，速度比现有 computer use 快 10 倍以上，OSWorld 2.1 每任务约 2 分钟 vs 此前 11 分钟，仅 Pro/Business Premium 可用）: fetch_url(https://openai.com/index/meet-skydive/) = Skydive is a new interface for your computer that turns words into actions… response time is 17× faster (Default) / 26× faster (Fastest) vs GPT-6.1 Terra existing computer use
+- Skydive HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z, min_points=20)[id:882457] = OpenAI Meet Skydive 2026-12-14，▲1659/1433 评论（页面实测 1661 分 · 1433 评论）
+- DeepSeek-V4.1-Flash-1214 更新（Terminal Bench 4.1=61.1、OSWorld V2.1=83.3、强化 CUA/长程 Agent，英伟达 GPU+昇腾 950DT 联合训练，API 价格不变）: fetch_url(https://api-docs.deepseek.com/zh-cn/updates/) = DeepSeek V4.1 Flash 迭代至 1214 版本，重点强化自主使用电脑执行长程复杂任务能力
+- DeepSeek HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:881356] = DeepSeek-v4.1-Flash-1214 发布 2026-12-14，▲2296/971（页面实测 2319 分 · 991 评论）
+- GitHub Sponsors 欠付问题（A$5,553+ 未付/严重逾期，131 天拖欠案例，Stripe ToS 90 天上限）: fetch_url(https://tadhglewis.dev/github-sponsors-not-paid/) = 作者 tadhglewis 追踪 13 人 A$5,553+ 未付或极迟付，GitHub 忽略 COO 级别联系
+- GitHub Sponsors HN 热度与评论: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:881268] = GitHub Sponsors 仍欠付数千美元，2026-12-14，▲1754/277（页面实测 1755 分 · 277 评论）
+- Grad 开源后训练栈（100M-27B 小模型后训练，称特定任务上 100-1000x 便宜于 Astra/Fable，SFT 成本示例 $0.02）: fetch_url(https://github.com/gradiated/grad) = grad is an open-source post-training stack… often being 100-1000x cheaper
+- Grad HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:882299] = Show HN Grad 开源后训练栈，2026-12-14，▲220/27
+- ngrok：Hugging Face 公开模型超 300 万（约为两年前 3 倍），最佳开源权重约落后闭源 8 个月，Qwen3.5-9B 社区衍生 3,821 版本: fetch_url(https://ngrok.com/blog/open-weight-models) = over 3 million public models… best ones score about as high as the best closed-weight models did in April 2026, so they're about 8 months behind
+- ngrok HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:882454] = 3M open-weight models 分析文，2026-12-14，▲88/20
+- iOS 零日 hotd0g（iOS 15.0–27.3 RC 沙箱逃逸，Apple 无响应后研究者公开）: fetch_url(https://github.com/lostfnm/hotd0g) = Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC)… 0 day
+- iOS 零日 HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:886448] = 研究者因 Apple 无回应发布 iOS 零日，2026-12-15，▲365/113（页面实测 98 分 · 19 评论）
+- OpenPilot 1.0（端到端单一驾驶模型，1000 万分钟人类驾驶数据，支持 26 品牌 335 款车型，NVIDIA 自动驾驶基准 SOTA）: fetch_url(https://blog.comma.ai/openpilot1.0/) = steering, gas, and brakes all come from one driving model, learned end-to-end from 10 million minutes of human driving
+- OpenPilot HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:886931] = comma.ai OpenPilot 1.0 发布，2026-12-15，▲112/25（页面实测 58 分 · 9 评论）
+- Nubank MCP（巴西银行向 AI 代理开放账户查询与 Pix 支付，App 内逐笔审批+限额）: fetch_url(https://nu-mcp.nubank.com.br/?lang=en) = Conecte sua IA ao Nubank para pagar e organizar suas finanças… cada pagamento chega ao app do Nu e só acontece depois da sua aprovação
+- Nubank MCP HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:883919] = Nubank 为 AI 代理提供 MCP 服务器，2026-12-15，▲117/57（页面实测 21 分 · 4 评论）
+- WebAssembly 再评估（Wasm 3.0 已含 GC/64 位内存/异常，WASI 0.3 原生 async；Fermyon Spin 冷启动约 0.5ms；AI 降低 FFI/binding 成本）: fetch_url(https://sarah.dev/blog/recalculating-how-we-use-webassembly/) = AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction… Wasm 3.0 shipped (GC!, 64-bit memory, exceptions) and WASI 0.3 landed with native async
+- WebAssembly HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:882042] = Recalculating How We Use WebAssembly，2026-12-14，▲123/61（页面实测 23 分 · 5 评论）
+- Simon Willison 实测 GPT-6.3 Astra 视频/3D（1635 行 C++ 自写动画引擎、660 行 Python，Sora 已退役后用代码+图像模型生成视频）: fetch_url(https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) = Astra started out by using the image_gen tool to create several reference images… 1,635 lines of C++, 660 of Python, and 158 of JavaScript
+- Astra 实测 HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:883207] = Simon Willison 评 GPT-6.3 Astra 视频与 3D 建模，2026-12-15，▲892/417（页面实测 24 分 · 7 评论）
+- Ask HN AI 焦虑（669 分 · 746 评论，2026-12-14）: fetch_url(https://news.ycombinator.com/item?id=50890747) = 作者称 AI hype 与真实就业冲击之间撕裂、严重影响心理健康；高赞回复认为世界总会调整
+- AI 焦虑 HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:881846] = Ask HN: How do you deal with AI anxiety? 2026-12-14，▲662/739（页面实测 669 分 · 746 评论）
+- Ask HN vibecoded 工具（团队 10 个小工具但无人用别人的；高赞：为他人造工具成本 3 倍于自用，vibe coding 只降低了其中一项成本）: fetch_url(https://news.ycombinator.com/item?id=50908326) = everyone is making tools but no one is using anyone else's tools… Making a tool for others is 3x harder than making a tool for yourself
+- vibecoded 工具 HN 热度: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:886855] = Ask HN: Are you using your co-workers vibecoded tools? 2026-12-15，▲76/53（页面实测 164 分 · 166 评论）
+- TRACE Act 开放模型身份验证争议背景: query_raw_items(source=hackernews, published_after=2026-12-14T00:00:00Z)[id:882220] = OSAI Defense 反对 TRACE Act 对开放模型做 ID 检查，2026-12-14，▲537/117（页面实测 36 分 · 1 评论）；前情 [id:874950] Dario Amodei 被指借 TRACE Act 打压开放 LLM（2026-12-11，▲2095/1013）
+
+- DeepSeek V4.1-Flash-1214 更新（Terminal Bench 4.1=61.1, OSWorld V2.1=83.3, SWE-sweep 13.1, THU-ResearchMath 65.7；英伟达+昇腾950DT联合训练，重点强化长程电脑操作/CUA）: query_raw_items(source=hackernews,keyword=DeepSeek)[id:881356] = DeepSeek-v4.1-Flash-1214 (2026-12-14 12:40:17+00:00) https://api-docs.deepseek.com/zh-cn/updates/
+- OpenAI Skydive 发布（macOS桌面语音/文字操控，OSWorld 2.1准确率持平，Fastest快26x/Default快17x；Pro 100周5h/Pro 500周2.7h Fastest）：query_raw_items(keyword=Skydive)[id:882457] = Meet Skydive (2026-12-14 19:02:44+00:00) https://openai.com/index/meet-skydive/
+- GitHub Sponsors 拖欠/手续费争议背景（$1k捐赠被收$1k手续费引发舆情）：query_raw_items(source=hackernews,min_points=80)[id:870437] = GitHub Sponsors took a $1k fee on a $1k donation (2026-12-10 12:11:35+00:00) https://hyperknot.com/blog/github-sponsors-fee-bug/
+- GitHub Sponsors 持续拖欠调查（13人公开投诉，A$5,553+未付/严重逾期；作者131天才收到A$750；Stripe 90天上限）：fetch_url(https://tadhglewis.dev/github-sponsors-not-paid/) = 作者统计与时间线
+- Grad 开源后训练栈（生产trace训100M-27B任务模型；SFT/RL；Langfuse/Braintrust/PostHog接入；示例Qwen3.5-0.8b成本~$0.02）：fetch_url(https://github.com/gradiated/grad) = README
+- Hugging Face 开放权重模型生态（2026-12超300万模型，约2年前3倍；>95万为衍生；最佳开源约落后闭源8个月；Qwen3.5-9B有3,821衍生）：fetch_url(https://ngrok.com/blog/open-weight-models) = ngrok博客数据
+- hotd0g iOS沙箱逃逸（影响iOS 15.0-27.3 RC；siriactionsd bookmark解析+PhotosFileProvider链；可读写/mobile部分根目录，Keychain/TCC/Health除外；0-day）：fetch_url(https://github.com/lostfnm/hotd0g) = README
+- openpilot 1.0（端到端单模型控制转向/油门/刹车；1000万分钟人类驾驶；335车26品牌；4.2亿英里；972贡献者；64k stars）：fetch_url(https://blog.comma.ai/openpilot1.0/) = comma.ai博客
+
+- HN window (2026-12-14T00:00:00Z~2026-12-16T00:00:00Z, source=hackernews, min_points=20, limit=100): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-14T00:00:00Z', published_before='2026-12-16T00:00:00Z') = 100 items returned
+- Skydive 发布: query_raw_items(...)[id:882457] = Meet Skydive (openai.com, 114 pts, 62 comments, 2026-12-14)
+- DeepSeek-V4.1-Flash-1214: query_raw_items(...)[id:881356] = DeepSeek-v4.1-Flash-1214 (api-docs.deepseek.com, 83 pts, 10 comments, 2026-12-14)
+- GitHub Sponsors 拖欠: query_raw_items(...)[id:881268] = GitHub Sponsors is still not paying... (tadhglewis.dev, 129 pts, 3 comments, 2026-12-14)
+- Grad 后训练栈: query_raw_items(...)[id:882299] = Grad – open-source post-training stack (github.com/gradiated/grad, 21 pts, 2 comments, 2026-12-14); fetch_url(https://github.com/gradiated/grad)
+- ngrok 开源权重统计: query_raw_items(...)[id:882454] = 3M open-weight models... (ngrok.com, 20 pts, 5 comments, 2026-12-14); fetch_url(https://ngrok.com/blog/open-weight-models)
+- hotd0g iOS 零日: query_raw_items(...)[id:886448] = Researcher releases iOS zero-day... (github.com/lostfnm/hotd0g, 98 pts, 19 comments, 2026-12-15); fetch_url(https://github.com/lostfnm/hotd0g)
+- Nubank MCP: query_raw_items(...)[id:883919] = Brazil's Nubank will provide an MCP server for AI agents (nu-mcp.nubank.com.br, 21 pts, 4 comments, 2026-12-15); fetch_url(https://nu-mcp.nubank.com.br/?lang=en)
+- OpenPilot 1.0: query_raw_items(...)[id:886931] = OpenPilot 1.0 (blog.comma.ai, 58 pts, 9 comments, 2026-12-15); fetch_url(https://blog.comma.ai/openpilot1.0/)
+- AI anxiety: query_raw_items(...)[id:881846] = Ask HN: How do you deal with AI anxiety? (HN, 669 pts, 746 comments, 2026-12-14); fetch_url(https://news.ycombinator.com/item?id=50890747)
+- Stop getting dumber: query_raw_items(...)[id:886402] = Ask HN: How do I stop getting dumber (HN, 107 pts, 119 comments, 2026-12-15); fetch_url(https://news.ycombinator.com/item?id=50906074)
+- Perplexity Browser Agent API: query_raw_items(...)[id:886401] = Perplexity: The Browser in the Agent API (perplexity.ai, 27 pts, 8 comments, 2026-12-15); fetch_url failed (403)
+- GitHub Sponsors 评论页: fetch_url(https://news.ycombinator.com/item?id=50888574)
+- Skydive 评论页: fetch_url(https://news.ycombinator.com/item?id=50895017)
+- DeepSeek 评论页: fetch_url(https://news.ycombinator.com/item?id=50889013)
+- Nubank 评论页: fetch_url(https://news.ycombinator.com/item?id=50899739)
+- OpenPilot 评论页: fetch_url(https://news.ycombinator.com/item?id=50909348)
+
+
+- HN窗口条目核验（2026-12-14T00:00:00Z~2026-12-16T00:00:00Z, source=hackernews, min_points>=20, limit=50）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-14T00:00:00Z', published_before='2026-12-16T00:00:00Z') = 返回50条；含 id:881356 DeepSeek-v4.1-Flash-1214(83pts/10c), id:882457 Skydive(114pts/62c), id:881268 GitHub Sponsors拖欠(129pts/3c), id:881846 AI anxiety(669pts/746c显示于标题行/Points 30), id:886448 iOS hotd0g(98pts/19c), id:883919 Nubank MCP(21pts/4c), id:882299 Grad(21pts/2c), id:882454 ngrok 3M open-weight(20pts/5c), id:886931 openpilot 1.0(58pts/9c), id:886401 Perplexity Browser Agent API(27pts/8c), id:886402 Ask HN stop getting dumber(107pts/119c)
+- 补充核验（关键词）: query_raw_items(keyword='Perplexity Agent API') 命中 id:886401; query_raw_items(keyword='AgentJam') 命中 id:882174 Launch HN AgentJam(20pts? Points 20/80up 45c); query_raw_items(keyword='Gemini Agent') 命中 id:882349 Gemini Agent(39pts/22c, ▲617)
+- 漏检候选信号: query_raw_items(窗口同上) 显示 id:882349 Gemini Agent(39pts/22c), id:882174 AgentJam(20pts/45c), id:886479 Anthropic Scaling Agents证据(21pts/5c), id:883787 macOS 27.3 新辅助权限可能破坏桌面应用(21pts/1c), id:881199 Google Antigravity CLI 287GB写入bug(20pts/1c), id:883207 GPT-6.3 Astra视频/3D(24pts/7c)

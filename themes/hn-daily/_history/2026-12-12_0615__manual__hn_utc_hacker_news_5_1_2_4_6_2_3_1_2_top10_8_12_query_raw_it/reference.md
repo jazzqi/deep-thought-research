@@ -1,0 +1,55 @@
+- HN 窗口条目: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', published_before='2026-12-12T00:00:00Z', limit=100) = 53 items (2026-12-11 UTC)
+- TRACE Act 主文: fetch_url(url='https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants')[id:874950] = Substack 文章，称 TRACE Act 将覆盖中国模型及衍生物并要求平台注册/报告
+- STOP CSAM 主文: fetch_url(url='https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/')[id:875596] = Matthew Green 博文，称 STOP CSAM 被塞入 NDAA，可能迫使云服务扫描加密内容
+- Microsoft/GitHub 依赖: fetch_url(url='https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/')[id:875066] = Mat Duggan 博文，批评 GitHub 成为关键依赖后可靠性/风险集中
+- OpenFace: fetch_url(url='https://openface.co/')[id:874798] = 项目页，宣称做开源 AI 模型/数据集永久归档（BitTorrent+WebSeeds+镜像）
+- Anthropic 预训练错位: fetch_url(url='https://alignment.anthropic.com/2026/pretraining-misalignment/')[id:872631] = Anthropic Alignment 博文，讨论预训练数据对错位行为的贡献与过滤效果
+- RISC-V ISO: fetch_url(url='https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/')[id:876024] = RISC-V International 公告，ISA 手册获 ISO/IEC 26791 批准
+- Postgres 19 JIT: fetch_url(url='https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/')[id:875824] = Snowflake 博客，解释 Postgres 19 默认关闭 JIT 的背景
+- Godot 4.8: fetch_url(url='https://godotengine.org/releases/4.8/')[id:872567] = Godot 发布页，4.8 重点含 Trail3D、Android SDK 管理等
+- UK 警方 Cellebrite: fetch_url(url='https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/')[id:876253] = Statewatch 调查，称曼彻斯特警方用 Cellebrite 提取设备数据
+- HashiCorp 事故沉默: query_raw_items(keyword='HashiCorp')[id:875344,id:876142] = HN 条目显示 44 小时未更新/IBM 限制沟通讨论（仅标题/元数据）
+- 讽刺帖: fetch_url(url='https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html')[id:873104] = 讽刺页面，模仿“警惕黑客亚文化”恐慌文风
+- HN 评论: fetch_url(url='https://hn.algolia.com/api/v1/items/50852005')[id:874950] = 顶层评论含对法案范围与政治关联的质疑
+- HN 评论: fetch_url(url='https://hn.algolia.com/api/v1/items/50854703')[id:875596] = 顶层评论讨论反 CSAM 目标与监控扩张风险并存
+- HN 评论: fetch_url(url='https://hn.algolia.com/api/v1/items/50850418')[id:874798] = 评论讨论“P2P 归档 vs HF 中心化托管”边界
+- HN 评论: fetch_url(url='https://hn.algolia.com/api/v1/items/50847451')[id:872631] = 评论偏离到地缘/算力话题，技术讨论稀少（样本有限）
+
+- HN 12-11窗口采集: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', published_before='2026-12-12T00:00:00Z', min_points=20, limit=50) = 50条
+- HN 12-10窗口采集: query_raw_items(source='hackernews', published_after='2026-12-10T00:00:00Z', published_before='2026-12-11T00:00:00Z', min_points=20, limit=50) = 50条
+- TRACE Act正文: fetch_url(https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) = Substack文章节选
+- OpenFace正文: fetch_url(https://openface.co/) = 官网首页
+- Pretraining Misalignment正文: fetch_url(https://alignment.anthropic.com/2026/pretraining-misalignment/) = Anthropic Alignment Science Blog
+- GitLab prompt injection正文: fetch_url(https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) = 博客全文节选
+- Qwen-SVG正文: fetch_url(https://github.com/QwenLM/Qwen-SVG) = GitHub README
+- DeepSeek IPO正文: fetch_url(https://maccus.fr/en/deepseek-ipo-250-billion/) = MACCUS报道
+- AlphaFold Kinome正文: fetch_url(https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) = DeepMind博客
+- GitHub Sponsors bug正文: fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = 博客
+- Cloudflare Belgium正文: fetch_url(https://blog.cloudflare.com/1111-withdrawal-from-belgium/) = Cloudflare博客
+- ZAYA1.5-8B-Diffusion正文: fetch_url(https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) = Zyphra产品页
+- HN评论页: fetch_url(https://news.ycombinator.com/item?id=50852005) = TRACE Act讨论
+- HN评论页: fetch_url(https://news.ycombinator.com/item?id=50837118) = GitHub Sponsors讨论
+- HN评论页: fetch_url(https://news.ycombinator.com/item?id=50837516) = Qwen-SVG讨论
+- HN评论页: fetch_url(https://news.ycombinator.com/item?id=50843521) = Attention文章讨论
+- HN评论页: fetch_url(https://news.ycombinator.com/item?id=50840177) = YC非AI创业讨论
+
+- TRACE Act 相关 HN 条目: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:874950] = 71 points / 12 comments, 2026-12-11 12:28:05+00:00
+- TRACE Act 相关 HN 条目: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:872690] = 47 points / 9 comments, 2026-12-11 02:39:54+00:00
+- TRACE Act 相关 HN 条目: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:872903] = 21 points / 3 comments, 2026-12-11 03:02:37+00:00
+- OpenFace 归档: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:874798] = 22 points / 0 comments, 2026-12-11 08:57:01+00:00
+- 预训练与错配: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:872631] = 32 points / 16 comments, 2026-12-11 01:42:06+00:00; fetch_url(https://alignment.anthropic.com/2026/pretraining-misalignment/) = 文中称过滤预训练数据可降低 spontaneous misalignment，后训练不能可靠消除，风险含 unprompted harmful outputs/backdoors/false beliefs/strategic reasoning
+- 无反向传播微调: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:875843] = 20 points / 0 comments, 2026-12-11 17:12:56+00:00
+- STOP CSAM: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:875596] = 42 points / 1 comment, 2026-12-11 15:49:40+00:00; fetch_url(https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) = 作者称 STOP CSAM 被塞入 NDAA，可能通过责任机制推动扫描加密云媒体
+- Waymo 安全: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:875992] = 36 points / 14 comments, 2026-12-11 18:51:46+00:00; fetch_url(https://www.swissre.com/reinsurance/insights/waymo-safety.html) = Swiss Re 研究覆盖 220.7M autonomous miles；相对人类基准 property damage claims -93.7%、bodily injury claims -95.2%
+- 可疑条目（未入选）: query_raw_items(source='hackernews', published_after='2026-12-11T00:00:00Z', limit=50)[id:875872] = “GPT-6.3 Astra” 50 points / 10 comments, URL 指向 openai.com 但真实性待核验；[id:876224] = “Google raises Gemini 4 prices by 25%” 20 points / 3 comments, 待核验
+
+- TRACE Act HN 条目: query_raw_items(source='hackernews', keyword='TRACE Act')[id:874950] = 71 points / 12 comments, 2026-12-11 12:28:05+00:00, Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
+- 开源权重限制社媒帖: query_raw_items(source='hackernews', keyword='TRACE Act')[id:872690] = 47 points / 9 comments, 2026-12-11 02:39:54+00:00, US govt and frontier AI labs plotting to quickly kill off open-weight AI models
+- GitLab 隐藏 AI 上下文注入: query_raw_items(source='hackernews', keyword='GitLab prompt injection')[id:871738] = 33 points / 5 comments, 2026-12-10 20:13:06+00:00, GitLab Pushes a Prompt Injection to Every Instance
+- 预训练数据与错配: query_raw_items(source='hackernews', keyword='pretraining misalignment')[id:872631] = 32 points / 16 comments, 2026-12-11 01:42:06+00:00, Pretraining Data Can Play a Large Role in Misalignment
+- STOP CSAM Act: query_raw_items(source='hackernews', keyword='TRACE Act')[id:875596] = 42 points / 1 comment, 2026-12-11 15:49:40+00:00, Stop the STOP CSAM Act
+- UK 警方手机提取技术: query_raw_items(source='hackernews', keyword='TRACE Act')[id:876253] = 359 points / 237 comments, 2026-12-11 17:16:55+00:00, UK police are using phone-extraction technology against activists
+- OpenFace 永久归档: query_raw_items(source='hackernews', min_points=20, 2026-12-11窗口讨论引用)[id:874798] = 22 points / 0 comments, 2026-12-11 08:57:01+00:00, OpenFace – a permanent archive for open-source AI models
+- Waymo 保险安全数据: query_raw_items(source='hackernews', min_points=20, 2026-12-11窗口讨论引用)[id:875992] = 36 points / 14 comments, 2026-12-11 18:51:46+00:00, What insurance claims say about Waymo safety
+- GitHub Sponsors 费用 bug: query_raw_items(source='hackernews', min_points=20, 2026-12-11窗口讨论引用)[id:870437] = 讨论日志引用（HN 2026-12-11 窗口）, GitHub Sponsors took a $1k fee on a $1k donation
+- Cloudflare 1.1.1.1 比利时退出: query_raw_items(source='hackernews', min_points=20, 2026-12-11窗口讨论引用)[id:869911] = 89 points / 4 comments（讨论日志）, Cloudflare's forced withdrawal of 1.1.1.1 from Belgium

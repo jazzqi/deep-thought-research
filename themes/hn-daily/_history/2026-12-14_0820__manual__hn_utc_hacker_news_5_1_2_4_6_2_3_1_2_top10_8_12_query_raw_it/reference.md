@@ -1,0 +1,33 @@
+- GitHub Sponsors fee bug (HN id:870437): query_raw_items(source=hackernews)[id:870437] = "GitHub Sponsors took a $1k fee on a $1k donation" (▲3103 💬890, 2026-12-10)
+- GitHub Sponsors fee bug details: fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = maintainer reports one-time donations misbooked as fees; GitHub confirmed fix/refund per update
+- GitHub Sponsors HN discussion: fetch_url(https://news.ycombinator.com/item?id=50837118) = top comments include GitHub staff ack and prior report link
+- NSA PQC advisory (HN id:843021): query_raw_items(source=hackernews)[id:843021] = "NSA Advises Immediate Transition to Post-Quantum Cryptography" (▲2766 💬1296, 2026-12-02)
+- NSA PQC page: fetch_url(https://www.nsa.gov/.../4662430/...) = 403 Forbidden (未能抓取正文)
+- 1Password security incident (HN id:821485): query_raw_items(source=hackernews)[id:821485] = "1Password Security Incident" (▲1708 💬732, 2026-11-25)
+- 1Password incident details: fetch_url(https://1password.com/blog/update-on-nov-2026-security-incident) = backend access via compromised employee GitHub; subset account metadata copied; vault data/keys not affected
+- Ladybird alpha (HN id:812723): query_raw_items(source=hackernews)[id:812723] = "Ladybird Is Now in Alpha" (▲2437 💬625, 2026-11-23)
+- Ladybird alpha details: fetch_url(https://ladybird.org/posts/alpha/) = alpha for macOS/Linux, own engine, rolling updates, WebDriver/Firefox DevTools protocol
+- CMU CS Learn (HN id:786159): query_raw_items(source=hackernews)[id:786159] = "Carnegie Mellon is putting computer science courses on YouTube for free" (▲2359 💬329, 2026-11-16)
+- CMU CS Learn details: fetch_url(https://www.cs.cmu.edu/learn/) = free YouTube lectures, courses coming 2027, courseware/AI tutoring planned
+- GPT-6.3 Astra (HN id:875872): query_raw_items(source=hackernews)[id:875872] = "GPT-6.3 Astra" (▲1739 💬990, 2026-12-11)
+- GPT-6.3 Astra details: fetch_url(https://openai.com/index/introducing-gpt-6-3-astra/) = flagship model claims gains in coding/pro work; native audio/video/motion understanding; 3x usage; 25% faster API
+
+- GitHub Sponsors 费用bug细节($1000一次性实到$60；两年约$5400未正确入账；GitHub确认修复并补付): fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = 作者复盘+GitHub回应
+- 1Password 2026-11-19事件影响范围(账户元数据暴露；vault/密钥未受影响；内部凭据轮换): fetch_url(https://1password.com/blog/update-on-nov-2026-security-incident) = 官方通告
+- Ladybird alpha发布(macOS/Linux；自研引擎非fork；滚动更新；WebDriver+Firefox DevTools协议；无安全承诺): fetch_url(https://ladybird.org/posts/alpha/) = 官方博客
+- GPT-6.3 Astra基准(厂商自述：Terminal-Bench 4.1 67.3% $4.40；Vals Index 71.7%；API速度+25%；Plus/Pro/Business额度+3x): fetch_url(https://openai.com/index/introducing-gpt-6-3-astra/) = 官方发布页
+- Amazon Ergo开源权重模型(厂商自述：DeepSWE 74.2 rank#2；7个编码基准中美国开源权重第一；agentic/软件工程定位): fetch_url(https://www.aboutamazon.com/amazon-ergo) = 官方发布页
+- HN讨论：GitHub Sponsors bug两年前已有报告线索: fetch_url(https://news.ycombinator.com/item?id=50837118) = HN评论页摘录
+- HN条目锚点(Sponsors/NSA PQC/Starship/1Password/Ladybird/CMU/Buffett/Astra/Ergo): query_raw_items(source='hackernews', min_points=20) = 对应id与热度元数据
+
+- GitHub Sponsors 记账错误（$1000实到$60，累计约$5400未正确入账，已补发$5482）: fetch_url(https://hyperknot.com/blog/github-sponsors-fee-bug/) = 作者复盘 + HN员工回复确认少付/审计/补发
+- 1Password 安全事件（2026-11-19起点，元数据暴露，保险库未泄露）: fetch_url(https://1password.com/blog/update-on-nov-2026-security-incident/) = 官方披露
+- NSA PQC 建议: fetch_url(https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) = 403未能抓取正文；仅HN条目锚点
+- Ladybird Alpha: fetch_url(https://ladybird.org/posts/alpha/) = 官方公告（macOS/Linux alpha，自研引擎非fork，滚动更新，无安全承诺）
+- CMU CS Learn: fetch_url(https://www.cs.cmu.edu/learn/) = 页面摘要（公开视频课程，2027计划）
+- Warren Buffett HN热榜: fetch_url(https://www.cnbc.com/2026/11/30/warren-buffett-dies-at-age-96.html) = 正文未能有效提取；HN讨论页片段
+- GPT-6.3 Astra（厂商自述）: fetch_url(https://openai.com/index/introducing-gpt-6-3-astra/) = Terminal-Bench 4.1 67.3%/$4.40, Vals Index v2.3 71.7%/$15.94, API +25%, 额度+3x
+- Amazon Ergo（厂商自述）: fetch_url(https://www.aboutamazon.com/amazon-ergo) = DeepSWE 74.2, AutomationBench-AA 70.0, Terminal-Bench Science 0.1 21.3
+- SpaceX Flight 15: fetch_url(https://x.com/i/broadcasts/2brajgZlOKRMka) = X页面未提取到正文；仅HN条目锚点
+- HN讨论锚点: https://news.ycombinator.com/item?id=50837118 (GitHub Sponsors讨论)
+- 窗口背景（讨论日志引用）: query_raw_items(source='hackernews', 2026-12-13 UTC窗口, min_points>=20) = ids 877621/877805/877782/878238/878370/878299/877979/878371 等（用于选题背景，不作为本稿逐条热度注入）

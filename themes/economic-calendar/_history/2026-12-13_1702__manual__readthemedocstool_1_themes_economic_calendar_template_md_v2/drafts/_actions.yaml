@@ -1,0 +1,25 @@
+actions:
+- assignee: dalio
+  confidence: 0.68
+  deadline: '2026-12-17T23:00:00Z'
+  priority: P1
+  summary: 验证美国11月零售销售与核心PPI是否确认消费降温但通胀粘性，若零售低于0且核心PPI高于预期则上调滞胀风险
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-16'
+- assignee: soros
+  priority: P2
+  recurrence: daily
+  summary: 跟踪美联储理事库克听证会与G20美墨贸易谈判进展对美元期限溢价及风险偏好的冲击
+  target_flow: market-daily
+  target_flow_params: {}
+  type: monitoring
+- assignee: zhou_jintao
+  confidence: 0.6
+  deadline: '2026-12-18T12:00:00Z'
+  priority: P2
+  summary: 评估ECB若按预测加息25bp对欧元区金融条件、美元与美债利差的传导路径
+  target_flow: global-macro
+  target_flow_params: {}
+  type: research
