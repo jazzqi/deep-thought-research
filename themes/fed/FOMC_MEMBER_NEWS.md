@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-16 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-17 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -94,8 +94,12 @@
 
 ## 米歇尔·鲍曼（Michelle W. Bowman）
 
+- **Summary of Post-December Rate Hike Comments! Fed Officials Turn Aggressively Hawkish, with Governor Bowman as the Sole Dove**（2026-12-17 06:35）
+  来源: longbridge | 正文长度: 742 字 | 立场: 鸽 -0.43
+  片段: …Following the December rate hike, most Fed officials—including Waller, Williams, and Cook—adopted a hawkish stance, supporting several more hikes next year due 
+
 - **Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes**（2026-12-16 14:33）
-  来源: longbridge / telegram:Financial_Express（同日 14 条已合并） | 正文长度: 768 字 | 立场: 鹰 +0.52
+  来源: longbridge / telegram:Financial_Express（同日 17 条已合并） | 正文长度: 768 字 | 立场: 鹰 +0.50
   片段: …Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes Federal Reserve Governor Bowman stated that she supp
 
 - **美联储理事鲍曼**（2026-12-14 21:00）
@@ -109,10 +113,6 @@
 - **美联储理事鲍曼在银行监管会议上讲话，未对经济或货币政策前景置评。**（2026-11-25 12:25）
   来源: telegram:Financial_Express | 正文长度: 32 字
   片段: …美联储理事鲍曼在银行监管会议上讲话，未对经济或货币政策前景置评。
-
-- **Fed's Bowman Assessment: Inflation is Widening, Another Rate Hike Possible This Year; US Stocks May See Sharp Correction Due to AI!**（2026-11-11 00:05）
-  来源: longbridge | 正文长度: 598 字 | 立场: 鹰 +0.85
-  片段: …Fed's Bowman Assessment: Inflation is Widening, Another Rate Hike Possible This Year; US Stocks May See Sharp Correction Due to AI! Federal Reserve Vice Chair B
 
 ## 菲利普·杰斐逊（Philip N. Jefferson）
 
@@ -188,6 +188,10 @@
 
 ## 贝丝·哈马克（Beth M. Hammack）
 
+- **美联储哈玛克：2027 年还需再加息几次**（2026-12-17 12:51）
+  来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 164 字 | 立场: 鹰 +0.74
+  片段: …美联储哈玛克：2027 年还需再加息几次 金十数据 12 月 17 日讯，美联储哈玛克周四发文称：“降低通胀是我的首要任务，这也是我支持 FOMC 在上周会议上加息的原因。根据我目前掌握的情况，我预计委员会在 2027 年还需要加息几次，才能及时实现我们的通胀目标。”她还表示，通胀范围广泛，且持续处于高位。失业率保持相
+
 - **美联储哈马克**（2026-11-17 14:36）
   来源: telegram:Financial_Express（同日 3 条已合并） | 正文长度: 30 字 | 立场: 鹰 +0.60
   片段: …美联储哈马克：美联储的沟通应明确区分政策行动和市场运作行动。
@@ -232,6 +236,10 @@
 
 ## 奥斯坦·古尔斯比（Austan D. Goolsbee）
 
+- **Fed's Goolsbee: Should Not Precommit to Interest Rate Path, Inflation Remains Top Priority**（2026-12-17 14:11）
+  来源: longbridge / telegram:Financial_Express（同日 9 条已合并） | 正文长度: 565 字 | 立场: 鹰 +0.53
+  片段: …Fed's Goolsbee: Should Not Precommit to Interest Rate Path, Inflation Remains Top Priority Federal Reserve official Goolsbee stated that the interest rate path 
+
 - **Goolsbee: Supports Rate Hikes as Inflation May Be Moving in the Wrong Direction**（2026-12-11 14:49）
   来源: longbridge / telegram:Financial_Express（同日 12 条已合并） | 正文长度: 554 字 | 立场: 鹰 +0.71
   片段: …Federal Reserve official Goolsbee voiced support for interest rate hikes, citing robust U.S. economic growth and a stable labor market but persistent inflation 
@@ -247,10 +255,6 @@
 - **Fed's Goolsbee: US Inflation Issues Increasingly Severe, Further Action Still Needed**（2026-11-13 15:43）
   来源: longbridge / telegram:Financial_Express（同日 9 条已合并） | 正文长度: 625 字 | 立场: 鹰 +0.53
   片段: …Fed's Goolsbee: US Inflation Issues Increasingly Severe, Further Action Still Needed Chicago Fed President Goolsbee stated that the latest inflation data is con
-
-- **Fed's Goolsbee: Inflation has been well-above target**（2026-11-12 16:21）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 214 字 | 立场: 鹰 +0.49
-  片段: …Fed's Goolsbee: Inflation has been well-above target AI investment looks like a form of stimulusWorth being 'sober minded' about inflation an Fed responseThe ma
 
 ## 阿尔贝托·穆萨莱姆（Alberto G. Musalem）
 
