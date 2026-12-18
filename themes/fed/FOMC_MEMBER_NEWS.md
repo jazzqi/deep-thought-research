@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-17 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-18 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **Donald Trump: Disappointed with Fed Chair Warsh; Says Rate Cuts Could Help US Government Reduce Debt**（2026-12-18 00:47）
+  来源: longbridge | 正文长度: 615 字
+  片段: …U.S. President Donald Trump expressed disappointment that Federal Reserve Chair Warsh did not announce a rate cut at last week’s policy meeting, arguing lower r
+
 - **U.S. Stock Market Cap Evaporates $2.3 Trillion; Trump Blames the Fed: Warsh Lacks Courage to Challenge Colleagues and Lead an Interest Rate Cut**（2026-12-11 00:34）
   来源: longbridge | 正文长度: 655 字
   片段: …U.S. equities fell sharply, erasing $2.3 trillion in market capitalization across the three major indices, pressured by CPI data and reports of internal control
@@ -48,11 +52,11 @@
   来源: longbridge | 正文长度: 386 字 | 立场: 鸽 -0.30
   片段: …Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips” President Trump renewed criticism of the Federal Reserve, claiming it suffers f
 
-- **The More AI Booms, the Harder It Is for the Federal Reserve: Warsh Faces Dual Test of Fighting Inflation and Preserving Growth**（2026-11-24 13:04）
-  来源: longbridge | 正文长度: 641 字 | 立场: 鹰 +0.57
-  片段: …AI investment is boosting U.S. economic growth while adding inflationary pressure, putting Federal Reserve Chair Warsh between tightening policy and preserving 
-
 ## 莉萨·库克（Lisa D. Cook）
+
+- **Hassett: The Fed May Be Acting Too Hasty; Trump to Decide on Fed Governor Cook's Tenure**（2026-12-18 13:50）
+  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 1173 字
+  片段: …Hassett: The Fed May Be Acting Too Hasty; Trump to Decide on Fed Governor Cook's Tenure Kevin Hassett, Director of the National Economic Council at the White Ho
 
 - **Fed Governor Cook: Inflation Has Broadened to Wider Sectors; At Least Two to Three More Rate Hikes Needed**（2026-12-11 20:10）
   来源: longbridge / telegram:Financial_Express（同日 13 条已合并） | 正文长度: 776 字 | 立场: 鹰 +0.79
@@ -69,10 +73,6 @@
 - **Fed Governor Cook Defends October Dissent: Urgent Inflation Pressures Require Faster Rate Hikes**（2026-11-20 22:56）
   来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 502 字 | 立场: 鹰 +0.82
   片段: …Federal Reserve Governor Lisa Cook defended her October dissent against pausing rate hikes, asserting that the current 3.75% to 4% interest rate range is insuff
-
-- **美联储理事库克的律师表示，库克没有法律义务出席不公正的听证会。**（2026-11-17 13:32）
-  来源: telegram:Financial_Express | 正文长度: 31 字
-  片段: …美联储理事库克的律师表示，库克没有法律义务出席不公正的听证会。
 
 ## 迈克尔·巴尔（Michael S. Barr）
 
@@ -144,6 +144,10 @@
 
 ## 约翰·威廉姆斯（John C. Williams）
 
+- **美联储威廉姆斯：需求驱动型通胀要求采取更紧缩的货币政策**（2026-12-18 13:58）
+  来源: longbridge / telegram:Financial_Express / telegram:theblockbeats（同日 14 条已合并） | 正文长度: 198 字 | 立场: 鹰 +0.60
+  片段: …美联储威廉姆斯：需求驱动型通胀要求采取更紧缩的货币政策 金十数据 12 月 18 日讯，美联储威廉姆斯周五表示，推动高通胀的因素正在发生变化，这表明美联储有必要采取更加紧缩的货币政策立场。威廉姆斯表示：“我们正在从以供给冲击为主，逐步转向更多由需求冲击驱动的局面。我认为，这确实意味着利率需要适度提高，以确保供需保持平衡
+
 - **[US Rate Hikes] Fed's Williams: Further Rate Hikes May Be Needed Next Year**（2026-12-16 00:18）
   来源: longbridge | 正文长度: 518 字 | 立场: 鹰 +0.71
   片段: …New York Fed President John Williams signaled that further U.S. interest rate hikes may be needed next year, citing persistent inflation, a strengthening econom
@@ -159,10 +163,6 @@
 - **Williams Signals Inflation Fight Continues; Market Has Fully Priced in December 25bp Rate Hike**（2026-11-24 13:25）
   来源: longbridge（同日 2 条已合并） | 正文长度: 549 字 | 立场: 鹰 +0.67
   片段: …New York Fed President Williams said the inflation fight continues, requiring gradual policy tightening to curb imported inflation even as the economy expands. 
-
-- **美联储威廉姆斯表示，高通胀正被证明具有持续性。**（2026-11-23 21:01）
-  来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 23 字 | 立场: 鹰 +0.47
-  片段: …美联储官员威廉姆斯表示，高通胀正被证明具有持续性。这一表态凸显了物价压力的顽固性，可能加剧市场对美联储维持紧缩货币政策及利率路径的预期。
 
 ## 安娜·保尔森（Anna Paulson）
 
