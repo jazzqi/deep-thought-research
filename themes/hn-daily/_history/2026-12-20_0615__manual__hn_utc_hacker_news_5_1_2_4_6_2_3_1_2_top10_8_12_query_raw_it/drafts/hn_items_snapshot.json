@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-19T23:04:37.826012+00:00",
+  "window": {
+    "after": "2026-12-19T00:00:00+00:00",
+    "before": "2026-12-20T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "901000",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "author": "fauigerzigerk",
+      "points": 1676,
+      "comments": 634,
+      "published_at": "2026-12-19T14:06:24+00:00"
+    },
+    {
+      "id": "900774",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "author": "0-day",
+      "points": 806,
+      "comments": 243,
+      "published_at": "2026-12-19T08:04:59+00:00"
+    },
+    {
+      "id": "900242",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "author": "surprisetalk",
+      "points": 638,
+      "comments": 675,
+      "published_at": "2026-12-19T01:45:19+00:00"
+    },
+    {
+      "id": "900941",
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "author": "ExMachina73",
+      "points": 397,
+      "comments": 263,
+      "published_at": "2026-12-19T13:30:02+00:00"
+    },
+    {
+      "id": "900229",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "author": "cwaffles",
+      "points": 368,
+      "comments": 224,
+      "published_at": "2026-12-19T01:31:44+00:00"
+    },
+    {
+      "id": "900337",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "author": "qwertyforce",
+      "points": 367,
+      "comments": 131,
+      "published_at": "2026-12-19T03:07:18+00:00"
+    },
+    {
+      "id": "900583",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "author": "ravipatib",
+      "points": 350,
+      "comments": 181,
+      "published_at": "2026-12-19T05:17:10+00:00"
+    },
+    {
+      "id": "900588",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "author": "kuahyeow",
+      "points": 272,
+      "comments": 39,
+      "published_at": "2026-12-19T03:32:27+00:00"
+    },
+    {
+      "id": "901052",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "author": "grej",
+      "points": 234,
+      "comments": 65,
+      "published_at": "2026-12-19T16:14:51+00:00"
+    },
+    {
+      "id": "901035",
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "url": "https://m.slashdot.org/story/459730",
+      "author": "taubek",
+      "points": 196,
+      "comments": 175,
+      "published_at": "2026-12-19T15:15:45+00:00"
+    },
+    {
+      "id": "901171",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "author": "neya",
+      "points": 136,
+      "comments": 21,
+      "published_at": "2026-12-19T19:18:21+00:00"
+    },
+    {
+      "id": "901229",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "author": "xains",
+      "points": 130,
+      "comments": 17,
+      "published_at": "2026-12-19T21:29:21+00:00"
+    },
+    {
+      "id": "900228",
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "author": "handfuloflight",
+      "points": 112,
+      "comments": 85,
+      "published_at": "2026-12-19T01:23:13+00:00"
+    },
+    {
+      "id": "901151",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "author": "taubek",
+      "points": 101,
+      "comments": 99,
+      "published_at": "2026-12-19T15:15:45+00:00"
+    },
+    {
+      "id": "901216",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "author": "mwcampbell",
+      "points": 80,
+      "comments": 10,
+      "published_at": "2026-12-19T14:10:05+00:00"
+    },
+    {
+      "id": "901142",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "points": 77,
+      "comments": 23,
+      "published_at": "2026-12-19T18:29:30+00:00"
+    },
+    {
+      "id": "901016",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "author": "u1hcw9nx",
+      "points": 74,
+      "comments": 10,
+      "published_at": "2026-12-19T12:36:06+00:00"
+    },
+    {
+      "id": "901120",
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "author": "aghuang",
+      "points": 63,
+      "comments": 8,
+      "published_at": "2026-12-19T17:41:49+00:00"
+    },
+    {
+      "id": "900627",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "author": "Brajeshwar",
+      "points": 62,
+      "comments": 68,
+      "published_at": "2026-12-19T06:11:26+00:00"
+    },
+    {
+      "id": "901167",
+      "title": "It's Time to Declaude",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "author": "airstrike",
+      "points": 62,
+      "comments": 6,
+      "published_at": "2026-12-19T18:51:14+00:00"
+    },
+    {
+      "id": "901172",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "author": "pilingual",
+      "points": 62,
+      "comments": 16,
+      "published_at": "2026-12-19T19:26:41+00:00"
+    },
+    {
+      "id": "901051",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "author": "ohy",
+      "points": 48,
+      "comments": 7,
+      "published_at": "2026-12-19T15:58:33+00:00"
+    },
+    {
+      "id": "900626",
+      "title": "Pomona College, once a great academic institution, is now run by zombies",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "author": "barry-cotter",
+      "points": 39,
+      "comments": 1,
+      "published_at": "2026-12-19T02:24:14+00:00"
+    },
+    {
+      "id": "901082",
+      "title": "Low Tech Webring Directory",
+      "url": "https://emreed.net/LowTech_Directory",
+      "author": "ohjeez",
+      "points": 39,
+      "comments": 6,
+      "published_at": "2026-12-19T16:16:56+00:00"
+    },
+    {
+      "id": "901083",
+      "title": "Why Anthropic is in panic now",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "author": "atemerev",
+      "points": 38,
+      "comments": 41,
+      "published_at": "2026-12-19T16:39:31+00:00"
+    },
+    {
+      "id": "901126",
+      "title": "Are we over Electron yet?",
+      "url": "https://areweoverelectronyet.com/",
+      "author": "lr0",
+      "points": 38,
+      "comments": 9,
+      "published_at": "2026-12-19T17:52:01+00:00"
+    },
+    {
+      "id": "901017",
+      "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+      "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+      "author": "GordonS",
+      "points": 36,
+      "comments": 5,
+      "published_at": "2026-12-19T12:49:47+00:00"
+    },
+    {
+      "id": "901127",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "author": "todsacerdoti",
+      "points": 33,
+      "comments": 7,
+      "published_at": "2026-12-19T17:58:06+00:00"
+    },
+    {
+      "id": "901152",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "author": "taubek",
+      "points": 33,
+      "comments": 1,
+      "published_at": "2026-12-19T17:41:33+00:00"
+    },
+    {
+      "id": "900912",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "author": "FailMore",
+      "points": 32,
+      "comments": 26,
+      "published_at": "2026-12-19T07:25:36+00:00"
+    },
+    {
+      "id": "901099",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "author": "preethamrangu",
+      "points": 29,
+      "comments": 7,
+      "published_at": "2026-12-19T16:58:16+00:00"
+    },
+    {
+      "id": "900773",
+      "title": "Discord: Enabling Project Phoenix",
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "author": "aadishv",
+      "points": 28,
+      "comments": 27,
+      "published_at": "2026-12-19T06:16:28+00:00"
+    },
+    {
+      "id": "900710",
+      "title": "PBS station learned \"important lessons\" after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "author": "CharlesW",
+      "points": 27,
+      "comments": 4,
+      "published_at": "2026-12-19T04:08:59+00:00"
+    },
+    {
+      "id": "901066",
+      "title": "Semantic Versioning Is Dead",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "author": "andreynering",
+      "points": 27,
+      "comments": 31,
+      "published_at": "2026-12-19T15:53:34+00:00"
+    },
+    {
+      "id": "901139",
+      "title": "Capitalism and Inefficient Consumption",
+      "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+      "author": "momentmaker",
+      "points": 27,
+      "comments": 7,
+      "published_at": "2026-12-19T18:19:24+00:00"
+    },
+    {
+      "id": "901248",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "author": "embedding-shape",
+      "points": 27,
+      "comments": 0,
+      "published_at": "2026-12-19T20:02:01+00:00"
+    },
+    {
+      "id": "901250",
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "author": "lukasschwab",
+      "points": 27,
+      "comments": 2,
+      "published_at": "2026-12-19T22:47:07+00:00"
+    },
+    {
+      "id": "901140",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "author": "ivewonyoung",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-19T18:23:30+00:00"
+    },
+    {
+      "id": "901141",
+      "title": "No Thanks",
+      "url": "https://github.com/anthropics/rattle/pull/27",
+      "author": "JimmyKhang",
+      "points": 26,
+      "comments": 5,
+      "published_at": "2026-12-19T18:24:37+00:00"
+    },
+    {
+      "id": "900460",
+      "title": "U.S. soldier convicted of wire fraud over trades on Maduro raid",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "author": "jnord",
+      "points": 25,
+      "comments": 9,
+      "published_at": "2026-12-19T01:11:13+00:00"
+    },
+    {
+      "id": "901224",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "author": "alephnerd",
+      "points": 25,
+      "comments": 4,
+      "published_at": "2026-12-19T20:04:52+00:00"
+    },
+    {
+      "id": "901075",
+      "title": "Linux Kernel contributor claims hack of his phone by state hackers",
+      "url": "https://lwn.net/Articles/1105942/",
+      "author": "dolmen",
+      "points": 24,
+      "comments": 15,
+      "published_at": "2026-12-19T10:11:22+00:00"
+    },
+    {
+      "id": "900729",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "author": "nullbio",
+      "points": 23,
+      "comments": 3,
+      "published_at": "2026-12-19T04:20:40+00:00"
+    },
+    {
+      "id": "901125",
+      "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "author": "Betelbuddy",
+      "points": 23,
+      "comments": 0,
+      "published_at": "2026-12-19T16:08:32+00:00"
+    },
+    {
+      "id": "901196",
+      "title": "For These Women in Federal Prison, Rape Came with Their Sentence",
+      "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
+      "author": "monomania",
+      "points": 23,
+      "comments": 2,
+      "published_at": "2026-12-19T18:32:21+00:00"
+    },
+    {
+      "id": "900758",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "author": "thunderbong",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-19T03:48:35+00:00"
+    },
+    {
+      "id": "901239",
+      "title": "Precision Clock XL",
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "author": "Brajeshwar",
+      "points": 22,
+      "comments": 0,
+      "published_at": "2026-12-19T17:15:26+00:00"
+    },
+    {
+      "id": "900492",
+      "title": "Reading First was called flawed, upending literacy education; Turns out it works",
+      "url": "https://text.npr.org/nx-s1-6069541",
+      "author": "1659447091",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2026-12-19T00:07:06+00:00"
+    },
+    {
+      "id": "901177",
+      "title": "消息人士",
+      "url": "https://t.me/Financial_Express/3712562",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:16:03+00:00"
+    },
+    {
+      "id": "901178",
+      "title": "消息人士",
+      "url": "https://t.me/Financial_Express/3712563",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:16:22+00:00"
+    },
+    {
+      "id": "901179",
+      "title": "阿联酋国家通讯社",
+      "url": "https://t.me/Financial_Express/3712564",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:18:02+00:00"
+    },
+    {
+      "id": "901180",
+      "title": "阿联酋总统与以色列新任总理艾森科特通电话。",
+      "url": "https://t.me/Financial_Express/3712565",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:18:03+00:00"
+    },
+    {
+      "id": "901184",
+      "title": "阿联酋国家通讯社",
+      "url": "https://t.me/Financial_Express/3712566",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:18:42+00:00"
+    },
+    {
+      "id": "901185",
+      "title": "阿联酋总统与以色列总理在电话中讨论双边关系。",
+      "url": "https://t.me/Financial_Express/3712567",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:19:02+00:00"
+    },
+    {
+      "id": "901186",
+      "title": "阿联酋总统祝贺艾森科特出任以色列新任总理。",
+      "url": "https://t.me/Financial_Express/3712568",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:19:42+00:00"
+    },
+    {
+      "id": "901187",
+      "title": "阿联酋国家通讯社",
+      "url": "https://t.me/Financial_Express/3712569",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:20:42+00:00"
+    },
+    {
+      "id": "901195",
+      "title": "AI Contract Could Be A Game Changer For Cloudflare Stock (NET)",
+      "url": "https://longbridge.cn/news/309276767",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:16:48+00:00"
+    },
+    {
+      "id": "901197",
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:24:59+00:00"
+    },
+    {
+      "id": "901198",
+      "title": "据沙特媒体哈达斯",
+      "url": "https://t.me/Financial_Express/3712570",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:40:22+00:00"
+    },
+    {
+      "id": "901199",
+      "title": "沙特主导联军称打击也门胡塞武装控制的港口",
+      "url": "https://t.me/Financial_Express/3712571",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:42:02+00:00"
+    },
+    {
+      "id": "901200",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:38:17+00:00"
+    },
+    {
+      "id": "901202",
+      "title": "土耳其外长",
+      "url": "https://t.me/Financial_Express/3712572",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:52:02+00:00"
+    },
+    {
+      "id": "901203",
+      "title": "英美资源集团",
+      "url": "https://t.me/Financial_Express/3712573",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:52:22+00:00"
+    },
+    {
+      "id": "901204",
+      "title": "英美资源集团",
+      "url": "https://t.me/Financial_Express/3712574",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:52:42+00:00"
+    },
+    {
+      "id": "901205",
+      "title": "英美资源集团",
+      "url": "https://t.me/Financial_Express/3712575",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:53:02+00:00"
+    },
+    {
+      "id": "901206",
+      "title": "也门胡塞武装对沙特吉达港等地发出袭击警告",
+      "url": "https://t.me/Financial_Express/3712576",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:55:22+00:00"
+    },
+    {
+      "id": "901207",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3712577",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:55:42+00:00"
+    },
+    {
+      "id": "901208",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3712578",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:57:02+00:00"
+    },
+    {
+      "id": "901209",
+      "title": "特朗普称白宫透明度工作组发现“极其敏感”文件，要求所罗门留任至 2027 年 1 月",
+      "url": "https://t.me/Financial_Express/3712579",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:58:02+00:00"
+    },
+    {
+      "id": "901210",
+      "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
+      "url": "https://t.me/Financial_Express/3712580",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:58:22+00:00"
+    },
+    {
+      "id": "901211",
+      "title": "Is the AI Frenzy Pausing or Collapsing? $4.5 Trillion Market Cap Evaporation Sparks Fierce Debate on Wall Street",
+      "url": "https://longbridge.cn/news/309277031",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:43:13+00:00"
+    },
+    {
+      "id": "901212",
+      "title": "AI Trading Moves Toward Automation: US Broker Allows Grok to Place Orders Without Individual Confirmations",
+      "url": "https://longbridge.cn/news/309277062",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:44:08+00:00"
+    },
+    {
+      "id": "901213",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:52:16+00:00"
+    },
+    {
+      "id": "901214",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T20:56:48+00:00"
+    },
+    {
+      "id": "901215",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+      "author": "Michelle Aslam",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:00:36+00:00"
+    },
+    {
+      "id": "901217",
+      "title": "美国副总统万斯",
+      "url": "https://t.me/Financial_Express/3712581",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:18:22+00:00"
+    },
+    {
+      "id": "901218",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:10:29+00:00"
+    },
+    {
+      "id": "901219",
+      "title": "以色列总理办公室",
+      "url": "https://t.me/Financial_Express/3712582",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:31:42+00:00"
+    },
+    {
+      "id": "901220",
+      "title": "以色列总理办公室",
+      "url": "https://t.me/Financial_Express/3712583",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:32:22+00:00"
+    },
+    {
+      "id": "901222",
+      "title": "内塔尼亚胡呼吁推翻艾森科特政府，特拉维夫抗议活动再次演变为暴力冲突。以色列前国家安全部长本-格维尔被一名女警察的水炮击倒在地。",
+      "url": "https://t.me/Financial_Express/3712584",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:33:42+00:00"
+    },
+    {
+      "id": "901223",
+      "title": "欧洲地中海地震中心",
+      "url": "https://t.me/Financial_Express/3712585",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:42:22+00:00"
+    },
+    {
+      "id": "901225",
+      "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+      "url": "https://t.me/Financial_Express/3712586",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:54:22+00:00"
+    },
+    {
+      "id": "901226",
+      "title": "据以色列第 13 频道",
+      "url": "https://t.me/Financial_Express/3712587",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:56:22+00:00"
+    },
+    {
+      "id": "901227",
+      "title": "中央气象台 12 月 20 日 06 时继续发布低温黄色预警。",
+      "url": "https://t.me/Financial_Express/3712588",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:02:02+00:00"
+    },
+    {
+      "id": "901230",
+      "title": "苏丹西部遭无人机袭击 造成数十人伤亡",
+      "url": "https://t.me/Financial_Express/3712589",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:04:22+00:00"
+    },
+    {
+      "id": "901231",
+      "title": "苏丹西部遭无人机袭击 造成数十人伤亡",
+      "url": "https://t.me/Financial_Express/3712590",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:04:42+00:00"
+    },
+    {
+      "id": "901232",
+      "title": "中国地震台网正式测定",
+      "url": "https://t.me/Financial_Express/3712591",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:06:22+00:00"
+    },
+    {
+      "id": "901233",
+      "title": "意大利罗马一庄园多件艺术品遭破坏 预估损失超 1100 万欧元",
+      "url": "https://t.me/Financial_Express/3712592",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:09:42+00:00"
+    },
+    {
+      "id": "901234",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T21:53:46+00:00"
+    },
+    {
+      "id": "901235",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:00:39+00:00"
+    },
+    {
+      "id": "901236",
+      "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "url": "https://longbridge.cn/news/309277930",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:11:19+00:00"
+    },
+    {
+      "id": "901237",
+      "title": "法国多地爆发新一轮示威活动 数百人被捕",
+      "url": "https://t.me/Financial_Express/3712593",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:20:42+00:00"
+    },
+    {
+      "id": "901238",
+      "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+      "url": "https://t.me/Financial_Express/3712594",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:23:42+00:00"
+    },
+    {
+      "id": "901240",
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:11:36+00:00"
+    },
+    {
+      "id": "901243",
+      "title": "Bitmine Immersion Technologies (BMNR) Is Drawing Fresh Attention, What Is The Market Seeing?",
+      "url": "https://longbridge.cn/news/309278143",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:21:05+00:00"
+    },
+    {
+      "id": "901244",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+      "author": "Lisa Hagen",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:31:42+00:00"
+    },
+    {
+      "id": "901245",
+      "title": "土耳其内政部长",
+      "url": "https://t.me/Financial_Express/3712595",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:41:42+00:00"
+    },
+    {
+      "id": "901246",
+      "title": "土耳其内政部长",
+      "url": "https://t.me/Financial_Express/3712596",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:42:02+00:00"
+    },
+    {
+      "id": "901247",
+      "title": "土耳其环境部长",
+      "url": "https://t.me/Financial_Express/3712597",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:42:22+00:00"
+    },
+    {
+      "id": "901249",
+      "title": "大范围风暴天气将给全美多地带来恶劣天气",
+      "url": "https://t.me/Financial_Express/3712598",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T22:57:22+00:00"
+    }
+  ]
+}
