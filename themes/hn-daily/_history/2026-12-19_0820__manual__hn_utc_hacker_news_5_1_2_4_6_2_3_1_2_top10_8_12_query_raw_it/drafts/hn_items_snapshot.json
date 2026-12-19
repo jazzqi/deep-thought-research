@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-19T00:54:13.182151+00:00",
+  "window": {
+    "after": "2026-12-18T00:00:00+00:00",
+    "before": "2026-12-19T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "898932",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "author": "illo",
+      "points": 1032,
+      "comments": 279,
+      "published_at": "2026-12-18T13:33:32+00:00"
+    },
+    {
+      "id": "898715",
+      "title": "Show HN: Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "author": "pengly",
+      "points": 784,
+      "comments": 458,
+      "published_at": "2026-12-18T12:24:05+00:00"
+    },
+    {
+      "id": "896737",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "author": "so-cal-schemer",
+      "points": 771,
+      "comments": 263,
+      "published_at": "2026-12-18T04:55:30+00:00"
+    },
+    {
+      "id": "897147",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "author": "goodburb",
+      "points": 622,
+      "comments": 164,
+      "published_at": "2026-12-18T05:40:48+00:00"
+    },
+    {
+      "id": "899374",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "author": "_hmj",
+      "points": 582,
+      "comments": 472,
+      "published_at": "2026-12-18T16:33:12+00:00"
+    },
+    {
+      "id": "899319",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "author": "guybedo",
+      "points": 543,
+      "comments": 342,
+      "published_at": "2026-12-18T16:15:01+00:00"
+    },
+    {
+      "id": "897954",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "author": "matt_d",
+      "points": 460,
+      "comments": 170,
+      "published_at": "2026-12-18T08:44:07+00:00"
+    },
+    {
+      "id": "898451",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "author": "ratio53",
+      "points": 396,
+      "comments": 309,
+      "published_at": "2026-12-18T11:30:32+00:00"
+    },
+    {
+      "id": "899312",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "author": "ilkkao",
+      "points": 378,
+      "comments": 166,
+      "published_at": "2026-12-18T16:04:39+00:00"
+    },
+    {
+      "id": "897229",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "author": "meixg",
+      "points": 302,
+      "comments": 123,
+      "published_at": "2026-12-18T03:26:32+00:00"
+    },
+    {
+      "id": "899124",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "author": "chalmovsky",
+      "points": 302,
+      "comments": 77,
+      "published_at": "2026-12-18T14:10:45+00:00"
+    },
+    {
+      "id": "898885",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "author": "LucidLynx",
+      "points": 281,
+      "comments": 79,
+      "published_at": "2026-12-18T12:27:33+00:00"
+    },
+    {
+      "id": "898757",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "author": "sirobg",
+      "points": 279,
+      "comments": 128,
+      "published_at": "2026-12-18T12:25:18+00:00"
+    },
+    {
+      "id": "896881",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "author": "bigwhite",
+      "points": 262,
+      "comments": 115,
+      "published_at": "2026-12-18T05:30:04+00:00"
+    },
+    {
+      "id": "899567",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "author": "rendx",
+      "points": 232,
+      "comments": 85,
+      "published_at": "2026-12-18T18:06:01+00:00"
+    },
+    {
+      "id": "899216",
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "author": "Y-bar",
+      "points": 230,
+      "comments": 106,
+      "published_at": "2026-12-18T14:18:32+00:00"
+    },
+    {
+      "id": "895999",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "author": "frozenseven",
+      "points": 197,
+      "comments": 155,
+      "published_at": "2026-12-18T00:33:39+00:00"
+    },
+    {
+      "id": "896606",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "author": "matt_d",
+      "points": 185,
+      "comments": 54,
+      "published_at": "2026-12-18T02:53:49+00:00"
+    },
+    {
+      "id": "896136",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "author": "juxtaposicion",
+      "points": 153,
+      "comments": 67,
+      "published_at": "2026-12-18T00:32:18+00:00"
+    },
+    {
+      "id": "899981",
+      "title": "Muse Glimmer 30B",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "author": "giancarlostoro",
+      "points": 147,
+      "comments": 44,
+      "published_at": "2026-12-18T21:24:54+00:00"
+    },
+    {
+      "id": "897146",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "author": "Philpax",
+      "points": 133,
+      "comments": 58,
+      "published_at": "2026-12-18T04:32:10+00:00"
+    },
+    {
+      "id": "896736",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "author": "madars",
+      "points": 104,
+      "comments": 49,
+      "published_at": "2026-12-18T02:14:33+00:00"
+    },
+    {
+      "id": "899641",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "author": "mikhael",
+      "points": 90,
+      "comments": 18,
+      "published_at": "2026-12-18T18:48:12+00:00"
+    },
+    {
+      "id": "899123",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "author": "antononcube",
+      "points": 80,
+      "comments": 22,
+      "published_at": "2026-12-18T13:52:56+00:00"
+    },
+    {
+      "id": "899755",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "author": "notRobot",
+      "points": 74,
+      "comments": 46,
+      "published_at": "2026-12-18T20:30:37+00:00"
+    },
+    {
+      "id": "899917",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "author": "aghuang",
+      "points": 72,
+      "comments": 61,
+      "published_at": "2026-12-18T20:50:26+00:00"
+    },
+    {
+      "id": "900080",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "author": "modulovalue",
+      "points": 70,
+      "comments": 4,
+      "published_at": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "id": "899918",
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "author": "MadrasThorn",
+      "points": 69,
+      "comments": 13,
+      "published_at": "2026-12-18T20:56:56+00:00"
+    },
+    {
+      "id": "899999",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "author": "notfried",
+      "points": 69,
+      "comments": 27,
+      "published_at": "2026-12-18T21:47:17+00:00"
+    },
+    {
+      "id": "899217",
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "url": "https://jessewaites.com/blog/post/robert-johnson",
+      "author": "piratebroadcast",
+      "points": 68,
+      "comments": 61,
+      "published_at": "2026-12-18T15:15:43+00:00"
+    },
+    {
+      "id": "898714",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "author": "robtherobber",
+      "points": 66,
+      "comments": 35,
+      "published_at": "2026-12-18T09:50:47+00:00"
+    },
+    {
+      "id": "899949",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "author": "aghuang",
+      "points": 63,
+      "comments": 3,
+      "published_at": "2026-12-18T21:27:37+00:00"
+    },
+    {
+      "id": "897785",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "author": "50kIters",
+      "points": 60,
+      "comments": 58,
+      "published_at": "2026-12-18T07:55:04+00:00"
+    },
+    {
+      "id": "900011",
+      "title": "Immich v4.0 Release",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "author": "crtasm",
+      "points": 56,
+      "comments": 11,
+      "published_at": "2026-12-18T21:51:46+00:00"
+    },
+    {
+      "id": "899318",
+      "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "author": "JumpCrisscross",
+      "points": 53,
+      "comments": 48,
+      "published_at": "2026-12-18T15:26:17+00:00"
+    },
+    {
+      "id": "899682",
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+      "author": "nackerhewz",
+      "points": 51,
+      "comments": 7,
+      "published_at": "2026-12-18T19:22:34+00:00"
+    },
+    {
+      "id": "899640",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "author": "us-merul",
+      "points": 48,
+      "comments": 20,
+      "published_at": "2026-12-18T18:16:57+00:00"
+    },
+    {
+      "id": "896090",
+      "title": "Astra 6.3 became a quindecillionaire on Vending-Bench 2",
+      "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+      "author": "axbac",
+      "points": 45,
+      "comments": 12,
+      "published_at": "2026-12-18T00:10:41+00:00"
+    },
+    {
+      "id": "899662",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "author": "rendx",
+      "points": 44,
+      "comments": 0,
+      "published_at": "2026-12-18T18:04:36+00:00"
+    },
+    {
+      "id": "900008",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "author": "colejohnson66",
+      "points": 44,
+      "comments": 4,
+      "published_at": "2026-12-18T20:06:49+00:00"
+    },
+    {
+      "id": "899779",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "author": "V3sr",
+      "points": 43,
+      "comments": 12,
+      "published_at": "2026-12-18T19:57:18+00:00"
+    },
+    {
+      "id": "898109",
+      "title": "I almost got banned from Hacker News (2022)",
+      "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
+      "author": "frostbyte64",
+      "points": 42,
+      "comments": 68,
+      "published_at": "2026-12-18T08:39:28+00:00"
+    },
+    {
+      "id": "899410",
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "author": "elsewhen",
+      "points": 41,
+      "comments": 6,
+      "published_at": "2026-12-18T16:24:46+00:00"
+    },
+    {
+      "id": "898320",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "url": "https://www.fredrin.com",
+      "author": "jaequery",
+      "points": 40,
+      "comments": 34,
+      "published_at": "2026-12-18T08:48:20+00:00"
+    },
+    {
+      "id": "899487",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "author": "xnx",
+      "points": 37,
+      "comments": 8,
+      "published_at": "2026-12-18T14:57:47+00:00"
+    },
+    {
+      "id": "899703",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "author": "jruohonen",
+      "points": 37,
+      "comments": 31,
+      "published_at": "2026-12-18T16:48:29+00:00"
+    },
+    {
+      "id": "897321",
+      "title": "The Hacker News Field Sabotage Manual",
+      "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+      "author": "romania1",
+      "points": 36,
+      "comments": 19,
+      "published_at": "2026-12-18T06:51:13+00:00"
+    },
+    {
+      "id": "899982",
+      "title": "The Issue with Nvidia No One Is Talking About",
+      "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "author": "mooreds",
+      "points": 36,
+      "comments": 25,
+      "published_at": "2026-12-18T21:36:10+00:00"
+    },
+    {
+      "id": "899053",
+      "title": "Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022",
+      "url": "https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022",
+      "author": "petecooper",
+      "points": 34,
+      "comments": 3,
+      "published_at": "2026-12-18T11:48:45+00:00"
+    },
+    {
+      "id": "899664",
+      "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+      "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/",
+      "author": "cdrnsf",
+      "points": 34,
+      "comments": 11,
+      "published_at": "2026-12-18T18:23:29+00:00"
+    },
+    {
+      "id": "899600",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "author": "dp-hackernews",
+      "points": 33,
+      "comments": 3,
+      "published_at": "2026-12-18T18:20:59+00:00"
+    },
+    {
+      "id": "899864",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "author": "dw1014",
+      "points": 32,
+      "comments": 69,
+      "published_at": "2026-12-18T16:31:04+00:00"
+    },
+    {
+      "id": "900010",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "author": "acossta",
+      "points": 32,
+      "comments": 3,
+      "published_at": "2026-12-18T21:21:31+00:00"
+    },
+    {
+      "id": "899538",
+      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+      "author": "ortusdux",
+      "points": 31,
+      "comments": 19,
+      "published_at": "2026-12-18T17:14:45+00:00"
+    },
+    {
+      "id": "898319",
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "url": "https://xahidex.com/blog/pgvector-in-production",
+      "author": "Xahidex",
+      "points": 29,
+      "comments": 11,
+      "published_at": "2026-12-18T07:13:02+00:00"
+    },
+    {
+      "id": "899537",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "author": "p-o",
+      "points": 29,
+      "comments": 21,
+      "published_at": "2026-12-18T16:59:32+00:00"
+    },
+    {
+      "id": "898318",
+      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "author": "kristianpaul",
+      "points": 27,
+      "comments": 2,
+      "published_at": "2026-12-18T03:46:18+00:00"
+    },
+    {
+      "id": "900009",
+      "title": "Apple convinces US judge to cut $110.7M patent verdict to $2",
+      "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
+      "author": "minimaxir",
+      "points": 27,
+      "comments": 2,
+      "published_at": "2026-12-18T20:54:51+00:00"
+    },
+    {
+      "id": "898391",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "url": "https://www.bbc.com/news/articles/cjdx13drg319o",
+      "author": "jaynetics",
+      "points": 26,
+      "comments": 3,
+      "published_at": "2026-12-18T07:12:13+00:00"
+    },
+    {
+      "id": "899409",
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "author": "latexr",
+      "points": 24,
+      "comments": 24,
+      "published_at": "2026-12-18T10:52:02+00:00"
+    },
+    {
+      "id": "899948",
+      "title": "Muse Glimmer 1.5 30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "author": "Philpax",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2026-12-18T21:09:37+00:00"
+    },
+    {
+      "id": "900079",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "author": "hyproxia",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-18T20:51:03+00:00"
+    },
+    {
+      "id": "899408",
+      "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
+      "url": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
+      "author": "latexr",
+      "points": 21,
+      "comments": 0,
+      "published_at": "2026-12-18T10:02:28+00:00"
+    },
+    {
+      "id": "899663",
+      "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+      "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+      "author": "onel",
+      "points": 20,
+      "comments": 0,
+      "published_at": "2026-12-18T18:10:15+00:00"
+    },
+    {
+      "id": "900050",
+      "title": "谷歌正式推出 Gemini Helium",
+      "url": "https://t.me/Financial_Express/3711994",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:19:42+00:00"
+    },
+    {
+      "id": "900051",
+      "title": "新型轮式装甲车运抵日本冲绳县宫古岛",
+      "url": "https://t.me/Financial_Express/3711995",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:22:42+00:00"
+    },
+    {
+      "id": "900052",
+      "title": "武汉出台住房公积金贷款还款纾困政策",
+      "url": "https://t.me/Financial_Express/3711996",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:25:02+00:00"
+    },
+    {
+      "id": "900053",
+      "title": "美联邦法院判处美医保巨头高管被害案凶手 35 年零 5 个月监禁",
+      "url": "https://t.me/Financial_Express/3711997",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:25:42+00:00"
+    },
+    {
+      "id": "900054",
+      "title": "中金所发布 2027 年部分节假日休市安排",
+      "url": "https://t.me/Financial_Express/3711998",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:26:42+00:00"
+    },
+    {
+      "id": "900056",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:17:49+00:00"
+    },
+    {
+      "id": "900057",
+      "title": "甲骨文-OpenAI 数据中心天然气管道延迟三个月。",
+      "url": "https://t.me/Financial_Express/3711999",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:29:22+00:00"
+    },
+    {
+      "id": "900058",
+      "title": "甲骨文与 OpenAI 合作数据中心配套天然气管道延期三个月",
+      "url": "https://t.me/Financial_Express/3712000",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:31:02+00:00"
+    },
+    {
+      "id": "900059",
+      "title": "黑龙江省委常委会会议：全面排查整治食品安全全链条各环节风险隐患",
+      "url": "https://t.me/Financial_Express/3712001",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:31:42+00:00"
+    },
+    {
+      "id": "900060",
+      "title": "中国新兴进出口有限责任公司原党委书记、董事长陈守明接受审查调查",
+      "url": "https://t.me/Financial_Express/3712002",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:31:43+00:00"
+    },
+    {
+      "id": "900062",
+      "title": "Nvidia board consulted US national security officials before Huang's return",
+      "url": "https://longbridge.cn/news/309238570",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:21:47+00:00"
+    },
+    {
+      "id": "900063",
+      "title": "Great Wall Motor Board Approves Proposed Articles Amendments Including RMB8,578,203,824.2 Capital",
+      "url": "https://longbridge.cn/news/309238902",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:24:37+00:00"
+    },
+    {
+      "id": "900064",
+      "title": "GEELY AUTO Invests in Two Volvo Cars Plants",
+      "url": "https://longbridge.cn/news/309238915",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:24:59+00:00"
+    },
+    {
+      "id": "900065",
+      "title": "AI 推高芯片成本 Stellantis 计划上调美国车型售价",
+      "url": "https://t.me/Financial_Express/3712003",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:34:42+00:00"
+    },
+    {
+      "id": "900066",
+      "title": "中方对联合国刚果（金）维和部队停火监督核查安排表示遗憾",
+      "url": "https://t.me/Financial_Express/3712004",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:35:22+00:00"
+    },
+    {
+      "id": "900067",
+      "title": "12 月 19 日隔夜要闻一览",
+      "url": "https://t.me/Financial_Express/3712005",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:40:02+00:00"
+    },
+    {
+      "id": "900068",
+      "title": "以方消息称埃森科特将给哈马斯四个月时间解除武装",
+      "url": "https://t.me/Financial_Express/3712006",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:40:42+00:00"
+    },
+    {
+      "id": "900069",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:24:58+00:00"
+    },
+    {
+      "id": "900070",
+      "title": "美国正考虑开展一项以情报为主导的针对古巴的行动。",
+      "url": "https://t.me/Financial_Express/3712007",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:45:42+00:00"
+    },
+    {
+      "id": "900071",
+      "title": "乌总统称与美方讨论延长停火的可能性",
+      "url": "https://t.me/Financial_Express/3712008",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:47:02+00:00"
+    },
+    {
+      "id": "900072",
+      "title": "一名现任和一名前任美国官员透露，美国总统特朗普政府正积极研究迫使古巴政权更迭的各种选项，包括可能由美国情报部门主导的行动，以及美国事后支持该国的途径。",
+      "url": "https://t.me/Financial_Express/3712009",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:47:42+00:00"
+    },
+    {
+      "id": "900073",
+      "title": "US stocks post three-day winning streak; Anthropic surges nearly 13%, Tesla rises 4.6%, Nvidia gains 2.5%, Micron drops over 6%, gold falls below $3,700",
+      "url": "https://longbridge.cn/news/309238682",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:21:53+00:00"
+    },
+    {
+      "id": "900074",
+      "title": "Uber Grants Chief Legal Officer Tony West 73,778 Restricted Stock Units",
+      "url": "https://longbridge.cn/news/309239393",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:36:24+00:00"
+    },
+    {
+      "id": "900075",
+      "title": "ICBC Intends to Invest RMB10 Billion in China Internet Investment Fund",
+      "url": "https://longbridge.cn/news/309239493",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:39:28+00:00"
+    },
+    {
+      "id": "900076",
+      "title": "Overview of Overnight News on December 19",
+      "url": "https://longbridge.cn/news/309239541",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:42:52+00:00"
+    },
+    {
+      "id": "900077",
+      "title": "经济日报：西方语境陷阱困不住“中国制造”",
+      "url": "https://t.me/Financial_Express/3712010",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:49:42+00:00"
+    },
+    {
+      "id": "900078",
+      "title": "白宫审查进入决策阶段 特朗普重申解雇库克意愿",
+      "url": "https://t.me/Financial_Express/3712011",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:54:42+00:00"
+    },
+    {
+      "id": "900081",
+      "title": "现场图集：梁杰财葬礼在纽约举行",
+      "url": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:37:02+00:00"
+    },
+    {
+      "id": "900082",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "author": "Matthew Brown",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:47:40+00:00"
+    },
+    {
+      "id": "900086",
+      "title": "Zhitong ADR Statistics | December 19",
+      "url": "https://longbridge.cn/news/309239379",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:35:02+00:00"
+    },
+    {
+      "id": "900087",
+      "title": "Anthropic Stock Surges 12%, Market Capitalization Breaks $2 Trillion for the First Time",
+      "url": "https://longbridge.cn/news/309239546",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:41:07+00:00"
+    },
+    {
+      "id": "900099",
+      "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
+      "url": "https://longbridge.cn/news/309240217",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:48:13+00:00"
+    },
+    {
+      "id": "900106",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:54:45+00:00"
+    },
+    {
+      "id": "900107",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:55:31+00:00"
+    },
+    {
+      "id": "900113",
+      "title": "Overnight News on December 19: U.S. Stocks Rise for Three Consecutive Days, Oil Prices Fluctuate, Trump Convened Bessent and Lutnick to Resolve Disputes",
+      "url": "https://longbridge.cn/news/309238950",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:24:53+00:00"
+    },
+    {
+      "id": "900114",
+      "title": "Market Rumor: Bets on 10-Year Treasury Yield Falling Below 4% Before Fed Rate Decision Become Largest Position in Treasury Options Market",
+      "url": "https://longbridge.cn/news/309239486",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T23:35:13+00:00"
+    }
+  ]
+}
