@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-18 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-19 20:45 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -22,8 +22,8 @@
 
 | 口径 | 综合 | 投票轴 | 言论轴 | 票委数 |
 |------|------|--------|--------|--------|
-| 近期（180d/τ45） | 0.499 | 0.236 | 0.617 | 12 |
-| 长期（730d） | 0.204 | 0.058 | 0.422 | 12 |
+| 近期（180d/τ45） | 0.487 | 0.236 | 0.595 | 12 |
+| 长期（730d） | 0.201 | 0.058 | 0.415 | 12 |
 
 ### 言行不一（投票 vs 言论）
 
@@ -39,12 +39,12 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-18 longbridge：The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? | 鹰（+0.54/1.00） ⚠️shift_to_hawk | （+0.41，投 +0.20，言 +0.45，n=11） |
+| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-19 telegram:Financial_Express：中信证券：市场对明年初加息预期的调整有望领先于 1 月 FOMC，由此带来的流动性预期改善或可推动美股估值修复 | 鹰（+0.54/1.00） ⚠️shift_to_hawk | （+0.41，投 +0.20，言 +0.45，n=11） |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-12-10 telegram:Financial_Express：美联储传声筒：美联储巴塞尔协议 III 规则预计以 4 比 3 通过 | 鹰（+0.49/0.31） | （+0.39，投 +0.20，言 +0.50，n=9/样本少） |
 | 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-18 longbridge：The Fed is Rethinking Its Interest Rate Signaling: What Could Replace the Dot Plot? | 中性（+0.08/0.84） ⚠️shift_to_neutral | （+0.22，投 +0.20，言 +0.20，n=11） |
 | 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-17 longbridge：Summary of Post-December Rate Hike Comments! Fed Officials Turn Aggressively Hawkish, with… | 鹰（+0.68/1.00） | （+0.59，投 +0.20，言 +0.65，n=15） |
 | 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-12-10 telegram:Financial_Express：美联储传声筒：美联储巴塞尔协议 III 规则预计以 4 比 3 通过 | — | （+0.23，投 +0.20，言 —，n=4/样本少） |
-| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-18 telegram:theblockbeats：哈塞特：美联储可能操之过急，特朗普将决定美联储理事库克去留 | 鹰（+0.73/0.52） ⚠️shift_to_hawk | （+0.63，投 +0.36，言 +0.73，n=11） |
+| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-19 telegram:Financial_Express：今日特朗普要闻 | 鹰（+0.42/0.77） ⚠️shift_to_hawk | （+0.48，投 +0.36，言 +0.48，n=12） |
 | 迈克尔·巴尔 | Michael S. Barr | 理事 / Board of Governors（常任票委） | 2026-12-15 telegram:Financial_Express：美联储巴尔金警告美国经济面临网络风险 | 鹰（+0.81/0.30） | （+0.57，投 +0.20，言 +0.78，n=8/样本少） ⚠️言行不一 |
 | 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-18 longbridge：New York Fed President Williams: AI-Driven Inflation May Require Higher Interest Rates | 鹰（+0.60/1.00） | （+0.56，投 +0.20，言 +0.60，n=13） |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.73） | （+0.58，投 +0.20，言 +0.69，n=9/样本少） ⚠️言行不一 |

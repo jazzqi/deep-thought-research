@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-18 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-19 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -54,9 +54,9 @@
 
 ## 莉萨·库克（Lisa D. Cook）
 
-- **Hassett: The Fed May Be Acting Too Hasty; Trump to Decide on Fed Governor Cook's Tenure**（2026-12-18 13:50）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 1173 字
-  片段: …Hassett: The Fed May Be Acting Too Hasty; Trump to Decide on Fed Governor Cook's Tenure Kevin Hassett, Director of the National Economic Council at the White Ho
+- **特朗普重申想解雇美联储理事库克**（2026-12-18 22:47）
+  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 149 字 | 立场: 鸽 -0.30
+  片段: …President Donald Trump reiterated on Friday that he wants to fire Federal Reserve Governor Lisa Cook, citing alleged incompetence and dishonesty. The statement 
 
 - **Fed Governor Cook: Inflation Has Broadened to Wider Sectors; At Least Two to Three More Rate Hikes Needed**（2026-12-11 20:10）
   来源: longbridge / telegram:Financial_Express（同日 13 条已合并） | 正文长度: 776 字 | 立场: 鹰 +0.79
@@ -146,7 +146,7 @@
 
 - **美联储威廉姆斯：需求驱动型通胀要求采取更紧缩的货币政策**（2026-12-18 13:58）
   来源: longbridge / telegram:Financial_Express / telegram:theblockbeats（同日 14 条已合并） | 正文长度: 198 字 | 立场: 鹰 +0.60
-  片段: …美联储威廉姆斯：需求驱动型通胀要求采取更紧缩的货币政策 金十数据 12 月 18 日讯，美联储威廉姆斯周五表示，推动高通胀的因素正在发生变化，这表明美联储有必要采取更加紧缩的货币政策立场。威廉姆斯表示：“我们正在从以供给冲击为主，逐步转向更多由需求冲击驱动的局面。我认为，这确实意味着利率需要适度提高，以确保供需保持平衡
+  片段: …纽约联储主席威廉姆斯于12月18日表示，美国高通胀驱动因素正从供给冲击转向需求冲击，意味着美联储需要采取更紧缩的货币政策立场。他指出，为维持供需平衡并防止通胀压力扩散或更加持久，利率需要适度提高。
 
 - **[US Rate Hikes] Fed's Williams: Further Rate Hikes May Be Needed Next Year**（2026-12-16 00:18）
   来源: longbridge | 正文长度: 518 字 | 立场: 鹰 +0.71
