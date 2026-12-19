@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-19 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-19 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -94,6 +94,10 @@
 
 ## 米歇尔·鲍曼（Michelle W. Bowman）
 
+- **Opening Remarks**（2026-12-18 11:00）
+  来源: federalreserve.gov | 正文长度: 3580 字
+  片段: …A Federal Reserve official highlighted Arkansas’s strong economy, noting state banks outperformed U.S. peers in Q3 on net interest margin, profitability, and ca
+
 - **Summary of Post-December Rate Hike Comments! Fed Officials Turn Aggressively Hawkish, with Governor Bowman as the Sole Dove**（2026-12-17 06:35）
   来源: longbridge | 正文长度: 742 字 | 立场: 鸽 -0.43
   片段: …Following the December rate hike, most Fed officials—including Waller, Williams, and Cook—adopted a hawkish stance, supporting several more hikes next year due 
@@ -109,10 +113,6 @@
 - **美联储理事鲍曼**（2026-12-01 15:54）
   来源: telegram:Financial_Express | 正文长度: 27 字
   片段: …美联储理事鲍曼：预计将在年底前敲定巴塞尔银行资本规则。
-
-- **美联储理事鲍曼在银行监管会议上讲话，未对经济或货币政策前景置评。**（2026-11-25 12:25）
-  来源: telegram:Financial_Express | 正文长度: 32 字
-  片段: …美联储理事鲍曼在银行监管会议上讲话，未对经济或货币政策前景置评。
 
 ## 菲利普·杰斐逊（Philip N. Jefferson）
 
