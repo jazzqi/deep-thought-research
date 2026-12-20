@@ -1,0 +1,13 @@
+actions:
+- confidence: 0.78
+  priority: P1
+  recurrence: weekly
+  summary: 监控2026-12-23 PCE/核心PCE与2026-12-30 FOMC纪要，验证市场前置加息定价是否被通胀/纪要证伪
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.7
+  priority: P2
+  summary: 跟踪1月FOMC前就业与通胀数据：若核心PCE回落至<3.0%且失业率上行，检验“2027-01加息25bp”共识是否松动
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-01-26'

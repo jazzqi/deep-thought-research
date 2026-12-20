@@ -1,0 +1,6 @@
+- FOMC 决议/目标区间/SEP: query_fomc(force_refresh=false) = 2026-12-09 加息至 4.00–4.25%（12-0），SEP中位数2026=4.1/2027=4.6/长期=3.4；下次会议2027-01-26（无SEP）
+- FOMC 成员立场/转边/综合: query_fomc_members(include_presidents=true) = 票委12人，综合近期+0.495（投票+0.236/言论+0.603）；30天转边：Warsh 中性→鹰(+0.39,2026-12-18)、Bowman 鹰→中性(-0.38,2026-12-18)；言行不一：Barr/Paulson/Logan
+- 市场定价: query_fomc_market(source=polymarket,days=30) = 2027-01 加息25bp 82.3% norm(维持15.5%,隐含+20.8bp,7d +8pp)；2027-03 加息25bp 57.9%(维持36.1%)；2027-04 维持63.9%（零售事件合约，非CME）
+- 宏观指标(US): query_indicators(country=us,time_range=7d) = CPI同比3.7%(2026-11-01,49天前)；核心CPI指数340.732(2026-11-01)；PPI 290.869(2026-11-01)；联储资产负债表6,749,679M(2026-12-16)；GDP 33,056.203(2026-07-01,过时)
+- 经济日历(US): query_calendar_events(country=US,importance=high,medium) = 2026-12-10 CPI同比3.7%/核心CPI同比2.9%/核心CPI环比0.2%；2026-12-15 PPI终端需求同比5.7%/环比-0.1%/核心同比4.9%；2026-12-04 失业率4.0%/非农-6k/时薪环比0.2%；2026-12-16 零售销售环比0.0%
+- 10Y拍卖: query_calendar_events = 2026-12-08 10Y高收益率4.977%（前值5.02%），投标倍数2.64（前值2.46）
