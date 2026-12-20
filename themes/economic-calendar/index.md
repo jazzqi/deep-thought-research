@@ -4,7 +4,7 @@ slug: economic-calendar
 status: active
 lead_agent: ackman
 created: 2026-08-07
-updated: 2026-12-20T16:11:21+08:00
+updated: 2026-12-20T17:32:56+08:00
 revision: 2026-12-21__2026-12-27
 sources: []
 ---
@@ -18,7 +18,7 @@ sources: []
 
 ## 🌟 最新一期 · Latest
 
-> **W52 · 2026-12-21 ~ 27 · Mon–Sun** · Lead · ackman · 更新 · 2026-12-20T16:11:21+08:00
+> **W52 · 2026-12-21 ~ 27 · Mon–Sun** · Lead · ackman · 更新 · 2026-12-20T17:32:56+08:00
 
 - 🔭 预读 Forecast — [W52 · 预读](./2026-12-21__2026-12-27/forecast.md)
 - 📊 回顾 Recap — [W51 · 回顾](./2026-12-14__2026-12-20/recap.md)

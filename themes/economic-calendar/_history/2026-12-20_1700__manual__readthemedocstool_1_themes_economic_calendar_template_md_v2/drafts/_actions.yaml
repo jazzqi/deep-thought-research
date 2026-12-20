@@ -1,0 +1,13 @@
+actions:
+- confidence: 0.7
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪美国12月23日Q3 GDP终值与核心PCE/PCE通胀数据对前端利率定价的冲击
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.6
+  priority: P2
+  summary: 验证中国12月LPR按兵不动后，社融放量能否传导至社零与地产企稳（看12月PMI/社零链条）
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-31'
