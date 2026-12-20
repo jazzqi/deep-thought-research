@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-19 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-20 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.**（2026-12-20 10:21）
+  来源: longbridge | 正文长度: 620 字 | 立场: 鹰 +0.80
+  片段: …President Trump nominated Kevin Warsh as Fed Chair expecting rate cuts, but the Federal Reserve has instead raised interest rates twice this year amid persisten
+
 - **Donald Trump: Disappointed with Fed Chair Warsh; Says Rate Cuts Could Help US Government Reduce Debt**（2026-12-18 00:47）
   来源: longbridge | 正文长度: 615 字
   片段: …U.S. President Donald Trump expressed disappointment that Federal Reserve Chair Warsh did not announce a rate cut at last week’s policy meeting, arguing lower r
@@ -47,10 +51,6 @@
 - **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
   来源: longbridge（同日 2 条已合并） | 正文长度: 633 字 | 立场: 鹰 +0.70
   片段: …President Trump stated he received a call from Fed Chair Kevin Warsh ahead of the Federal Reserve’s interest rate meeting, during which Warsh argued for a rate 
-
-- **Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”**（2026-12-03 20:48）
-  来源: longbridge | 正文长度: 386 字 | 立场: 鸽 -0.30
-  片段: …Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips” President Trump renewed criticism of the Federal Reserve, claiming it suffers f
 
 ## 莉萨·库克（Lisa D. Cook）
 
@@ -148,6 +148,10 @@
   来源: longbridge / telegram:Financial_Express / telegram:theblockbeats（同日 14 条已合并） | 正文长度: 198 字 | 立场: 鹰 +0.60
   片段: …纽约联储主席威廉姆斯于12月18日表示，美国高通胀驱动因素正从供给冲击转向需求冲击，意味着美联储需要采取更紧缩的货币政策立场。他指出，为维持供需平衡并防止通胀压力扩散或更加持久，利率需要适度提高。
 
+- **New York Fed President Williams: US Should Continue to Tighten Monetary Policy in 2027**（2026-12-17 07:20）
+  来源: longbridge | 正文长度: 645 字 | 立场: 鹰 +0.72
+  片段: …New York Fed President Williams said the Federal Reserve may further tighten monetary policy in 2027 to combat persistent inflation, citing a “two-track” U.S. e
+
 - **[US Rate Hikes] Fed's Williams: Further Rate Hikes May Be Needed Next Year**（2026-12-16 00:18）
   来源: longbridge | 正文长度: 518 字 | 立场: 鹰 +0.71
   片段: …New York Fed President John Williams signaled that further U.S. interest rate hikes may be needed next year, citing persistent inflation, a strengthening econom
@@ -159,10 +163,6 @@
 - **Fed's Williams Says Consecutive Rate Hikes Not Ruled Out If Needed**（2026-12-07 07:47）
   来源: longbridge | 正文长度: 359 字 | 立场: 鹰 +0.52
   片段: …Fed official Williams stated that consecutive interest rate hikes remain possible if economic conditions warrant, signaling a potentially more aggressive tighte
-
-- **Williams Signals Inflation Fight Continues; Market Has Fully Priced in December 25bp Rate Hike**（2026-11-24 13:25）
-  来源: longbridge（同日 2 条已合并） | 正文长度: 549 字 | 立场: 鹰 +0.67
-  片段: …New York Fed President Williams said the inflation fight continues, requiring gradual policy tightening to curb imported inflation even as the economy expands. 
 
 ## 安娜·保尔森（Anna Paulson）
 
@@ -204,9 +204,9 @@
   来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 511 字 | 立场: 鹰 +0.69
   片段: …Fed's Hammack: Further Rate Hikes Needed to Curb Inflation Beth Hammack, President of the Federal Reserve Bank of Cleveland, stated that the progress in reducin
 
-- **Fed's Hammack Reiterates Case for Gradual Rate Hikes: Is December Federal Funds Futures Pricing Overly Optimistic?**（2026-11-05 14:11）
-  来源: longbridge / telegram:Financial_Express（同日 4 条已合并） | 正文长度: 668 字 | 立场: 鹰 +0.91
-  片段: …Fed's Hammack Reiterates Case for Gradual Rate Hikes: Is December Federal Funds Futures Pricing Overly Optimistic? Cleveland Fed President Beth Hammack advocate
+- **Fed Hawkish Voices Rise Again! Hammack Says Rates Need to Reach Restrictive Levels, Favors More Frequent, Smaller Hikes**（2026-11-05 21:30）
+  来源: longbridge | 正文长度: 703 字 | 立场: 鹰 +0.90
+  片段: …Fed Hawkish Voices Rise Again! Hammack Says Rates Need to Reach Restrictive Levels, Favors More Frequent, Smaller Hikes Federal Reserve Officials' hawkish membe
 
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
@@ -225,10 +225,6 @@
 - **Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Runaway Inflation"**（2026-11-09 22:23）
   来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 716 字 | 立场: 鹰 +0.61
   片段: …Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Ru
-
-- **Fed's Barkin: I Believe Gradual Rate Hikes Are Reasonable**（2026-11-05 14:17）
-  来源: longbridge（同日 2 条已合并） | 正文长度: 424 字 | 立场: 鹰 +0.85
-  片段: …Fed's Barkin: I Believe Gradual Rate Hikes Are Reasonable In his latest remarks, the Federal Reserve's Barkin stated, "Demand in the economy is robust, although
 
 ## 谢丽尔·维纳布尔（Cheryl Venable）
 
