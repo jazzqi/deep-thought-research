@@ -1,0 +1,64 @@
+- HN 候选窗口: query_raw_items(source='hackernews', published_after='2026-12-19T00:00:00Z', published_before='2026-12-20T00:00:00Z', limit=50) = 50条返回；主过滤 hn_points>=20（元数据）后人工四维筛选入选10条正文+2条社区帖，共12条
+- Anthropic 护栏公告: query_raw_items[id:900242] + fetch_url(https://www.anthropic.com/news/expanding-safeguards-ai-research) = 确认“下一代Opus起阻断LLM预训练研究（数据/分词器/架构/优化器/扩展规律）”、对已发布模型做定向训练调整、拦截对用户可见可回退旧模型、内部研究模型不受限、承认6月曾静默削弱为错误；▲638 💬675（快照）
+- 科研自由批评帖: query_raw_items[id:901000] = “Anthropic is becoming one of the greatest threats to scientific freedom” (mark_k/twitter) ▲1676 💬634（快照）
+- Ask HN 开放模型: query_raw_items[id:900337] + fetch_url(https://news.ycombinator.com/item?id=50960937) = “how can one help improve open models?” ▲367 💬131（快照）；评论锚点：消费级真实训练上限~3B（jacquesm）、后训练/PEFT/Allen AI/NLI 路线（deepsquirrelnet）
+- OpenDingo 实测: query_raw_items[id:900583] + fetch_url(https://opendingo.com/research/2026-11-popular-websites) = 40,215站点；13,235有横幅；9,260“拒绝全部”点击确认生效；42%确认后仍加载追踪器；50%选择前已加载；27%-87%横幅期已加载后拒绝仍再加载；28%已知漏洞JS库；12%旧jQuery在CISA KEV；48% D/F
+- Wix 域名纠纷: query_raw_items[id:900774] + fetch_url(https://news.ycombinator.com/item?id=50962809) + fetch_url(https://hn.algolia.com/api/v1/items/50962809) = 发帖者称转入后退款锁号索要证件仍不放行；Wix书面称退款后域名归Wix（原帖陈述）；评论kolp称转入拒绝应回原注册商；belorn称若改注册人数据可能违注册商协议；▲806 💬243（快照）；单方陈述未独立核实
+- MITNC 许可: query_raw_items[id:901052] + fetch_url(https://github.com/the-shop/mitnc) = MITNC-1.0 排除Anthropic/PBC及关联方/代行人员/爬虫/训练评估管线/产品/内部研究模型，保留TDM权利（含EU DSM Art.4(3)）；▲234 💬65（快照）
+- 1Password 弃用Linux: query_raw_items[id:901151]/[id:901035] + fetch_url(https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)（反爬被拦）= 正文细节未能完整抓取；HN评论引用称“入站远程连接仅政策禁止未技术阻断”“发布允许未同等检查直接打tag部署”；▲196 💬175（快照）
+- GitLab PQ SSH: query_raw_items[id:900588] + fetch_url(https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) = OpenSSH 10.6+下密钥交换/主机密钥/用户密钥可用ML-KEM/ML-DSA混合方案；GitLab 19.7支持ssh-mldsa44-ed25519；▲272 💬39
+- JetBrains Qwen4 本地: query_raw_items[id:901017] + fetch_url(https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/) = Qwen4-35B-A3B(35B总参/3B激活/256专家每token 8活跃) 12GB RTX 4070 SUPER 4,410/167 tok/s预填充/解码，500K上下文，<20GiB RAM；16GB 6,869/324；24GB 321 tok/s解码；专家命中10%覆盖>50%查表，12GB 93%，16GB 98.4%；Strata比llama.cpp快2.6-3.7×（无投机解码）
+- SpannerCG: query_raw_items[id:901099] + fetch_url(https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) = 官方称大型多文件仓库最多省50% token、65%工具调用；代理40%-60%轮次/token花在找代码；MCP原生接入Claude Code/Antigravity/Codex
+- Cyberpunk M5 Max: query_raw_items[id:900229] + fetch_url(https://weirdware.io/aurora/cyberpunk-performance.html) = M5 Max 40GPU 128GB，Linux(Borealis) vs macOS(Metal) Cyberpunk 2077 2.51：1920x1200 Low 138.49 vs 162.56 FPS；2560x1600 High 70.65 vs 73.13 FPS；Linux约85%-97% macOS
+- Tech wastefulness: query_raw_items[id:900941] + fetch_url(https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) = 个人随笔（iPhone 8仍可用、厂商停更是真实替换压力）；▲397 💬263
+- 盲人编程体验: query_raw_items[id:901216] + fetch_url(https://quin.fyi/posts/what-code-looks-like.html) = NVDA+Eloquence约910 wpm，缩进用音高提示，代码可通过听觉结构理解；▲80 💬10
+- 评论摘录核验: fetch_url(https://hn.algolia.com/api/v1/items/50960304) = _heimdall “grow quickly then push for regulatory capture”；gregsadetsky 摘录公告三点；fetch_url(https://hn.algolia.com/api/v1/items/50962809) = rrr_oh_man/kolp/belorn 等评论（域名应回原注册商/可能违注册商协议）
+
+- HN Top10/当日条目（min_points>=20, 2026-12-19 UTC窗口）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-19T00:00:00Z', limit=30) = 含 Wix/Anthropic/OwnYourPhone/OpenDingo/GitLab/1Password/LinkedIn 等条目
+- [id:900774] Wix 域名转入后退款锁号并主张所有权: query_raw_items(keyword/id上下文)[id:900774] = HN 806分/243评；正文取自 HN 帖文本
+- [id:900242] Anthropic 扩大AI研究护栏（限制预训练相关研究）: query_raw_items(...)[id:900242] = HN 751分/765评；正文 fetch_url(https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [id:900583] 42% 网站“拒绝全部”后仍加载追踪器: query_raw_items(...)[id:900583] = HN 350分/181评；正文 fetch_url(https://opendingo.com/research/2026-11-popular-websites)
+- [id:900588] GitLab.com 支持后量子 SSH 密钥: query_raw_items(...)[id:900588] = HN 272分/39评；正文 fetch_url(https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+- [id:900337] Ask HN: 如何帮助改进开放模型: query_raw_items(...)[id:900337] = HN 398分/152评；正文取自 HN 帖文本
+- [id:901035] 1Password 因假面试入侵后弃用Linux设备: query_raw_items(...)[id:901035] = HN 196分/175评；正文取自 HN/评论页 fetch_url(https://news.ycombinator.com/item?id=50965782)
+- [id:901171] LinkedIn 用虚假服务请求诱导购买Premium: query_raw_items(...)[id:901171] = HN 136分/21评；正文取自 HN 帖文本
+- [id:900229] Cyberpunk 2077 在 M5 Max MacBook Linux 上可玩: query_raw_items(...)[id:900229] = HN 421分/264评；正文 fetch_url(https://weirdware.io/aurora/cyberpunk-performance.html)
+- [id:891207] Own Your Phone Initiative: query_raw_items(...)[id:891207] = HN 1992分/551评；正文 fetch_url(https://www.ownyourphone.org/)
+- HN 评论页抓取: fetch_url(https://news.ycombinator.com/item?id=50962809|50960304|50961743|50961089|50960937|50965782|50968901|50960211|50925154) 用于评论摘录
+
+- HN Top items (2026-12-19 UTC window): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-19T00:00:00Z', published_before='2026-12-20T00:00:00Z', limit=100) = 53 items returned; top by points include id:901000(1676/634), id:901052(1599/400), id:900774(806/243), id:900242(751/765), id:900229(421/264), id:900337(398/152), id:900941(397/263), id:900583(350/181), id:901051(297/86), id:900588(272/39)
+- Anthropic safeguards policy: fetch_url(https://www.anthropic.com/news/expanding-safeguards-ai-research) = blocks pretraining research on next Opus model; training changes slow LLM R&D improvement; internal research models uncapped; visible fallback to earlier model
+- MITNC license: fetch_url(https://github.com/the-shop/mitnc) = MITNC-1.0 excludes Anthropic, PBC/affiliates/personnel/crawlers/training-eval pipelines/products/internal research models; reserves text-and-data-mining rights
+- Wix domain lockout HN post: fetch_url(https://news.ycombinator.com/item?id=50962809) + query_raw_items[id:900774] = OP reports .com transfer to Wix refunded, account blocked, insecure KYC request, EPP refused; Wix claims domain registered in Wix name until expiry
+- Cyberpunk on M5 Max Linux: fetch_url(https://weirdware.io/aurora/cyberpunk-performance.html) + query_raw_items[id:900229] = M5 Max/40 GPU cores/128GB; Linux vs macOS FPS: T1 138.49/162.56, T2 72.00/73.13, T3 39.24/42.11, T4 94.32/105.28 (v2.51)
+- OpenDingo cookie reject study: fetch_url(https://opendingo.com/research/2026-11-popular-websites) + query_raw_items[id:900583] = 40,215 EU sites; 13,235 banners; 9,260 confirmed reject clicks; 42% of confirmed still loaded trackers; 50% pre-choice trackers; 28% known-flaw JS lib; 12% old jQuery CISA-exploited flaw; 48% D/F
+- Self-hosting considered harmful (YouTube): fetch_url(https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) + query_raw_items[id:901051] = LibreELEC/Pi5 video removed for "Dangerous or Harmful Content"; appeal denied then reinstated after public noise; prior Jellyfin strike
+- Ask HN improve open models: fetch_url(https://news.ycombinator.com/item?id=50960937) + query_raw_items[id:900337] = asks how to help improve open models after Anthropic restrictions; comments suggest post-training/fine-tuning, Allen AI models, dataset curation
+- GitLab post-quantum SSH: fetch_url(https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) + query_raw_items[id:900588] = GitLab.com supports post-quantum SSH keys with OpenSSH 10.6+ (ML-DSA)
+- Qwen4-35B local coding: fetch_url(https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/) + query_raw_items[id:901017] = Qwen4-35B-A3B (35B total, 3B active) on 12GB GPU; 4410/167 tok/s prefill/decode on RTX 4070 SUPER; up to 500K context; FP8
+- 1Password Linux device breach: fetch_url(https://news.ycombinator.com/item?id=50965782) + query_raw_items[id:901035] = fake job interview led to breach via existing ssh connection; release process allowed unreviewed deploy tagging; 1Password to ditch corporate Linux devices
+- Signal Desktop retains contacts: fetch_url(https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/) + query_raw_items[id:901290] = deleted chat contact identifiers remained in Signal Desktop DB; reproduced on clean device (Signal Desktop 8.32.0 macOS); reported to Signal 2026-10-05
+
+- HN窗口条目（2026-12-19T00:00:00Z~2026-12-20T00:00:00Z, source=hackernews, min_points>=20）: query_raw_items(source='hackernews', published_after='2026-12-19T00:00:00Z', published_before='2026-12-20T00:00:00Z', min_points=20) = 返回50条；Top含Anthropic/开源许可/信任基础设施/本地模型条目
+- Anthropic AI研究限制公告: fetch_url(https://www.anthropic.com/news/expanding-safeguards-ai-research) = 下一代Opus屏蔽公开用户LLM预训练研究；训练调整限制公开模型LLM研发增益；内部研究模型不受限
+- MITNC许可证文本: fetch_url(https://github.com/the-shop/mitnc) = MITNC-1.0排除Anthropic及其关联方/爬虫/训练评估流水线/产品/内部研究模型权利；保留文本数据挖掘权利
+- HN讨论(Anthropic科学自由): fetch_url(https://news.ycombinator.com/item?id=50965083) = 高热度评论聚焦生物武器担忧、误拦截与逆向工程可用性下降
+- HN讨论(MITNC): fetch_url(https://news.ycombinator.com/item?id=50966598) = 讨论聚焦开源权重政策与选择性许可反弹
+- OpenDingo Cookie研究: fetch_url(https://opendingo.com/research/2026-11-popular-websites) = 40215站点；9260站“Reject all”确认生效后42%仍加载追踪器；50%选择前加载追踪器
+- Jeff Geerling自托管视频下架/恢复: fetch_url(https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) = LibreELEC视频被判有害内容下架，申诉后恢复
+- GitLab后量子SSH: fetch_url(https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) = GitLab.com支持ML-DSA等后量子SSH；OpenSSH 10.6+可用
+- JetBrains Qwen4本地运行: fetch_url(https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/) = 12GB GPU运行Qwen4-35B-A3B，RTX 4070 SUPER约4410 tok/s预填充/167 tok/s解码
+- DumpClaude页面: fetch_url(https://dumpclaude.com/) = 号召取消Claude订阅并公开证明，反映政策争议外溢
+- 1Password Linux设备策略: query_raw_items(...)[id:901035]/[id:901151] = 假面试入侵后限制Linux设备；HN评论指出策略/流程控制问题
+
+- HN 当日高热聚合（Anthropic safeguards / 反弹）: query_raw_items(source='hackernews', keyword='Anthropic safeguards AI research', limit=20) = 命中 901263/901229/901142/901141 等相关条目（2026-12-19 UTC）
+- MITNC 许可高热条目: query_raw_items(source='hackernews', keyword='MITNC', limit=20)[id:901052] = ▲1599 💬400 (2026-12-19 16:14:51+00:00)
+- Wix 域名纠纷高热条目: query_raw_items(source='hackernews', keyword='Wix domain', limit=20)[id:900774] = ▲806 💬243 (2026-12-19 08:04:59+00:00)
+- Ask HN 开源模型改进: query_raw_items(source='hackernews', keyword='Anthropic safeguards AI research' 结果上下文/抓取)[id:900337 对应讨论页抓取 https://news.ycombinator.com/item?id=50960937] = ▲398 💬152（元数据见讨论日志/页面）
+- Anthropic 政策公告 HN 页: fetch_url(https://news.ycombinator.com/item?id=50960304) = 帖子元数据 755 points, 769 comments
+- MITNC HN 讨论页: fetch_url(https://news.ycombinator.com/item?id=50966598) = 1649 points, 404 comments，含相关线程链接
+- Wix HN 讨论页: fetch_url(https://news.ycombinator.com/item?id=50962809) = 1076 points, 319 comments
+- OpenDingo 研究页: fetch_url(https://opendingo.com/research/2026-11-popular-websites) = 40,215 sites 检查；42%/50%/28%/12% 等关键统计
+- Ask HN 评论页: fetch_url(https://news.ycombinator.com/item?id=50960937) = 398 points, 153 comments，含后训练/PEFT/数据策展建议
+- 技术雷达信号检索: query_raw_items(source='hackernews', keyword='Cyberpunk M5 Linux', limit=15)[id:900229] = ▲421 💬264；query_raw_items(source='hackernews', keyword='MoE 12GB GPU coding', limit=15)[id:901017] = ▲36 💬5
+- 1Password 事件检索: query_raw_items(source='hackernews', keyword='Anthropic safeguards AI research', limit=20)[id:901035/901151] = 1Password Linux 设备策略相关条目（2026-12-19）

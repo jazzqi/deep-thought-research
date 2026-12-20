@@ -1,0 +1,14 @@
+actions:
+- confidence: 0.72
+  priority: P2
+  summary: 验证Anthropic下一代Opus上线后预训练研究拦截的误杀率与实际拦截边界（第三方复现/用户案例）
+  target_flow: thesis_propose
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-01-20'
+- confidence: 0.65
+  priority: P3
+  recurrence: weekly
+  summary: 持续监测MITNC类排他许可采用率及注册商/平台托管资产越权案例（Wix/ICANN后续）
+  target_flow_params: {}
+  type: monitoring
