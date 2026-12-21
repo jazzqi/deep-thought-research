@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-20 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-21 20:45 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -14,7 +14,6 @@
 | 2026-12-18 | 凯文·沃什 | 中性→鹰 | +0.39 | medium | neutral→hawkish，分数 0.15→0.54（Δ+0.39）；近 30 天高置信支持言论 21 条 |
 | 2026-12-18 | 米歇尔·鲍曼 | 鹰→中性 | -0.38 | medium | hawkish→neutral，分数 0.47→0.08（Δ-0.38）；近 30 天高置信支持言论 0 条 |
 | 2026-12-03 | 凯文·沃什 | 鹰→中性 | -0.36 | medium | hawkish→neutral，分数 0.51→0.15（Δ-0.36）；近 30 天高置信支持言论 0 条 |
-| 2026-11-20 | 莉萨·库克 | 中性→鹰 | +0.48 | medium | neutral→hawkish，分数 0.13→0.61（Δ+0.48）；近 30 天高置信支持言论 1 条 |
 
 ## 委员会综合立场（D138 记分卡）
 
@@ -22,16 +21,10 @@
 
 | 口径 | 综合 | 投票轴 | 言论轴 | 票委数 |
 |------|------|--------|--------|--------|
-| 近期（180d/τ45） | 0.5 | 0.236 | 0.609 | 12 |
-| 长期（730d） | 0.204 | 0.058 | 0.424 | 12 |
+| 近期（180d/τ45） | 0.405 | 0.198 | 0.428 | 1 |
+| 长期（730d） | 0.254 | 0.13 | 0.44 | 1 |
 
-### 言行不一（投票 vs 言论）
-
-| 成员 | 投票轴 | 言论轴 | 差值 | 判定 |
-|------|--------|--------|------|------|
-| 洛里·洛根 | +0.24 | +0.83 | -0.59 | 言论比投票更鹰（表态强于行动） |
-| 安娜·保尔森 | +0.20 | +0.69 | -0.49 | 言论比投票更鹰（表态强于行动） |
-| 迈克尔·巴尔 | +0.20 | +0.78 | -0.58 | 言论比投票更鹰（表态强于行动） |
+> 未检测到显著「言行不一」（两轴差 < 0.30 或样本不足）。
 
 ## 当前委员会成员
 
@@ -39,14 +32,14 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-20 longbridge：President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them… | 鹰（+0.59/1.00） ⚠️shift_to_hawk | （+0.47，投 +0.20，言 +0.50，n=12） |
+| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-21 longbridge：Major Overhaul of Fed Communication Mechanism? External Working Group to Submit Reform Pro… | 鹰（+0.59/1.00） ⚠️shift_to_hawk | （+0.41，投 +0.20，言 +0.43，n=13） |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-12-10 telegram:Financial_Express：美联储传声筒：美联储巴塞尔协议 III 规则预计以 4 比 3 通过 | 鹰（+0.49/0.29） | （+0.39，投 +0.20，言 +0.50，n=9/样本少） |
-| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-18 longbridge：The Fed is Rethinking Its Interest Rate Signaling: What Could Replace the Dot Plot? | 中性（+0.18/0.73） ⚠️shift_to_neutral | （+0.29，投 +0.20，言 +0.28，n=10） |
-| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-17 longbridge：Summary of Post-December Rate Hike Comments! Fed Officials Turn Aggressively Hawkish, with… | 鹰（+0.68/1.00） | （+0.59，投 +0.20，言 +0.65，n=15） |
+| 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-21 telegram:Financial_Express：光大期货：黄金聚焦通胀数据验证，警惕流动性扰动 | 中性（+0.18/0.73） ⚠️shift_to_neutral | （+0.29，投 +0.20，言 +0.28，n=10） |
+| 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-21 longbridge：Waller Prioritizes Fighting Inflation as Wall Street's Confidence in the Fed's Market Supp… | 鹰（+0.68/1.00） | （+0.59，投 +0.20，言 +0.65，n=15） |
 | 杰罗姆·鲍威尔 | Jerome H. Powell | 理事 / Board of Governors（常任票委） | 2026-12-10 telegram:Financial_Express：美联储传声筒：美联储巴塞尔协议 III 规则预计以 4 比 3 通过 | — | （+0.23，投 +0.20，言 —，n=4/样本少） |
-| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-20 telegram:theblockbeats：⚡️下周宏观展望：圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic将纳入纳指100 | 鹰（+0.41/0.74） ⚠️shift_to_hawk | （+0.48，投 +0.36，言 +0.48，n=12） |
+| 莉萨·库克 | Lisa D. Cook | 理事 / Board of Governors（常任票委） | 2026-12-20 telegram:theblockbeats：⚡️下周宏观展望：圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic将纳入纳指100 | 鹰（+0.41/0.74） | （+0.48，投 +0.36，言 +0.48，n=12） |
 | 迈克尔·巴尔 | Michael S. Barr | 理事 / Board of Governors（常任票委） | 2026-12-15 telegram:Financial_Express：美联储巴尔金警告美国经济面临网络风险 | 鹰（+0.81/0.29） | （+0.57，投 +0.20，言 +0.78，n=8/样本少） ⚠️言行不一 |
-| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-20 telegram:theblockbeats：⚡️下周宏观展望：圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic将纳入纳指100 | 鹰（+0.62/1.00） | （+0.58，投 +0.20，言 +0.62，n=14） |
+| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-21 telegram:Financial_Express：花旗调整观点 预计租金上涨将推动美国 2027 年上半年通胀超预期 | 鹰（+0.62/1.00） | （+0.58，投 +0.20，言 +0.62，n=14） |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.69） | （+0.58，投 +0.20，言 +0.69，n=9/样本少） ⚠️言行不一 |
 | 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-12-18 longbridge：Multiple Federal Reserve Officials Expect Further Rate Hikes in 2027 as AI Investment Beco… | 鹰（+0.74/0.92） | （+0.67，投 +0.40，言 +0.75，n=14） |
 | 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-12-14 longbridge：Federal Reserve Officials Musalem Says "Several" Rate Hikes Needed to Bring Inflation Down… | 鹰（+0.60/0.45） | （+0.49，投 +0.24，言 +0.62，n=8/样本少） |
@@ -60,7 +53,7 @@
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
 | 苏珊·柯林斯 | Susan M. Collins | 波士顿联储主席（非 2026 票委；2028 轮值票委） | 2026-11-14 longbridge：Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate | 鹰（+0.77/0.36） | （+0.76，投 —，言 +0.76，n=3/样本少） |
-| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-20 telegram:theblockbeats：⚡️下周宏观展望：圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic将纳入纳指100 | 鹰（+0.62/1.00） | （+0.58，投 +0.20，言 +0.62，n=14） |
+| 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-21 telegram:Financial_Express：花旗调整观点 预计租金上涨将推动美国 2027 年上半年通胀超预期 | 鹰（+0.62/1.00） | （+0.58，投 +0.20，言 +0.62，n=14） |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.69） | （+0.58，投 +0.20，言 +0.69，n=9/样本少） ⚠️言行不一 |
 | 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-12-18 longbridge：Multiple Federal Reserve Officials Expect Further Rate Hikes in 2027 as AI Investment Beco… | 鹰（+0.74/0.92） | （+0.67，投 +0.40，言 +0.75，n=14） |
 | 托马斯·巴尔金 | Thomas I. Barkin | 里士满联储主席（非 2026 票委；2027 轮值票委） | 2026-12-15 longbridge：Federal Reserve Official Barkin Warns: Technological Dependence Is Bringing New Vulnerabil… | 鹰（+0.56/0.87） | （+0.56，投 —，言 +0.56，n=5/样本少） |

@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-20 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-21 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **Federal Reserve Dot Plot May See Major Overhaul by 2027: Warsh Seeks to Rewrite Interest Rate Signals, Market Fears Losing Its 'Compass'**（2026-12-21 02:01）
+  来源: longbridge | 正文长度: 578 字 | 立场: 中性 +0.00
+  片段: …The Federal Reserve is considering major changes to its Dot Plot and Summary of Economic Projections (SEP) by 2027, as new Chair Warsh questions whether long-te
+
 - **President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.**（2026-12-20 10:21）
   来源: longbridge | 正文长度: 620 字 | 立场: 鹰 +0.80
   片段: …President Trump nominated Kevin Warsh as Fed Chair expecting rate cuts, but the Federal Reserve has instead raised interest rates twice this year amid persisten
@@ -47,10 +51,6 @@
 - **Fed Raises Rates by 25 Basis Points; Warsh: US Inflation Too High but Economy Strong**（2026-12-09 23:19）
   来源: longbridge / telegram:Financial_Express / youtube:@fortune（同日 18 条已合并） | 正文长度: 652 字 | 立场: 鹰 +0.62
   片段: …The U.S. Federal Reserve raised interest rates by 25 basis points, with Chair Warsh citing inflation as "too high" while describing the economy as strong and re
-
-- **Trump Claims Call from Fed Chair Warsh: Rate Cut Plea Clashes with Hike Expectations**（2026-12-04 02:10）
-  来源: longbridge（同日 2 条已合并） | 正文长度: 633 字 | 立场: 鹰 +0.70
-  片段: …President Trump stated he received a call from Fed Chair Kevin Warsh ahead of the Federal Reserve’s interest rate meeting, during which Warsh argued for a rate 
 
 ## 莉萨·库克（Lisa D. Cook）
 
@@ -204,10 +204,6 @@
   来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 511 字 | 立场: 鹰 +0.69
   片段: …Fed's Hammack: Further Rate Hikes Needed to Curb Inflation Beth Hammack, President of the Federal Reserve Bank of Cleveland, stated that the progress in reducin
 
-- **Fed Hawkish Voices Rise Again! Hammack Says Rates Need to Reach Restrictive Levels, Favors More Frequent, Smaller Hikes**（2026-11-05 21:30）
-  来源: longbridge | 正文长度: 703 字 | 立场: 鹰 +0.90
-  片段: …Fed Hawkish Voices Rise Again! Hammack Says Rates Need to Reach Restrictive Levels, Favors More Frequent, Smaller Hikes Federal Reserve Officials' hawkish membe
-
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
 - **美联储巴尔金警告美国经济面临网络风险**（2026-12-15 10:13）
@@ -261,10 +257,6 @@
 - **Fed's Musalem: May Need "Several" Rate Hikes Before Spring**（2026-11-17 12:35）
   来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 447 字 | 立场: 鹰 +0.94
   片段: …Fed's Musalem: May Need "Several" Rate Hikes Before Spring Fed's Musalem: May need "several" rate hikes before spring. The labor market is stable and balanced, 
-
-- **美联储穆萨莱姆**（2026-11-06 14:51）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 28 字
-  片段: …美联储穆萨莱姆：美联储良好的沟通有助于政策传导更加顺畅。
 
 ## 尼尔·卡什卡利（Neel Kashkari）
 
@@ -321,7 +313,3 @@
 - **美联储戴利：进一步加息可能是抑制通胀所必需的**（2026-11-12 20:51）
   来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 339 字 | 立场: 鹰 +0.80
   片段: …美联储戴利：进一步加息可能是抑制通胀所必需的 金十数据 11 月 13 日讯，美联储旧金山联储主席戴利周四表示，进一步收紧货币政策可能是降低通胀所必需的，因为通胀压力持续存在，且并非仅集中在受关税或油价直接影响的行业。她表示，越来越多企业告知她，计划将更高的投入成本转嫁给消费者，企业上调价格的意愿正在增强。戴利表示，她
-
-- **Fed's Daly: Ready to Raise Rates Further if Necessary, Emphasizes Prudent Policy Decisions**（2026-11-06 18:10）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 412 字 | 立场: 鹰 +0.66
-  片段: …Fed's Daly: Ready to Raise Rates Further if Necessary, Emphasizes Prudent Policy Decisions San Francisco Fed President Mary Daly stated that the Federal Reserve
