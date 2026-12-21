@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-21T00:53:28.374612+00:00",
+  "window": {
+    "after": "2026-12-20T00:00:00+00:00",
+    "before": "2026-12-21T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "901963",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "author": "ashbreaker",
+      "points": 1167,
+      "comments": 474,
+      "published_at": "2026-12-20T12:37:23+00:00"
+    },
+    {
+      "id": "902161",
+      "title": "It's (Already) Too Late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "author": "aghuang",
+      "points": 673,
+      "comments": 649,
+      "published_at": "2026-12-20T16:41:00+00:00"
+    },
+    {
+      "id": "901766",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "author": "colinmcd",
+      "points": 522,
+      "comments": 134,
+      "published_at": "2026-12-20T07:48:49+00:00"
+    },
+    {
+      "id": "901915",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "author": "ferfumarma",
+      "points": 468,
+      "comments": 263,
+      "published_at": "2026-12-20T11:13:15+00:00"
+    },
+    {
+      "id": "901441",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "author": "ethicsNotFound",
+      "points": 467,
+      "comments": 225,
+      "published_at": "2026-12-20T02:44:21+00:00"
+    },
+    {
+      "id": "901389",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "author": "brian-bfz",
+      "points": 382,
+      "comments": 72,
+      "published_at": "2026-12-20T02:16:33+00:00"
+    },
+    {
+      "id": "901365",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "author": "aghuang",
+      "points": 373,
+      "comments": 277,
+      "published_at": "2026-12-20T00:59:15+00:00"
+    },
+    {
+      "id": "902167",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "author": "csomar",
+      "points": 337,
+      "comments": 786,
+      "published_at": "2026-12-20T15:06:01+00:00"
+    },
+    {
+      "id": "901876",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "author": "johndamaia",
+      "points": 330,
+      "comments": 158,
+      "published_at": "2026-12-20T09:50:06+00:00"
+    },
+    {
+      "id": "901920",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "author": "vrganj",
+      "points": 299,
+      "comments": 164,
+      "published_at": "2026-12-20T10:44:11+00:00"
+    },
+    {
+      "id": "902006",
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "author": "qwertox",
+      "points": 176,
+      "comments": 29,
+      "published_at": "2026-12-20T10:20:00+00:00"
+    },
+    {
+      "id": "902089",
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "author": "Mahdiii",
+      "points": 148,
+      "comments": 302,
+      "published_at": "2026-12-20T14:12:38+00:00"
+    },
+    {
+      "id": "901502",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "author": "coderion",
+      "points": 142,
+      "comments": 47,
+      "published_at": "2026-12-20T02:43:03+00:00"
+    },
+    {
+      "id": "902102",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "author": "JiachengMiao25",
+      "points": 132,
+      "comments": 13,
+      "published_at": "2026-12-20T14:40:15+00:00"
+    },
+    {
+      "id": "901885",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "author": "emerongi",
+      "points": 117,
+      "comments": 66,
+      "published_at": "2026-12-20T10:19:42+00:00"
+    },
+    {
+      "id": "901503",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "author": "zdw",
+      "points": 93,
+      "comments": 31,
+      "published_at": "2026-12-20T03:36:13+00:00"
+    },
+    {
+      "id": "901366",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "author": "rowanb",
+      "points": 86,
+      "comments": 1,
+      "published_at": "2026-12-20T01:22:26+00:00"
+    },
+    {
+      "id": "902174",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "author": "wallflower",
+      "points": 79,
+      "comments": 48,
+      "published_at": "2026-12-20T15:23:44+00:00"
+    },
+    {
+      "id": "902202",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "author": "giuliomagnifico",
+      "points": 69,
+      "comments": 33,
+      "published_at": "2026-12-20T16:57:50+00:00"
+    },
+    {
+      "id": "902034",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "author": "iamank",
+      "points": 64,
+      "comments": 23,
+      "published_at": "2026-12-20T07:51:46+00:00"
+    },
+    {
+      "id": "902196",
+      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "author": "vinyl7",
+      "points": 58,
+      "comments": 31,
+      "published_at": "2026-12-20T17:35:58+00:00"
+    },
+    {
+      "id": "902264",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "author": "sdko",
+      "points": 58,
+      "comments": 13,
+      "published_at": "2026-12-20T19:52:05+00:00"
+    },
+    {
+      "id": "902223",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "author": "anigbrowl",
+      "points": 57,
+      "comments": 16,
+      "published_at": "2026-12-20T18:22:56+00:00"
+    },
+    {
+      "id": "902235",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "author": "todsacerdoti",
+      "points": 57,
+      "comments": 4,
+      "published_at": "2026-12-20T18:11:16+00:00"
+    },
+    {
+      "id": "902514",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "author": "hatgfx",
+      "points": 37,
+      "comments": 9,
+      "published_at": "2026-12-20T23:00:07+00:00"
+    },
+    {
+      "id": "901778",
+      "title": "Claude Sabotaged Latest Strata Release",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "author": "jacquesm",
+      "points": 35,
+      "comments": 13,
+      "published_at": "2026-12-20T06:17:48+00:00"
+    },
+    {
+      "id": "902144",
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "author": "unknownboard",
+      "points": 35,
+      "comments": 8,
+      "published_at": "2026-12-20T13:27:42+00:00"
+    },
+    {
+      "id": "902263",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "author": "indigodaddy",
+      "points": 34,
+      "comments": 11,
+      "published_at": "2026-12-20T17:41:43+00:00"
+    },
+    {
+      "id": "901919",
+      "title": "Adobe Must Die",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "author": "davidpires",
+      "points": 32,
+      "comments": 7,
+      "published_at": "2026-12-20T03:12:12+00:00"
+    },
+    {
+      "id": "902244",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "author": "kordlessagain",
+      "points": 32,
+      "comments": 4,
+      "published_at": "2026-12-20T17:54:24+00:00"
+    },
+    {
+      "id": "902339",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "author": "wojfilgames",
+      "points": 29,
+      "comments": 2,
+      "published_at": "2026-12-20T20:53:11+00:00"
+    },
+    {
+      "id": "902550",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "author": "p-s-v",
+      "points": 29,
+      "comments": 14,
+      "published_at": "2026-12-20T23:18:37+00:00"
+    },
+    {
+      "id": "901900",
+      "title": "German directors' doc on stolen film wins International Emmy",
+      "url": "https://www.dw.com/en/german-directors-doc-on-stolen-film-wins-international-emmy-award/a-76103455",
+      "author": "Tomte",
+      "points": 28,
+      "comments": 2,
+      "published_at": "2026-12-20T07:51:59+00:00"
+    },
+    {
+      "id": "902331",
+      "title": "What models do when humanity disappears",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "author": "AureliusMA",
+      "points": 25,
+      "comments": 4,
+      "published_at": "2026-12-20T18:09:31+00:00"
+    },
+    {
+      "id": "902195",
+      "title": "Is Anthropic OK?",
+      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+      "author": "razodactyl",
+      "points": 24,
+      "comments": 7,
+      "published_at": "2026-12-20T13:57:40+00:00"
+    },
+    {
+      "id": "902249",
+      "title": "Please consider making Rattle private",
+      "url": "https://github.com/anthropics/rattle/issues/1307",
+      "author": "ajbt200128",
+      "points": 22,
+      "comments": 6,
+      "published_at": "2026-12-20T17:55:52+00:00"
+    },
+    {
+      "id": "902325",
+      "title": "NY Gov. vetoes balcony solar and surveillance pricing bills",
+      "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+      "author": "geox",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-20T15:35:01+00:00"
+    },
+    {
+      "id": "902326",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "author": "nutjob2",
+      "points": 22,
+      "comments": 4,
+      "published_at": "2026-12-20T19:14:21+00:00"
+    },
+    {
+      "id": "902428",
+      "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "author": "georgemarsden",
+      "points": 21,
+      "comments": 1,
+      "published_at": "2026-12-20T19:22:00+00:00"
+    },
+    {
+      "id": "902446",
+      "title": "FDA clears trial to inject 2% bleach solution into tumors in up to 100 patients",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+      "author": "wondersky",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-12-20T14:09:45+00:00"
+    },
+    {
+      "id": "902420",
+      "title": "日经指数期货在新加坡交易所开盘上涨 950 点，报 61490 点。",
+      "url": "https://t.me/Financial_Express/3713310",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:31:22+00:00"
+    },
+    {
+      "id": "902429",
+      "title": "香港金管局要求银行在遭遇攻击后审查网络安全",
+      "url": "https://t.me/Financial_Express/3713311",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:32:42+00:00"
+    },
+    {
+      "id": "902430",
+      "title": "华泰证券 A 股策略：静待春季躁动的布局窗口",
+      "url": "https://t.me/Financial_Express/3713312",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:32:42+00:00"
+    },
+    {
+      "id": "902431",
+      "title": "AI 芯片制造商曦华科技拟通过香港 IPO 募资 4.51 亿港元",
+      "url": "https://t.me/Financial_Express/3713313",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:33:22+00:00"
+    },
+    {
+      "id": "902432",
+      "title": "华泰证券：物理 AI 规模化商业应用的时间节点渐近",
+      "url": "https://t.me/Financial_Express/3713314",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:34:22+00:00"
+    },
+    {
+      "id": "902433",
+      "title": "沙特民防部门就利雅得省的潜在危险发布警报。",
+      "url": "https://t.me/Financial_Express/3713315",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:35:22+00:00"
+    },
+    {
+      "id": "902434",
+      "title": "沙特民防部门发布利雅得省潜在危险警报。",
+      "url": "https://t.me/Financial_Express/3713316",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:35:42+00:00"
+    },
+    {
+      "id": "902435",
+      "title": "华泰证券：物理 AI 规模化商业应用的时间节点渐近",
+      "url": "https://t.me/Financial_Express/3713317",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:36:22+00:00"
+    },
+    {
+      "id": "902436",
+      "title": "泽连斯基：乌克兰将获欧盟资金支持并寻求新一轮换俘",
+      "url": "https://t.me/Financial_Express/3713318",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:37:02+00:00"
+    },
+    {
+      "id": "902437",
+      "title": "韩国学生将集会抗议大法院院长弹劾案",
+      "url": "https://t.me/Financial_Express/3713319",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:38:22+00:00"
+    },
+    {
+      "id": "902438",
+      "title": "华泰证券港股策略：短期进一步下行的空间有限",
+      "url": "https://t.me/Financial_Express/3713320",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:38:42+00:00"
+    },
+    {
+      "id": "902439",
+      "title": "经济日报金观平：防止资本异化为创新“堵门人”",
+      "url": "https://t.me/Financial_Express/3713321",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:40:02+00:00"
+    },
+    {
+      "id": "902440",
+      "title": "巴西总统卢拉宣布新外长人选",
+      "url": "https://t.me/Financial_Express/3713322",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:40:22+00:00"
+    },
+    {
+      "id": "902441",
+      "title": "我科学家用二氧化碳合成液化石油气",
+      "url": "https://t.me/Financial_Express/3713323",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:41:22+00:00"
+    },
+    {
+      "id": "902442",
+      "title": "澳大利亚 EOS 股价因荷兰国防合同 4400 万欧元升级而大涨",
+      "url": "https://t.me/Financial_Express/3713324",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:41:42+00:00"
+    },
+    {
+      "id": "902443",
+      "title": "中信建投：2027 年全球农药行业有望走向盈利修复",
+      "url": "https://t.me/Financial_Express/3713325",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:42:22+00:00"
+    },
+    {
+      "id": "902444",
+      "title": "⚡️Ondo创始人11亿美元遗产引发控制权争夺，法院支持其母亲出任CEO",
+      "url": "https://t.me/theblockbeats/212405",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:40:02+00:00"
+    },
+    {
+      "id": "902445",
+      "title": "DexFinance遭攻击，约120万美元用户LP仓位被转至攻击者钱包",
+      "url": "https://t.me/theblockbeats/212406",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:43:01+00:00"
+    },
+    {
+      "id": "902447",
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "author": "Ephrat Livni",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:39:24+00:00"
+    },
+    {
+      "id": "902448",
+      "title": "沙特民防部门",
+      "url": "https://t.me/Financial_Express/3713326",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:43:42+00:00"
+    },
+    {
+      "id": "902449",
+      "title": "6G 工业场景技术试验启动 全国 6G“一盘棋”发展加快推进",
+      "url": "https://t.me/Financial_Express/3713327",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:44:22+00:00"
+    },
+    {
+      "id": "902450",
+      "title": "万斯阵营指责默多克媒体集团施压，以扶持鲁比奥角逐 2028 年大选",
+      "url": "https://t.me/Financial_Express/3713328",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:45:42+00:00"
+    },
+    {
+      "id": "902451",
+      "title": "日经 225 指数期货早盘上涨 1.6%。",
+      "url": "https://t.me/Financial_Express/3713329",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:46:02+00:00"
+    },
+    {
+      "id": "902452",
+      "title": "现货黄金突破 3670 美元/盎司，日内涨 0.33%。",
+      "url": "https://t.me/Financial_Express/3713330",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:46:03+00:00"
+    },
+    {
+      "id": "902453",
+      "title": "基准 10 年期日本国债期货早盘下跌 0.07 点。",
+      "url": "https://t.me/Financial_Express/3713331",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:46:03+00:00"
+    },
+    {
+      "id": "902454",
+      "title": "经济日报经世言：继续把稳中美关系这艘大船航向",
+      "url": "https://t.me/Financial_Express/3713332",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:46:42+00:00"
+    },
+    {
+      "id": "902455",
+      "title": "沙特利雅得地区发布防空警报",
+      "url": "https://t.me/Financial_Express/3713333",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:47:02+00:00"
+    },
+    {
+      "id": "902456",
+      "title": "精实测控香港 IPO 拟筹资不超过 4.2 亿港元",
+      "url": "https://t.me/Financial_Express/3713334",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:47:23+00:00"
+    },
+    {
+      "id": "902457",
+      "title": "第五次全国生态状况变化调查评估完成",
+      "url": "https://t.me/Financial_Express/3713335",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:47:23+00:00"
+    },
+    {
+      "id": "902458",
+      "title": "人民日报评哈尔滨宰销濒死猪肉事件：让“合格证”真合格才放行",
+      "url": "https://t.me/Financial_Express/3713336",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:48:22+00:00"
+    },
+    {
+      "id": "902459",
+      "title": "⚡️Ledger：服务商Yotpo出现用户信息泄露，已暂停集成",
+      "url": "https://t.me/theblockbeats/212407",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:45:02+00:00"
+    },
+    {
+      "id": "902461",
+      "title": "SpaceX Struggles to Retain Users for Grok",
+      "url": "https://longbridge.cn/news/309304473",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:31:23+00:00"
+    },
+    {
+      "id": "902462",
+      "title": "Wall Street Bets on US Stocks Hitting a \"Five-Year Winning Streak\" in 2027! AI Trading Focus May Shift from Semiconductors to Cloud Giants, with the Real Storm Coming in 2028?",
+      "url": "https://longbridge.cn/news/309304319",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:32:02+00:00"
+    },
+    {
+      "id": "902463",
+      "title": "Zhitong HK Stock Early Briefing | National Issuance of Nuclear Power Zero-Carbon Electricity Certificates to Begin Next Year; LME Aluminum Experiences Rare Short Squeeze",
+      "url": "https://longbridge.cn/news/309304508",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:35:02+00:00"
+    },
+    {
+      "id": "902464",
+      "title": "US Stock Market Outlook: Quiet Holiday Week with Inflation Data as the Sole Variable; PCE to Set Tone for Potential Santa Claus Rally",
+      "url": "https://longbridge.cn/news/309304512",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:35:02+00:00"
+    },
+    {
+      "id": "902465",
+      "title": "HTSC A-Share Strategy: Await the Allocation Window for the Spring Rally",
+      "url": "https://longbridge.cn/news/309304922",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:38:15+00:00"
+    },
+    {
+      "id": "902466",
+      "title": "HTSC Hong Kong Stock Strategy: Limited Room for Further Short-Term Decline",
+      "url": "https://longbridge.cn/news/309304770",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:41:34+00:00"
+    },
+    {
+      "id": "902467",
+      "title": "信达生物宣布战略收购浦合医药，交易对价包含 15 亿元人民币现金付款。",
+      "url": "https://t.me/Financial_Express/3713337",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:48:42+00:00"
+    },
+    {
+      "id": "902468",
+      "title": "纽约期金突破 3690 美元/盎司，日内涨 0.33%。",
+      "url": "https://t.me/Financial_Express/3713338",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:48:42+00:00"
+    },
+    {
+      "id": "902469",
+      "title": "石四药集团",
+      "url": "https://t.me/Financial_Express/3713339",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:48:43+00:00"
+    },
+    {
+      "id": "902470",
+      "title": "中信建投：看好网安、国产 GPU 和率先释放业绩的 SaaS 企业",
+      "url": "https://t.me/Financial_Express/3713340",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:49:02+00:00"
+    },
+    {
+      "id": "902471",
+      "title": "信达生物：拟 15 亿元现金全资收购浦合医药",
+      "url": "https://t.me/Financial_Express/3713341",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:50:42+00:00"
+    },
+    {
+      "id": "902472",
+      "title": "经济日报金观平：防止资本异化为创新“堵门人",
+      "url": "https://t.me/Financial_Express/3713342",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:53:02+00:00"
+    },
+    {
+      "id": "902473",
+      "title": "Doge代币跨链桥遭攻击，攻击者已获利约208万美元",
+      "url": "https://t.me/theblockbeats/212408",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:55:02+00:00"
+    },
+    {
+      "id": "902474",
+      "title": "Sui生态Kai Finance遭漏洞攻击，预计损失约44.8万美元",
+      "url": "https://t.me/theblockbeats/212409",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:56:01+00:00"
+    },
+    {
+      "id": "902475",
+      "title": "⚡️HyperCore测试网已启用抗量子数字签名方案SLH-DSA",
+      "url": "https://t.me/theblockbeats/212410",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:57:01+00:00"
+    },
+    {
+      "id": "902476",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:31:06+00:00"
+    },
+    {
+      "id": "902477",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:32:15+00:00"
+    },
+    {
+      "id": "902478",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:46:22+00:00"
+    },
+    {
+      "id": "902479",
+      "title": "SK 寻求在美国追加 440 亿美元芯片投资。",
+      "url": "https://t.me/Financial_Express/3713343",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:58:02+00:00"
+    },
+    {
+      "id": "902480",
+      "title": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团",
+      "url": "https://t.me/Financial_Express/3713344",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:58:03+00:00"
+    },
+    {
+      "id": "902481",
+      "title": "SK 寻求在美追加 440 亿美元芯片投资",
+      "url": "https://t.me/Financial_Express/3713345",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:59:02+00:00"
+    },
+    {
+      "id": "902488",
+      "title": "Did Dan Bin Get Trapped by FOMO Buying in Memory Chips? His Last Bullet for Buy-Low Signal on 2x Hynix Ended in a Halving Loss Before Exit",
+      "url": "https://longbridge.cn/news/309305210",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:43:10+00:00"
+    },
+    {
+      "id": "902489",
+      "title": "CSC: Bullish on Cybersecurity, Domestic GPUs, and SaaS Companies Leading in Performance Release",
+      "url": "https://longbridge.cn/news/309305259",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:48:00+00:00"
+    },
+    {
+      "id": "902490",
+      "title": "As NVIDIA Underperforms the Market, Wells Fargo Joins the Wave of Target Price Cuts: Not Bearish, but Unclear About 2028",
+      "url": "https://longbridge.cn/news/309305038",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:50:03+00:00"
+    },
+    {
+      "id": "902491",
+      "title": "\"Stock Connect\" MiniMax Tops the List of Most Actively Traded Stocks in Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/309305340",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:52:00+00:00"
+    },
+    {
+      "id": "902492",
+      "title": "[What Mainland Funds Are Trading] Net outflow exceeded HK$12.6 billion; buying Tencent, selling Tracker Fund",
+      "url": "https://longbridge.cn/news/309305354",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:52:00+00:00"
+    },
+    {
+      "id": "902493",
+      "title": "AI Attacks Arrive Too Fast to Patch: \"Pulling the Plug\" Shifts from Taboo to Cybersecurity Defense Line",
+      "url": "https://longbridge.cn/news/309305358",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:57:04+00:00"
+    },
+    {
+      "id": "902494",
+      "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
+      "url": "https://longbridge.cn/news/309305554",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:58:27+00:00"
+    },
+    {
+      "id": "902521",
+      "title": "[Shanghai/Shenzhen Stock Connect] Zhongji Innolight Tops Shenzhen-Hong Kong Stock Connect's Top 10 Most Actively Traded Stocks",
+      "url": "https://longbridge.cn/news/309305339",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T23:52:00+00:00"
+    }
+  ]
+}
