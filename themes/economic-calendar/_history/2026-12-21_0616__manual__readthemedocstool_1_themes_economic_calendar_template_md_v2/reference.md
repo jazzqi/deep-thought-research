@@ -1,0 +1,40 @@
+- 10Y/2Y UST 与 2s10s: ReadThemeDocsTool(themes/economic-calendar/2026-12-14__2026-12-20/recap.md，转引 query_indicators openbb) = 4.99%/4.81%（2026-12-17），2s10s +0.17%（2026-12-18）
+- DXY 代理 UUP: market_quote(UUP.US) = 30.49（2026-12-20，日+0.49%）
+- S&P500 代理 SPY: market_quote(SPY.US) = 727.39（2026-12-20，日+1.48%）
+- 黄金代理 GLD: market_quote(GLD.US) = 333.99（2026-12-20，日-1.53%）
+- 原油代理 USO: market_quote(USO.US) = 136.62（2026-12-20，日+0.44%）
+- 在岸人民币 USD/CNY: query_indicators(usd_cny, akshare, 7d) = 6.70465
+- 12月FOMC决议与SEP: query_fomc(lookback_days=60) = 4.00–4.25%（2026-12-09生效，12-0一致，SEP 2026中位4.1%）
+- 下次FOMC会议: query_fomc(lookahead_days=120) = 2027-01-26/27
+- Polymarket 2027-01 加息25bp概率: query_fomc_market(polymarket, asof 2026-12-20) = 85.5%（归一84.6%），维持13.4%
+- CME FedWatch 2027-01 加息25bp概率: query_raw_items(keyword=美联储 OR FOMC OR 通胀 OR CPI, team=macro)[id:902337] = 83.8%（2026-12-20）
+- 10Y围绕5%/失业率4%/沃什表态: query_raw_items(keyword=美联储 OR FOMC OR 通胀 OR CPI, team=macro)[id:902276] = 10Y约5%、失业率4%为2025年初以来最低
+- 美债交易员聚焦明年初通胀就业数据: query_raw_items(keyword=美联储 OR FOMC OR 通胀 OR CPI, team=macro)[id:902336] = 9月与12月连续加息、主席沃什称金融状况未过度收紧
+- 中国社科院2027年GDP基准: query_raw_items(keyword=美联储 OR FOMC OR 通胀 OR CPI, team=macro)[id:901672] = 基准情形4.5%-4.6%
+- 1月初关键观察日: query_raw_items(keyword=美联储 OR FOMC OR 通胀 OR CPI, team=macro)[id:901550] = BofA Hartnett 提示非农/CPI/美联储会议/银行财报四观察日
+- 目标周事件与前值（纪要/中国PMI/初请/韩CPI/芝加哥PMI/M3/贸易帐/房价等）: query_calendar_events(days=14, importance=high,medium, lookback_days=0) = 见报告时间线
+- 上期观察清单（7条承接）: ReadThemeDocsTool(themes/economic-calendar/2026-12-14__2026-12-20/recap.md) = 核心通胀粘性/消费就业剪刀差/住房条件/ECB增长反馈/欧工资/中国社零地产/信用传导
+- 上上期预读上下文（PCE/GDP事件背景）: ReadThemeDocsTool(themes/economic-calendar/2026-12-21__2026-12-27/forecast.md) = W52预读，含 soros/dalio/ackman 承接观点
+
+
+## ackman 交叉审查独立核验来源（2026-12-21）
+- FOMC 2026-12-09 决议: query_fomc(lookback_days=40,lookahead_days=30) = 目标区间 4.00–4.25%（2026-12-09 生效 12-10）、投票 12–0、SEP 中位数 2026=4.1、声明 URL federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- 美国 CPI 同比: query_indicators(country=us,category=macro,time_range=7d) = cpi_yoy_us_pct 3.7（data 2026-11-01，参考期口径）
+- 美国 11 月 PPI/核心 PPI: query_calendar_events(days=14,lookback_days=7,importance=high,medium) = final demand y/y actual 5.7、less foods and energy y/y actual 4.9（发布 2026-12-15）
+- 欧元区 11 月调和 CPI 同比: query_calendar_events(同上) = 3.7（2026-12-17）
+- 日本核心 CPI 同比: query_calendar_events(同上) = 2.6（2026-12-17，前值 2.2、预测 2.6）
+- 欧央行 12-17 决议: query_calendar_events(同上) = 存款利率 2.5→2.75、主要再融资 2.65→2.9（2026-12-17）
+- 日央行 12-18 决议: query_calendar_events(同上) = 无担保隔夜拆借利率 1.25→1.5（2026-12-18）
+- 美国初请（12-12 当周）: query_calendar_events(同上) = actual 18.1 万人、前值 19.3 万、预测 19.5 万（2026-12-17）
+- 美联储 12 月会议纪要: query_calendar_events(同上) = 2026-12-30T19:00Z 发布（high）
+- 中国 12 月官方制造业 PMI: query_calendar_events(同上) = 前值 49.4，2026-12-31T01:30Z 发布（high）
+- 韩国 12 月 CPI: query_calendar_events(同上) = 前值 2.7，2026-12-30T23:00Z 发布（high）
+- 目标周关键事件: query_calendar_events(同上) = NDAA 涉华 AI 芯片条款审议 12-30T16:00Z、消费税后移/恩智浦调价/医疗保障法 12-30~31、摩尔线程 MDC 2026 12-29T01:00Z（均 high）
+- 俄乌圣诞停火: query_calendar_events(同上) = 圣诞期间停火三天至 2026-12-26（high，12-22/12-23 条目）——本稿未覆盖
+- 中国 1-11 月固投/房企开发投资: query_calendar_events(同上) = 固投同比 -8.9（预测 -8.3）、房地产开发投资 -22.1（2026-12-15）
+- akshare 美债收益率: query_indicators(category=bond,time_range=7d) = bond_10y_yield 1.515、bond_2y_yield 1.0962、yield_spread_10y_2y 0.4188（data 2026-12-21）
+- SPY 实时报价: market_quote(SPY.US) = last 731.48 / prev 727.39 / +0.56%（与稿一致）
+- UUP 实时报价: market_quote(UUP.US) = last 29.69 / prev 29.78 / -0.29%（与稿中"30.49（2026-12-21，+0.49%）"矛盾）
+- GLD 实时报价: market_quote(GLD.US) = last 331.29 / prev 333.99 / -0.81%（稿中 333.99 实为前收，-1.53% 为上一交易日读数）
+- 原始新闻可用性: query_raw_items(published_after=2026-12-07T00:00:00Z) = NO_DATA（与稿中"2026-12-14 后无返回"声明一致）
+- 上期承接清单与 Polymarket 锚点: read_theme_docs(themes/economic-calendar/2026-12-21__2026-12-27/forecast.md) = §7 四条 [承接]/[新增] 观察项 + "Polymarket 2027-01 再加息约 82.3%（2026-12-19）"（本稿承接时丢失该锚点）
