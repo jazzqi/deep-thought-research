@@ -1,0 +1,14 @@
+- HN UTC窗口条目(2026-12-21T00:00:00Z~2026-12-22T00:00:00Z, source=hackernews, min_points>=20): query_raw_items({source:'hackernews',published_after:'2026-12-21T00:00:00Z',published_before:'2026-12-22T00:00:00Z',min_points:20,limit:50}) = 返回50条（含Opus 5.6/Sonnet 5.6、GPT-Ada、skills.sh恶意技能、commontraces等）
+- Opus 5.6/Sonnet 5.6 发布页: fetch_url({url:'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'})[id:905889] = 官方称双模型同价升级，强调视觉/3D/仿真能力与生物/网安/加密等高风险护栏
+- GPT-Ada 物理进展: fetch_url({url:'https://openai.com/index/gpt-ada-physics/'})[id:905424] = OpenAI称GPT-Ada协助构造更简单M-theory加速宇宙模型并推进粒子模拟
+- commontraces 倡议: fetch_url({url:'https://www.jonat.li/writing/share-your-traces'})[id:906043] = 作者呼吁公开编码agent traces(CC0)以缩小开源与闭源模型真实数据差距
+- yubikey-agent PQ SSH: fetch_url({url:'https://words.filippo.io/yubikey-agent-pqc/'})[id:903542] = v0.2.0支持按服务器兼容性选择ML-DSA混合/后量子SSH密钥策略
+- 第三拇指脑适应研究: fetch_url({url:'https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds'})[id:905212] = 剑桥研究称大脑可快速将机器人第三拇指纳入身体感觉映射
+- Servo/HTML spec修复: fetch_url({url:'https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/'})[id:904487] = Igalia因性能排查推动HTML focus()规范与实现对齐
+- skills.sh恶意技能供应链: fetch_url({url:'https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/'})[id:905571] = JFrog披露约9,100恶意技能投放Windows infostealer并冲榜skills.sh
+- ActionMeshV2: fetch_url({url:'https://actionmeshv2.rsabathier.com/'})[id:905071] = 将3D资产动画分解为固定身份+稀疏姿态节点，宣称比ActionMesh快11倍
+- Google GNM: fetch_url({url:'https://google.github.io/GNM/'})[id:906140] = Google开源3D数字人头/身体参数模型与感知栈（Apache-2.0）
+- Pi Roam: fetch_url({url:'https://pi.dev/roam'})[id:905669] = Pi推出多人/多端可共享的agentic应用空间（Alpha）
+- AI IDE零点击RCE: fetch_url({url:'https://pluto.security/blog/ai-ides-zero-click-rce/'})[id:906149] = Pluto称Cursor/Antigravity等AI IDE存在打开文件夹即触发RCE风险，VS Code已修复但下游未同步
+- HN评论页: fetch_url({url:'https://news.ycombinator.com/item?id=50995718'})[id:905889] = 评论聚焦护栏误伤与模型可用性争议
+- HN评论页: fetch_url({url:'https://news.ycombinator.com/item?id=50993690'})[id:905770] = Ask HN讨论AI提效为何未转化为产品明显改进

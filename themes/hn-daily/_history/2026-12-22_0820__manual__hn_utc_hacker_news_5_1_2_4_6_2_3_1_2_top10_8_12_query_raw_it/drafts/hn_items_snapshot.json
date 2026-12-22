@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-22T00:53:04.628169+00:00",
+  "window": {
+    "after": "2026-12-21T00:00:00+00:00",
+    "before": "2026-12-22T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "904417",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "author": "matthieu_bl",
+      "points": 1184,
+      "comments": 469,
+      "published_at": "2026-12-21T09:32:34+00:00"
+    },
+    {
+      "id": "905472",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "author": "ISNIT",
+      "points": 847,
+      "comments": 439,
+      "published_at": "2026-12-21T14:47:45+00:00"
+    },
+    {
+      "id": "902893",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "author": "zanek",
+      "points": 596,
+      "comments": 218,
+      "published_at": "2026-12-21T00:41:17+00:00"
+    },
+    {
+      "id": "902713",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "author": "g42gregory",
+      "points": 568,
+      "comments": 269,
+      "published_at": "2026-12-21T00:50:08+00:00"
+    },
+    {
+      "id": "902894",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "author": "pcvarmint",
+      "points": 563,
+      "comments": 130,
+      "published_at": "2026-12-21T01:30:52+00:00"
+    },
+    {
+      "id": "905283",
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "author": "thm",
+      "points": 480,
+      "comments": 357,
+      "published_at": "2026-12-21T13:58:01+00:00"
+    },
+    {
+      "id": "905148",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "author": "ndr",
+      "points": 402,
+      "comments": 138,
+      "published_at": "2026-12-21T12:23:01+00:00"
+    },
+    {
+      "id": "905810",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "author": "seizethecheese",
+      "points": 375,
+      "comments": 212,
+      "published_at": "2026-12-21T18:04:34+00:00"
+    },
+    {
+      "id": "904487",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "author": "robin_reala",
+      "points": 351,
+      "comments": 112,
+      "published_at": "2026-12-21T09:47:28+00:00"
+    },
+    {
+      "id": "903046",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "author": "nreece",
+      "points": 312,
+      "comments": 215,
+      "published_at": "2026-12-21T01:58:31+00:00"
+    },
+    {
+      "id": "903156",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "author": "emrah",
+      "points": 300,
+      "comments": 98,
+      "published_at": "2026-12-21T03:09:08+00:00"
+    },
+    {
+      "id": "905424",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "author": "chaos_emergent",
+      "points": 300,
+      "comments": 135,
+      "published_at": "2026-12-21T13:56:21+00:00"
+    },
+    {
+      "id": "902712",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "author": "tomclancy",
+      "points": 292,
+      "comments": 115,
+      "published_at": "2026-12-21T00:22:16+00:00"
+    },
+    {
+      "id": "905212",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "author": "frostbyte7",
+      "points": 269,
+      "comments": 96,
+      "published_at": "2026-12-21T12:54:46+00:00"
+    },
+    {
+      "id": "905571",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "author": "acossta",
+      "points": 259,
+      "comments": 85,
+      "published_at": "2026-12-21T15:50:02+00:00"
+    },
+    {
+      "id": "905889",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "author": "_hmj",
+      "points": 252,
+      "comments": 162,
+      "published_at": "2026-12-21T19:36:02+00:00"
+    },
+    {
+      "id": "905425",
+      "title": "Darktable 5.8.0 Released",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "author": "xiaoyu2006",
+      "points": 241,
+      "comments": 61,
+      "published_at": "2026-12-21T14:25:54+00:00"
+    },
+    {
+      "id": "905811",
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "author": "bens74",
+      "points": 223,
+      "comments": 34,
+      "published_at": "2026-12-21T18:40:23+00:00"
+    },
+    {
+      "id": "906043",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "author": "davidyli",
+      "points": 220,
+      "comments": 61,
+      "published_at": "2026-12-21T20:45:25+00:00"
+    },
+    {
+      "id": "905496",
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "author": "jjgreen",
+      "points": 206,
+      "comments": 97,
+      "published_at": "2026-12-21T14:56:45+00:00"
+    },
+    {
+      "id": "903542",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "author": "todsacerdoti",
+      "points": 201,
+      "comments": 38,
+      "published_at": "2026-12-21T01:59:29+00:00"
+    },
+    {
+      "id": "905426",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "author": "ourmandave",
+      "points": 198,
+      "comments": 108,
+      "published_at": "2026-12-21T14:31:34+00:00"
+    },
+    {
+      "id": "902938",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "author": "myth_drannon",
+      "points": 190,
+      "comments": 135,
+      "published_at": "2026-12-21T01:45:19+00:00"
+    },
+    {
+      "id": "905364",
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "author": "fcse",
+      "points": 180,
+      "comments": 124,
+      "published_at": "2026-12-21T12:25:03+00:00"
+    },
+    {
+      "id": "905669",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "author": "warthog",
+      "points": 168,
+      "comments": 46,
+      "published_at": "2026-12-21T17:05:56+00:00"
+    },
+    {
+      "id": "904620",
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+      "author": "xbmcuser",
+      "points": 163,
+      "comments": 102,
+      "published_at": "2026-12-21T09:02:41+00:00"
+    },
+    {
+      "id": "905179",
+      "title": "Free the Firmware",
+      "url": "https://freethefirmware.org/",
+      "author": "catab",
+      "points": 163,
+      "comments": 48,
+      "published_at": "2026-12-21T07:45:21+00:00"
+    },
+    {
+      "id": "903235",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "author": "el_io",
+      "points": 152,
+      "comments": 125,
+      "published_at": "2026-12-21T03:14:44+00:00"
+    },
+    {
+      "id": "903635",
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "url": "https://mitncpulse.dev/",
+      "author": "nagi_builds",
+      "points": 142,
+      "comments": 87,
+      "published_at": "2026-12-21T05:59:45+00:00"
+    },
+    {
+      "id": "905071",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "author": "lnyan",
+      "points": 126,
+      "comments": 25,
+      "published_at": "2026-12-21T12:01:44+00:00"
+    },
+    {
+      "id": "906279",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "author": "ubutler",
+      "points": 120,
+      "comments": 26,
+      "published_at": "2026-12-21T23:34:20+00:00"
+    },
+    {
+      "id": "902735",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "author": "bienestre",
+      "points": 118,
+      "comments": 45,
+      "published_at": "2026-12-21T00:30:04+00:00"
+    },
+    {
+      "id": "905865",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "author": "mudkipdev",
+      "points": 111,
+      "comments": 60,
+      "published_at": "2026-12-21T19:20:53+00:00"
+    },
+    {
+      "id": "905770",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "author": "d--b",
+      "points": 109,
+      "comments": 77,
+      "published_at": "2026-12-21T17:27:26+00:00"
+    },
+    {
+      "id": "906067",
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "author": "runningmike",
+      "points": 92,
+      "comments": 27,
+      "published_at": "2026-12-21T21:10:34+00:00"
+    },
+    {
+      "id": "906041",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "author": "MonLiH",
+      "points": 81,
+      "comments": 10,
+      "published_at": "2026-12-21T19:52:37+00:00"
+    },
+    {
+      "id": "903424",
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "author": "vismit2000",
+      "points": 70,
+      "comments": 14,
+      "published_at": "2026-12-21T02:36:01+00:00"
+    },
+    {
+      "id": "905771",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "author": "xnx",
+      "points": 67,
+      "comments": 39,
+      "published_at": "2026-12-21T17:48:14+00:00"
+    },
+    {
+      "id": "904621",
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "author": "HelloUsername",
+      "points": 60,
+      "comments": 61,
+      "published_at": "2026-12-21T09:38:13+00:00"
+    },
+    {
+      "id": "906066",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "author": "pranshuchittora",
+      "points": 60,
+      "comments": 19,
+      "published_at": "2026-12-21T20:57:27+00:00"
+    },
+    {
+      "id": "905929",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "author": "antimora",
+      "points": 51,
+      "comments": 25,
+      "published_at": "2026-12-21T19:10:16+00:00"
+    },
+    {
+      "id": "905620",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "author": "yusufozkan",
+      "points": 47,
+      "comments": 72,
+      "published_at": "2026-12-21T14:21:10+00:00"
+    },
+    {
+      "id": "905281",
+      "title": "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
+      "url": "https://zerossl.com/p/plans-2027",
+      "author": "allddd",
+      "points": 43,
+      "comments": 36,
+      "published_at": "2026-12-21T12:17:31+00:00"
+    },
+    {
+      "id": "905147",
+      "title": "Sao Paulo gym offers workouts and dignity for homeless and recovering addicts",
+      "url": "https://apnews.com/article/brazil-free-gym-homeless-addicts-0cfe036f5c0c06d3cd934f677c7566d2",
+      "author": "1659447091",
+      "points": 42,
+      "comments": 5,
+      "published_at": "2026-12-21T11:17:19+00:00"
+    },
+    {
+      "id": "906039",
+      "title": "Git 2.98.0 Released",
+      "url": "https://lwn.net/Articles/1115628/",
+      "author": "ndr",
+      "points": 40,
+      "comments": 3,
+      "published_at": "2026-12-21T18:24:44+00:00"
+    },
+    {
+      "id": "905694",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "author": "giuliomagnifico",
+      "points": 38,
+      "comments": 19,
+      "published_at": "2026-12-21T16:49:21+00:00"
+    },
+    {
+      "id": "906141",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "author": "latein",
+      "points": 38,
+      "comments": 16,
+      "published_at": "2026-12-21T22:00:36+00:00"
+    },
+    {
+      "id": "903447",
+      "title": "The downfall of Anna's Archive is fishy [video]",
+      "url": "https://www.youtube.com/watch?v=UyCY_q9NUEo",
+      "author": "valsurier",
+      "points": 36,
+      "comments": 3,
+      "published_at": "2026-12-21T03:50:09+00:00"
+    },
+    {
+      "id": "903932",
+      "title": "I believe Anna's Archive did a planned exit",
+      "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+      "author": "han2",
+      "points": 34,
+      "comments": 11,
+      "published_at": "2026-12-21T06:01:14+00:00"
+    },
+    {
+      "id": "905621",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "author": "airhangerf15",
+      "points": 34,
+      "comments": 66,
+      "published_at": "2026-12-21T14:47:59+00:00"
+    },
+    {
+      "id": "906149",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "author": "acossta",
+      "points": 34,
+      "comments": 2,
+      "published_at": "2026-12-21T21:46:34+00:00"
+    },
+    {
+      "id": "906181",
+      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "author": "theahura",
+      "points": 34,
+      "comments": 1,
+      "published_at": "2026-12-21T21:48:52+00:00"
+    },
+    {
+      "id": "905619",
+      "title": "LibreOffice is and will always be free and open source software",
+      "url": "https://fosstodon.org/@libreoffice/117818128695322872",
+      "author": "mraniki",
+      "points": 33,
+      "comments": 0,
+      "published_at": "2026-12-21T13:23:15+00:00"
+    },
+    {
+      "id": "906372",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "author": "aburan28",
+      "points": 33,
+      "comments": 8,
+      "published_at": "2026-12-21T22:56:11+00:00"
+    },
+    {
+      "id": "906374",
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "author": "based2",
+      "points": 32,
+      "comments": 11,
+      "published_at": "2026-12-21T23:42:42+00:00"
+    },
+    {
+      "id": "903930",
+      "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+      "url": "https://www.dw.com/en/israel-eisenkot-wont-surrender-after-violent-far-right-protests/a-80267265",
+      "author": "docmechanic",
+      "points": 31,
+      "comments": 28,
+      "published_at": "2026-12-21T01:57:39+00:00"
+    },
+    {
+      "id": "906042",
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "author": "Bender",
+      "points": 31,
+      "comments": 1,
+      "published_at": "2026-12-21T20:35:49+00:00"
+    },
+    {
+      "id": "905863",
+      "title": "Cancel your Pro, Max, or Ultra subscription",
+      "url": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+      "author": "lr0",
+      "points": 29,
+      "comments": 2,
+      "published_at": "2026-12-21T16:28:38+00:00"
+    },
+    {
+      "id": "906116",
+      "title": "Tell HN: Google Search syndication hearing is on live now",
+      "url": "https://news.ycombinator.com/item?id=50997356",
+      "author": "chris_f",
+      "points": 29,
+      "comments": 5,
+      "published_at": "2026-12-21T21:03:46+00:00"
+    },
+    {
+      "id": "906140",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "url": "https://google.github.io/GNM/",
+      "author": "unitpriceindex",
+      "points": 29,
+      "comments": 6,
+      "published_at": "2026-12-21T20:41:55+00:00"
+    },
+    {
+      "id": "905864",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "author": "benbreen",
+      "points": 28,
+      "comments": 9,
+      "published_at": "2026-12-21T18:23:27+00:00"
+    },
+    {
+      "id": "906091",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "author": "screenact-app",
+      "points": 28,
+      "comments": 9,
+      "published_at": "2026-12-21T20:56:46+00:00"
+    },
+    {
+      "id": "906138",
+      "title": "Denmark is the second country where nobody is buying gas cars anymore",
+      "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+      "author": "toomuchtodo",
+      "points": 28,
+      "comments": 14,
+      "published_at": "2026-12-21T19:42:31+00:00"
+    },
+    {
+      "id": "906371",
+      "title": "The unreasonable effectiveness of affine transformations",
+      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+      "author": "nradov",
+      "points": 28,
+      "comments": 4,
+      "published_at": "2026-12-21T22:14:26+00:00"
+    },
+    {
+      "id": "905835",
+      "title": "Sweden goes smoke-free 14 years ahead of EU deadline",
+      "url": "https://smokefreesweden.org/sweden-goes-smoke-free-14-years-ahead-of-eu-deadline-as-europe-risks-missing-the-mark-by-decades/",
+      "author": "giuliomagnifico",
+      "points": 26,
+      "comments": 12,
+      "published_at": "2026-12-21T16:58:09+00:00"
+    },
+    {
+      "id": "904416",
+      "title": "EV sales surging in Canada, up ~50% through Q3",
+      "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+      "author": "toomuchtodo",
+      "points": 24,
+      "comments": 9,
+      "published_at": "2026-12-21T03:53:56+00:00"
+    },
+    {
+      "id": "906292",
+      "title": "An Update from the GameMaker Team",
+      "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "author": "ajdude",
+      "points": 24,
+      "comments": 3,
+      "published_at": "2026-12-21T23:26:51+00:00"
+    },
+    {
+      "id": "905282",
+      "title": "The Voynich Manuscript: What we tried so far",
+      "url": "https://science.caseyhandmer.com/voynich/",
+      "author": "jdjxicndkso",
+      "points": 23,
+      "comments": 35,
+      "published_at": "2026-12-21T12:41:57+00:00"
+    },
+    {
+      "id": "905888",
+      "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
+      "url": "https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473",
+      "author": "DeepLogin",
+      "points": 23,
+      "comments": 2,
+      "published_at": "2026-12-21T18:38:17+00:00"
+    },
+    {
+      "id": "906139",
+      "title": "Flock set to erase years of police search data, also cop charged six felonies",
+      "url": "https://boingboing.net/2026/12/21/flock-audit-logs-newport-beach-officer.html",
+      "author": "nobody9999",
+      "points": 23,
+      "comments": 5,
+      "published_at": "2026-12-21T19:49:52+00:00"
+    },
+    {
+      "id": "906237",
+      "title": "Libgit2 v2.0.0 Released",
+      "url": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+      "author": "lrm29",
+      "points": 23,
+      "comments": 1,
+      "published_at": "2026-12-21T19:11:53+00:00"
+    },
+    {
+      "id": "906040",
+      "title": "The Verge seemingly leaks Opus and Sonnet 5.6",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "author": "brzz",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-12-21T19:08:00+00:00"
+    },
+    {
+      "id": "906180",
+      "title": "Dario wants to ban consumer GPUs with more than 16GB of VRAM",
+      "url": "https://twitter.com/sudoingX/status/2134835761371607123",
+      "author": "hmokiguess",
+      "points": 22,
+      "comments": 4,
+      "published_at": "2026-12-21T20:43:35+00:00"
+    },
+    {
+      "id": "904763",
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "author": "enjoyyourlife",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-21T03:37:25+00:00"
+    },
+    {
+      "id": "905928",
+      "title": "'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race",
+      "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "author": "quapster",
+      "points": 21,
+      "comments": 8,
+      "published_at": "2026-12-21T17:29:45+00:00"
+    },
+    {
+      "id": "905178",
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "author": "todsacerdoti",
+      "points": 20,
+      "comments": 4,
+      "published_at": "2026-12-21T03:05:02+00:00"
+    },
+    {
+      "id": "905740",
+      "title": "Guix deployed on Top-500 supercomputer Adastra",
+      "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+      "author": "ndr",
+      "points": 20,
+      "comments": 0,
+      "published_at": "2026-12-21T11:03:37+00:00"
+    },
+    {
+      "id": "906373",
+      "title": "Insurance Refused to Pay for a Toddler's $335,000 Heart Surgery",
+      "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
+      "author": "paimapi",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-12-21T23:22:10+00:00"
+    },
+    {
+      "id": "906246",
+      "title": "信达生物早间公告",
+      "url": "https://t.me/Financial_Express/3715809",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:47:42+00:00"
+    },
+    {
+      "id": "906248",
+      "title": "Hugging Face CEO呼吁沃伦撤回对英伟达收购案的反对意见，警告持续监管审查将拖慢开源AI发展",
+      "url": "https://t.me/theblockbeats/212593",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:48:01+00:00"
+    },
+    {
+      "id": "906263",
+      "title": "美国邮政应对网络安全事件，黑客组织声称窃取多个数据库",
+      "url": "https://t.me/Financial_Express/3715810",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:48:22+00:00"
+    },
+    {
+      "id": "906264",
+      "title": "信达生物：信必乐®一线单药治疗高脂血症新增适应症上市申请获受理",
+      "url": "https://t.me/Financial_Express/3715811",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:48:22+00:00"
+    },
+    {
+      "id": "906265",
+      "title": "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
+      "url": "https://t.me/Financial_Express/3715812",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:50:22+00:00"
+    },
+    {
+      "id": "906266",
+      "title": "澳大利亚总理阿尔巴尼斯周二早些时候召集各州和领地领导人召开国家内阁会议，讨论网络攻击事件及全国性的应对措施。",
+      "url": "https://t.me/Financial_Express/3715813",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:50:23+00:00"
+    },
+    {
+      "id": "906267",
+      "title": "中信建投：持续看好国产算力、高速光模块及光器件",
+      "url": "https://t.me/Financial_Express/3715814",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:50:23+00:00"
+    },
+    {
+      "id": "906268",
+      "title": "中方支持波拉德担任联合国代理秘书长",
+      "url": "https://t.me/Financial_Express/3715815",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:53:02+00:00"
+    },
+    {
+      "id": "906269",
+      "title": "美国国会通过预测市场监管法案，拟禁止对战争、恐怖主义及暗杀等事件下注",
+      "url": "https://t.me/theblockbeats/212594",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:53:02+00:00"
+    },
+    {
+      "id": "906270",
+      "title": "港珠澳大桥珠海公路口岸今年以来进出境客车突破 600 万辆次",
+      "url": "https://t.me/Financial_Express/3715816",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:53:22+00:00"
+    },
+    {
+      "id": "906271",
+      "title": "日本 10 年期国债收益率上升 4.0 个基点，至 2.740%。",
+      "url": "https://t.me/Financial_Express/3715817",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:53:42+00:00"
+    },
+    {
+      "id": "906272",
+      "title": "澳大利亚或面临新一轮诈骗潮，网络安全部长警告数据泄露风险",
+      "url": "https://t.me/Financial_Express/3715818",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:54:02+00:00"
+    },
+    {
+      "id": "906273",
+      "title": "证券时报：输入性风险的扰动不时显现 稳市需要一套可预期、可延续的制度安排",
+      "url": "https://t.me/Financial_Express/3715819",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:54:03+00:00"
+    },
+    {
+      "id": "906274",
+      "title": "经济日报：把安全要求贯穿经济工作全过程",
+      "url": "https://t.me/Financial_Express/3715820",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:54:22+00:00"
+    },
+    {
+      "id": "906275",
+      "title": "绿心集团",
+      "url": "https://t.me/Financial_Express/3715821",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:55:02+00:00"
+    },
+    {
+      "id": "906276",
+      "title": "美国 FDA 批准首款难治性抑郁症治疗用艾司氯胺酮鼻喷雾仿制药",
+      "url": "https://t.me/Financial_Express/3715822",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:57:22+00:00"
+    },
+    {
+      "id": "906277",
+      "title": "据华盛顿邮报，特朗普政府将把白宫附近的一个街区以 2500 万美元的价格出售给总统图书馆基金会，让特朗普总统有机会在华盛顿特区获得一个永久立足点。",
+      "url": "https://t.me/Financial_Express/3715823",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:58:02+00:00"
+    },
+    {
+      "id": "906278",
+      "title": "中金：美联储鹰派指引越是可信，实际加息次数反而越少",
+      "url": "https://t.me/theblockbeats/212595",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:55:02+00:00"
+    },
+    {
+      "id": "906280",
+      "title": "摩根大通称 AI 芯片融资或为 2027 年投资级债券市场最大挑战",
+      "url": "https://t.me/Financial_Express/3715824",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:59:22+00:00"
+    },
+    {
+      "id": "906289",
+      "title": "[Shanghai/Shenzhen Stock Connect] CATL Tops List of Most Actively Traded Stocks via Shenzhen Stock Connect",
+      "url": "https://longbridge.cn/news/309424588",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:52:00+00:00"
+    },
+    {
+      "id": "906290",
+      "title": "[Stock Connect] MiniMax Tops List of Top 10 Most Actively Traded Stocks in Shanghai Stock Connect",
+      "url": "https://longbridge.cn/news/309424591",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:52:00+00:00"
+    },
+    {
+      "id": "906291",
+      "title": "Guojin Headlines: US stocks rise for fourth consecutive session, Dow Jones closes up 225 points; Anthropic drops 11% intraday after joining Nasdaq 100, ends down 4.2%",
+      "url": "https://longbridge.cn/news/309424822",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-21T23:56:00+00:00"
+    }
+  ]
+}
