@@ -1,0 +1,8 @@
+actions:
+- confidence: 0.68
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪 Anthropic Opus 5.6 数据保留/ZDR 与 Defense Access 护栏边界对开发者采用的后续影响
+  target_flow: hn_daily_update
+  target_flow_params: {}
+  type: monitoring

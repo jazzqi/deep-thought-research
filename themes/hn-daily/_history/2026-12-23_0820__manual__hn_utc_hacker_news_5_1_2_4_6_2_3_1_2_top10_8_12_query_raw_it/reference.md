@@ -1,0 +1,43 @@
+- Claude XSS audit/Defense Access 原文页: fetch_url(https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) = 作者 ian 称 Claude 审计自有站点 XSS 中途拒绝并要求 Defense Access；申请需人脸扫描+身份证，后获批；流程为先写利用/测试再修复再复测。
+- Claude XSS audit HN 评论: fetch_url(https://news.ycombinator.com/item?id=51002442) = gnfargbl 指出防御与攻击同源能力，默认拒绝安全任务会与 AI 快速产出漏洞代码叠加成净安全负外部性；另有评论讨论不应限制 LLM 攻防能力/应归责用户。
+- Rattle 血统审计原文: fetch_url(https://www.garygitton.com/notes/rattle-lineage-audit) = 审计称全仓 13.28M 行中 70.3%(9.33M) 来自开源移植/形式规范翻译重实现，29.7%(3.95M) 为新生成 Rattle 证明与测试；.rs 1.27M/.rt 1.31M/.antt+数据 10.71M（含 Mathlib4 翻译 5.92M）；未见 GPL/AGPL 拷贝，含 third_party 与 1725 行 NOTICE。
+- Rattle HN 评论: fetch_url(https://news.ycombinator.com/item?id=51010508) = simonw 批评报告难读应先给摘要；biofunsf 指出 6.2M 行在 third_party、5.9M 为 Mathlib 翻译，README/NOTICE 已披露；另有评论质疑“净新代码”口径。
+- HN 窗口条目: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', published_before='2026-12-23T23:59:59Z', min_points>=20)[id:907237] = Claude won't finish an XSS audit... ▲1589 💬477 (2026-12-22 06:05:14Z)
+- HN 窗口条目: query_raw_items(...)[id:909526] = Rattle lineage audit ▲146 💬58 (2026-12-22 17:56:45Z)
+- HN 窗口条目: query_raw_items(...)[id:909363] = Mistral Discovery ▲1227 💬251 (2026-12-22 15:58:09Z)
+- HN 窗口条目: query_raw_items(...)[id:909442] = Claude Opus 5.6 requires data retention by default ▲216 💬116 (2026-12-22 17:21:32Z)
+- HN 窗口条目: query_raw_items(...)[id:907562] = I'm canceling my Anthropic Max subscription ▲1239 💬346 (2026-12-22 07:34:38Z)
+- HN 窗口条目: query_raw_items(...)[id:907561] = Ask HN: Where did you move to from Claude Code ▲1203 💬494 (2026-12-22 07:21:28Z)
+- HN 窗口条目: query_raw_items(...)[id:909603] = Ask HN: Are you going to stop using Claude at work? ▲283 💬261 (2026-12-22 18:13:58Z)
+- HN 窗口条目: query_raw_items(...)[id:906855] = Anthropic and Opus 5.6 safeguards block researching your own family tree ▲834 💬130 (2026-12-22 02:25:42Z)
+- HN 窗口条目: query_raw_items(...)[id:907012] = structured outputs might never match schema ▲66 💬14 (2026-12-22 01:24:01Z)
+- HN 窗口条目: query_raw_items(...)[id:909790] = Google got Gemini back to the frontier ▲95 💬24 (2026-12-22 19:47:35Z)
+- HN 窗口条目: query_raw_items(...)[id:909792] = Blood – Programming Language ▲159 💬59 (2026-12-22 20:37:35Z)
+- HN 窗口条目: query_raw_items(...)[id:909598] = You probably want to train your own decision model ▲84 💬8 (2026-12-22 16:53:20Z)
+- HN 窗口条目: query_raw_items(...)[id:909754] = OpenRouter Introduces "Verified ZDR" ▲76 💬20 (2026-12-22 20:33:31Z)
+- HN 窗口条目: query_raw_items(...)[id:908840] = Bosch launches official heat pump APIs ▲391 💬208 (2026-12-22 11:36:06Z)
+- HN 窗口条目: query_raw_items(...)[id:909277] = OpenWrt 25.12.7 fixes critical vulnerability ▲149 💬77 (2026-12-22 13:37:05Z)
+- HN 窗口条目: query_raw_items(...)[id:908247] = Ask HN: Any way we could have an additional, non-AI frontpage? ▲1110 💬486 (2026-12-22 09:36:14Z)
+- HN 窗口条目: query_raw_items(...)[id:907109] = unrefuse plugin switches when you hit refusals ▲133 💬23 (2026-12-22 03:39:25Z)
+
+- Claude XSS Defense Access 争议: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:907237] = Claude won't finish an XSS audit on my own website without "Defense Access" (▲1589/💬477, 2026-12-22)
+- Claude 取消订阅: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:907562] = I'm canceling my Anthropic Max subscription (▲1239/💬346, 2026-12-22)
+- Claude Code 迁移询问: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:907561] = Ask HN: Where did you move to from Claude Code (▲1203/💬494, 2026-12-22)
+- DeepSeek 成本/监管叙事: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:906724] = DeepSeek prices may be causing Anthropic to influence government regulations (▲1182/💬626, 2026-12-22)
+- 非AI首页诉求: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:908247] = Ask HN: Any way we could have an additional, non-AI frontpage? (▲1110/💬486, 2026-12-22)
+- Mistral Discovery: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909363] = Mistral Discovery: Frontier AI in the hands of scientists (▲1227/💬251, 2026-12-22)
+- Claude 默认数据留存: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909442] = Claude Opus 5.6 requires data retention by default (▲216/💬116, 2026-12-22)
+- 停用Claude讨论: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909603] = Ask HN: Are you going to stop using Claude at work? (▲283/💬261, 2026-12-22)
+- Rattle 血统审计: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909526] = Rattle, Anthropic's new language: 70% from open source, under 6% net-new code? (▲146/💬58, 2026-12-22)
+- Gemini post-training: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909790] = Google got Gemini back to the frontier (▲95/💬24, 2026-12-22)
+- OpenWrt 25.12.7: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909277] = OpenWrt 25.12.7 fixes critical vulnerability (▲149/💬77, 2026-12-22)
+- Bosch 热泵 API: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:908840] = Bosch launches official heat pump APIs for local and remote access (▲391/💬208, 2026-12-22)
+- Blood 语言: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:909792] = Blood – Programming Language (▲159/💬59, 2026-12-22)
+- ASML Match Act 声明: query_raw_items(source='hackernews', published_after='2026-12-22T00:00:00Z', min_points>=20)[id:907780] = ASML Statement on Match Act (▲178/💬180, 2026-12-22)
+- 正文抓取: fetch_url(https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) = XSS 审计被拒需 Defense Access，作者称需人脸/身份证核验后获批
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=51002442) = gnfargbl 指出防御与攻击同源能力，默认拒绝安全任务会制造净安全负外部性
+- 正文抓取: fetch_url(https://mistral.ai/news/mistral-discovery/) = Mistral Discovery 聚焦开放/主权/前沿科学模型，与 CNRS/INRIA/CERN 等合作
+- 正文抓取: fetch_url(https://openrouter.ai/blog/announcements/verified-zdr/) = Verified ZDR 要求季度独立审计或 Stripe 严格评估，首日覆盖127模型，Modal 首个审计通过
+- 正文抓取: fetch_url(https://mutable.cc/blog/deepseek-is-crushing-anthropic/) = DeepSeek API 成本远低于 Claude Sonnet（文中给出约39-56x差异示例），作者主张价格压力推动监管游说叙事
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=51008586) = rnxrx 称 Mistral 作为非美非中替代具战略价值；mikae1 指出仍依赖美国芯片
+- 评论抓取: fetch_url(https://news.ycombinator.com/item?id=51010508) = simonw/biofunsf 指出 third_party/Mathlib 翻译占大头，仓库披露较充分，净新增口径需谨慎
