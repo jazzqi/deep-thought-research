@@ -4,8 +4,8 @@ slug: podcast-digest
 status: active
 lead_agent: tech_generalist
 created: 2026-08-16
-updated: 2026-12-19T16:20:49+08:00
-revision: 2026-12-19T16:20:49+08:00
+updated: 2026-12-24T19:21:36+08:00
+revision: 2026-12-24T19:21:36+08:00
 sources: []
 ---
 # 播客/访谈学习文档（Podcast Digest）
@@ -21,10 +21,11 @@ sources: []
 
 ## 最新一期
 
-- [Lutnick 听证会、芯片管制叙事反转、AI 递归自改进与巴菲特遗嘱争议 —— All-In 四位主持人 · 2026-12-19](./all-in/lutnick-testifies-market-rallies-rsi-potential-buffetts-leak.md)
+- [Podcast 学习文档 hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fi](./all-in/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fi.md)
 
 ## 往期
 
+- [Podcast 学习文档 hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fi](./all-in/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fi.md)
 - [Lutnick 听证会、芯片管制叙事反转、AI 递归自改进与巴菲特遗嘱争议 —— All-In 四位主持人 · 2026-12-19](./all-in/lutnick-testifies-market-rallies-rsi-potential-buffetts-leak.md)
 - [Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight —— Andy Jassy / All-In（2026-12-16）](./all-in/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-ama.md)
 - [Anthropic 进军华盛顿、监管恐慌与开源承压、加息与衰退风险 —— All-In Podcast（Chamath Palihapitiya / Jason Calacanis / David Sacks / David Friedberg）· 2026-12-12](./all-in/anthropic-captures-washington-regulatory-panic-open-source-t.md)
