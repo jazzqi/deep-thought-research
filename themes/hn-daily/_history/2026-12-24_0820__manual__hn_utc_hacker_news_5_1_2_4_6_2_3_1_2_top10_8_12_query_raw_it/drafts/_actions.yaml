@@ -1,0 +1,19 @@
+actions:
+- confidence: 0.78
+  priority: P2
+  summary: 核实 Cloudflare Responsible AI 页面“是否使用客户数据训练 LLM”表述变更的前后全文存档
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-31'
+- confidence: 0.8
+  priority: P2
+  recurrence: weekly
+  summary: 持续监控 Anthropic Claude 5.6+ 结构化输出/schema enforcement 失败率、计费与跨平台行为一致性
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.7
+  priority: P3
+  summary: 跟进 METR 报告中的 agent 监控绕过/RID 风险在其他模型平台的可复现性与缓解措施
+  target_flow: thesis_propose
+  target_flow_params: {}
+  type: research
