@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-23 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-24 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -219,7 +219,7 @@
   片段: …Richmond Fed President Barkin signaled support for a gradual approach to further rate hikes, citing widespread business cost pressures that are expected to be p
 
 - **Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Runaway Inflation"**（2026-11-09 22:23）
-  来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 716 字 | 立场: 鹰 +0.61
+  来源: longbridge | 正文长度: 716 字 | 立场: 鹰 +0.70
   片段: …Two Federal Reserve Officials Strike Hawkish Tone: Barkin Says Direction of Rate Hikes Is Clear but Pace Must Be Prudent; Goolsbee Warns of Need to Confront "Ru
 
 ## 谢丽尔·维纳布尔（Cheryl Venable）
