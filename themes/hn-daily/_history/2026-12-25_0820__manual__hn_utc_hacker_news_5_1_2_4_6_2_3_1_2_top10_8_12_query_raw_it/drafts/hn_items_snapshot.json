@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-25T00:51:39.518208+00:00",
+  "window": {
+    "after": "2026-12-24T00:00:00+00:00",
+    "before": "2026-12-25T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "915710",
+      "title": "Judge Bans Meta Glasses Effective Immediately",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "author": "Vinnl",
+      "points": 1182,
+      "comments": 5,
+      "published_at": "2026-12-24T11:35:41+00:00"
+    },
+    {
+      "id": "915678",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "author": "theanonymousone",
+      "points": 824,
+      "comments": 488,
+      "published_at": "2026-12-24T11:33:09+00:00"
+    },
+    {
+      "id": "916223",
+      "title": "Merry Christmas!",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "author": "Bluestein",
+      "points": 714,
+      "comments": 226,
+      "published_at": "2026-12-24T15:58:26+00:00"
+    },
+    {
+      "id": "914591",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "author": "thrtythreeforty",
+      "points": 666,
+      "comments": 303,
+      "published_at": "2026-12-24T06:01:58+00:00"
+    },
+    {
+      "id": "915711",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "author": "dkams",
+      "points": 571,
+      "comments": 4,
+      "published_at": "2026-12-24T11:45:46+00:00"
+    },
+    {
+      "id": "914045",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "author": "frabjoused",
+      "points": 439,
+      "comments": 458,
+      "published_at": "2026-12-24T02:13:48+00:00"
+    },
+    {
+      "id": "916201",
+      "title": "The Hackintosh Is Back",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "author": "trollied",
+      "points": 370,
+      "comments": 173,
+      "published_at": "2026-12-24T15:42:51+00:00"
+    },
+    {
+      "id": "915676",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "author": "jacquesm",
+      "points": 340,
+      "comments": 833,
+      "published_at": "2026-12-24T11:23:22+00:00"
+    },
+    {
+      "id": "915913",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "author": "calebj0seph",
+      "points": 331,
+      "comments": 201,
+      "published_at": "2026-12-24T12:47:51+00:00"
+    },
+    {
+      "id": "915311",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "author": "mnkypete",
+      "points": 241,
+      "comments": 87,
+      "published_at": "2026-12-24T08:12:25+00:00"
+    },
+    {
+      "id": "914073",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "author": "nojs",
+      "points": 223,
+      "comments": 139,
+      "published_at": "2026-12-24T01:38:28+00:00"
+    },
+    {
+      "id": "915856",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "author": "jeroenhd",
+      "points": 215,
+      "comments": 2,
+      "published_at": "2026-12-24T11:28:35+00:00"
+    },
+    {
+      "id": "914462",
+      "title": "OpenAI just banned Codex from composing music through code",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "author": "yawnxyz",
+      "points": 192,
+      "comments": 72,
+      "published_at": "2026-12-24T05:23:39+00:00"
+    },
+    {
+      "id": "916050",
+      "title": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "author": "torutofu",
+      "points": 172,
+      "comments": 29,
+      "published_at": "2026-12-24T14:10:34+00:00"
+    },
+    {
+      "id": "915709",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "author": "mektrik",
+      "points": 162,
+      "comments": 73,
+      "published_at": "2026-12-24T11:07:04+00:00"
+    },
+    {
+      "id": "915588",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "author": "giuliomagnifico",
+      "points": 153,
+      "comments": 72,
+      "published_at": "2026-12-24T10:20:46+00:00"
+    },
+    {
+      "id": "915984",
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "author": "tosh",
+      "points": 140,
+      "comments": 41,
+      "published_at": "2026-12-24T13:33:24+00:00"
+    },
+    {
+      "id": "916226",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "author": "tabs_and_coffee",
+      "points": 118,
+      "comments": 121,
+      "published_at": "2026-12-24T15:58:39+00:00"
+    },
+    {
+      "id": "915188",
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+      "author": "400thecat",
+      "points": 113,
+      "comments": 51,
+      "published_at": "2026-12-24T07:18:00+00:00"
+    },
+    {
+      "id": "916450",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "author": "zacalot",
+      "points": 106,
+      "comments": 33,
+      "published_at": "2026-12-24T20:02:13+00:00"
+    },
+    {
+      "id": "913889",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "author": "nateb2022",
+      "points": 95,
+      "comments": 40,
+      "published_at": "2026-12-24T00:49:37+00:00"
+    },
+    {
+      "id": "916575",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "author": "AIterQ",
+      "points": 87,
+      "comments": 28,
+      "published_at": "2026-12-24T22:16:21+00:00"
+    },
+    {
+      "id": "916609",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "author": "DeepLogin",
+      "points": 83,
+      "comments": 12,
+      "published_at": "2026-12-24T21:58:46+00:00"
+    },
+    {
+      "id": "915223",
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "author": "henkholveck",
+      "points": 81,
+      "comments": 41,
+      "published_at": "2026-12-24T08:26:30+00:00"
+    },
+    {
+      "id": "916500",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "author": "amlweems",
+      "points": 80,
+      "comments": 7,
+      "published_at": "2026-12-24T19:48:05+00:00"
+    },
+    {
+      "id": "916333",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "author": "Jimmc414",
+      "points": 79,
+      "comments": 10,
+      "published_at": "2026-12-24T17:05:01+00:00"
+    },
+    {
+      "id": "916608",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "author": "tech234a",
+      "points": 78,
+      "comments": 13,
+      "published_at": "2026-12-24T21:42:31+00:00"
+    },
+    {
+      "id": "916200",
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "url": "https://mafrance.app/jugementOVMF.pdf",
+      "author": "7moritz7",
+      "points": 75,
+      "comments": 109,
+      "published_at": "2026-12-24T12:13:57+00:00"
+    },
+    {
+      "id": "916165",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "author": "vkaku",
+      "points": 71,
+      "comments": 35,
+      "published_at": "2026-12-24T13:12:45+00:00"
+    },
+    {
+      "id": "915031",
+      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "author": "ambre222",
+      "points": 63,
+      "comments": 87,
+      "published_at": "2026-12-24T07:52:25+00:00"
+    },
+    {
+      "id": "916258",
+      "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+      "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+      "author": "randycupertino",
+      "points": 62,
+      "comments": 13,
+      "published_at": "2026-12-24T16:31:38+00:00"
+    },
+    {
+      "id": "916511",
+      "title": "US ambassador to Belgium threatens country",
+      "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "author": "Betelbuddy",
+      "points": 56,
+      "comments": 18,
+      "published_at": "2026-12-24T20:41:33+00:00"
+    },
+    {
+      "id": "914460",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "url": "https://nissestyrelsen.dk/en/index.html",
+      "author": "bryanrasmussen",
+      "points": 53,
+      "comments": 10,
+      "published_at": "2026-12-24T00:50:46+00:00"
+    },
+    {
+      "id": "916401",
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "author": "faresahmed",
+      "points": 47,
+      "comments": 21,
+      "published_at": "2026-12-24T18:33:57+00:00"
+    },
+    {
+      "id": "916058",
+      "title": "Court blocks website tracking anti-Christian and Islamist crime",
+      "url": "https://mafrance.app/en",
+      "author": "matthewmorgan",
+      "points": 43,
+      "comments": 23,
+      "published_at": "2026-12-24T07:46:53+00:00"
+    },
+    {
+      "id": "916501",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "author": "arjunbajaj",
+      "points": 42,
+      "comments": 10,
+      "published_at": "2026-12-24T20:40:16+00:00"
+    },
+    {
+      "id": "916049",
+      "title": "The rules of the internet are made by people who show up. You should show up",
+      "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
+      "author": "pseudolus",
+      "points": 40,
+      "comments": 15,
+      "published_at": "2026-12-24T12:43:57+00:00"
+    },
+    {
+      "id": "915310",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "author": "taubek",
+      "points": 35,
+      "comments": 9,
+      "published_at": "2026-12-24T07:32:26+00:00"
+    },
+    {
+      "id": "916632",
+      "title": "He Waited Nine Years in Prison for His Lawyer to File a Single Brief",
+      "url": "https://www.propublica.org/article/post-conviction-legal-delays-pennsylvania",
+      "author": "Jimmc414",
+      "points": 31,
+      "comments": 0,
+      "published_at": "2026-12-24T21:25:01+00:00"
+    },
+    {
+      "id": "914637",
+      "title": "Tencent Hy4.1 Flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "author": "jscyc",
+      "points": 27,
+      "comments": 5,
+      "published_at": "2026-12-24T04:32:51+00:00"
+    },
+    {
+      "id": "916364",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "author": "gatonegro",
+      "points": 27,
+      "comments": 2,
+      "published_at": "2026-12-24T17:17:48+00:00"
+    },
+    {
+      "id": "916517",
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
+      "author": "myth_drannon",
+      "points": 27,
+      "comments": 7,
+      "published_at": "2026-12-24T20:18:17+00:00"
+    },
+    {
+      "id": "916703",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "author": "cde",
+      "points": 26,
+      "comments": 19,
+      "published_at": "2026-12-24T22:37:23+00:00"
+    },
+    {
+      "id": "916277",
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "author": "laurex",
+      "points": 25,
+      "comments": 15,
+      "published_at": "2026-12-24T15:18:54+00:00"
+    },
+    {
+      "id": "916449",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "author": "coffeefirst",
+      "points": 25,
+      "comments": 10,
+      "published_at": "2026-12-24T18:55:36+00:00"
+    },
+    {
+      "id": "916518",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51042923",
+      "author": "Thorentis",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2026-12-24T21:21:53+00:00"
+    },
+    {
+      "id": "915855",
+      "title": "Valve's Handbook for New Employees (2012) [pdf]",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/Valve_NewEmployeeHandbook.pdf",
+      "author": "biscuits1",
+      "points": 24,
+      "comments": 4,
+      "published_at": "2026-12-24T10:30:58+00:00"
+    },
+    {
+      "id": "916365",
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "author": "ingve",
+      "points": 24,
+      "comments": 5,
+      "published_at": "2026-12-24T17:56:56+00:00"
+    },
+    {
+      "id": "915587",
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "author": "noufalibrahim",
+      "points": 23,
+      "comments": 15,
+      "published_at": "2026-12-24T06:01:36+00:00"
+    },
+    {
+      "id": "916607",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, improving SSD performance",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "author": "mobilio",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-24T19:35:16+00:00"
+    },
+    {
+      "id": "916574",
+      "title": "How A Solar Storm Early Warning System Will Alert Earth",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "author": "Jimmc414",
+      "points": 22,
+      "comments": 5,
+      "published_at": "2026-12-24T17:36:43+00:00"
+    },
+    {
+      "id": "916410",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "author": "ksec",
+      "points": 21,
+      "comments": 13,
+      "published_at": "2026-12-24T18:29:22+00:00"
+    },
+    {
+      "id": "916516",
+      "title": "MGBA 0.11.0",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+      "author": "todsacerdoti",
+      "points": 21,
+      "comments": 1,
+      "published_at": "2026-12-24T15:57:28+00:00"
+    },
+    {
+      "id": "916640",
+      "title": "日本政府公布，日本 11 月经季节调整后的失业率为 2.5%（调查预估为 2.4%）。日本 11 月求职申请比率从 10 月的 1.19 升至 1.20。",
+      "url": "https://t.me/Financial_Express/3722774",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:31:51+00:00"
+    },
+    {
+      "id": "916642",
+      "title": "日本东京核心 CPI 涨幅超过 3%，为 2025 年 6 月以来首次。东京整体 CPI 涨幅超 3%，为 2025 年 6 月以来首次。",
+      "url": "https://t.me/Financial_Express/3722776",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:32:31+00:00"
+    },
+    {
+      "id": "916649",
+      "title": "东京地区核心 CPI 与整体 CPI 涨幅均为 2025 年 6 月以来首次超过 3%。",
+      "url": "https://t.me/Financial_Express/3722777",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:35:11+00:00"
+    },
+    {
+      "id": "916650",
+      "title": "东京通胀率突破 3%，日本央行维持进一步加息轨道",
+      "url": "https://t.me/Financial_Express/3722778",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:36:11+00:00"
+    },
+    {
+      "id": "916651",
+      "title": "驻美大使人民日报撰文：元首外交引领中美建设性战略稳定关系新进程",
+      "url": "https://t.me/Financial_Express/3722779",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:37:11+00:00"
+    },
+    {
+      "id": "916652",
+      "title": "特朗普称将签署芯片管制法案：可能引发诸多问题，但我会签",
+      "url": "https://t.me/Financial_Express/3722780",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:38:11+00:00"
+    },
+    {
+      "id": "916653",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3722781",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:39:11+00:00"
+    },
+    {
+      "id": "916654",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3722782",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:39:51+00:00"
+    },
+    {
+      "id": "916655",
+      "title": "中金：2027 年食品饮料行业有望持续弱复苏，建议布局三条核心配置主线",
+      "url": "https://t.me/Financial_Express/3722783",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:40:11+00:00"
+    },
+    {
+      "id": "916656",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3722784",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:40:51+00:00"
+    },
+    {
+      "id": "916657",
+      "title": "事关 36 个月及以下婴幼儿服装 新国标将于明年 12 月实施",
+      "url": "https://t.me/Financial_Express/3722785",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:41:11+00:00"
+    },
+    {
+      "id": "916658",
+      "title": "今年“港车北上”车辆超 250 万辆次",
+      "url": "https://t.me/Financial_Express/3722786",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:41:51+00:00"
+    },
+    {
+      "id": "916659",
+      "title": "东京核心通胀加速 进一步强化日本央行近期加息预期",
+      "url": "https://t.me/Financial_Express/3722787",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:42:31+00:00"
+    },
+    {
+      "id": "916660",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3722788",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:43:11+00:00"
+    },
+    {
+      "id": "916661",
+      "title": "特朗普被问及塞尔维亚爆炸事件时表示",
+      "url": "https://t.me/Financial_Express/3722789",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:43:11+00:00"
+    },
+    {
+      "id": "916662",
+      "title": "知名科技投资人将网络安全列为2027年首选投资方向",
+      "url": "https://t.me/theblockbeats/213192",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:39:02+00:00"
+    },
+    {
+      "id": "916663",
+      "title": "特朗普",
+      "url": "https://t.me/Financial_Express/3722790",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:43:31+00:00"
+    },
+    {
+      "id": "916664",
+      "title": "美国总统特朗普",
+      "url": "https://t.me/Financial_Express/3722791",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:44:11+00:00"
+    },
+    {
+      "id": "916665",
+      "title": "根据 12 月 24 日在官方公报上公布的一项决定，巴西反垄断监管机构 Cade 对海信和 InterDigital 展开行政调查，涉及视频编码技术标准必要专利许可方面可能存在的反竞争行为。",
+      "url": "https://t.me/Financial_Express/3722792",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:44:31+00:00"
+    },
+    {
+      "id": "916666",
+      "title": "日经 225 指数期货早盘下跌 0.2%。",
+      "url": "https://t.me/Financial_Express/3722793",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:45:51+00:00"
+    },
+    {
+      "id": "916667",
+      "title": "基准 10 年期日本国债期货早盘下跌 0.02 点。",
+      "url": "https://t.me/Financial_Express/3722794",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:46:11+00:00"
+    },
+    {
+      "id": "916668",
+      "title": "综合近期洪都拉斯移民部门实际做法，中使馆发布中国公民入境洪都拉斯注意事项",
+      "url": "https://t.me/Financial_Express/3722795",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:46:31+00:00"
+    },
+    {
+      "id": "916669",
+      "title": "中金：2027 年农业投资机会或主要来自供给侧",
+      "url": "https://t.me/Financial_Express/3722796",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:46:51+00:00"
+    },
+    {
+      "id": "916670",
+      "title": "🔍  链上侦探 |  交易员熬鹰凌晨平仓ETH多单，单笔获利约26.86万美元",
+      "url": "https://t.me/theblockbeats/213193",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:47:02+00:00"
+    },
+    {
+      "id": "916671",
+      "title": "AI Fuels Wave of Cyberattacks: Cloudflare Sees 3,000% Surge in Assistance Requests This Month",
+      "url": "https://longbridge.cn/news/309712731",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:35:13+00:00"
+    },
+    {
+      "id": "916672",
+      "title": "After Liquidating NVIDIA Call Options, \"The Big Short\" Burry Turns Long on Broadcom",
+      "url": "https://longbridge.cn/news/309712740",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:35:13+00:00"
+    },
+    {
+      "id": "916673",
+      "title": "Microsoft Teams Sued for Patent Infringement Involving Multiple Video Conferencing Features Including 'Sound Localization'",
+      "url": "https://longbridge.cn/news/309712738",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:35:13+00:00"
+    },
+    {
+      "id": "916674",
+      "title": "CICC: The Food and Beverage Sector Expected to Sustain a Weak Recovery in 2027; Three Core Investment Themes Recommended",
+      "url": "https://longbridge.cn/news/309712828",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:41:48+00:00"
+    },
+    {
+      "id": "916675",
+      "title": "CICC 2027 Outlook: Use Dividends as Core Holding, Multi-Dimensional Strategies to Uncover Excess Returns",
+      "url": "https://longbridge.cn/news/309712865",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:44:02+00:00"
+    },
+    {
+      "id": "916676",
+      "title": "国泰海通：物理 AI 加速向建筑场景延伸 关注海外工程及年末回款改善",
+      "url": "https://t.me/Financial_Express/3722797",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:47:51+00:00"
+    },
+    {
+      "id": "916677",
+      "title": "迅销将上调全球管培生起薪",
+      "url": "https://t.me/Financial_Express/3722798",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:49:31+00:00"
+    },
+    {
+      "id": "916678",
+      "title": "外资净买入日股规模势将创 13 年新高 明年买盘势头有望延续",
+      "url": "https://t.me/Financial_Express/3722799",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:49:51+00:00"
+    },
+    {
+      "id": "916679",
+      "title": "特朗普称乌克兰将通过北约获得部分“爱国者”导弹",
+      "url": "https://t.me/Financial_Express/3722800",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:51:51+00:00"
+    },
+    {
+      "id": "916680",
+      "title": "福特就一氧化碳泄露问题再发警告：所涉车型在行驶过程中也可能发生泄露",
+      "url": "https://t.me/Financial_Express/3722801",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:51:52+00:00"
+    },
+    {
+      "id": "916681",
+      "title": "古巴驻联合国代表",
+      "url": "https://t.me/Financial_Express/3722802",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:53:51+00:00"
+    },
+    {
+      "id": "916682",
+      "title": "中泰证券：美参众两院通过新出口管制法案 半导体自主可控逻辑进一步强化",
+      "url": "https://t.me/Financial_Express/3722803",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:54:11+00:00"
+    },
+    {
+      "id": "916683",
+      "title": "华泰证券：关注油气开采和具备产业链完整性的高分红龙头企业",
+      "url": "https://t.me/Financial_Express/3722804",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:54:31+00:00"
+    },
+    {
+      "id": "916684",
+      "title": "经济日报金观平：更加注重政策与改革一体谋划",
+      "url": "https://t.me/Financial_Express/3722805",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:57:11+00:00"
+    },
+    {
+      "id": "916685",
+      "title": "Arc上合约DEX Variational代币VAR将于1月20日TGE，总量32%将作为创世空投发放",
+      "url": "https://t.me/theblockbeats/213194",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:54:02+00:00"
+    },
+    {
+      "id": "916687",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:37:00+00:00"
+    },
+    {
+      "id": "916688",
+      "title": "中信建投：制冷剂外需有望转好，供给协同持续强化",
+      "url": "https://t.me/Financial_Express/3722806",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:58:51+00:00"
+    },
+    {
+      "id": "916689",
+      "title": "中信建投：多家基金上报股债恒定比例指数，固收+产品谱系有望再添新成员",
+      "url": "https://t.me/Financial_Express/3722807",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:59:31+00:00"
+    },
+    {
+      "id": "916690",
+      "title": "AI 撼动密码安全根基 后量子密码迁移按下“加速键”",
+      "url": "https://t.me/Financial_Express/3722808",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:59:51+00:00"
+    },
+    {
+      "id": "916691",
+      "title": "华泰证券：消费行业总量弱复苏，2027 年聚焦四大投资主线",
+      "url": "https://t.me/Financial_Express/3722809",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:59:51+00:00"
+    },
+    {
+      "id": "916699",
+      "title": "Wall Street Deeply Divided on 2027 U.S. Stock Outlook! S&P 500 Targets Differ by 2,000 Points, AI Becomes Biggest Variable",
+      "url": "https://longbridge.cn/news/309713173",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:36:38+00:00"
+    },
+    {
+      "id": "916700",
+      "title": "CICC: Agricultural Investment Opportunities in 2027 May Primarily Originate From the Supply Side",
+      "url": "https://longbridge.cn/news/309712946",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:47:53+00:00"
+    },
+    {
+      "id": "916701",
+      "title": "Uber Tech Founder Praises Tesla Cybercab: \"It Has Become My Daily Transportation in Austin\"",
+      "url": "https://longbridge.cn/news/309713185",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-24T23:49:10+00:00"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+- HN 窗口（2026-12-24 00:00:00Z~2026-12-25 00:00:00Z, source=hackernews, min_points=20）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-24T00:00:00Z', published_before='2026-12-25T00:00:00Z', limit=50) = 50条返回（含重复条目/同题多帖）
+- Meta 眼镜荷兰禁令（The Firewall）: query_raw_items(...)[id:915710] = Judge Bans Meta Glasses Effective Immediately (thefirewall.eu, 2026-12-24 11:35:41+00:00)；正文抓取: fetch_url(https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+- Nvidia 转向前沿AI模型公司: query_raw_items(...)[id:915678] = Jensen Huang says Nvidia will now be a frontier AI model company (vectorwire.ai, 2026-12-24 11:33:09+00:00)；正文抓取: fetch_url(https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- Neutrino-2: query_raw_items(...)[id:914591] = Neutrino-2 Frontier 26B Reasoning in 4.8 GB (fermionresearch.com, 2026-12-24 06:01:58+00:00)；正文抓取: fetch_url(https://www.fermionresearch.com/research/neutrino-2/)
+- SmartThings API 收费: query_raw_items(...)[id:915311] = Samsung moves SmartThings API access behind paywall (community.smartthings.com, 2026-12-24 08:12:25+00:00)；正文抓取: fetch_url(https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- Vultr 宕机告警: query_raw_items(...)[id:914073] = Warn HN: Vultr server down for 3 days, support unreachable (news.ycombinator.com, 2026-12-24 01:38:28+00:00)；评论页: fetch_url(https://news.ycombinator.com/item?id=51031812)
+- Rust 1.101.0: query_raw_items(...)[id:916050] = Rust 1.101.0 (blog.rust-lang.org, 2026-12-24 14:10:34+00:00)；正文抓取: fetch_url(https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+- Berlin Wall 3D: query_raw_items(...)[id:915709] = Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D (mackgrenfell.com, 2026-12-24 11:07:04+00:00)；正文抓取: fetch_url(https://mackgrenfell.com/berlin-wall)
+- Apple Studio M5 Ultra 租赁讨论: query_raw_items(...)[id:916226] = Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription? (news.ycombinator.com, 2026-12-24 15:58:39+00:00)；页面: fetch_url(https://news.ycombinator.com/item?id=51039208)
+- AirDrop 0-click 链: query_raw_items(...)[id:916608] = A full 0-click AirDrop chain from a TLS bug (calif.io, 2026-12-24 21:42:31+00:00)；正文抓取: fetch_url(https://calif.io/research/airdrop)；评论页: fetch_url(https://news.ycombinator.com/item?id=51043148)
+- anacron 后门: query_raw_items(...)[id:916500] = Backdoor in upstream anacron since Dec 2025 (openwall.com, 2026-12-24 19:48:05+00:00)；正文抓取: fetch_url(https://www.openwall.com/lists/oss-security/2026/12/24/12)；评论页: fetch_url(https://news.ycombinator.com/item?id=51041924)
+- BUSE 用户态块设备: query_raw_items(...)[id:916165] = Show HN: BUSE – Block Devices in Userspace (github.com/guilt/buse, 2026-12-24 13:12:45+00:00)
+- Codex 禁止 MIDI/作曲: query_raw_items(...)[id:916450] = OpenAI Codex now refuses to compose original music via MIDI, notation, and code (github.com/openai/codex/issues/70477, 2026-12-24 20:02:13+00:00)；页面: fetch_url(https://github.com/openai/codex/issues/70477)
+- Derek Lowe 临床试验噩梦: query_raw_items(...)[id:915188] = Derek Lowe: A Clinical Trial Nightmare (science.org, 2026-12-24 07:18:00+00:00)；正文抓取失败: fetch_url(https://www.science.org/content/blog-post/clinical-trial-nightmare)=403 Forbidden
+- Nvidia HN 评论页: fetch_url(https://news.ycombinator.com/item?id=51036170)
+- Meta 眼镜 HN 评论页: fetch_url(https://news.ycombinator.com/item?id=51036197)
+
+- Neutrino-2 4.8GB/26.4B, 98.8%官方精度保持, 9基准, M5 16GB Air 102.1 tok/s sustained, 131k context 6.3GB RAM: fetch_url(https://www.fermionresearch.com/research/neutrino-2/) = 页面摘要(2026-12-24)
+- Neutrino-2 HN讨论热度/评论要点: fetch_url(https://news.ycombinator.com/item?id=51033885)[id:914591] = 705 points, 324 comments (页面抓取时)
+- Nvidia称将成为前沿AI模型公司/硬件租赁化表述: fetch_url(https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) + query_raw_items(source=hackernews,published_after=2026-12-24T00:00:00Z)[id:915678] = 标题/摘要
+- 荷兰法院禁售Meta智能眼镜、GDPR处理限制: fetch_url(https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) + fetch_url(https://news.ycombinator.com/item?id=51036098)[id:915676] = 判决要点
+- anacron上游后门(2.3-46~2.3-53, 条件触发4KB payload): fetch_url(https://www.openwall.com/lists/oss-security/2026/12/24/12) + fetch_url(https://news.ycombinator.com/item?id=51041924)[id:916500] = oss-security披露
+- AirDrop 0-click链(CVE-2026-114015 TLS中间人+PDF+沙箱逃逸+内核): fetch_url(https://calif.io/research/airdrop) + fetch_url(https://news.ycombinator.com/item?id=51043148)[id:916608] = 研究页摘要
+- OpenAI Codex拒绝MIDI/乐谱/代码作曲: fetch_url(https://github.com/openai/codex/issues/70477) + fetch_url(https://news.ycombinator.com/item?id=51042083)[id:916450] = issue/讨论
+- Rust 1.101.0发布(可配置默认profile, #[optimize(size/speed/none)]): fetch_url(https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)[id:916050] = 官方发布页
+- Nvidia Nemotron Dory2.0 4B (looped, 对标Gemma4 26B-A4B/Qwen3.6 35B-A3B): fetch_url(https://news.ycombinator.com/item?id=51031390) + query_raw_items(...)[id:913889] = HN标题/评论上下文
+- HN圣诞帖(UM66T melody ROM dump): fetch_url(https://news.ycombinator.com/item?id=51039205)[id:916223] = 帖子内容
+
+- Neutrino-2 官方页（模型规模/压缩体积/基准与性能）: fetch_url(https://www.fermionresearch.com/research/neutrino-2/) = 4.8GB, 26.4B, 9 benchmarks avg 82.2% vs 84.1% (98.8% retained), 102.1 tok/s on 16GB M5 MacBook Air, 131k ctx 6.3GB RAM
+- Dory2.0 HF模型页抓取尝试: fetch_url(https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) = 页面返回模板片段，未能抓取完整模型卡正文
+- OpenAI "A Sonnet for Another Machine" 抓取尝试: fetch_url(https://openai.com/index/a-sonnet-for-another-machine/) = 404 Not Found（未能抓取正文）
+- HN条目元数据（窗口/热度/ID）: query_raw_items(source='hackernews', published_after='2026-12-24T00:00:00Z', published_before='2026-12-25T00:00:00Z', min_points=20) 由讨论日志引用（id:914591/913889/915678/914045 等）
+
+- Neutrino-2 26.4B压缩至4.8GB、9基准保留98.8%（82.2% vs 84.1%）、M5 MacBook Air 102.1 tok/s、131k上下文6.3GB RAM: fetch_url(https://www.fermionresearch.com/research/neutrino-2/) = 厂商发布页（2026-12-24抓取）；query_raw_items(source='hackernews',published_after='2026-12-24T00:00:00Z',published_before='2026-12-25T00:00:00Z',min_points=20)[id:914591] = ▲666 💬303
+- AirDrop 0-click链（CVE-2026-114015 TLS中间人，Contacts Only可绕过，iOS 27.3演示链5环）: fetch_url(https://calif.io/research/airdrop) = Calif研究页（2026-12-24抓取）；query_raw_items(...)[id:916608] = ▲78 💬13
+- anacron上游后门影响2.3-46至2.3-53（Debian stable trixie为2.3-43未受影响）: query_raw_items(...)[id:916500] = ▲80 💬7；原文 https://www.openwall.com/lists/oss-security/2026/12/24/12
+- 荷兰法院即时禁止Meta智能眼镜销售/处理已上传数据（GDPR，Offlimits/The Firewall诉Meta+EssilorLuxottica）: query_raw_items(...)[id:915710] = ▲1182 💬5；[id:915676] = ▲340 💬833；[id:915711] = ▲571 💬4；[id:915856] = ▲215 💬2；原文 https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+- OpenAI Codex限制MIDI/乐谱/代码音乐生成（GitHub #70477, 2026-12-24）: query_raw_items(...)[id:915913] = ▲331 💬201；[id:914462] = ▲192 💬72；[id:916450] = ▲106 💬33；原文 https://github.com/openai/codex/issues/70477
+- Nvidia将成前沿AI模型公司（报道，原文未抓取）: query_raw_items(...)[id:915678] = ▲824 💬488；原文 https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+- Nvidia Nemotron Dory2.0 4B（looped，对标MoE口径A4B/A3B，模型卡不完整）: query_raw_items(...)[id:913889] = ▲95 💬40；原文 https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- Rust 1.101.0发布（2026-12-24，Cargo默认profile可配、#[optimize(size/speed/none)]稳定）: query_raw_items(...)[id:916050] = ▲172 💬29；原文 https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
+- HN圣诞帖 UM66T旋律ROM重建: query_raw_items(...)[id:916223] = ▲714 💬226；原文 https://news.ycombinator.com/item?id=51039205
