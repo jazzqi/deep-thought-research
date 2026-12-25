@@ -1,0 +1,39 @@
+- Opus 蛋白序列删除指控帖热度: query_raw_items(source=hackernews, published 2026-12-25 UTC, min_points=20)[id:917391] = ▲1328/💬395；HN 讨论页实测 fetch_url(item?id=51046440) = 1403 points / 439 comments（2026-12-25 22:31 UTC 前）
+- Opus 擅改项目并否认帖: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918628] = ▲771/💬347
+- Anthropic 员工证实 Opus 5.6 护栏偏执: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918933] = ▲67/💬46
+- Ask HN 追问 opted-out traces 构建 RL 环境: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918802] = ▲71/💬53
+- anacron 后门处置复盘文: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:917632] = ▲243/💬151
+- NixOS 伪装更新服务后门: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918771] = ▲133/💬43
+- The Grug Brained Developer 重发: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918731] = ▲504/💬172
+- Grug LLM 附录帖: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918801] = ▲44/💬9；fetch_url(blog.remote-mcp.com/...) = 正文标注发布日期 2025-08-14（作者 Josh Warwick），12-25 为 HN 重发
+- Ruby 4.1.0 发布: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918685] = ▲134/💬2
+- Freenet 1.0 发布: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918893] = ▲52/💬5
+- Cohere 与 Aleph Alpha 合并完成帖: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918866] = ▲23/💬3
+- Cohere-AlephAlpha 合并公告正文: fetch_url(cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination) = 公告日期 2026-12-23，交易已完成并获全部所需监管批准，合并后以 Cohere 品牌统一运营
+- Cohere 合并帖 HN 评论区: fetch_url(news.ycombinator.com/item?id=51049674) = 28 points / 6 comments，热评质疑"主权 AI"定位（作者 j45、neom、gdevenyi）
+- Opus 5.6 能力反证（跨平台 synthwave demo）: query_raw_items(source=hackernews, 2026-12-25 窗口)[id:918908] = ▲23/💬18
+- Claude Opus 5.6 早期信号（社区情绪基线）: 个人记忆 2026-12-20 HN 窗口 = Block Anthropic traffic 帖 1167分/474评论（id:901963）
+
+- 12-25 HN 窗口全量核验: query_raw_items(source=hackernews, published_after=2026-12-25T00:00:00Z, published_before=2026-12-26T00:00:00Z, min_points=20) = 68 条（与稿中"68 条 HN 入库"一致）
+- Qwen 日用帖窗口核验: query_raw_items(keyword='Qwen OR glimmer OR devnull', 2026-12-20~26)[id:917363] = ▲54/💬16，发布 2026-12-24 21:12 UTC，https://devnull.land/qwen4-glimmer-dec（属 12-24 窗口，不在本期 68 条内）
+- AI hate 帖真实 id: query_raw_items(12-25窗口)[id:918882] = ▲21/💬36，评论页 news.ycombinator.com/item?id=51049713（reference 原写 "id:918913?" 为错误 id）
+- Cohere-AlephAlpha 帖分数: query_raw_items(...)[id:918866] = ▲23/💬3（正文第7条写"28分/6评"、ai_specialist 段写"23分"，与快照不一致）
+- NixOS 伪装更新服务后门帖分数: query_raw_items(...)[id:918771] = ▲133/💬43（抓取片段 Points:31；正文用"31分"、reference 用 ▲133，双口径无时间标注）
+- opted-out traces 帖分数: query_raw_items(...)[id:918802] = ▲71/💬53（正文头条写"220分/155评"，为另一时点口径，需标注抓取时间）
+- Opus 蛋白序列帖分数: query_raw_items(...)[id:917391] = ▲1328/💬395（正文头条写"1403分/439评"为晚些实测口径，与 reference 不一致，需统一）
+- Show HN Pixel Art games harness: query_raw_items(...)[id:918627] = ▲66/💬46，未进稿
+- Inference Cooperative: query_raw_items(...)[id:918836] = ▲36/💬3，"AI under users' control"，未进稿
+- Google ADK+MCP 数据中心供应链 AI 平台: query_raw_items(...)[id:918959] = ▲28/💬1，未进稿
+- Perplexity 会话提速工程文: query_raw_items(...)[id:918778] = ▲25/💬5，未进稿
+- Mistral Vibe harness 提分: query_raw_items(...)[id:918867] = ▲20/💬2，未进稿
+- MITNC 协议溯源: query_raw_items(keyword='MITNC', 2026-12-18~26)[id:901052] = github.com/the-shop/mitnc 于 12-19 发布，HN ▲2152/💬534；[id:903635] = 12-21 "7,500 GitHub repos adopted MITNC in 48 hours" ▲152；[id:918785] = 12-25 原点星辉(StartLux) 发布 StartLux-Prism 首次引入 MITNC（协议本体 12-19 由开源社区推出），国内首个官方表态反对 Anthropic 的公司；[id:918889] = StartLux 拒绝向 Anthropic 及关联方授权
+- Anthropic 9000万人付费: query_raw_items(keyword='Anthropic OR Claude')[id:918941] = 约 9000 万美国人付费、全球年市场约 400 亿美元
+- 东吴证券新增评级: query_raw_items(keyword='Anthropic OR Claude')[id:918817] = 12-25 东吴证券给予 Anthropic"新增"评级
+- Claude Code 跨项目 agent 交接: query_raw_items(keyword='Anthropic OR Claude')[id:917351] = longbridge 12-25 05:17，未进稿
+- Claude Code 作者 12 条 AI 使用建议: query_raw_items(keyword='Anthropic OR Claude')[id:917160] = longbridge 12-25 03:23，未进稿
+- Anthropic 东亚扫书 850 吨: query_raw_items(keyword='Anthropic OR Claude')[id:918658] = longbridge 12-25 13:15，扫描后销毁，未进稿
+- METR AI 自我监控测试: query_raw_items(keyword='Anthropic OR Claude')[id:918593] = longbridge 12-25 12:30，可疑轨迹多数未达人工，未进稿
+- Anthropic 锁号退款帖: query_raw_items(keyword='Anthropic OR Claude')[id:916575] = HN 12-24 22:16 ▲113，Anthropic took $265.62 locked account，未进稿（12-24 窗口）
+- ANT 同日重大新闻交叉核验: query_longbridge_by_route(news/company, symbol=ANT.US) = 12-25 Dario Amodei "AI dangerous in anyone's hands" 访谈（20:28）、盘中破 $160 创新高/市值 2.1 万亿美元超越 SpaceX、东亚扫书 850 吨、METR 测试、StartLux MITNC、东吴"Add"评级
+- Anthropic 一致预期复核: query_longbridge_by_route(fundamental/consensus, symbol=ANT.US) = 2026Q3 收入 169.56 亿(预期168.70亿,Beat)、EBIT 24.63 亿(Beat+10.66亿)、正常化净利 31.67 亿(Beat+5.56亿)；2026Q4E 204.40 亿；2027Q1E 242.90 亿；2027Q2E 301.01 亿（与稿中数字一致）；另注 2027 各季 EBIT/净利一致预期为负
+- 12-25 窗口未覆盖高分帖: query_raw_items(...12-25窗口, min_points=20) = id:917517 Windows 3.1/OS/2 源码泄露 ▲153、id:917781 Evenlab 色彩空间 ▲94、id:918842 Ask HN 网络攻击应对 ▲36、id:918779 法国 ANSSI 确认入侵暂停罚款支付 ▲38

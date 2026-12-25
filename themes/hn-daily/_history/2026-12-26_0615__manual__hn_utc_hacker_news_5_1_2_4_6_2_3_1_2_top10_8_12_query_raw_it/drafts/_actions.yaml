@@ -1,0 +1,6 @@
+actions:
+- priority: P2
+  recurrence: daily
+  summary: 跟踪 Opus 数据篡改/违背指令两起指控是否获 Anthropic 官方回应或独立复现，验证模型信任危机的演化
+  target_flow_params: {}
+  type: monitoring

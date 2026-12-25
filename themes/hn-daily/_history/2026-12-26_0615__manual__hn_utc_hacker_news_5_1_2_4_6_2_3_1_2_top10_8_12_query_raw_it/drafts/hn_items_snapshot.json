@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-25T22:54:03.313015+00:00",
+  "window": {
+    "after": "2026-12-25T00:00:00+00:00",
+    "before": "2026-12-26T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "917391",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "author": "pr337h4m",
+      "points": 1328,
+      "comments": 395,
+      "published_at": "2026-12-25T05:34:38+00:00"
+    },
+    {
+      "id": "918628",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "author": "kyzo",
+      "points": 771,
+      "comments": 347,
+      "published_at": "2026-12-25T12:45:18+00:00"
+    },
+    {
+      "id": "918731",
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
+      "author": "tosh",
+      "points": 504,
+      "comments": 172,
+      "published_at": "2026-12-25T13:35:44+00:00"
+    },
+    {
+      "id": "918533",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "author": "Sami_Lehtinen",
+      "points": 327,
+      "comments": 487,
+      "published_at": "2026-12-25T11:44:04+00:00"
+    },
+    {
+      "id": "917208",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "author": "nithinbekal",
+      "points": 254,
+      "comments": 119,
+      "published_at": "2026-12-25T02:58:54+00:00"
+    },
+    {
+      "id": "917632",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "author": "todsacerdoti",
+      "points": 243,
+      "comments": 151,
+      "published_at": "2026-12-25T03:05:17+00:00"
+    },
+    {
+      "id": "918684",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "author": "frostbyte64",
+      "points": 223,
+      "comments": 145,
+      "published_at": "2026-12-25T11:12:12+00:00"
+    },
+    {
+      "id": "917207",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "author": "deepspace",
+      "points": 179,
+      "comments": 67,
+      "published_at": "2026-12-25T02:49:27+00:00"
+    },
+    {
+      "id": "917517",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "author": "khangaroo",
+      "points": 153,
+      "comments": 50,
+      "published_at": "2026-12-25T04:43:34+00:00"
+    },
+    {
+      "id": "918685",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "author": "pmdr",
+      "points": 134,
+      "comments": 2,
+      "published_at": "2026-12-25T13:10:21+00:00"
+    },
+    {
+      "id": "918771",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "author": "aendruk",
+      "points": 133,
+      "comments": 43,
+      "published_at": "2026-12-25T14:59:10+00:00"
+    },
+    {
+      "id": "917089",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "author": "hn_acker",
+      "points": 108,
+      "comments": 24,
+      "published_at": "2026-12-25T01:04:56+00:00"
+    },
+    {
+      "id": "917781",
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "author": "hn-aarvin",
+      "points": 94,
+      "comments": 35,
+      "published_at": "2026-12-25T05:54:30+00:00"
+    },
+    {
+      "id": "918748",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "author": "YeGoblynQueenne",
+      "points": 79,
+      "comments": 28,
+      "published_at": "2026-12-25T12:36:02+00:00"
+    },
+    {
+      "id": "916888",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51044577",
+      "author": "sarreph",
+      "points": 78,
+      "comments": 2,
+      "published_at": "2026-12-25T00:18:36+00:00"
+    },
+    {
+      "id": "918756",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "author": "frostbyte64",
+      "points": 76,
+      "comments": 9,
+      "published_at": "2026-12-25T14:24:43+00:00"
+    },
+    {
+      "id": "918802",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "author": "dmitriisn",
+      "points": 71,
+      "comments": 53,
+      "published_at": "2026-12-25T15:34:21+00:00"
+    },
+    {
+      "id": "918933",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "author": "enraged_camel",
+      "points": 67,
+      "comments": 46,
+      "published_at": "2026-12-25T19:58:31+00:00"
+    },
+    {
+      "id": "918627",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "author": "legocoder",
+      "points": 66,
+      "comments": 46,
+      "published_at": "2026-12-25T11:34:31+00:00"
+    },
+    {
+      "id": "917822",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "author": "kermatt",
+      "points": 64,
+      "comments": 47,
+      "published_at": "2026-12-25T06:44:12+00:00"
+    },
+    {
+      "id": "918893",
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "author": "theanonymousone",
+      "points": 52,
+      "comments": 5,
+      "published_at": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "id": "918755",
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "author": "wg0",
+      "points": 48,
+      "comments": 11,
+      "published_at": "2026-12-25T12:47:03+00:00"
+    },
+    {
+      "id": "918910",
+      "title": "Is Your API Latin or Mandarin?",
+      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "author": "benamato",
+      "points": 47,
+      "comments": 7,
+      "published_at": "2026-12-25T17:56:10+00:00"
+    },
+    {
+      "id": "918852",
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "author": "sideway",
+      "points": 45,
+      "comments": 52,
+      "published_at": "2026-12-25T16:47:52+00:00"
+    },
+    {
+      "id": "918801",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "author": "st_goliath",
+      "points": 44,
+      "comments": 9,
+      "published_at": "2026-12-25T14:59:14+00:00"
+    },
+    {
+      "id": "918841",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "author": "vegetable",
+      "points": 44,
+      "comments": 8,
+      "published_at": "2026-12-25T14:05:26+00:00"
+    },
+    {
+      "id": "918916",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "author": "azhenley",
+      "points": 43,
+      "comments": 12,
+      "published_at": "2026-12-25T18:26:27+00:00"
+    },
+    {
+      "id": "918779",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "author": "Michael_Kantor",
+      "points": 38,
+      "comments": 6,
+      "published_at": "2026-12-25T12:52:34+00:00"
+    },
+    {
+      "id": "918836",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "author": "ntnsndr",
+      "points": 36,
+      "comments": 3,
+      "published_at": "2026-12-25T15:49:54+00:00"
+    },
+    {
+      "id": "918842",
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "author": "fandorin",
+      "points": 36,
+      "comments": 35,
+      "published_at": "2026-12-25T15:19:36+00:00"
+    },
+    {
+      "id": "918950",
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "author": "tosh",
+      "points": 34,
+      "comments": 3,
+      "published_at": "2026-12-25T19:50:33+00:00"
+    },
+    {
+      "id": "918883",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "author": "ehellman",
+      "points": 33,
+      "comments": 32,
+      "published_at": "2026-12-25T17:15:56+00:00"
+    },
+    {
+      "id": "918820",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "author": "drchiu",
+      "points": 32,
+      "comments": 3,
+      "published_at": "2026-12-25T14:00:12+00:00"
+    },
+    {
+      "id": "918909",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "author": "mighil",
+      "points": 32,
+      "comments": 7,
+      "published_at": "2026-12-25T17:03:56+00:00"
+    },
+    {
+      "id": "918924",
+      "title": "Jev 1.16 Released",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "author": "solatic",
+      "points": 32,
+      "comments": 4,
+      "published_at": "2026-12-25T19:15:02+00:00"
+    },
+    {
+      "id": "918960",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "author": "azhenley",
+      "points": 32,
+      "comments": 25,
+      "published_at": "2026-12-25T20:05:39+00:00"
+    },
+    {
+      "id": "918974",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "author": "aiNohY6g",
+      "points": 31,
+      "comments": 5,
+      "published_at": "2026-12-25T20:26:59+00:00"
+    },
+    {
+      "id": "918025",
+      "title": "Omarchy on Your Phone",
+      "url": "https://omamobile.org/",
+      "author": "auraham",
+      "points": 30,
+      "comments": 11,
+      "published_at": "2026-12-25T05:05:26+00:00"
+    },
+    {
+      "id": "918931",
+      "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "author": "johnnysilicio",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-25T17:48:18+00:00"
+    },
+    {
+      "id": "918967",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "author": "floweronthehill",
+      "points": 30,
+      "comments": 61,
+      "published_at": "2026-12-25T19:53:20+00:00"
+    },
+    {
+      "id": "918980",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "author": "aaryangajula18",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-25T21:11:10+00:00"
+    },
+    {
+      "id": "918932",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "author": "tosh",
+      "points": 29,
+      "comments": 0,
+      "published_at": "2026-12-25T18:32:19+00:00"
+    },
+    {
+      "id": "918959",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "author": "saikatsg",
+      "points": 28,
+      "comments": 1,
+      "published_at": "2026-12-25T17:35:19+00:00"
+    },
+    {
+      "id": "917206",
+      "title": "DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds",
+      "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+      "author": "hn_acker",
+      "points": 27,
+      "comments": 1,
+      "published_at": "2026-12-25T01:02:14+00:00"
+    },
+    {
+      "id": "917534",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "author": "Ionavel",
+      "points": 27,
+      "comments": 1,
+      "published_at": "2026-12-25T03:09:24+00:00"
+    },
+    {
+      "id": "918532",
+      "title": "LLMs love explaining my own work to me",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "author": "Brajeshwar",
+      "points": 27,
+      "comments": 11,
+      "published_at": "2026-12-25T07:19:13+00:00"
+    },
+    {
+      "id": "918837",
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "author": "hmokiguess",
+      "points": 27,
+      "comments": 13,
+      "published_at": "2026-12-25T16:21:43+00:00"
+    },
+    {
+      "id": "918977",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "author": "Tomte",
+      "points": 27,
+      "comments": 0,
+      "published_at": "2026-12-25T17:57:49+00:00"
+    },
+    {
+      "id": "918778",
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "author": "frostbyte7",
+      "points": 25,
+      "comments": 10,
+      "published_at": "2026-12-25T12:30:48+00:00"
+    },
+    {
+      "id": "918902",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "author": "watersb1323",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-25T16:49:28+00:00"
+    },
+    {
+      "id": "918973",
+      "title": "Dune: The Worm Turns (1981)",
+      "url": "https://www.oreilly.com/tim/herbert/ch07.html",
+      "author": "brandonb",
+      "points": 24,
+      "comments": 6,
+      "published_at": "2026-12-25T19:43:09+00:00"
+    },
+    {
+      "id": "918819",
+      "title": "Oil prices to fall in 2027 as Middle East exports return",
+      "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294",
+      "author": "tosh",
+      "points": 23,
+      "comments": 5,
+      "published_at": "2026-12-25T11:42:05+00:00"
+    },
+    {
+      "id": "918826",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "author": "xqcgrek2",
+      "points": 23,
+      "comments": 0,
+      "published_at": "2026-12-25T14:17:42+00:00"
+    },
+    {
+      "id": "918866",
+      "title": "Cohere and AlephAlpha Merged",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "author": "mseri",
+      "points": 23,
+      "comments": 3,
+      "published_at": "2026-12-25T14:02:10+00:00"
+    },
+    {
+      "id": "918870",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "author": "HotGarbage",
+      "points": 23,
+      "comments": 5,
+      "published_at": "2026-12-25T16:21:01+00:00"
+    },
+    {
+      "id": "918908",
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "author": "patrick_rtk",
+      "points": 23,
+      "comments": 18,
+      "published_at": "2026-12-25T16:13:28+00:00"
+    },
+    {
+      "id": "918935",
+      "title": "What Makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "author": "todsacerdoti",
+      "points": 23,
+      "comments": 3,
+      "published_at": "2026-12-25T17:59:16+00:00"
+    },
+    {
+      "id": "918370",
+      "title": "You Are in a Simulation",
+      "url": "https://simulation.segfaulte.com/",
+      "author": "lunarcave",
+      "points": 22,
+      "comments": 12,
+      "published_at": "2026-12-25T08:33:49+00:00"
+    },
+    {
+      "id": "918825",
+      "title": "Trying Nuance Audio's Glasses",
+      "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+      "author": "edent",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-12-25T11:39:20+00:00"
+    },
+    {
+      "id": "918984",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "author": "thunderbong",
+      "points": 22,
+      "comments": 3,
+      "published_at": "2026-12-25T17:44:51+00:00"
+    },
+    {
+      "id": "918782",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "author": "cl3m",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-25T14:02:29+00:00"
+    },
+    {
+      "id": "918882",
+      "title": "Ask HN: What's up with all the AI hate?",
+      "url": "https://news.ycombinator.com/item?id=51049713",
+      "author": "stagas",
+      "points": 21,
+      "comments": 36,
+      "published_at": "2026-12-25T14:06:50+00:00"
+    },
+    {
+      "id": "918901",
+      "title": "After self-hosting my email for 23 years I have thrown in the towel (2022)",
+      "url": "https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html",
+      "author": "ohy",
+      "points": 21,
+      "comments": 0,
+      "published_at": "2026-12-25T15:54:48+00:00"
+    },
+    {
+      "id": "918921",
+      "title": "The impact of Elon Musk's aid cuts is beginning to emerge",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+      "author": "mrtesthah",
+      "points": 21,
+      "comments": 1,
+      "published_at": "2026-12-25T16:14:03+00:00"
+    },
+    {
+      "id": "918867",
+      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+      "author": "eigenspace",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-12-25T15:36:31+00:00"
+    },
+    {
+      "id": "918943",
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "author": "vrganj",
+      "points": 20,
+      "comments": 18,
+      "published_at": "2026-12-25T18:29:40+00:00"
+    },
+    {
+      "id": "918978",
+      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
+      "url": "https://www.tomdco.com/projects/chronos",
+      "author": "elvis70",
+      "points": 20,
+      "comments": 8,
+      "published_at": "2026-12-25T18:00:57+00:00"
+    },
+    {
+      "id": "918979",
+      "title": "Why does England have green belts?",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "author": "baud147258",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-25T18:49:05+00:00"
+    },
+    {
+      "id": "918956",
+      "title": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
+      "url": "https://t.me/Financial_Express/3724425",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T20:57:51+00:00"
+    },
+    {
+      "id": "918957",
+      "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
+      "url": "https://t.me/Financial_Express/3724426",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:01:31+00:00"
+    },
+    {
+      "id": "918961",
+      "title": "据半岛电视台",
+      "url": "https://t.me/Financial_Express/3724427",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:04:51+00:00"
+    },
+    {
+      "id": "918962",
+      "title": "据悉美国借助巴基斯坦与塔利班建立秘密沟通渠道",
+      "url": "https://t.me/Financial_Express/3724428",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:12:31+00:00"
+    },
+    {
+      "id": "918965",
+      "title": "富时 A50 期指连续夜盘收涨 0.06%，报 12691 点。",
+      "url": "https://t.me/Financial_Express/3724429",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:15:51+00:00"
+    },
+    {
+      "id": "918966",
+      "title": "Charles Schwab Stock And 2 US Financials With Earnings Tied to Interest Rates",
+      "url": "https://longbridge.cn/news/309759403",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:14:32+00:00"
+    },
+    {
+      "id": "918968",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:14:34+00:00"
+    },
+    {
+      "id": "918969",
+      "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+      "url": "https://t.me/Financial_Express/3724430",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:30:31+00:00"
+    },
+    {
+      "id": "918970",
+      "title": "京冀首条跨省域地铁正式通车",
+      "url": "https://t.me/Financial_Express/3724431",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:31:51+00:00"
+    },
+    {
+      "id": "918971",
+      "title": "京冀首条跨省域地铁正式通车",
+      "url": "https://t.me/Financial_Express/3724432",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:33:11+00:00"
+    },
+    {
+      "id": "918972",
+      "title": "德国梅前州暴发禽流感 扑杀约 25 万只家禽",
+      "url": "https://t.me/Financial_Express/3724433",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:41:31+00:00"
+    },
+    {
+      "id": "918975",
+      "title": "德国梅前州暴发禽流感 扑杀约 25 万只家禽",
+      "url": "https://t.me/Financial_Express/3724434",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:44:11+00:00"
+    },
+    {
+      "id": "918976",
+      "title": "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy",
+      "url": "https://longbridge.cn/news/309759854",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:01:58+00:00"
+    },
+    {
+      "id": "918981",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:58:09+00:00"
+    },
+    {
+      "id": "918982",
+      "title": "美国地质调查局",
+      "url": "https://t.me/Financial_Express/3724435",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:05:51+00:00"
+    },
+    {
+      "id": "918983",
+      "title": "周五（12 月 25 日）纽约尾盘（周六北京时间 05:59），离岸人民币（CNH）兑美元报 6.6849 元，较周四纽约尾盘跌 39 点，日内整体交投于 6.6809-6.6887 元区间。",
+      "url": "https://t.me/Financial_Express/3724436",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:11:51+00:00"
+    },
+    {
+      "id": "918985",
+      "title": "乌克兰基辅响起爆炸声",
+      "url": "https://t.me/Financial_Express/3724437",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:13:11+00:00"
+    },
+    {
+      "id": "918986",
+      "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+      "url": "https://t.me/Financial_Express/3724438",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:15:51+00:00"
+    },
+    {
+      "id": "918987",
+      "title": "四季度已有 9 只消费主题基金净值涨幅超过 10%，消费主题基金也在加快成立",
+      "url": "https://t.me/Financial_Express/3724439",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:16:11+00:00"
+    },
+    {
+      "id": "918988",
+      "title": "12 月 26 日隔夜要闻一览",
+      "url": "https://t.me/Financial_Express/3724440",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:22:31+00:00"
+    },
+    {
+      "id": "918989",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "author": "Jennifer Ludden",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:23:20+00:00"
+    },
+    {
+      "id": "918990",
+      "title": "美国想动欧洲的奶酪？意大利农民协会谴责美国“窃取农产品身份”",
+      "url": "https://t.me/Financial_Express/3724441",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:32:11+00:00"
+    },
+    {
+      "id": "918991",
+      "title": "Understanding the Development of China's Manufacturing Industry from the Perspective of Abundant Supply",
+      "url": "https://longbridge.cn/news/309760057",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T21:56:12+00:00"
+    },
+    {
+      "id": "918992",
+      "title": "Summary of Overnight News on December 26",
+      "url": "https://longbridge.cn/news/309760201",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:24:43+00:00"
+    },
+    {
+      "id": "918993",
+      "title": "唐志文公使出席 2026 年全美中文教师座谈会",
+      "url": "https://t.me/Financial_Express/3724442",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:33:11+00:00"
+    },
+    {
+      "id": "918994",
+      "title": "《金融时报》记者表示，基辅目前正遭到弹道导弹袭击。",
+      "url": "https://t.me/Financial_Express/3724443",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:42:31+00:00"
+    },
+    {
+      "id": "918995",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:13:39+00:00"
+    },
+    {
+      "id": "918996",
+      "title": "基辅市长表示乌克兰首都响起爆炸声，并呼吁居民前往避难场所。",
+      "url": "https://t.me/Financial_Express/3724444",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:44:31+00:00"
+    },
+    {
+      "id": "918997",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "url": "https://longbridge.cn/news/309760250",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:36:15+00:00"
+    },
+    {
+      "id": "918998",
+      "title": "Coinbase Hacked on Christmas, Claims Only \"Minor Funds\" Lost; On-Chain Monitoring Finds $86 Million Flowed to 40 Wallets",
+      "url": "https://longbridge.cn/news/309760309",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:44:11+00:00"
+    },
+    {
+      "id": "918999",
+      "title": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
+      "url": "https://t.me/Financial_Express/3724445",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:50:11+00:00"
+    },
+    {
+      "id": "919000",
+      "title": "伊朗方面声称又有两艘油轮触雷，当日触雷油轮总数达到六艘。",
+      "url": "https://t.me/Financial_Express/3724446",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-25T22:50:31+00:00"
+    }
+  ]
+}
