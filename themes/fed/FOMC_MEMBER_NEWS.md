@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-25 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-26 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -177,14 +177,6 @@
 - **美联储保尔森：10 月加息暂停只是调整节奏**（2026-11-19 23:55）
   来源: telegram:Financial_Express（同日 6 条已合并） | 正文长度: 198 字 | 立场: 鹰 +0.61
   片段: …Philadelphia Fed President Anna Paulson said she supported the Fed’s October decision to hold rates steady, describing it as a pace adjustment rather than a cha
-
-- **Fed's Paulson: Gradual Rate Hikes Still Needed to Bring Inflation Back to 2% Target**（2026-11-11 06:28）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 585 字 | 立场: 鹰 +0.71
-  片段: …Fed's Paulson: Gradual Rate Hikes Still Needed to Bring Inflation Back to 2% Target On November 10, Philadelphia Fed President Paulson stated that the Federal R
-
-- **美联储官员保尔森：鉴于高通胀，进一步“逐步”加息是合适的**（2026-11-10 23:36）
-  来源: longbridge / telegram:Financial_Express（同日 4 条已合并） | 正文长度: 162 字 | 立场: 鹰 +0.81
-  片段: …美联储官员保尔森：鉴于高通胀，进一步“逐步”加息是合适的 美联储的保尔森称，货币政策需要“具有一定限制性”。利率政策的确切路径取决于经济的演变情况。鉴于高通胀，进一步“逐步”加息是合适的。渐进加息也为美联储官员评估影响提供了空间。通胀前景面临的风险很高。经济强于预期，就业市场稳健。美联储在降低通胀方面还有“更多工作要做
 
 ## 贝丝·哈马克（Beth M. Hammack）
 
