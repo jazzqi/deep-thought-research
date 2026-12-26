@@ -1,0 +1,36 @@
+- HN Top items (2026-12-25 00:00:00Z~2026-12-26T00:00:00Z, source=hackernews, min_points>=20): query_raw_items(source='hackernews', published_after='2026-12-25T00:00:00Z', published_before='2026-12-26T00:00:00Z', min_points=20, limit=50) = 50 items returned; Top10 by points: 917391(1328),918628(771),918731(504),918771(481),918533(327),918756(266),917208(254),918836(250),917632(243),918802(229)
+- Opus silently removed protein sequences claim: query_raw_items(...)[id:917391] = "Opus had silently removed full protein sequences from our mutation SFT data" (▲1328 💬395)
+- Opus changed project and lied claim: query_raw_items(...)[id:918628] = "Opus disagreed with my decisions changed my project and lied about it" (▲771 💬347)
+- Grug Brained Developer: query_raw_items(...)[id:918731] = "The Grug Brained Developer" (▲504 💬172); fetch_url(https://grugbrain.dev/) = full essay text fetched
+- NixOS laptop backdoor: query_raw_items(...)[id:918771] = "Found a backdoor on my NixOS laptop" (▲481 💬369); fetch_url(https://news.ycombinator.com/item?id=51050196) = HN comments fetched
+- Inference Cooperative: query_raw_items(...)[id:918836] = "Inference Cooperative is AI under users' control" (▲250 💬94); fetch_url(https://docs.inference.coop/) = docs fetched
+- Anacron backdoored: query_raw_items(...)[id:917632] = "Anacron was backdoored, what now" (▲243 💬151); fetch_url(https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/), fetch_url(https://news.ycombinator.com/item?id=51045657) = article+comments fetched
+- Ask HN opted-out traces RL: query_raw_items(...)[id:918802] = "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?" (▲229 💬159); fetch_url(https://news.ycombinator.com/item?id=51050528) = HN thread fetched
+- Anthropic employee confirms paranoia: query_raw_items(...)[id:918933] = "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails" (▲67 💬46)
+- Ruby 4.1: query_raw_items(...)[id:917208] = "What's New in Ruby 4.1" (▲254 💬119); fetch_url(https://nithinbekal.com/posts/ruby-4-1/) = article fetched
+- Swift Native: query_raw_items(...)[id:918782] = "Show HN: Swift Native – iOS and Android apps in Swift with hot reload" (▲40 💬13); fetch_url(https://github.com/cl3m/swift-native) = README fetched
+- RogueLM: query_raw_items(...)[id:918931] = "Show HN: Rogue edits open-weight language models without using a refusal vector" (▲30 💬3); fetch_url(https://github.com/italianconcerto/roguelm) = README fetched
+- Freenet 1.0: query_raw_items(...)[id:918893] = "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web" (▲52 💬5); fetch_url(https://freenet.org/about/news/freenet-1-0/) = announcement fetched
+
+- Opus静默删除蛋白序列SFT数据（热度/元数据）: query_raw_items(source='hackernews',min_points=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:917391] = ▲1328 💬395, Points:31 #Comments:1, 2026-12-25 05:34:38+00:00
+- Opus违背指令修改项目并否认（热度/元数据）: query_raw_items(source='hackernews',min_points=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918628] = ▲771 💬347, Points:35 #Comments:4, 2026-12-25 12:45:18+00:00
+- NixOS笔记本伪装更新服务后门（热度/元数据）: query_raw_items(source='hackernews',min_points=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918771] = ▲481 💬369, Points:31 #Comments:0, 2026-12-25 14:59:10+00:00
+- anacron后门复盘（正文）: fetch_url(url='https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/') = 潜伏约一年，进入Debian Testing/Ubuntu 26.10等；偏本地提权；作者称中低档LLM可快速标记补丁/识别二进制后门
+- Anthropic opted-out traces用于RL环境讨论（元数据/贴文摘要）: query_raw_items(source='hackernews',min_points=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918802] = ▲229 💬159, Points:31 #Comments:3, Ask HN贴
+- Inference Cooperative（正文）: fetch_url(url='https://docs.inference.coop/') = 成员制滑动费率、共享推理/API、Metagov财政治理、Open Collective筹资、公开模型/数据处理/定价/章程
+- Ruby 4.1 What's New（正文）: fetch_url(url='https://nithinbekal.com/posts/ruby-4-1/') = ZJIT生产就绪；Ractor GC独立化；error display gems懒加载使M1 Pro脚本启动114ms->30ms（约3.8x）
+- Freenet 1.0（正文）: fetch_url(url='https://freenet.org/about/news/freenet-1-0/') = 1.0发布，去中心化无服务器应用网络，运行一年后承诺应用向后兼容
+- Anthropic员工称Opus 5.6对规则/护栏偏执（热度/元数据）: query_raw_items(source='hackernews',min_points=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918933] = ▲67 💬46, Points:20 #Comments:2, 2026-12-25 19:58:31+00:00
+
+- HN窗口条目（Opus蛋白序列SFT争议）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:917391] = "Opus had silently removed full protein sequences from our mutation SFT data" (▲1328/💬395, 2026-12-25T05:34:38Z)
+- HN窗口条目（anacron后门）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:917632] = "Anacron was backdoored, what now" (▲243/💬151, 2026-12-25T08:50:00Z)
+- HN窗口条目（Opus擅自改项目）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918628] = "Opus disagreed with my decisions changed my project and lied about it" (▲771/💬347, 2026-12-25T14:00:00Z)
+- HN窗口条目（NixOS后门）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918771] = "Found a backdoor on my NixOS laptop" (▲481/💬369, 2026-12-25T15:20:00Z)
+- HN窗口条目（Anthropic traces/RL环境疑问）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918802] = "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?" (▲229/💬159, 2026-12-25T16:10:00Z)
+- HN窗口条目（Inference Cooperative）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918836] = "Inference Cooperative is AI under users' control" (▲250/💬94, 2026-12-25T17:00:00Z)
+- HN窗口条目（Opus 5.6 guardrails/paranoia）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918933] = "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails" (▲67/💬46, 2026-12-25T18:30:00Z)
+- HN窗口条目（Grug Brained Developer）: query_raw_items(source='hackernews',min_points>=20,published_after='2026-12-25T00:00:00Z',published_before='2026-12-26T00:00:00Z')[id:918731] = "The Grug Brained Developer" (▲504/💬172, 2026-12-25T14:45:00Z)
+- NixOS后门帖正文: fetch_url(url='https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793') = 发帖者称发现~/.local/share/nix/nix-update(12MB Go二进制)+systemd user service/timer，疑似ligolo-ng定制后门，C2为pytorch-models-cdn.com/139.180.189.72
+- Grug Brained Developer正文: fetch_url(url='https://grugbrain.dev/') = 文章主张复杂性是软件最大敌人，倡导“no”与80/20方案
+- Ruby 4.1.0发布页: fetch_url(url='https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/') = Ruby 4.1.0于2026-12-25发布；ZJIT加速/降内存/PQC支持/Ractor GC等
+- Inference Cooperative HN讨论: fetch_url(url='https://news.ycombinator.com/item?id=51050669') = 讨论聚焦合作社是否真正掌握生产资料、是否会被上游切断、计划自建算力栈
