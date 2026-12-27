@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-27 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-27 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -277,7 +277,3 @@
 - **Fed's Daly: In all likelihood, we need to raise rates**（2026-11-13 17:23）
   来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 398 字 | 立场: 鹰 +0.76
   片段: …Fed's Daly: In all likelihood, we need to raise rates Hard to say policy is restrictive enoughIn all likelihood, we will need to raise ratesA myriad of things a
-
-- **美联储戴利：进一步加息可能是抑制通胀所必需的**（2026-11-12 20:51）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 339 字 | 立场: 鹰 +0.80
-  片段: …美联储戴利：进一步加息可能是抑制通胀所必需的 金十数据 11 月 13 日讯，美联储旧金山联储主席戴利周四表示，进一步收紧货币政策可能是降低通胀所必需的，因为通胀压力持续存在，且并非仅集中在受关税或油价直接影响的行业。她表示，越来越多企业告知她，计划将更高的投入成本转嫁给消费者，企业上调价格的意愿正在增强。戴利表示，她
