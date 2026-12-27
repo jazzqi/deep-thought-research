@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-27T00:45:45.045896+00:00",
+  "window": {
+    "after": "2026-12-26T00:00:00+00:00",
+    "before": "2026-12-27T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "919892",
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "author": "thelamer",
+      "points": 1031,
+      "comments": 764,
+      "published_at": "2026-12-26T15:10:46+00:00"
+    },
+    {
+      "id": "919924",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "author": "ksec",
+      "points": 718,
+      "comments": 303,
+      "published_at": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "id": "919896",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "author": "Betelbuddy",
+      "points": 448,
+      "comments": 219,
+      "published_at": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "id": "919830",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "author": "paulnpace",
+      "points": 294,
+      "comments": 322,
+      "published_at": "2026-12-26T13:05:59+00:00"
+    },
+    {
+      "id": "919831",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "author": "kunnbb",
+      "points": 280,
+      "comments": 139,
+      "published_at": "2026-12-26T13:08:10+00:00"
+    },
+    {
+      "id": "919963",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "author": "pacarvalho",
+      "points": 263,
+      "comments": 259,
+      "published_at": "2026-12-26T16:42:17+00:00"
+    },
+    {
+      "id": "919894",
+      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "author": "_tk_",
+      "points": 241,
+      "comments": 134,
+      "published_at": "2026-12-26T15:20:23+00:00"
+    },
+    {
+      "id": "919895",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "author": "Bluestein",
+      "points": 203,
+      "comments": 124,
+      "published_at": "2026-12-26T15:29:30+00:00"
+    },
+    {
+      "id": "919703",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "author": "tuct",
+      "points": 191,
+      "comments": 52,
+      "published_at": "2026-12-26T10:26:18+00:00"
+    },
+    {
+      "id": "919891",
+      "title": "The Bitter Lesson of Biology",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "author": "JohnHammersley",
+      "points": 187,
+      "comments": 236,
+      "published_at": "2026-12-26T14:51:39+00:00"
+    },
+    {
+      "id": "919592",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "author": "doodlesdev",
+      "points": 158,
+      "comments": 94,
+      "published_at": "2026-12-26T06:49:32+00:00"
+    },
+    {
+      "id": "919591",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "author": "surprisetalk",
+      "points": 157,
+      "comments": 178,
+      "published_at": "2026-12-26T06:21:09+00:00"
+    },
+    {
+      "id": "919873",
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "author": "Brajeshwar",
+      "points": 148,
+      "comments": 94,
+      "published_at": "2026-12-26T14:19:02+00:00"
+    },
+    {
+      "id": "919841",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "author": "ilumanty",
+      "points": 142,
+      "comments": 130,
+      "published_at": "2026-12-26T14:04:54+00:00"
+    },
+    {
+      "id": "919134",
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "author": "exploraz",
+      "points": 131,
+      "comments": 27,
+      "published_at": "2026-12-26T00:37:41+00:00"
+    },
+    {
+      "id": "919238",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "author": "rbanffy",
+      "points": 131,
+      "comments": 74,
+      "published_at": "2026-12-26T00:39:14+00:00"
+    },
+    {
+      "id": "919099",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "author": "hkpatel",
+      "points": 112,
+      "comments": 113,
+      "published_at": "2026-12-26T00:25:10+00:00"
+    },
+    {
+      "id": "919301",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "author": "bjhess",
+      "points": 110,
+      "comments": 98,
+      "published_at": "2026-12-26T04:40:48+00:00"
+    },
+    {
+      "id": "919939",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "author": "dwm",
+      "points": 107,
+      "comments": 44,
+      "published_at": "2026-12-26T16:09:16+00:00"
+    },
+    {
+      "id": "919874",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "author": "jequals5",
+      "points": 103,
+      "comments": 64,
+      "published_at": "2026-12-26T14:28:07+00:00"
+    },
+    {
+      "id": "919203",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "author": "doener",
+      "points": 91,
+      "comments": 105,
+      "published_at": "2026-12-26T01:55:21+00:00"
+    },
+    {
+      "id": "919618",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "author": "resarytrew",
+      "points": 87,
+      "comments": 31,
+      "published_at": "2026-12-26T06:32:15+00:00"
+    },
+    {
+      "id": "919893",
+      "title": "US warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "author": "ghd_",
+      "points": 87,
+      "comments": 124,
+      "published_at": "2026-12-26T15:18:05+00:00"
+    },
+    {
+      "id": "919829",
+      "title": "A Year of GrapheneOS",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "author": "classified",
+      "points": 86,
+      "comments": 49,
+      "published_at": "2026-12-26T12:09:13+00:00"
+    },
+    {
+      "id": "919833",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "author": "hdjY28",
+      "points": 80,
+      "comments": 56,
+      "published_at": "2026-12-26T13:43:39+00:00"
+    },
+    {
+      "id": "919779",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "author": "dankamongmen",
+      "points": 79,
+      "comments": 23,
+      "published_at": "2026-12-26T08:55:13+00:00"
+    },
+    {
+      "id": "919479",
+      "title": "You Are Not Google",
+      "url": "https://thiesen.dev/posts/you-are-not-google/",
+      "author": "syas",
+      "points": 78,
+      "comments": 58,
+      "published_at": "2026-12-26T05:10:08+00:00"
+    },
+    {
+      "id": "919704",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "author": "cisc",
+      "points": 77,
+      "comments": 109,
+      "published_at": "2026-12-26T11:10:31+00:00"
+    },
+    {
+      "id": "919261",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "author": "drozd",
+      "points": 66,
+      "comments": 9,
+      "published_at": "2026-12-26T01:53:14+00:00"
+    },
+    {
+      "id": "919419",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "author": "sean_pedersen",
+      "points": 62,
+      "comments": 60,
+      "published_at": "2026-12-26T02:35:56+00:00"
+    },
+    {
+      "id": "920061",
+      "title": "UK Pirate Radio – the archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "author": "rdmuser",
+      "points": 60,
+      "comments": 9,
+      "published_at": "2026-12-26T20:44:20+00:00"
+    },
+    {
+      "id": "919146",
+      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "author": "dogscatstrees",
+      "points": 55,
+      "comments": 47,
+      "published_at": "2026-12-26T00:55:47+00:00"
+    },
+    {
+      "id": "919300",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "author": "thelastgallon",
+      "points": 55,
+      "comments": 21,
+      "published_at": "2026-12-26T02:23:44+00:00"
+    },
+    {
+      "id": "919555",
+      "title": "Are You a Verified Human?",
+      "url": "https://www.fsf.org/blogs/community/2026-verified-human",
+      "author": "qtqtqt",
+      "points": 51,
+      "comments": 10,
+      "published_at": "2026-12-26T05:33:15+00:00"
+    },
+    {
+      "id": "919832",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "author": "a_tsyganok",
+      "points": 51,
+      "comments": 98,
+      "published_at": "2026-12-26T13:37:46+00:00"
+    },
+    {
+      "id": "920098",
+      "title": "Embrace the suck",
+      "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "author": "gpi",
+      "points": 49,
+      "comments": 40,
+      "published_at": "2026-12-26T21:16:53+00:00"
+    },
+    {
+      "id": "919977",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "author": "acossta",
+      "points": 47,
+      "comments": 4,
+      "published_at": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "id": "919212",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "author": "gmays",
+      "points": 43,
+      "comments": 8,
+      "published_at": "2026-12-26T00:19:57+00:00"
+    },
+    {
+      "id": "919558",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "author": "nalaginrut",
+      "points": 40,
+      "comments": 0,
+      "published_at": "2026-12-26T07:02:46+00:00"
+    },
+    {
+      "id": "920065",
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "author": "magoghm",
+      "points": 39,
+      "comments": 26,
+      "published_at": "2026-12-26T20:23:20+00:00"
+    },
+    {
+      "id": "919201",
+      "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+      "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+      "author": "ksemianov",
+      "points": 38,
+      "comments": 16,
+      "published_at": "2026-12-26T01:23:46+00:00"
+    },
+    {
+      "id": "919418",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "author": "handfuloflight",
+      "points": 37,
+      "comments": 39,
+      "published_at": "2026-12-26T02:32:50+00:00"
+    },
+    {
+      "id": "919202",
+      "title": "DOJ Refuses to Hand over Unredacted Epstein Files to Congress",
+      "url": "https://www.ibtimes.co.uk/doj-rejects-garcia-request-unredacted-epstein-records-1840874",
+      "author": "Betelbuddy",
+      "points": 36,
+      "comments": 2,
+      "published_at": "2026-12-26T01:26:01+00:00"
+    },
+    {
+      "id": "920146",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "author": "kepano",
+      "points": 36,
+      "comments": 15,
+      "published_at": "2026-12-26T21:54:54+00:00"
+    },
+    {
+      "id": "919852",
+      "title": "One Flipped Bit Sent Russian Missile into Finland",
+      "url": "https://100toolkit.com/blog/kh101-finland/",
+      "author": "robk",
+      "points": 33,
+      "comments": 23,
+      "published_at": "2026-12-26T14:11:10+00:00"
+    },
+    {
+      "id": "919990",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "author": "holdingunsteady",
+      "points": 32,
+      "comments": 3,
+      "published_at": "2026-12-26T17:32:50+00:00"
+    },
+    {
+      "id": "919840",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "author": "Brotikset",
+      "points": 31,
+      "comments": 62,
+      "published_at": "2026-12-26T13:48:56+00:00"
+    },
+    {
+      "id": "919950",
+      "title": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "author": "Brajeshwar",
+      "points": 30,
+      "comments": 27,
+      "published_at": "2026-12-26T14:04:26+00:00"
+    },
+    {
+      "id": "919778",
+      "title": "FreeBSD 15.2-Release Announcement",
+      "url": "https://www.freebsd.org/releases/15.2R/announce/",
+      "author": "Tomte",
+      "points": 28,
+      "comments": 7,
+      "published_at": "2026-12-26T07:50:12+00:00"
+    },
+    {
+      "id": "919988",
+      "title": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "author": "ndr",
+      "points": 27,
+      "comments": 9,
+      "published_at": "2026-12-26T16:48:44+00:00"
+    },
+    {
+      "id": "919989",
+      "title": "Ask HN: How are you hoping build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "author": "shakermaker83",
+      "points": 27,
+      "comments": 21,
+      "published_at": "2026-12-26T17:23:59+00:00"
+    },
+    {
+      "id": "919564",
+      "title": "Kremvax.el: Emacs client for Kremvax, Usenet-style threaded discussions on Nostr",
+      "url": "https://github.com/dharmatech/kremvax.el",
+      "author": "long____cat",
+      "points": 25,
+      "comments": 0,
+      "published_at": "2026-12-26T07:09:09+00:00"
+    },
+    {
+      "id": "920080",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "author": "dguard",
+      "points": 25,
+      "comments": 6,
+      "published_at": "2026-12-26T21:18:28+00:00"
+    },
+    {
+      "id": "919851",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+      "author": "Brotikset",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2026-12-26T13:49:14+00:00"
+    },
+    {
+      "id": "920157",
+      "title": "Reflections on Gandhi (1949)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "author": "georgex7",
+      "points": 24,
+      "comments": 7,
+      "published_at": "2026-12-26T21:38:21+00:00"
+    },
+    {
+      "id": "919997",
+      "title": "Show HN: Last Page",
+      "url": "https://last-page-game.vercel.app",
+      "author": "Obi-",
+      "points": 23,
+      "comments": 17,
+      "published_at": "2026-12-26T14:18:15+00:00"
+    },
+    {
+      "id": "920130",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "author": "amichail",
+      "points": 23,
+      "comments": 42,
+      "published_at": "2026-12-26T20:14:06+00:00"
+    },
+    {
+      "id": "920167",
+      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "author": "sreekanth67",
+      "points": 23,
+      "comments": 38,
+      "published_at": "2026-12-26T22:31:45+00:00"
+    },
+    {
+      "id": "920128",
+      "title": "Why doesn't the compiler do that?",
+      "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+      "author": "hasheddan",
+      "points": 22,
+      "comments": 13,
+      "published_at": "2026-12-26T17:00:32+00:00"
+    },
+    {
+      "id": "920129",
+      "title": "Women 'groomed' by their female therapists",
+      "url": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+      "author": "sandebert",
+      "points": 22,
+      "comments": 4,
+      "published_at": "2026-12-26T18:57:33+00:00"
+    },
+    {
+      "id": "920079",
+      "title": "A C++ compiler that is 40 times faster than GCC",
+      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+      "author": "usdogu",
+      "points": 20,
+      "comments": 8,
+      "published_at": "2026-12-26T19:01:49+00:00"
+    },
+    {
+      "id": "920156",
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "author": "cornfieldlabs",
+      "points": 20,
+      "comments": 4,
+      "published_at": "2026-12-26T15:26:31+00:00"
+    },
+    {
+      "id": "920180",
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "author": "atcole",
+      "points": 20,
+      "comments": 27,
+      "published_at": "2026-12-26T22:49:13+00:00"
+    },
+    {
+      "id": "920115",
+      "title": "以军袭击加沙多地 造成 10 人死亡",
+      "url": "https://t.me/Financial_Express/3725026",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:15:51+00:00"
+    },
+    {
+      "id": "920116",
+      "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括：",
+      "url": "https://t.me/Financial_Express/3725027",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:16:51+00:00"
+    },
+    {
+      "id": "920117",
+      "title": "叙利亚外交部谴责也门胡塞武装对沙特阿拉伯的袭击。",
+      "url": "https://t.me/Financial_Express/3725028",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:17:31+00:00"
+    },
+    {
+      "id": "920118",
+      "title": "Tesla prepares to launch UK household electricity plans ahead of March deadline",
+      "url": "https://longbridge.cn/news/309794088",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:08:52+00:00"
+    },
+    {
+      "id": "920119",
+      "title": "Coinbase made $4.1B on the same tokens its CEO now calls ‘noise’ — Is the outrage justified?",
+      "url": "https://longbridge.cn/news/309794096",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:10:15+00:00"
+    },
+    {
+      "id": "920120",
+      "title": "QUALCOMM (QCOM) Has Investors Asking A Bigger Question",
+      "url": "https://longbridge.cn/news/309794222",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:14:16+00:00"
+    },
+    {
+      "id": "920121",
+      "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+      "url": "https://t.me/Financial_Express/3725029",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:18:11+00:00"
+    },
+    {
+      "id": "920122",
+      "title": "俄称打击乌多地设施 乌称发生 74 次战斗",
+      "url": "https://t.me/Financial_Express/3725030",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:18:51+00:00"
+    },
+    {
+      "id": "920123",
+      "title": "《北京高质量发展报告（2026）》蓝皮书发布",
+      "url": "https://t.me/Financial_Express/3725031",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:21:11+00:00"
+    },
+    {
+      "id": "920124",
+      "title": "殷勇在通州区督导推进高标准农田建设突出问题和农村集体“三资”专项整治问题整改工作时强调切实把整改实效体现到集体经济发展和农民持续增收上",
+      "url": "https://t.me/Financial_Express/3725032",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:23:11+00:00"
+    },
+    {
+      "id": "920125",
+      "title": "黎巴嫩贝鲁特机场因抗议活动暂停 27 日部分时段航班",
+      "url": "https://t.me/Financial_Express/3725033",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:23:11+00:00"
+    },
+    {
+      "id": "920126",
+      "title": "国际油价暗盘急跌，WTI 原油暗盘跌破 81 美元",
+      "url": "https://t.me/Financial_Express/3725034",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:24:11+00:00"
+    },
+    {
+      "id": "920127",
+      "title": "广州：冬种蔬菜产量约占全年总产量三分之一 应对极端天气保供有预案",
+      "url": "https://t.me/Financial_Express/3725035",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:26:31+00:00"
+    },
+    {
+      "id": "920133",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:19:31+00:00"
+    },
+    {
+      "id": "920134",
+      "title": "深圳港集装箱吞吐量突破 3700 万标箱",
+      "url": "https://t.me/Financial_Express/3725036",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:28:11+00:00"
+    },
+    {
+      "id": "920135",
+      "title": "双节广深港高铁跨境客流将超 93 万人次",
+      "url": "https://t.me/Financial_Express/3725037",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:29:31+00:00"
+    },
+    {
+      "id": "920136",
+      "title": "定制化设计 北京 33 个居家适老化改造样板间建成",
+      "url": "https://t.me/Financial_Express/3725038",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:31:11+00:00"
+    },
+    {
+      "id": "920138",
+      "title": "Cloudflare (NET) Could Be 120% Overvalued As AI Deal And Platform Launch Land",
+      "url": "https://longbridge.cn/news/309794234",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:14:16+00:00"
+    },
+    {
+      "id": "920139",
+      "title": "Strategy (MSTR) Stock Could Be Undervalued Despite Its 59% Slump",
+      "url": "https://longbridge.cn/news/309794316",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:20:10+00:00"
+    },
+    {
+      "id": "920140",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "author": "Chandelis Duster",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:30:51+00:00"
+    },
+    {
+      "id": "920141",
+      "title": "家政市场火爆 95 后 00 后成家政消费主力",
+      "url": "https://t.me/Financial_Express/3725039",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:33:11+00:00"
+    },
+    {
+      "id": "920142",
+      "title": "封关一年海南用电量同比增长约 9%",
+      "url": "https://t.me/Financial_Express/3725040",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:36:51+00:00"
+    },
+    {
+      "id": "920143",
+      "title": "SK 海力士已完成 HBM4E 的开发，并开始量产。",
+      "url": "https://t.me/Financial_Express/3725041",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:37:31+00:00"
+    },
+    {
+      "id": "920144",
+      "title": "SK 海力士官宣完成 HBM4E 研发并启动量产",
+      "url": "https://t.me/Financial_Express/3725042",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:38:51+00:00"
+    },
+    {
+      "id": "920145",
+      "title": "海南多类自然资源可“打包”网上交易",
+      "url": "https://t.me/Financial_Express/3725043",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:40:11+00:00"
+    },
+    {
+      "id": "920147",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:25:44+00:00"
+    },
+    {
+      "id": "920148",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:26:07+00:00"
+    },
+    {
+      "id": "920149",
+      "title": "今天北京最高温重回冰点之上 早晚时段寒意不减中午风较大",
+      "url": "https://t.me/Financial_Express/3725044",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:45:51+00:00"
+    },
+    {
+      "id": "920150",
+      "title": "中国智能穿戴消费升温 前 11 月 AI 眼镜网上零售额同比增 83.3%",
+      "url": "https://t.me/Financial_Express/3725045",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:46:11+00:00"
+    },
+    {
+      "id": "920151",
+      "title": "多家中国公司宣布：抵制 Anthropic",
+      "url": "https://t.me/Financial_Express/3725046",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:49:11+00:00"
+    },
+    {
+      "id": "920152",
+      "title": "埃及北部发生火车追尾事故 致 1 死 1 伤",
+      "url": "https://t.me/Financial_Express/3725047",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:49:51+00:00"
+    },
+    {
+      "id": "920153",
+      "title": "南苏丹一军用直升机坠毁致 15 人死亡",
+      "url": "https://t.me/Financial_Express/3725048",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:51:11+00:00"
+    },
+    {
+      "id": "920154",
+      "title": "江苏省低空经济产业联盟在宁成立",
+      "url": "https://t.me/Financial_Express/3725049",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:54:31+00:00"
+    },
+    {
+      "id": "920155",
+      "title": "2877.19 万元到账四川 3 家民营药企上市创新药获政府补助",
+      "url": "https://t.me/Financial_Express/3725050",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:58:11+00:00"
+    },
+    {
+      "id": "920158",
+      "title": "国家海洋预报台发布海浪蓝色警报",
+      "url": "https://t.me/Financial_Express/3725051",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:58:31+00:00"
+    },
+    {
+      "id": "920168",
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:53:03+00:00"
+    },
+    {
+      "id": "920184",
+      "title": "Exploring the Logic and Path for Implementing Foundational Systems of the New Real Estate Model | Think Tank",
+      "url": "https://longbridge.cn/news/309794770",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-26T23:57:00+00:00"
+    }
+  ]
+}
