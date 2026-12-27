@@ -1,0 +1,14 @@
+actions:
+- confidence: 0.55
+  priority: P2
+  summary: 核验美国11月PCE/核心PCE官方分项（环比、核心服务）是否与新闻口径（PCE同比3.8%、核心3.4%）一致，闭环通胀粘性判断
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-01-10'
+- confidence: 0.6
+  priority: P2
+  recurrence: weekly
+  summary: 跟踪美联储12月会议纪要与美国初请失业金，观察利率路径再定价与就业韧性是否延续
+  target_flow_params: {}
+  type: monitoring
