@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-26 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-27 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -87,10 +87,6 @@
 - **美联储理事巴尔：AI 智能体可能加剧未来的银行挤兑**（2026-11-16 10:31）
   来源: federalreserve.gov / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 409 字
   片段: …美联储理事巴尔：AI 智能体可能加剧未来的银行挤兑 金十数据 11 月 16 日讯，美联储理事巴尔警告称，自主性 AI 智能体可能通过根据市场信号或利率变化自动转移客户存款，加速引发破坏性的银行挤兑。巴尔指出，大型银行已经检测到 AI 智能体试图在个人账户中采取未经授权的操作。巴尔表示：“过去客户需要亲自执行转账，而 
-
-- **美联储理事巴尔**（2026-11-12 15:57）
-  来源: federalreserve.gov / longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 30 字
-  片段: …美联储理事巴尔：我担心我们正在风险偏好升温的环境下放松监管。
 
 ## 米歇尔·鲍曼（Michelle W. Bowman）
 
@@ -192,10 +188,6 @@
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 1011 字 | 立场: 鹰 +0.90
   片段: …Cleveland Fed President Beth Hammack reiterated support for small, gradual rate hikes across consecutive meetings to fully transmit restrictive policy and bring
 
-- **Fed's Hammack: Further Rate Hikes Needed to Curb Inflation**（2026-11-12 15:44）
-  来源: longbridge / telegram:Financial_Express（同日 8 条已合并） | 正文长度: 511 字 | 立场: 鹰 +0.69
-  片段: …Fed's Hammack: Further Rate Hikes Needed to Curb Inflation Beth Hammack, President of the Federal Reserve Bank of Cleveland, stated that the progress in reducin
-
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
 - **美联储巴尔金警告美国经济面临网络风险**（2026-12-15 10:13）
@@ -266,10 +258,6 @@
   来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 638 字 | 立场: 鹰 +0.74
   片段: …Kansas City Fed President Jeffrey Schmid said inflation remains too hot and the Fed still has work to do, noting September core inflation was above the 2% targe
 
-- **堪萨斯城联储主席施密德表示，美联储仍未战胜通胀这一敌人。**（2026-11-12 18:46）
-  来源: telegram:Financial_Express（同日 2 条已合并） | 正文长度: 28 字 | 立场: 鹰 +0.50
-  片段: …堪萨斯城联储主席施密德表示，美联储仍未战胜通胀这一敌人。
-
 ## 洛里·洛根（Lorie K. Logan）
 
 - **美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。**（2026-11-13 15:23）
@@ -291,5 +279,5 @@
   片段: …Fed's Daly: In all likelihood, we need to raise rates Hard to say policy is restrictive enoughIn all likelihood, we will need to raise ratesA myriad of things a
 
 - **美联储戴利：进一步加息可能是抑制通胀所必需的**（2026-11-12 20:51）
-  来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 339 字 | 立场: 鹰 +0.80
+  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 339 字 | 立场: 鹰 +0.80
   片段: …美联储戴利：进一步加息可能是抑制通胀所必需的 金十数据 11 月 13 日讯，美联储旧金山联储主席戴利周四表示，进一步收紧货币政策可能是降低通胀所必需的，因为通胀压力持续存在，且并非仅集中在受关税或油价直接影响的行业。她表示，越来越多企业告知她，计划将更高的投入成本转嫁给消费者，企业上调价格的意愿正在增强。戴利表示，她
