@@ -1,0 +1,16 @@
+actions:
+- priority: P1
+  summary: 核验美国11月PCE官方分项（新闻口径PCE 3.8%/核心3.4%）是否与快讯一致，闭环通胀黏性判断
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2026-12-31'
+- priority: P1
+  recurrence: weekly
+  summary: 跟踪非农/ISM/中国CPI与本周预判区间偏差，周日recap逐条验证
+  target_flow_params: {}
+  type: monitoring
+- priority: P2
+  summary: 修复日历源同事件双日期冲突（ISM 01-04/01-05、中国CPI 01-06/01-09、欧元区HICP 01-06/01-08）
+  target_flow: theme_update
+  target_flow_params: {}
+  type: proposal
