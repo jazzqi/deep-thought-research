@@ -1,0 +1,17 @@
+actions:
+- priority: P1
+  recurrence: daily
+  summary: 监控美国对古巴军事行动后续与霍尔木兹油轮触雷事件是否升级，观察USO/GLD/UUP与股指期货的联动是否从“情绪冲击”转为“通胀冲击”
+  target_flow_params: {}
+  type: monitoring
+- priority: P2
+  recurrence: daily
+  summary: 跟踪2026-12-28 2Y/5Y与2026-12-29 7Y美债拍卖需求（尾部/投标倍数）对长端利率与QQQ估值压制的传导
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.45
+  priority: P2
+  summary: 验证媒体口径“1月加息概率85%/2027再加息三次”是否被后续美联储沟通或可验证利率定价数据证实
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-01-05'
