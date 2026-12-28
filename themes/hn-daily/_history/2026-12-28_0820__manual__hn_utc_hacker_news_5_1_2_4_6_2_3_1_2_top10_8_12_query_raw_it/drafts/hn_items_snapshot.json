@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-28T00:51:28.646107+00:00",
+  "window": {
+    "after": "2026-12-27T00:00:00+00:00",
+    "before": "2026-12-28T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "921044",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "author": "joshstrange",
+      "points": 883,
+      "comments": 401,
+      "published_at": "2026-12-27T15:02:38+00:00"
+    },
+    {
+      "id": "920697",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "author": "DeepLogin",
+      "points": 493,
+      "comments": 247,
+      "published_at": "2026-12-27T09:16:39+00:00"
+    },
+    {
+      "id": "921062",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "author": "matthewmatthew",
+      "points": 426,
+      "comments": 83,
+      "published_at": "2026-12-27T16:51:00+00:00"
+    },
+    {
+      "id": "920796",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "author": "quantumauditlab",
+      "points": 419,
+      "comments": 138,
+      "published_at": "2026-12-27T11:10:56+00:00"
+    },
+    {
+      "id": "920790",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "author": "hjun1052",
+      "points": 345,
+      "comments": 139,
+      "published_at": "2026-12-27T10:13:54+00:00"
+    },
+    {
+      "id": "920961",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "author": "acossta",
+      "points": 327,
+      "comments": 244,
+      "published_at": "2026-12-27T13:29:24+00:00"
+    },
+    {
+      "id": "920910",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "author": "joddystreet",
+      "points": 304,
+      "comments": 323,
+      "published_at": "2026-12-27T12:48:39+00:00"
+    },
+    {
+      "id": "921043",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "author": "bryanrasmussen",
+      "points": 288,
+      "comments": 145,
+      "published_at": "2026-12-27T10:48:46+00:00"
+    },
+    {
+      "id": "920942",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "author": "_mpn_",
+      "points": 287,
+      "comments": 56,
+      "published_at": "2026-12-27T13:45:12+00:00"
+    },
+    {
+      "id": "920591",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "author": "ksec",
+      "points": 246,
+      "comments": 49,
+      "published_at": "2026-12-27T06:48:48+00:00"
+    },
+    {
+      "id": "920882",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "author": "bryanrasmussen",
+      "points": 240,
+      "comments": 112,
+      "published_at": "2026-12-27T10:48:46+00:00"
+    },
+    {
+      "id": "920997",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "author": "sebastian_z",
+      "points": 209,
+      "comments": 99,
+      "published_at": "2026-12-27T15:05:27+00:00"
+    },
+    {
+      "id": "920460",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "author": "gmays",
+      "points": 199,
+      "comments": 375,
+      "published_at": "2026-12-27T03:47:52+00:00"
+    },
+    {
+      "id": "920443",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "author": "droidjj",
+      "points": 168,
+      "comments": 43,
+      "published_at": "2026-12-27T03:57:34+00:00"
+    },
+    {
+      "id": "920962",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "author": "rbinv",
+      "points": 164,
+      "comments": 186,
+      "published_at": "2026-12-27T15:01:07+00:00"
+    },
+    {
+      "id": "920461",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
+      "author": "simonpure",
+      "points": 156,
+      "comments": 46,
+      "published_at": "2026-12-27T04:16:32+00:00"
+    },
+    {
+      "id": "920589",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "author": "peter_d_sherman",
+      "points": 137,
+      "comments": 66,
+      "published_at": "2026-12-27T04:46:00+00:00"
+    },
+    {
+      "id": "920262",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "author": "XCSme",
+      "points": 123,
+      "comments": 96,
+      "published_at": "2026-12-27T00:26:40+00:00"
+    },
+    {
+      "id": "920463",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "author": "JDDunn9",
+      "points": 107,
+      "comments": 10,
+      "published_at": "2026-12-27T04:36:46+00:00"
+    },
+    {
+      "id": "920895",
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "author": "edent",
+      "points": 106,
+      "comments": 122,
+      "published_at": "2026-12-27T12:36:53+00:00"
+    },
+    {
+      "id": "920881",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "author": "bananaflag",
+      "points": 98,
+      "comments": 26,
+      "published_at": "2026-12-27T10:10:21+00:00"
+    },
+    {
+      "id": "920590",
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "author": "doodlesdev",
+      "points": 78,
+      "comments": 59,
+      "published_at": "2026-12-27T06:47:44+00:00"
+    },
+    {
+      "id": "920375",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "author": "fivebuckshop",
+      "points": 77,
+      "comments": 16,
+      "published_at": "2026-12-27T02:28:47+00:00"
+    },
+    {
+      "id": "920364",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "author": "alexgyurov",
+      "points": 75,
+      "comments": 87,
+      "published_at": "2026-12-27T02:48:26+00:00"
+    },
+    {
+      "id": "920363",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "author": "subtlemuffins",
+      "points": 68,
+      "comments": 30,
+      "published_at": "2026-12-27T02:35:48+00:00"
+    },
+    {
+      "id": "921117",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "author": "brandonb",
+      "points": 65,
+      "comments": 15,
+      "published_at": "2026-12-27T18:46:34+00:00"
+    },
+    {
+      "id": "920479",
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
+      "author": "Jimmc414",
+      "points": 61,
+      "comments": 34,
+      "published_at": "2026-12-27T02:56:20+00:00"
+    },
+    {
+      "id": "920883",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "author": "herbertl",
+      "points": 59,
+      "comments": 66,
+      "published_at": "2026-12-27T12:42:29+00:00"
+    },
+    {
+      "id": "921146",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "author": "cs702",
+      "points": 59,
+      "comments": 15,
+      "published_at": "2026-12-27T19:28:49+00:00"
+    },
+    {
+      "id": "920723",
+      "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware",
+      "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+      "author": "Brajeshwar",
+      "points": 57,
+      "comments": 3,
+      "published_at": "2026-12-27T07:51:08+00:00"
+    },
+    {
+      "id": "920932",
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "author": "noaiatallplease",
+      "points": 56,
+      "comments": 67,
+      "published_at": "2026-12-27T14:08:15+00:00"
+    },
+    {
+      "id": "921327",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "author": "rot33",
+      "points": 55,
+      "comments": 42,
+      "published_at": "2026-12-27T23:05:55+00:00"
+    },
+    {
+      "id": "920514",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "url": "https://github.com/ghassan-gaidi/parrot",
+      "author": "gg2574",
+      "points": 47,
+      "comments": 18,
+      "published_at": "2026-12-27T04:11:48+00:00"
+    },
+    {
+      "id": "921147",
+      "title": "The anime girl blocking bots from websites",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "author": "thunderbong",
+      "points": 43,
+      "comments": 44,
+      "published_at": "2026-12-27T19:34:00+00:00"
+    },
+    {
+      "id": "920462",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "author": "jjeremycai",
+      "points": 41,
+      "comments": 36,
+      "published_at": "2026-12-27T04:25:33+00:00"
+    },
+    {
+      "id": "920498",
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "author": "diogofonseca",
+      "points": 41,
+      "comments": 56,
+      "published_at": "2026-12-27T05:12:31+00:00"
+    },
+    {
+      "id": "921131",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "author": "jaynetics",
+      "points": 40,
+      "comments": 21,
+      "published_at": "2026-12-27T19:18:59+00:00"
+    },
+    {
+      "id": "921298",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "author": "Tiberium",
+      "points": 40,
+      "comments": 10,
+      "published_at": "2026-12-27T21:31:43+00:00"
+    },
+    {
+      "id": "920931",
+      "title": "Endings and Beginnings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "author": "meetpateltech",
+      "points": 38,
+      "comments": 4,
+      "published_at": "2026-12-27T11:09:55+00:00"
+    },
+    {
+      "id": "920789",
+      "title": "Ask HN: Writing a Book",
+      "url": "https://news.ycombinator.com/item?id=51071910",
+      "author": "roede",
+      "points": 36,
+      "comments": 36,
+      "published_at": "2026-12-27T09:00:01+00:00"
+    },
+    {
+      "id": "921097",
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "author": "todsacerdoti",
+      "points": 34,
+      "comments": 2,
+      "published_at": "2026-12-27T16:58:30+00:00"
+    },
+    {
+      "id": "921239",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "author": "todsacerdoti",
+      "points": 33,
+      "comments": 6,
+      "published_at": "2026-12-27T19:02:55+00:00"
+    },
+    {
+      "id": "920900",
+      "title": "OSMates, Parallels Alternative for macOS",
+      "url": "https://osmates.com/",
+      "author": "aquir",
+      "points": 32,
+      "comments": 3,
+      "published_at": "2026-12-27T07:54:18+00:00"
+    },
+    {
+      "id": "920629",
+      "title": "Hater's Guide to the AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "author": "Refreeze5224",
+      "points": 30,
+      "comments": 15,
+      "published_at": "2026-12-27T03:27:47+00:00"
+    },
+    {
+      "id": "921116",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "author": "freelaptops",
+      "points": 29,
+      "comments": 3,
+      "published_at": "2026-12-27T16:16:26+00:00"
+    },
+    {
+      "id": "921181",
+      "title": "You Had No Taste Before AI",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "author": "karakoram",
+      "points": 29,
+      "comments": 5,
+      "published_at": "2026-12-27T19:57:12+00:00"
+    },
+    {
+      "id": "920346",
+      "title": "Is by humans, for humans and about humans – statement of purpose",
+      "url": "https://sic.pm/about/purpose/",
+      "author": "todsacerdoti",
+      "points": 28,
+      "comments": 1,
+      "published_at": "2026-12-27T01:59:18+00:00"
+    },
+    {
+      "id": "921017",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "author": "sinnsro",
+      "points": 28,
+      "comments": 63,
+      "published_at": "2026-12-27T14:29:52+00:00"
+    },
+    {
+      "id": "921260",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "author": "toomuchtodo",
+      "points": 28,
+      "comments": 22,
+      "published_at": "2026-12-27T21:24:28+00:00"
+    },
+    {
+      "id": "920459",
+      "title": "Field Notes on Amazon's Writing Culture, Six-Month Update",
+      "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/",
+      "author": "theahura",
+      "points": 26,
+      "comments": 5,
+      "published_at": "2026-12-27T00:58:06+00:00"
+    },
+    {
+      "id": "920817",
+      "title": "China eliminates thousands of degrees, primarily in the arts and humanities",
+      "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+      "author": "zdw",
+      "points": 26,
+      "comments": 5,
+      "published_at": "2026-12-27T03:35:02+00:00"
+    },
+    {
+      "id": "920894",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "author": "VorpalWay",
+      "points": 26,
+      "comments": 5,
+      "published_at": "2026-12-27T09:10:31+00:00"
+    },
+    {
+      "id": "920960",
+      "title": "OpenAI announces proof of full BSD conjecture",
+      "url": "https://twitter.com/danintheory/status/2137083755848438014",
+      "author": "QuesnayJr",
+      "points": 26,
+      "comments": 2,
+      "published_at": "2026-12-27T12:07:35+00:00"
+    },
+    {
+      "id": "921299",
+      "title": "My framework for AI-free game dev",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "author": "JayOtter",
+      "points": 26,
+      "comments": 8,
+      "published_at": "2026-12-27T22:34:42+00:00"
+    },
+    {
+      "id": "920332",
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "author": "epoxyboard",
+      "points": 24,
+      "comments": 23,
+      "published_at": "2026-12-27T02:36:47+00:00"
+    },
+    {
+      "id": "921145",
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "author": "Marczelloni",
+      "points": 24,
+      "comments": 21,
+      "published_at": "2026-12-27T19:03:14+00:00"
+    },
+    {
+      "id": "921093",
+      "title": "Pentagon's Pizza index is down",
+      "url": "https://www.pizzint.watch",
+      "author": "512bitCrypto",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2026-12-27T14:34:55+00:00"
+    },
+    {
+      "id": "921123",
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "author": "Kaibeezy",
+      "points": 23,
+      "comments": 23,
+      "published_at": "2026-12-27T16:56:13+00:00"
+    },
+    {
+      "id": "921124",
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "url": "https://news.ycombinator.com/item?id=51076681",
+      "author": "emilfihlman",
+      "points": 20,
+      "comments": 23,
+      "published_at": "2026-12-27T18:26:01+00:00"
+    },
+    {
+      "id": "921297",
+      "title": "The smallest MNIST classifier (95% in 154 bytes, weights included)",
+      "url": "https://twitter.com/MilesCranmer/status/2137236204248764563",
+      "author": "lifthrasiir",
+      "points": 20,
+      "comments": 5,
+      "published_at": "2026-12-27T20:32:02+00:00"
+    },
+    {
+      "id": "921343",
+      "title": "China Securities: Moutai Optimizes Consignment Sales Through Refined Operations; Focus on Spring Festival Sales Momentum and Leading Stock Allocation",
+      "url": "https://longbridge.cn/news/309818675",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:47:41+00:00"
+    },
+    {
+      "id": "921344",
+      "title": "据莫桑比克方面 27 日消息，莫北部尼亚萨省尼佩佩区日前发生一起恐怖袭击事件，造成至少 34 人死亡、16 人失踪。",
+      "url": "https://t.me/Financial_Express/3725777",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:49:11+00:00"
+    },
+    {
+      "id": "921345",
+      "title": "沃达丰证实近期曾遭网络攻击",
+      "url": "https://t.me/Financial_Express/3725778",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:49:31+00:00"
+    },
+    {
+      "id": "921346",
+      "title": "日本 11 月工业产出月率初值 0.2%，预期 1.2%，前值-1.40%。",
+      "url": "https://t.me/Financial_Express/3725779",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:11+00:00"
+    },
+    {
+      "id": "921347",
+      "title": "日本 11 月零售销售年率 2.2%，预期 2.4%，前值由 3.60%修正为 3.70%。",
+      "url": "https://t.me/Financial_Express/3725780",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:12+00:00"
+    },
+    {
+      "id": "921348",
+      "title": "日本 11 月季调后零售销售月率 -0.9%，前值由 1.80%修正为 1.90%。",
+      "url": "https://t.me/Financial_Express/3725781",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:31+00:00"
+    },
+    {
+      "id": "921349",
+      "title": "日本 11 月份工业产值环比增长 0.2%，预估为 1.2%。日本 11 月份工业产值同比增长 4.8% ，预估 5.6%。",
+      "url": "https://t.me/Financial_Express/3725782",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:32+00:00"
+    },
+    {
+      "id": "921350",
+      "title": "日本 11 月工业产出年率初值 4.8%，前值-0.90%。",
+      "url": "https://t.me/Financial_Express/3725783",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:51+00:00"
+    },
+    {
+      "id": "921351",
+      "title": "日本 11 月份零售额环比-0.9%，预估为-0.5%。日本 11 月份零售额同比增长 2.2%，预估为 2.5%。",
+      "url": "https://t.me/Financial_Express/3725784",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:50:51+00:00"
+    },
+    {
+      "id": "921352",
+      "title": "韩国延世大学称遭黑客攻击，银行账户等个人信息泄露",
+      "url": "https://t.me/Financial_Express/3725785",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:51:11+00:00"
+    },
+    {
+      "id": "921353",
+      "title": "日本央行 12 月会议意见摘要",
+      "url": "https://t.me/Financial_Express/3725786",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:51:31+00:00"
+    },
+    {
+      "id": "921354",
+      "title": "日本央行",
+      "url": "https://t.me/Financial_Express/3725787",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:51:31+00:00"
+    },
+    {
+      "id": "921355",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725788",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:51:51+00:00"
+    },
+    {
+      "id": "921356",
+      "title": "香港预计 2026 年入境游客人次超过 5500 万",
+      "url": "https://t.me/Financial_Express/3725789",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:52:11+00:00"
+    },
+    {
+      "id": "921357",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725791",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:52:32+00:00"
+    },
+    {
+      "id": "921358",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725792",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:53:11+00:00"
+    },
+    {
+      "id": "921359",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725793",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:53:31+00:00"
+    },
+    {
+      "id": "921360",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725794",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:53:51+00:00"
+    },
+    {
+      "id": "921361",
+      "title": "华泰证券：春季行情大概率不会缺席，1 月下旬或是重要启动窗口",
+      "url": "https://t.me/Financial_Express/3725795",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:54:11+00:00"
+    },
+    {
+      "id": "921362",
+      "title": "以军空袭贝鲁特南郊",
+      "url": "https://t.me/Financial_Express/3725796",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:54:31+00:00"
+    },
+    {
+      "id": "921363",
+      "title": "日本 11 月零售销售 4.41 万亿日元，前值 13.52 万亿日元。",
+      "url": "https://t.me/Financial_Express/3725797",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:55:11+00:00"
+    },
+    {
+      "id": "921364",
+      "title": "华泰证券：港股如期迎来短期修复",
+      "url": "https://t.me/Financial_Express/3725798",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:55:11+00:00"
+    },
+    {
+      "id": "921365",
+      "title": "日本 11 月库存月率 2.4%，前值-1.6%。",
+      "url": "https://t.me/Financial_Express/3725799",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:55:51+00:00"
+    },
+    {
+      "id": "921366",
+      "title": "76 年来最强厄尔尼诺预计明年 1 月达峰",
+      "url": "https://t.me/Financial_Express/3725800",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:55:51+00:00"
+    },
+    {
+      "id": "921367",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725801",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:56:11+00:00"
+    },
+    {
+      "id": "921368",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725802",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:56:11+00:00"
+    },
+    {
+      "id": "921369",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725803",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:56:31+00:00"
+    },
+    {
+      "id": "921370",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725804",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:57:31+00:00"
+    },
+    {
+      "id": "921371",
+      "title": "香港文体旅局局长：预计今年全年访港人次超 5500 万",
+      "url": "https://t.me/Financial_Express/3725805",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:57:31+00:00"
+    },
+    {
+      "id": "921372",
+      "title": "谷歌为Gemini推出密码学安全防护措施",
+      "url": "https://t.me/theblockbeats/213457",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:57:02+00:00"
+    },
+    {
+      "id": "921374",
+      "title": "云顶新耀附属公司获神州细胞工程 SCT650C 独家授权许可，授权使用费 220 百万元",
+      "url": "https://t.me/Financial_Express/3725806",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:58:31+00:00"
+    },
+    {
+      "id": "921375",
+      "title": "日本央行会议纪要",
+      "url": "https://t.me/Financial_Express/3725807",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:58:51+00:00"
+    },
+    {
+      "id": "921376",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725808",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:59:31+00:00"
+    },
+    {
+      "id": "921377",
+      "title": "日本央行摘要",
+      "url": "https://t.me/Financial_Express/3725809",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:59:31+00:00"
+    },
+    {
+      "id": "921386",
+      "title": "Algorand公布2026年后量子安全进展，明年底推进协议全面升级",
+      "url": "https://t.me/theblockbeats/213458",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:59:02+00:00"
+    },
+    {
+      "id": "921390",
+      "title": "[Stock Connect] MiniMax tops the list of top ten most actively traded stocks under the Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/309819225",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:52:00+00:00"
+    },
+    {
+      "id": "921391",
+      "title": "CSC Financial: Moutai Optimizes Consignment Sales through Refined Operations; Focus on Spring Festival Sales Momentum and Allocation in Industry Leaders",
+      "url": "https://longbridge.cn/news/309819399",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:53:05+00:00"
+    },
+    {
+      "id": "921392",
+      "title": "Six Shareholders List China Securities Building for Sale at RMB 2.057 Billion; Project Remains Unfinished Eight Years After Land Acquisition",
+      "url": "https://longbridge.cn/news/309819094",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:56:57+00:00"
+    },
+    {
+      "id": "921409",
+      "title": "[What are Mainland Funds Trading?] Net Inflow of HK$664 Million, Buying TENCENT and Selling SMIC",
+      "url": "https://longbridge.cn/news/309819242",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:52:00+00:00"
+    },
+    {
+      "id": "921410",
+      "title": "2027: The Fourth Hurdle for Chinese Brands Like POP MART Going Global",
+      "url": "https://longbridge.cn/news/309819739",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-27T23:56:44+00:00"
+    }
+  ]
+}

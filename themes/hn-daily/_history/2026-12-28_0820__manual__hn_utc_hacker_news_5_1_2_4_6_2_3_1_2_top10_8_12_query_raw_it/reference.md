@@ -1,0 +1,45 @@
+- HN UTC窗口（2026-12-27T00:00:00Z~2026-12-28T00:00:00Z, min_points>=20）条目与热度/评论数: query_raw_items(source=hackernews,published_after=2026-12-27T00:00:00Z,published_before=2026-12-28T00:00:00Z,min_points=20,limit=50) = 50条（含 id:921044/920961/921062/920796/920790/920697/920962/920881/920932/920895/920461/920463 等）
+- AI 平台封闭/训练限制争议（正文）: fetch_url(https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) = 作者称前沿实验室以安全/商业名义限制训练与能力访问，担忧“拉梯子”；HN讨论页 fetch_url(https://news.ycombinator.com/item?id=51074546)
+- Nvidia EUV 产能占用: fetch_url(https://epoch.ai/data-insights/nvidia-euv-capacity-share) = Nvidia AI芯片2026年占全球EUV产能估计6–9%（2023年约1%）；HN讨论 fetch_url(https://news.ycombinator.com/item?id=51073598)
+- GPU JSON 解析算法: fetch_url(http://chunkofcoal.com/posts/gpu-json/) = 提出GPU上JSON解析并行算法/pleasant库；HN讨论 fetch_url(https://news.ycombinator.com/item?id=51075712)
+- SHA-512 碰撞攻击进展: fetch_url(https://eprint.iacr.org/2026/3595) 抓取失败(521)；HN讨论 fetch_url(https://news.ycombinator.com/item?id=51072633) = 评论指出38步实用碰撞、成本下降至2^53.58级别（评论转述）
+- Asahi Linux 7.4 进展: fetch_url(https://asahilinux.org/2026/12/progress-report-7-4/) = M5 DT提交、M3 OPP、音频采样率/codec问题等
+- Gemini 加密分析护栏: fetch_url(https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) = DeepMind为Gemini加入防止削弱广泛加密方案的护栏
+- 日本年度词 gyurareru: fetch_url(https://www.nippon.com/en/articles/-/58275) = 三省堂选词，指被AI压过/淘汰
+- OpenAI BSD 猜想预印本: fetch_url(https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) = 仓库含paper.pdf/README（声称BSD强形式）；需独立数学验证
+- OSAI Defense: fetch_url(https://osaidefense.org/) = 主张开源AI防止封闭控制
+- Ask HN 人类制作软件: fetch_url(https://news.ycombinator.com/item?id=51073954) = 讨论AI参与后“纯人工软件”难界定
+- Goodbye World 编程悼文: fetch_url(https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) 与 HN讨论 fetch_url(https://news.ycombinator.com/item?id=51073170)
+
+
+- HN UTC窗口（2026-12-27T00:00:00Z~2026-12-28T00:00:00Z, min_points>=20, limit=20）条目与热度/评论数: query_raw_items(source=hackernews,published_after='2026-12-27T00:00:00Z',published_before='2026-12-28T00:00:00Z',min_points=20,limit=20)[id:921044] = ▲883 💬401 Pulling Up the Ladder, Locking Down the Future
+- HN条目: query_raw_items(...)[id:920961] = ▲327 💬244 Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+- HN条目: query_raw_items(...)[id:921062] = ▲426 💬83 JSON Huang: an algorithm for parsing JSON on GPUs
+- HN条目: query_raw_items(...)[id:920796] = ▲419 💬138 New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+- HN条目: query_raw_items(...)[id:920962] = ▲164 💬186 Dedicated Cryptanalysis Safeguards for Gemini
+- HN条目: query_raw_items(...)[id:920790] = ▲345 💬139 Asahi Linux Progress Linux 7.4
+- HN条目: query_raw_items(...)[id:920697] = ▲493 💬247 Japan's word of the year is 'gyurareru'
+- HN条目: query_raw_items(...)[id:920895] = ▲106 💬122 "Goodbye, World " A funeral for coding
+- HN条目: query_raw_items(...)[id:920461] = ▲156 💬46 OSAI Defense
+- HN条目: query_raw_items(...)[id:920463] = ▲107 💬10 WorldFlow
+- Parrot仓库页: fetch_url(https://github.com/ghassan-gaidi/parrot) = Rust CLI，TS/JS/Python/Rust；diff-scoped AST linting+mutation testing；1.2.0及更早mutation可能修改仓库文件警告
+- WorldFlow项目页: fetch_url(https://tianxingwu.github.io/pages/WorldFlow/) = 两阶段：V-JEPA 2.1表示空间生成world states，再VAE空间渲染；ICLR 2027标注
+- Gemini加密护栏正文: fetch_url(https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) = 禁止用于削弱广泛加密方案，部署cryptanalysis safeguards
+- GPU JSON正文: fetch_url(http://chunkofcoal.com/posts/gpu-json/) = GPU并行JSON解析/pleasant库思路
+- Asahi Linux 7.4正文: fetch_url(https://asahilinux.org/2026/12/progress-report-7-4/) = M5 DT/M3 OPP/音频采样率与codec问题
+- 拉梯子正文: fetch_url(https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) = 前沿厂商限制训练/agent访问
+- EUV正文: fetch_url(https://epoch.ai/data-insights/nvidia-euv-capacity-share) = Nvidia AI芯片占全球EUV 6–9%（2023 1%）
+- gyurareru正文: fetch_url(https://www.nippon.com/en/articles/-/58275) = 日本年度词，AI失业相关
+- SHA-512 ePrint: fetch_url(https://eprint.iacr.org/2026/3595) = 抓取失败(521)，仅HN讨论可用
+- OpenAI BSD预印本仓库: fetch_url(https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) = 含paper.pdf/README，声称BSD强形式
+
+- HN 2026-12-27 UTC 窗口（Top items, min_points>=20）: query_raw_items(source=hackernews,published_after=2026-12-27T00:00:00Z,published_before=2026-12-28T00:00:00Z,min_points=20,limit=50) = 50条；Top10按分数：883 Pulling Up the Ladder[id:921044], 493 gyurareru[id:920697], 426 JSON Huang[id:921062], 419 SHA-512[id:920796], 345 Asahi Linux 7.4[id:920790], 327 Nvidia EUV[id:920961], 304 Ask HN deep explanation[id:920910], 288 Pulitzer Sierra Leone[id:921043], 287 tinyapps[id:920942], 246 dav1d 1.6.0[id:920591]
+- Nvidia AI 芯片 EUV 占比（2026年6-9%，2023年~1%；曝光13M vs 0.7M；HBM占新增主要部分；2027Q2预测8.6%）: query_raw_items(keyword/nvidia euv)[id:920961] + fetch_url(https://epoch.ai/data-insights/nvidia-euv-capacity-share) = Epoch AI 2026-12-27 数据洞察（估算模型）
+- 前沿模型访问收紧/训练与agent限制讨论: query_raw_items[id:921044] + fetch_url(https://news.ycombinator.com/item?id=51074546) = HN 944分/434评论；评论者 dw_arthur 引用 Terence Tao 使用开放模型截图并表达担忧
+- JSON GPU 解析（pleasant/Rust，token tape+prefix scan/monoid；作者称将发simdjson基准）: query_raw_items[id:921062] + fetch_url(https://news.ycombinator.com/item?id=51075712) = HN 437分/86评论；作者 matthewmatthew 说明后续基准计划
+- SHA-512 37/38步实用碰撞（ePrint 2026/3595，正文抓取521失败）: query_raw_items[id:920796] + fetch_url(https://news.ycombinator.com/item?id=51072633) = HN 539分/166评论；评论者 xyzmrm 转述进展与2^53.58成本
+- Gemini 加密分析护栏（政策更新+Carbon/Neon部署）: query_raw_items[id:920962] + fetch_url(https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) + fetch_url(https://news.ycombinator.com/item?id=51074534) = DeepMind 2026-12-27 博客；HN 166分/190评论
+- 日本2026年度词“gyurareru”（三省堂编辑评选，非流行度榜）: query_raw_items[id:920697] + fetch_url(https://www.nippon.com/en/articles/-/58275) + fetch_url(https://news.ycombinator.com/item?id=51072023) = Nippon.com 2026-12-17；HN 503分/249评论，评论者指出非大众流行词
+- OpenAI math 预印本 BSD（仓库README/PDF元信息）: query_raw_items[id:920881] + fetch_url(https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) + fetch_url(https://news.ycombinator.com/item?id=51072320) = GitHub 2026-12-25版声明；HN 103分/28评论，社区讨论待独立验证
+- WorldFlow（V-JEPA 2.1 表征空间生成+VAE渲染）: query_raw_items[id:920463] + fetch_url(https://tianxingwu.github.io/pages/WorldFlow/) = 项目页（ICLR 2027投稿标注）
+- Apollo：US AI compute to quintuple by 2028: query_raw_items[id:921260] + fetch_url(https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028) = Apollo Daily Spark 页面标题/正文抓取受限（登录/导航壳）；HN 61分/62评论
