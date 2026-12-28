@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-27 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-28 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With**（2026-12-28 18:26）
+  来源: longbridge | 正文长度: 581 字
+  片段: …President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With Pres
+
 - **Federal Reserve Dot Plot May See Major Overhaul by 2027: Warsh Seeks to Rewrite Interest Rate Signals, Market Fears Losing Its 'Compass'**（2026-12-21 02:01）
   来源: longbridge | 正文长度: 578 字 | 立场: 中性 +0.00
   片段: …The Federal Reserve is considering major changes to its Dot Plot and Summary of Economic Projections (SEP) by 2027, as new Chair Warsh questions whether long-te
@@ -47,10 +51,6 @@
 - **U.S. Stock Market Cap Evaporates $2.3 Trillion; Trump Blames the Fed: Warsh Lacks Courage to Challenge Colleagues and Lead an Interest Rate Cut**（2026-12-11 00:34）
   来源: longbridge | 正文长度: 655 字
   片段: …U.S. equities fell sharply, erasing $2.3 trillion in market capitalization across the three major indices, pressured by CPI data and reports of internal control
-
-- **Fed Raises Rates by 25 Basis Points; Warsh: US Inflation Too High but Economy Strong**（2026-12-09 23:19）
-  来源: longbridge / telegram:Financial_Express / youtube:@fortune（同日 18 条已合并） | 正文长度: 652 字 | 立场: 鹰 +0.62
-  片段: …The U.S. Federal Reserve raised interest rates by 25 basis points, with Chair Warsh citing inflation as "too high" while describing the economy as strong and re
 
 ## 莉萨·库克（Lisa D. Cook）
 
@@ -120,19 +120,11 @@
   来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 423 字 | 立场: 鹰 +0.67
   片段: …美联储杰斐逊强调通胀信号将决定利率走势 金十数据 11 月 14 日讯，美联储副主席菲利普·杰斐逊表示，在政策制定者考虑是否进一步加息之际，通胀已成为最重要的衡量指标。杰斐逊指出，近期经济活动和劳动力市场状况表现稳健，但物价压力依然持续存在。他表示，10 月份的物价数据反映出通胀水平仍远高于美联储的目标。杰斐逊在为圣迭
 
-- **New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy**（2026-11-13 19:00）
-  来源: federalreserve.gov | 正文长度: 23636 字
-  片段: …At UC San Diego, a policymaker examined how rapid technological change—especially AI adoption and productivity effects—could affect inflation, labor markets, ag
-
 ## 苏珊·柯林斯（Susan M. Collins）
 
 - **Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate**（2026-11-14 15:33）
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 620 字 | 立场: 鹰 +0.83
   片段: …Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate Susan Collins, President of the Federal Reserve Bank of Boston, stated that a steady and grad
-
-- **Fed's Collins: Rate Hikes Needed Soon**（2026-11-13 16:15）
-  来源: longbridge / telegram:Financial_Express（同日 4 条已合并） | 正文长度: 438 字 | 立场: 鹰 +0.71
-  片段: …Fed's Collins: Rate Hikes Needed Soon Boston Fed President Collins: Further rate hikes will be needed soon as price pressures spread. It will be appropriate to 
 
 ## 苏什米塔·舒克拉（Sushmita Shukla）
 
@@ -224,10 +216,6 @@
   来源: longbridge / telegram:Financial_Express（同日 16 条已合并） | 正文长度: 824 字 | 立场: 鹰 +0.53
   片段: …Chicago Fed President Goolsbee said on Thursday that all policy options remain on the table for next month’s Federal Reserve meeting, with significant rate hike
 
-- **Fed's Goolsbee: US Inflation Issues Increasingly Severe, Further Action Still Needed**（2026-11-13 15:43）
-  来源: longbridge / telegram:Financial_Express（同日 9 条已合并） | 正文长度: 625 字 | 立场: 鹰 +0.53
-  片段: …Fed's Goolsbee: US Inflation Issues Increasingly Severe, Further Action Still Needed Chicago Fed President Goolsbee stated that the latest inflation data is con
-
 ## 阿尔贝托·穆萨莱姆（Alberto G. Musalem）
 
 - **美联储穆萨莱姆呼吁继续加息至 2027 年春季**（2026-12-14 13:38）
@@ -260,9 +248,7 @@
 
 ## 洛里·洛根（Lorie K. Logan）
 
-- **美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。**（2026-11-13 15:23）
-  来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 241 字 | 立场: 鹰 +0.58
-  片段: …美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 “防止维持市场运作的购债行动带来不必要刺激的方式之一，是让联邦公开市场委员会(FOMC)将所购证券存放在单独账户中，并承诺尽快将其出售，”洛根在为达拉斯联储联合主
+数据缺失（近 45 天无可靠归属的讲话/表态）
 
 ## 玛丽·戴利（Mary C. Daly）
 
@@ -273,7 +259,3 @@
 - **Daly: Fed Still Needs to Raise Rates, but Should Adopt a Prudent, Gradual Strategy**（2026-11-18 18:36）
   来源: longbridge / telegram:Financial_Express（同日 4 条已合并） | 正文长度: 907 字 | 立场: 鹰 +0.48
   片段: …San Francisco Fed President Mary Daly said the Fed still needs to raise interest rates further to bring inflation back to its 2% target, but favors a prudent, g
-
-- **Fed's Daly: In all likelihood, we need to raise rates**（2026-11-13 17:23）
-  来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 398 字 | 立场: 鹰 +0.76
-  片段: …Fed's Daly: In all likelihood, we need to raise rates Hard to say policy is restrictive enoughIn all likelihood, we will need to raise ratesA myriad of things a

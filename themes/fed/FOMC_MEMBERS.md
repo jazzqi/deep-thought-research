@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-27 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-28 20:45 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -38,7 +38,7 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-22 longbridge：The Fed Isn’t Coming to Wall Street’s Rescue—3 Stocks That Could Benefit From Higher Rates | 鹰（+0.59/1.00） ⚠️shift_to_hawk | （+0.41，投 +0.20，言 +0.43，n=13） |
+| 凯文·沃什 | Kevin Warsh | 主席 / Board of Governors（常任票委） | 2026-12-28 longbridge：President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous E… | 鹰（+0.59/1.00） ⚠️shift_to_hawk | （+0.41，投 +0.20，言 +0.43，n=13） |
 | 菲利普·杰斐逊 | Philip N. Jefferson | 副主席 / Board of Governors（常任票委） | 2026-12-10 telegram:Financial_Express：美联储传声筒：美联储巴塞尔协议 III 规则预计以 4 比 3 通过 | 鹰（+0.49/0.25） | （+0.39，投 +0.20，言 +0.50，n=9/样本少） |
 | 米歇尔·鲍曼 | Michelle W. Bowman | 负责监管事务的副主席 / Board of Governors（常任票委） | 2026-12-21 telegram:Financial_Express：光大期货：黄金聚焦通胀数据验证，警惕流动性扰动 | 中性（+0.18/0.62） ⚠️shift_to_neutral | （+0.29，投 +0.20，言 +0.28，n=10/样本少） |
 | 克里斯托弗·沃勒 | Christopher J. Waller | 理事 / Board of Governors（常任票委） | 2026-12-21 longbridge：Waller Prioritizes Fighting Inflation as Wall Street's Confidence in the Fed's Market Supp… | 鹰（+0.68/0.99） | （+0.59，投 +0.20，言 +0.65，n=15） |
@@ -49,7 +49,7 @@
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.59） | （+0.58，投 +0.20，言 +0.69，n=9/样本少） ⚠️言行不一 |
 | 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-12-18 longbridge：Multiple Federal Reserve Officials Expect Further Rate Hikes in 2027 as AI Investment Beco… | 鹰（+0.74/0.77） | （+0.67，投 +0.40，言 +0.75，n=14） |
 | 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-12-14 longbridge：Federal Reserve Officials Musalem Says "Several" Rate Hikes Needed to Bring Inflation Down… | 鹰（+0.60/0.38） | （+0.49，投 +0.24，言 +0.62，n=8/样本少） |
-| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.33） | （+0.65，投 +0.24，言 +0.83，n=9/样本少） ⚠️言行不一 |
+| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 数据缺失 | 鹰（+0.80/0.33） | （+0.65，投 +0.24，言 +0.83，n=9/样本少） ⚠️言行不一 |
 
 ## 地区联储主席（全部 12 位，含非 2026 票委）
 
@@ -68,7 +68,7 @@
 | 阿尔贝托·穆萨莱姆 | Alberto G. Musalem | 圣路易斯联储主席（非 2026 票委；2028 轮值票委） | 2026-12-18 telegram:Financial_Express：美国亚特兰大联储候选人退出，该行或错失 2027 年投票权 | 鹰（+0.83/0.55） | （+0.86，投 —，言 +0.86，n=4/样本少） |
 | 尼尔·卡什卡利 | Neel Kashkari | 明尼阿波利斯联储主席（2026 票委；下次 2029） | 2026-12-14 longbridge：Federal Reserve Officials Musalem Says "Several" Rate Hikes Needed to Bring Inflation Down… | 鹰（+0.60/0.38） | （+0.49，投 +0.24，言 +0.62，n=8/样本少） |
 | 杰弗里·施密德 | Jeffrey R. Schmid | 堪萨斯城联储主席（非 2026 票委；2028 轮值票委） | 2026-11-16 longbridge：International ／ Kansas City Fed President Schmid: Inflation Remains Overheated, Fed Needs … | 鹰（+0.74/0.25） | （+0.79，投 —，言 +0.78，n=6/样本少） |
-| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 2026-11-13 telegram:Financial_Express：美国达拉斯联储主席洛丽·洛根表示，美联储应将为维持市场正常运作而购买的资产，与为货币政策操作而持有的资产区分开来，以便在金融市场承压时期更清楚地传达其意图。 | 鹰（+0.80/0.33） | （+0.65，投 +0.24，言 +0.83，n=9/样本少） ⚠️言行不一 |
+| 洛里·洛根 | Lorie K. Logan | 达拉斯联储主席（2026 票委；下次 2029） | 数据缺失 | 鹰（+0.80/0.33） | （+0.65，投 +0.24，言 +0.83，n=9/样本少） ⚠️言行不一 |
 | 玛丽·戴利 | Mary C. Daly | 旧金山联储主席（非 2026 票委；2027 轮值票委） | 2026-11-19 longbridge：[External Economy] Fed Governor Waller Suggests a 50-Basis-Point Rate Hike in December; Sa… | 鹰（+0.65/0.51） | （+0.62，投 —，言 +0.62，n=5/样本少） |
 
 ## 候补成员（Alternates）
