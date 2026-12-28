@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-28 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-28 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,10 +32,6 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
-- **President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With**（2026-12-28 18:26）
-  来源: longbridge | 正文长度: 581 字
-  片段: …President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With Pres
-
 - **Federal Reserve Dot Plot May See Major Overhaul by 2027: Warsh Seeks to Rewrite Interest Rate Signals, Market Fears Losing Its 'Compass'**（2026-12-21 02:01）
   来源: longbridge | 正文长度: 578 字 | 立场: 中性 +0.00
   片段: …The Federal Reserve is considering major changes to its Dot Plot and Summary of Economic Projections (SEP) by 2027, as new Chair Warsh questions whether long-te
@@ -51,6 +47,10 @@
 - **U.S. Stock Market Cap Evaporates $2.3 Trillion; Trump Blames the Fed: Warsh Lacks Courage to Challenge Colleagues and Lead an Interest Rate Cut**（2026-12-11 00:34）
   来源: longbridge | 正文长度: 655 字
   片段: …U.S. equities fell sharply, erasing $2.3 trillion in market capitalization across the three major indices, pressured by CPI data and reports of internal control
+
+- **Fed Raises Rates by 25 Basis Points; Warsh: US Inflation Too High but Economy Strong**（2026-12-09 23:19）
+  来源: longbridge / telegram:Financial_Express / youtube:@fortune（同日 18 条已合并） | 正文长度: 652 字 | 立场: 鹰 +0.62
+  片段: …The U.S. Federal Reserve raised interest rates by 25 basis points, with Chair Warsh citing inflation as "too high" while describing the economy as strong and re
 
 ## 莉萨·库克（Lisa D. Cook）
 
