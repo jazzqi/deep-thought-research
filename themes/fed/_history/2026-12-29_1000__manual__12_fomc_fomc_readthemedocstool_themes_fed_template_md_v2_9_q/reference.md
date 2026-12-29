@@ -1,0 +1,49 @@
+- 美国联邦基金利率目标区间4.00–4.25%（2026-12-10生效）: query_fomc(lookback_days=120,lookahead_days=365) = 2026-12-09决议+25bp，vote 12-0，target_range 4.00–4.25%
+- 2026-12-09 SEP中位数: query_fomc() = 2026 4.1%, 2027 4.6%, 2028 4.1%, 2029 3.6%, longer run 3.4% (projection_url fomcprojtabl20261209.pdf)
+- 下次FOMC会议2027-01-26/27: query_fomc() = sep_meeting False, decision pending
+- Polymarket 2027-01加息25bp概率91.5%(norm 90.95%), 维持7.5%, 隐含+22.7bp, 1d +3pp, 7d +6pp: query_fomc_market(meeting="",days=30,source="polymarket") asof 2026-12-27
+- Polymarket 2027-03加息25bp概率62.5%(norm 62.07%), 维持33.5%, 隐含+14.7bp: query_fomc_market() asof 2026-12-27
+- 11月CPI同比3.7%(prev 3.7, fcst 3.7), 核心CPI同比2.9%(prev 2.6, fcst 2.9), CPI环比-0.1%, 核心环比0.2%: query_calendar_events(country=US,days=180,lookback_days=60,limit=200) 2026-12-10 actuals
+- 11月PPI同比5.7%(prev 6.5, fcst 5.9), 核心PPI同比4.9%(prev 5.0, fcst 5.1), PPI环比-0.1%, 核心环比0.4%: query_calendar_events() 2026-12-15 actuals
+- 11月PCE同比3.8%(prev 3.8, fcst 3.7), 核心PCE同比3.41%(prev 3.3, fcst 3.3), PCE环比0.1%, 核心PCE环比0.2%: query_calendar_events() 2026-12-23 actuals
+- 11月非农-6k(prev 165k, fcst 90k), 失业率4.0%(prev 4.1, fcst 4.1), 平均时薪同比3.0%, 环比0.2%: query_calendar_events() 2026-12-04 actuals
+- 10月JOLTS职位空缺773.9万(prev 752.3, fcst 745): query_calendar_events() 2026-12-01 actual
+- 初请失业金18.1万(2026-12-19当周, prev 18.1, fcst 19.0); 续请165.2万(12-12当周, prev 168.3): query_calendar_events() 2026-12-23/17 actuals
+- 11月零售销售环比0.0%(prev 0.2, fcst 0.0), 核心控制组0.7%: query_calendar_events() 2026-12-16 actuals
+- 11月ISM制造业PMI 55.4(prev 55.5, fcst 55.0); 11月ISM非制造业55.8(prev 54.5, fcst 54.6): query_calendar_events() 2026-12-01/03 actuals
+- 12月密歇根消费者信心终值56.4(1年通胀预期3.5%,5年3.2%): query_calendar_events() 2026-12-18 actuals
+- 10Y美债收益率5.02%, 2Y 4.85%, 2s10s 0.19%, DXY 125.88, HY OAS 3.55%, VIX 15.68: query_indicators(country=us,time_range=30d) 2026-12-22/23 snapshots
+- FOMC成员立场/转边/scorecard: query_fomc_members(include_presidents=true) 2026-12-28 snapshot (committee composite 0.4944, n=12 voters)
+- 美联储背景文档: read_skill(shared/us-macro-backdrop.md) updated 2026-12-16
+
+- FOMC 2026-12-09 decision: query_fomc(lookback_days=120,lookahead_days=365) = target_range 4.00–4.25% (effective 2026-12-10), vote 12–0, SEP median 4.1 (2026), 4.6 (2027 projection), longer run 3.4; statement/SEP URLs from federalreserve.gov
+- FOMC 2026-10-28 decision: query_fomc(...) = target_range 3.75–4.00%, vote 10–2 (Cook/Hammack dissent prefer to raise)
+- Next meetings: query_fomc(...) = 2027-01-26/27 (no decision data), 2027-03-16/17 (SEP), 2027-04-27/28, 2027-06-08/09 (SEP), 2027-07-27/28, 2027-09-14/15 (SEP), 2027-10-26/27, 2027-11-16/17 (SEP)
+- Market pricing: query_fomc_market(source=polymarket,days=30) asof 2026-12-27 = Jan 2027 hike 25bp 91.0% (exp +22.7bp, liq ~$1.22M), hold 7.5%; Mar 2027 hike 25bp 62.5% (exp +14.7bp); Apr 2027 hold 64.5% (exp +4.0bp). Dissent 0 persons 63% (liq ~$6.3k, thin). Note: retail event contract, not CME FedWatch/OIS.
+- CPI Nov 2026: query_calendar_events(country=US) = CPI YoY 3.7% (prev 3.7, fc 3.7, actual 3.7); Core CPI YoY 2.9% (prev 2.6, fc 2.9, actual 2.9); CPI MoM -0.1% (prev 0.4, fc -0.1); Core MoM 0.2% (prev 0.3, fc 0.2) on 2026-12-10
+- PPI Nov 2026: query_calendar_events(country=US) = PPI Final Demand YoY 5.7% (prev 6.5, fc 5.9, actual 5.7); Core PPI YoY 4.9% (prev 5.0, fc 5.1); PPI MoM -0.1% (fc -0.2); Core MoM 0.4% (fc 0.2) on 2026-12-15
+- Labor: query_calendar_events(country=US) = NFP Nov -6k (prev 165k, fc 90k, actual -6k); Unemployment 4.0% (prev 4.1, fc 4.1); Avg hourly earnings YoY 3.0% (fc 3.0), MoM 0.2% (fc 0.3) on 2026-12-04. Initial claims 181k (2026-12-17). JOLTS openings 7.739m (prev 7.523m, fc 7.45m) on 2026-12-01.
+- Activity/sentiment: ISM Mfg PMI 55.4 (Nov), ISM Services 55.8 (Nov), Retail sales MoM 0.0% (Nov, fc 0.0%), Michigan sentiment 56.4 (Dec final, prev 55.7), Conf Board 92.2 (Dec, prev 103.3, fc 102.0) per query_calendar_events
+- Fed balance sheet: query_indicators(country=us) = 6,749,679 (USD mn, openbb, 2026-12-16). Other indicators stale (>58 days) or GDP 181 days stale.
+- Committee stance: themes/fed/FOMC_MEMBERS.md (DB-generated 2026-12-29) = committee composite recent +0.494 (vote +0.236, speech +0.602, 12 voters); 30d shifts Warsh neutral->hawk (+0.39, 2026-12-18), Bowman hawk->neutral (-0.38, 2026-12-18), Warsh hawk->neutral (-0.36, 2026-12-03); divergences Logan/Barr/Paulson speech more hawkish than votes.
+
+
+- 政策利率/会议/SEP/投票: query_fomc() = 2026-12-09 目标区间 4.00-4.25% (12-0, effective 2026-12-10), SEP中值2026=4.1%/2027=4.6%/长期=3.4%; 下次会议 2027-01-26/27; 2026-10-28 3.75-4.00% (10-2 Cook/Hammack反对)
+- 市场定价: query_fomc_market(meeting="2027-01-26", days=30) = 加息25bp 91.0% norm (raw 91.5%, asof 2026-12-27), 维持7.5%, 隐含+22.7bp, 7d +6pp; 2027-03 加息25bp 62.5% norm, 隐含+14.7bp; 2027-04 25.2%; 异议0人流动性~$6.3k(薄)
+- FOMC成员立场/记分卡: query_fomc_members() + themes/fed/FOMC_MEMBERS.md (2026-12-29) = 委员会综合+0.494(投票+0.236/言论+0.602,12票委); 转边 Warsh 中性→鹰 +0.39 2026-12-18, Bowman 鹰→中性 -0.38 2026-12-18; 言行不一 Logan/Barr/Paulson
+- 宏观指标(US): query_calendar_events(country="US", lookback_days=30) = CPI同比3.7%(2026-12-10,actual), 核心CPI同比2.9%, CPI环比-0.1%, 核心CPI环比0.2%; PPI同比5.7%, 核心PPI环比0.4%; 非农-6k(2026-12-04), 失业率4.0%, 时薪环比0.2%; JOLTS 7.739m; 初请181k(2026-12-17), 续请1.73m; 零售0.0%(2026-12-16), 控制组0.7%; ISM制造业55.4, 非制造业55.8; 密歇根信心56.4, 1Y通胀预期3.5%
+- 利率/信用/波动率: query_indicators(category="macro"/"bond", country="us") = 10Y 5.02%, 2Y 4.85%, 2s10s +0.19% (2026-12-22); IG OAS 0.96%, HY OAS 3.55%, VIX 15.68 (2026-12-23); Fed balance sheet 6,749,679 USD mn (2026-12-16)
+- 风险资产快照: market_quote(["SPY.US","QQQ.US"]) = SPY 738.58 (-0.22%), QQQ 678.67 (-0.32%) (2026-12-29查询时点)
+- PCE/核心PCE/5Y通胀预期/GDP明细/QT细则/RRP/SOFR: 工具未返回最新可用值 = 数据缺失
+
+- FOMC 2026-12-09 目标区间/投票/SEP: query_fomc() = 4.00–4.25% (12-0, effective 2026-12-10), SEP median 2026=4.1%/2027=4.6%/2028=3.6%/longer-run=3.4%
+- FOMC 2026-10-28 决议: query_fomc() = 3.75–4.00% (10-2, Cook/Hammack dissent for hike)
+- 下次会议: query_fomc() = 2027-01-26/27 (no SEP), 2027-03-16/17 (SEP)
+- 市场定价 2027-01: query_fomc_market(meeting="2027-01-26", source="polymarket", days=30) = hike25 90.95%/norm 90.95%? (reported 91.0% norm), hold 7.5%, cut25 0.35%, expected +22.7bp, 1d +3.0pp, 7d +6.0pp, asof 2026-12-27
+- 市场定价 2027-03: query_fomc_market(meeting="2027-03-16", source="polymarket", days=30) = hike25 62.1% norm, hold 33.3%, expected +14.7bp, asof 2026-12-27
+- 成员立场/转边: query_fomc_members() + FOMC_MEMBERS.md(2026-12-29) = committee composite +0.494 (vote +0.236/speech +0.602, 12 voters); Warsh neutral->hawkish +0.39 (2026-12-18); Bowman hawkish->neutral -0.38 (2026-12-18); Powell low sample (n=4)
+- 美国通胀/就业/活动: query_calendar_events(country="US", lookback_days=30) = CPI YoY 3.7% (2026-12-10), Core CPI YoY 2.9%, Core CPI MoM 0.2%; PPI YoY 5.7%, Core PPI MoM 0.4% (2026-12-15); NFP -6k, Unemployment 4.0%, AHE MoM 0.2% (2026-12-04); JOLTS 7.739m (2026-12-01); Initial Claims 181k (2026-12-17); Retail Sales 0.0% (2026-12-16); ISM Mfg 55.4, Services 55.8; Michigan sentiment 56.4, 1Y inflation exp 3.5%
+- 利率/信用/波动率: query_indicators(country="us") = US10Y 5.02%, US2Y 4.85%, 2s10s +0.19% (2026-12-22); HY OAS 3.55%, IG OAS 0.96%, VIX 15.68 (2026-12-23); Fed balance sheet 6,749,679 USD mn (2026-12-16)
+- 风险资产快照: market_quote(["SPY.US","QQQ.US"]) = SPY 738.58 (-0.22%), QQQ 678.67 (-0.32%) at 2026-12-29 query time
+- 宏观背景锚点: read_skill('shared/us-macro-backdrop.md') = US debt/GDP >120%, rising interest burden (structural anchor)
+- 数据缺失: Core PCE actual, 5Y inflation expectations, latest GDP detail, QT pace/caps, RRP/SOFR, Treasury auction bid-to-cover/indirect bidder, DXY/EM flows

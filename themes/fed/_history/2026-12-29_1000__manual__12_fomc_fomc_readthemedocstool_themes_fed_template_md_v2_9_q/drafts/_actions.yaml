@@ -1,0 +1,21 @@
+actions:
+- confidence: 0.68
+  priority: P1
+  recurrence: weekly
+  summary: 监控2027-01-05/06/07发布的12月ISM、ADP与非农/失业率，验证“鹰派循环晚期”是否被就业走弱打破（触发1月加息概率从>90%回落）
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.72
+  priority: P1
+  summary: 跟踪2027-01-26 FOMC前核心PCE/核心CPI与初请失业金：若核心PCE环比<=0.2%连续或失业率>=4.2%，检验市场82-92%加息25bp定价是否过度拥挤
+  target_flow: macro_regime
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-01-27'
+- confidence: 0.6
+  priority: P2
+  summary: 若10Y突破5.20%或HY OAS快速扩张>50bp同时美元走强，视为财政供给+紧缩反身性负反馈触发信号，需下调风险资产风险预算
+  target_flow: risk_monitor
+  target_flow_params: {}
+  type: alert

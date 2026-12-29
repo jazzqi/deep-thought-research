@@ -1,0 +1,12 @@
+- 2027-01-26 meeting pricing: query_fomc_market(meeting="2027-01-26", days=30, source="polymarket") = hike_25 91.0% (norm), hold 7.5%, expected +22.7bp; dissent_0 60.2% (thin liquidity)
+- US macro snapshot: query_indicators(category="macro", country="us", time_range="7d") = fed_balance_sheet 6,749,679 USD mn (2026-12-16); CPI/core/PPI 2026-11 stale; GDP 2026-07 stale
+- FOMC baseline/SEP: query_fomc() = 2026-12-09 hike to 4.00-4.25% (12-0), SEP median 2026 4.1% / 2027 4.6% / longer-run 3.4%; next 2027-01-26/27
+- Member stance/scorecard: ReadThemeDocsTool(themes/fed/FOMC_MEMBERS.md) = committee unified +0.494 (vote +0.236 / speech +0.602, n=12); stance shifts Warsh neutral->hawk 2026-12-18, Bowman hawk->neutral 2026-12-18, Warsh hawk->neutral 2026-12-03
+- Calendar events (CPI/NFP/PPI/ISM/claims/retail/confidence): query_calendar_events referenced from current draft (2026-12-01 to 2026-12-17 actuals as listed)
+- 10Y Treasury yield: data missing (no successful route query in this run)
+
+- Polymarket 2027-01 会议定价（草稿宣称 91% 加息25bp）: query_fomc_market(meeting="2027-01-27", days=30) = meetings=[]（未返回可核验会议数据，2026-12-27 asof）
+- Fed 近30天新闻核验: query_raw_items(keyword="Fed OR FOMC OR Powell OR Warsh OR Cook", published_after="2026-11-29T00:00:00Z", limit=30) = 含 Goldman Sachs 2027 Fed 路径预测（[id:923044][id:922992][id:922780]）、Trump 批 Fed/Warsh 报道（[id:922886][id:922834]）、Timiraos 通胀困境报道（[id:922666]）
+- Fed 资产负债表锚点: query_indicators(category="macro", country="us", time_range="7d") = fed_balance_sheet 6,749,679 USD mn (2026-12-16)
+- FOMC 成员言论预采集核对: ReadThemeDocsTool(path="themes/fed/_history/2026-12-29_1000__manual__12_fomc_fomc_readthemedocstool_themes_fed_template_md_v2_9_q/roundtable/fomc_member_news.md")
+- 草稿全文核对: ReadThemeDocsTool(path="themes/fed/_history/2026-12-29_1000__manual__12_fomc_fomc_readthemedocstool_themes_fed_template_md_v2_9_q/drafts/current.md", offset=0/8000/16000)
