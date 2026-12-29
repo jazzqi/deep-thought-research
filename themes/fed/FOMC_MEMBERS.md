@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读数据：`GET /api/fomc/committee-brief`（聚合，推荐）、`GET /api/fomc/statements`（批量言论）、`GET /api/fomc/members`；Agent 工具 `query_fomc_members`（支持逗号分隔多人）。
-> 生成时间：2026-12-28 21:00 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
+> 生成时间：2026-12-29 20:45 UTC；名单来源：federalreserve.gov/monetarypolicy/fomc.htm + federalreservehistory.org/people/current-fed-leaders。
 > 「最新言论/立场」来自 `fomc_member_statements`（每条可追溯 raw_items）；「鹰/鸽」来自 D137 stance 快照（LLM 分类）；「综合」来自 D138 记分卡（统一当前立场 = 言论+投票按时间衰减×可靠性加权，附样本量与状态）。
 
 ---
@@ -58,7 +58,7 @@
 
 | 中文名 | 姓名 | 职位/机构 | 最新言论/立场（日期+来源） | 鹰/鸽 | 综合（投票/言论/样本） |
 |--------|------|----------|--------------------------|--------|------------------------|
-| 苏珊·柯林斯 | Susan M. Collins | 波士顿联储主席（非 2026 票委；2028 轮值票委） | 2026-11-14 longbridge：Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate | 鹰（+0.77/0.30） | （+0.76，投 —，言 +0.76，n=3/样本少） |
+| 苏珊·柯林斯 | Susan M. Collins | 波士顿联储主席（非 2026 票委；2028 轮值票委） | 数据缺失 | 鹰（+0.77/0.30） | （+0.76，投 —，言 +0.76，n=3/样本少） |
 | 约翰·威廉姆斯 | John C. Williams | FOMC 副主席 / 纽约联储主席（常任票委） | 2026-12-21 telegram:Financial_Express：花旗调整观点 预计租金上涨将推动美国 2027 年上半年通胀超预期 | 鹰（+0.62/1.00） | （+0.58，投 +0.20，言 +0.62，n=14） |
 | 安娜·保尔森 | Anna Paulson | 费城联储主席（2026 票委；下次 2029） | 2026-11-21 longbridge：Philadelphia Fed President Paulson: Does Not Rule Out Consecutive Rate Hikes, Emphasizes "… | 鹰（+0.69/0.58） | （+0.58，投 +0.20，言 +0.69，n=9/样本少） ⚠️言行不一 |
 | 贝丝·哈马克 | Beth M. Hammack | 克利夫兰联储主席（2026 票委；下次 2028） | 2026-12-18 longbridge：Multiple Federal Reserve Officials Expect Further Rate Hikes in 2027 as AI Investment Beco… | 鹰（+0.74/0.75） | （+0.67，投 +0.40，言 +0.75，n=14） |

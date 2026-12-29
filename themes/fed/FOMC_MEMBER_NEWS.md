@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-28 21:00 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-29 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -32,6 +32,10 @@
 
 ## 凯文·沃什（Kevin Warsh）
 
+- **President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With**（2026-12-28 18:26）
+  来源: longbridge | 正文长度: 581 字
+  片段: …President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With Pres
+
 - **Federal Reserve Dot Plot May See Major Overhaul by 2027: Warsh Seeks to Rewrite Interest Rate Signals, Market Fears Losing Its 'Compass'**（2026-12-21 02:01）
   来源: longbridge | 正文长度: 578 字 | 立场: 中性 +0.00
   片段: …The Federal Reserve is considering major changes to its Dot Plot and Summary of Economic Projections (SEP) by 2027, as new Chair Warsh questions whether long-te
@@ -47,10 +51,6 @@
 - **U.S. Stock Market Cap Evaporates $2.3 Trillion; Trump Blames the Fed: Warsh Lacks Courage to Challenge Colleagues and Lead an Interest Rate Cut**（2026-12-11 00:34）
   来源: longbridge | 正文长度: 655 字
   片段: …U.S. equities fell sharply, erasing $2.3 trillion in market capitalization across the three major indices, pressured by CPI data and reports of internal control
-
-- **Fed Raises Rates by 25 Basis Points; Warsh: US Inflation Too High but Economy Strong**（2026-12-09 23:19）
-  来源: longbridge / telegram:Financial_Express / youtube:@fortune（同日 18 条已合并） | 正文长度: 652 字 | 立场: 鹰 +0.62
-  片段: …The U.S. Federal Reserve raised interest rates by 25 basis points, with Chair Warsh citing inflation as "too high" while describing the economy as strong and re
 
 ## 莉萨·库克（Lisa D. Cook）
 
@@ -116,15 +116,9 @@
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 511 字 | 立场: 鹰 +0.34
   片段: …Fed Vice Chair Jefferson: AI Exacerbates Short-Term Inflation Federal Reserve Vice Chair Jefferson stated that the AI boom is driving economic demand, thereby e
 
-- **美联储杰斐逊强调通胀信号将决定利率走势**（2026-11-14 00:13）
-  来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 423 字 | 立场: 鹰 +0.67
-  片段: …美联储杰斐逊强调通胀信号将决定利率走势 金十数据 11 月 14 日讯，美联储副主席菲利普·杰斐逊表示，在政策制定者考虑是否进一步加息之际，通胀已成为最重要的衡量指标。杰斐逊指出，近期经济活动和劳动力市场状况表现稳健，但物价压力依然持续存在。他表示，10 月份的物价数据反映出通胀水平仍远高于美联储的目标。杰斐逊在为圣迭
-
 ## 苏珊·柯林斯（Susan M. Collins）
 
-- **Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate**（2026-11-14 15:33）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 620 字 | 立场: 鹰 +0.83
-  片段: …Fed's Collins: Steady, Gradual Interest Rate Hikes Are Appropriate Susan Collins, President of the Federal Reserve Bank of Boston, stated that a steady and grad
+数据缺失（近 45 天无可靠归属的讲话/表态）
 
 ## 苏什米塔·舒克拉（Sushmita Shukla）
 
