@@ -1,0 +1,2 @@
+- 盘中最新价（SPY/QQQ/NVDA/AMD/GLD）: market_quote(symbols=SPY.US,QQQ.US,NVDA.US,AMD.US,GLD.US, 2026-12-29) = SPY 737.41(-0.16%)、QQQ 678.59(-0.01%)、NVDA 142.02(+0.12%)、AMD 482.65(-0.31%)、GLD 326.25(-0.84%)
+- BTC 实时价格信号缺失: binance_get_price(BTCUSDT) = 接口报错，暂无有效实时价格（2026-12-29）
