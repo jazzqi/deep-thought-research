@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-30T01:20:41.144399+00:00",
+  "window": {
+    "after": "2026-12-29T00:00:00+00:00",
+    "before": "2026-12-30T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "923543",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "author": "acossta",
+      "points": 1377,
+      "comments": 718,
+      "published_at": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "id": "923064",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "author": "matthieu_bl",
+      "points": 1082,
+      "comments": 754,
+      "published_at": "2026-12-29T01:18:53+00:00"
+    },
+    {
+      "id": "923587",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "author": "mudil",
+      "points": 873,
+      "comments": 389,
+      "published_at": "2026-12-29T14:26:54+00:00"
+    },
+    {
+      "id": "923461",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "author": "g0xA52A2A",
+      "points": 691,
+      "comments": 389,
+      "published_at": "2026-12-29T11:37:46+00:00"
+    },
+    {
+      "id": "923109",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "author": "mmh0000",
+      "points": 688,
+      "comments": 233,
+      "published_at": "2026-12-29T01:30:04+00:00"
+    },
+    {
+      "id": "923460",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "author": "frabjoused",
+      "points": 625,
+      "comments": 244,
+      "published_at": "2026-12-29T11:12:53+00:00"
+    },
+    {
+      "id": "923636",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "author": "plurby",
+      "points": 574,
+      "comments": 237,
+      "published_at": "2026-12-29T16:56:17+00:00"
+    },
+    {
+      "id": "923160",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "author": "razorbeamz",
+      "points": 458,
+      "comments": 234,
+      "published_at": "2026-12-29T04:13:21+00:00"
+    },
+    {
+      "id": "923621",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "author": "CostasSarantino",
+      "points": 411,
+      "comments": 109,
+      "published_at": "2026-12-29T15:45:09+00:00"
+    },
+    {
+      "id": "923080",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "author": "jxmorris12",
+      "points": 335,
+      "comments": 126,
+      "published_at": "2026-12-29T01:13:50+00:00"
+    },
+    {
+      "id": "923459",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "author": "vincengomes",
+      "points": 324,
+      "comments": 69,
+      "published_at": "2026-12-29T10:54:19+00:00"
+    },
+    {
+      "id": "923597",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "author": "cainxinth",
+      "points": 292,
+      "comments": 97,
+      "published_at": "2026-12-29T14:34:50+00:00"
+    },
+    {
+      "id": "923533",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "author": "eab-",
+      "points": 264,
+      "comments": 181,
+      "published_at": "2026-12-29T11:58:22+00:00"
+    },
+    {
+      "id": "923599",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "author": "leephillips",
+      "points": 239,
+      "comments": 174,
+      "published_at": "2026-12-29T15:20:13+00:00"
+    },
+    {
+      "id": "923635",
+      "title": "Building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "author": "freelaptops",
+      "points": 236,
+      "comments": 26,
+      "published_at": "2026-12-29T16:30:26+00:00"
+    },
+    {
+      "id": "923687",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "author": "arlogilbert",
+      "points": 229,
+      "comments": 102,
+      "published_at": "2026-12-29T18:35:08+00:00"
+    },
+    {
+      "id": "923201",
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "author": "zdw",
+      "points": 220,
+      "comments": 114,
+      "published_at": "2026-12-29T03:48:08+00:00"
+    },
+    {
+      "id": "923588",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "author": "saretup",
+      "points": 207,
+      "comments": 77,
+      "published_at": "2026-12-29T14:34:56+00:00"
+    },
+    {
+      "id": "923598",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "author": "isoprophlex",
+      "points": 176,
+      "comments": 26,
+      "published_at": "2026-12-29T15:18:47+00:00"
+    },
+    {
+      "id": "923505",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "author": "Anon84",
+      "points": 173,
+      "comments": 42,
+      "published_at": "2026-12-29T10:49:54+00:00"
+    },
+    {
+      "id": "923239",
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "author": "the-mitr",
+      "points": 153,
+      "comments": 80,
+      "published_at": "2026-12-29T05:47:47+00:00"
+    },
+    {
+      "id": "923542",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "author": "hedgehog0",
+      "points": 149,
+      "comments": 3,
+      "published_at": "2026-12-29T13:22:29+00:00"
+    },
+    {
+      "id": "923203",
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "author": "frostbyte64",
+      "points": 140,
+      "comments": 73,
+      "published_at": "2026-12-29T05:28:12+00:00"
+    },
+    {
+      "id": "923681",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "author": "kpdyer",
+      "points": 138,
+      "comments": 16,
+      "published_at": "2026-12-29T17:38:47+00:00"
+    },
+    {
+      "id": "923723",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "author": "MrFinch",
+      "points": 128,
+      "comments": 26,
+      "published_at": "2026-12-29T20:01:30+00:00"
+    },
+    {
+      "id": "923674",
+      "title": "TSMC is looking to raise prices by 5% to 10% next year",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "author": "giuliomagnifico",
+      "points": 125,
+      "comments": 55,
+      "published_at": "2026-12-29T16:49:53+00:00"
+    },
+    {
+      "id": "923029",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "author": "jruohonen",
+      "points": 124,
+      "comments": 20,
+      "published_at": "2026-12-29T00:18:46+00:00"
+    },
+    {
+      "id": "923063",
+      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+      "author": "Fnoord",
+      "points": 106,
+      "comments": 59,
+      "published_at": "2026-12-29T01:12:08+00:00"
+    },
+    {
+      "id": "923062",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "author": "1659447091",
+      "points": 99,
+      "comments": 46,
+      "published_at": "2026-12-29T01:05:50+00:00"
+    },
+    {
+      "id": "923372",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "author": "Diraan",
+      "points": 96,
+      "comments": 28,
+      "published_at": "2026-12-29T05:21:30+00:00"
+    },
+    {
+      "id": "923150",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "author": "MrEricSir",
+      "points": 93,
+      "comments": 82,
+      "published_at": "2026-12-29T03:28:32+00:00"
+    },
+    {
+      "id": "923634",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "author": "leventhorizon",
+      "points": 93,
+      "comments": 16,
+      "published_at": "2026-12-29T16:08:33+00:00"
+    },
+    {
+      "id": "923740",
+      "title": "Opus 5.6 refuses to write Umber Finch",
+      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "author": "cochne",
+      "points": 83,
+      "comments": 17,
+      "published_at": "2026-12-29T20:34:54+00:00"
+    },
+    {
+      "id": "923819",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "author": "notfried",
+      "points": 83,
+      "comments": 3,
+      "published_at": "2026-12-29T23:33:38+00:00"
+    },
+    {
+      "id": "923556",
+      "title": "Terry A. Davis",
+      "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+      "author": "Purplestein",
+      "points": 82,
+      "comments": 41,
+      "published_at": "2026-12-29T11:56:16+00:00"
+    },
+    {
+      "id": "923673",
+      "title": "F/OSS Comics #18: The Birth of 386BSD",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "author": "so-cal-schemer",
+      "points": 80,
+      "comments": 13,
+      "published_at": "2026-12-29T16:15:51+00:00"
+    },
+    {
+      "id": "923290",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "author": "codingboyamit",
+      "points": 78,
+      "comments": 1,
+      "published_at": "2026-12-29T05:03:20+00:00"
+    },
+    {
+      "id": "923690",
+      "title": "The great de-skilling of tech workers",
+      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "author": "jpmcb",
+      "points": 77,
+      "comments": 80,
+      "published_at": "2026-12-29T18:35:58+00:00"
+    },
+    {
+      "id": "923199",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "author": "ChrisArchitect",
+      "points": 74,
+      "comments": 25,
+      "published_at": "2026-12-29T02:34:20+00:00"
+    },
+    {
+      "id": "923442",
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "author": "tomnext",
+      "points": 73,
+      "comments": 114,
+      "published_at": "2026-12-29T10:41:16+00:00"
+    },
+    {
+      "id": "923734",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "author": "agusnicco",
+      "points": 69,
+      "comments": 11,
+      "published_at": "2026-12-29T20:17:47+00:00"
+    },
+    {
+      "id": "923332",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "author": "rawsyn",
+      "points": 68,
+      "comments": 39,
+      "published_at": "2026-12-29T07:17:37+00:00"
+    },
+    {
+      "id": "923742",
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "author": "coloneltcb",
+      "points": 68,
+      "comments": 18,
+      "published_at": "2026-12-29T20:46:58+00:00"
+    },
+    {
+      "id": "923394",
+      "title": "LinkedIn is increasingly being used as a dating site",
+      "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+      "author": "thm",
+      "points": 65,
+      "comments": 63,
+      "published_at": "2026-12-29T08:28:10+00:00"
+    },
+    {
+      "id": "923596",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "author": "go_elmo",
+      "points": 64,
+      "comments": 59,
+      "published_at": "2026-12-29T14:28:09+00:00"
+    },
+    {
+      "id": "923202",
+      "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
+      "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
+      "author": "ryan_j_naughton",
+      "points": 63,
+      "comments": 57,
+      "published_at": "2026-12-29T05:07:33+00:00"
+    },
+    {
+      "id": "923600",
+      "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+      "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+      "author": "bookofjoe",
+      "points": 61,
+      "comments": 113,
+      "published_at": "2026-12-29T15:23:27+00:00"
+    },
+    {
+      "id": "923762",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "author": "ex-aws-dude",
+      "points": 57,
+      "comments": 42,
+      "published_at": "2026-12-29T20:50:58+00:00"
+    },
+    {
+      "id": "923791",
+      "title": "String operations are evil, pick a better data structure instead",
+      "url": "https://boppreh.com/strings",
+      "author": "BoppreH",
+      "points": 54,
+      "comments": 15,
+      "published_at": "2026-12-29T21:29:12+00:00"
+    },
+    {
+      "id": "923735",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "author": "stefap2",
+      "points": 51,
+      "comments": 36,
+      "published_at": "2026-12-29T20:40:52+00:00"
+    },
+    {
+      "id": "923529",
+      "title": "Ask HN: Why Build a Software Factory?",
+      "url": "https://news.ycombinator.com/item?id=51103021",
+      "author": "das_kraken",
+      "points": 50,
+      "comments": 86,
+      "published_at": "2026-12-29T13:01:28+00:00"
+    },
+    {
+      "id": "923768",
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "author": "usdogu",
+      "points": 50,
+      "comments": 9,
+      "published_at": "2026-12-29T19:11:52+00:00"
+    },
+    {
+      "id": "923741",
+      "title": "Six polls say Americans have lost confidence in food safety",
+      "url": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+      "author": "speckx",
+      "points": 48,
+      "comments": 16,
+      "published_at": "2026-12-29T20:40:10+00:00"
+    },
+    {
+      "id": "923733",
+      "title": "Cybersecurity's Holiday from Hell",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "author": "sharongoldman",
+      "points": 47,
+      "comments": 12,
+      "published_at": "2026-12-29T18:40:17+00:00"
+    },
+    {
+      "id": "923785",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "author": "chungusman",
+      "points": 46,
+      "comments": 9,
+      "published_at": "2026-12-29T22:09:08+00:00"
+    },
+    {
+      "id": "923475",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "author": "giuliomagnifico",
+      "points": 44,
+      "comments": 48,
+      "published_at": "2026-12-29T10:28:33+00:00"
+    },
+    {
+      "id": "923714",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "author": "layer8",
+      "points": 44,
+      "comments": 11,
+      "published_at": "2026-12-29T19:14:09+00:00"
+    },
+    {
+      "id": "923691",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "author": "darklight1",
+      "points": 42,
+      "comments": 11,
+      "published_at": "2026-12-29T19:02:16+00:00"
+    },
+    {
+      "id": "923697",
+      "title": "SBCL 2.7.0 Released",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "author": "slyrus",
+      "points": 42,
+      "comments": 6,
+      "published_at": "2026-12-29T19:14:39+00:00"
+    },
+    {
+      "id": "923710",
+      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "author": "taubek",
+      "points": 40,
+      "comments": 17,
+      "published_at": "2026-12-29T18:48:53+00:00"
+    },
+    {
+      "id": "923743",
+      "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "author": "mrjaeger",
+      "points": 40,
+      "comments": 6,
+      "published_at": "2026-12-29T20:48:02+00:00"
+    },
+    {
+      "id": "923738",
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "author": "marklit",
+      "points": 37,
+      "comments": 4,
+      "published_at": "2026-12-29T20:13:52+00:00"
+    },
+    {
+      "id": "923667",
+      "title": "I put a 2048 game in front of fake admin routes; bots play it",
+      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+      "author": "thiper",
+      "points": 36,
+      "comments": 32,
+      "published_at": "2026-12-29T17:03:22+00:00"
+    },
+    {
+      "id": "923724",
+      "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
+      "url": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
+      "author": "henkholveck",
+      "points": 33,
+      "comments": 2,
+      "published_at": "2026-12-29T20:05:44+00:00"
+    },
+    {
+      "id": "923704",
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "author": "atleastoptimal",
+      "points": 32,
+      "comments": 66,
+      "published_at": "2026-12-29T18:59:30+00:00"
+    },
+    {
+      "id": "923689",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "author": "mikemo88",
+      "points": 31,
+      "comments": 0,
+      "published_at": "2026-12-29T16:35:56+00:00"
+    },
+    {
+      "id": "923504",
+      "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+      "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+      "author": "microwise",
+      "points": 29,
+      "comments": 2,
+      "published_at": "2026-12-29T08:49:39+00:00"
+    },
+    {
+      "id": "923744",
+      "title": "I'm Done with Software",
+      "url": "https://burkeholland.github.io/posts/im-done-with-software/",
+      "author": "warthog",
+      "points": 29,
+      "comments": 38,
+      "published_at": "2026-12-29T21:01:31+00:00"
+    },
+    {
+      "id": "923722",
+      "title": "Niri window manager v26.12 released",
+      "url": "https://github.com/niri-wm/niri/releases/tag/v26.12",
+      "author": "abhinavk",
+      "points": 28,
+      "comments": 4,
+      "published_at": "2026-12-29T17:01:06+00:00"
+    },
+    {
+      "id": "923739",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "author": "randycupertino",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-29T20:25:42+00:00"
+    },
+    {
+      "id": "923818",
+      "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "author": "ortusdux",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2026-12-29T22:54:00+00:00"
+    },
+    {
+      "id": "923200",
+      "title": "Texas Asks Israel to Buy Its Bonds Back",
+      "url": "https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203",
+      "author": "Georgelemental",
+      "points": 25,
+      "comments": 7,
+      "published_at": "2026-12-29T03:47:09+00:00"
+    },
+    {
+      "id": "923238",
+      "title": "It is no longer possible to play 4K Ultra HD Blu-ray discs on a PC",
+      "url": "https://twitter.com/UltraHDBluray/status/2137667244918227144",
+      "author": "londons_explore",
+      "points": 23,
+      "comments": 7,
+      "published_at": "2026-12-29T00:03:51+00:00"
+    },
+    {
+      "id": "923809",
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "author": "kklisura",
+      "points": 23,
+      "comments": 1,
+      "published_at": "2026-12-29T22:40:36+00:00"
+    },
+    {
+      "id": "923808",
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "author": "craigkerstiens",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2026-12-29T20:16:18+00:00"
+    },
+    {
+      "id": "923790",
+      "title": "Anthropic Is Sorry",
+      "url": "https://twitter.com/AutismCapital/status/2138002516294148484",
+      "author": "bigwheels",
+      "points": 21,
+      "comments": 2,
+      "published_at": "2026-12-29T20:06:13+00:00"
+    },
+    {
+      "id": "923071",
+      "title": "N America's First Project Submission Vibe Coders Association- Ship now!!!",
+      "url": "https://vcac-app.vercel.app/login",
+      "author": "vcaccanada",
+      "points": 20,
+      "comments": 1,
+      "published_at": "2026-12-29T01:49:27+00:00"
+    },
+    {
+      "id": "923709",
+      "title": "Why Was Claude Counting Keystrokes? [video]",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "author": "mgh2",
+      "points": 20,
+      "comments": 1,
+      "published_at": "2026-12-29T16:34:59+00:00"
+    },
+    {
+      "id": "923784",
+      "title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
+      "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
+      "author": "unitedfirmware",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2026-12-29T21:05:10+00:00"
+    },
+    {
+      "id": "923796",
+      "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+      "url": "https://longbridge.cn/news/310009613",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:11:24+00:00"
+    },
+    {
+      "id": "923797",
+      "title": "Hong Kong Stocks' ADRs Generally Fall Below Local Closing Prices",
+      "url": "https://longbridge.cn/news/310009880",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:16:57+00:00"
+    },
+    {
+      "id": "923798",
+      "title": "Tesla Investigated Over Electronic Door Handles Failing in Low Battery Conditions",
+      "url": "https://longbridge.cn/news/310009924",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:13:53+00:00"
+    },
+    {
+      "id": "923799",
+      "title": "Three Major US Stock Indices Close Lower Collectively; Memory Sector Leads Declines",
+      "url": "https://longbridge.cn/news/310010166",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:15:00+00:00"
+    },
+    {
+      "id": "923800",
+      "title": "Rising US Long-Term Bond Yields Lead to Second Consecutive Day of Declines for Major US Stock Indices",
+      "url": "https://longbridge.cn/news/310010060",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:17:03+00:00"
+    },
+    {
+      "id": "923801",
+      "title": "Is Bitcoin Sell Off Altering The Investment Case For Riot Platforms (RIOT)?",
+      "url": "https://longbridge.cn/news/310010246",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:22:10+00:00"
+    },
+    {
+      "id": "923802",
+      "title": "\"Santa Claus Rally\" Off? U.S. Major Indices Drop for Second Consecutive Day, Tech Stocks Decline, Chinese Concept Stocks Fall Broadly, Gold, Silver, and Oil Slide",
+      "url": "https://longbridge.cn/news/310010539",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:28:59+00:00"
+    },
+    {
+      "id": "923803",
+      "title": "CEOs of Five Major AI Giants Including Musk and Altman to Attend Congress! Democrats Escalate Regulatory Offensive",
+      "url": "https://longbridge.cn/news/310010957",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:29:38+00:00"
+    },
+    {
+      "id": "923804",
+      "title": "Tesla Opens Second Orangeville Supercharger",
+      "url": "https://longbridge.cn/news/310010993",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:32:00+00:00"
+    },
+    {
+      "id": "923805",
+      "title": "U.S. Court Moves to Block Highly Leveraged Transactions! Kalshi and Coinbase Single-Stock Perpetual Contract Trading Halted",
+      "url": "https://longbridge.cn/news/310010742",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:39:02+00:00"
+    },
+    {
+      "id": "923806",
+      "title": "Zhitong HK Stock Early Know | 2027 Consumer Goods Trade-in Policy Released; Ministry of Public Security Warns of AI Attack Risks on Bank-Enterprise Direct Connections",
+      "url": "https://longbridge.cn/news/310010816",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:40:02+00:00"
+    },
+    {
+      "id": "923807",
+      "title": "CICC 2027 Banking Outlook: H-shares > A-shares; Focus on Banks with Balance Sheet Expansion Capabilities, Excellent Risk Control, and Attractive Valuations and Dividend Yields",
+      "url": "https://longbridge.cn/news/310010981",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:45:02+00:00"
+    },
+    {
+      "id": "923810",
+      "title": "Anthropic’s Ambition and the Logical Inconsistency of L5",
+      "url": "https://longbridge.cn/news/310011007",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:35:44+00:00"
+    },
+    {
+      "id": "923811",
+      "title": "NVIDIA's AI Chip Dominance Challenged! Alphabet and AMD Intensify Market Grab as Major Clients Seek Alternatives",
+      "url": "https://longbridge.cn/news/310011091",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:46:56+00:00"
+    },
+    {
+      "id": "923812",
+      "title": "WeDoctor Attempts Hong Kong Medical Insurance Business Again, Testing Waters in Guangzhou",
+      "url": "https://longbridge.cn/news/310011058",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:46:57+00:00"
+    },
+    {
+      "id": "923813",
+      "title": "Interest Subsidy for Consumption Loans: ABC, Bank of China, CCB, and Bank of Communications Issue Joint Statements",
+      "url": "https://longbridge.cn/news/310011143",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:46:58+00:00"
+    },
+    {
+      "id": "923814",
+      "title": "\"Stock Connect\": MiniMax Tops List of Most Actively Traded Stocks in Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/310011582",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:52:00+00:00"
+    },
+    {
+      "id": "923815",
+      "title": "Tesla Door Handle Investigation Expanded to Cover Most Vehicles Sold in U.S. Since 2013",
+      "url": "https://longbridge.cn/news/310011493",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:53:37+00:00"
+    },
+    {
+      "id": "923816",
+      "title": "Global ETF Flows — Index Longs Shed $613M, Bond ETFs Take $245M",
+      "url": "https://longbridge.cn/news/310011295",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:53:43+00:00"
+    },
+    {
+      "id": "923817",
+      "title": "US Dollar, Treasury Yields, and US Stocks Cannot Sustain Simultaneous Gains; BTIG Is More Concerned About US Stocks Falling Behind",
+      "url": "https://longbridge.cn/news/310011592",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:59:24+00:00"
+    },
+    {
+      "id": "923841",
+      "title": "Breakfast | Chips and Tech Stocks Under Pressure, Nasdaq Leads Declines",
+      "url": "https://longbridge.cn/news/310009480",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-29T23:40:45+00:00"
+    }
+  ]
+}
