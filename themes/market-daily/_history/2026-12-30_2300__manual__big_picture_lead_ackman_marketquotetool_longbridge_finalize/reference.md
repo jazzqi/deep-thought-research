@@ -1,0 +1,18 @@
+- 盘中最新价（SPY/QQQ/NVDA/AMD/GLD，2026-12-30 约23:20 UTC）: market_quote(symbols=SPY.US,QQQ.US,NVDA.US,AMD.US,GLD.US) = SPY 736.28(+0.00%)、QQQ 676.46(+0.26%)、NVDA 138.38(-1.23%)、AMD 482.29(+1.12%)、GLD 324.90(+0.20%)
+- 盘中最新价（2026-12-30 15:07 UTC 快照）: market_quote(symbols=SPY.US,QQQ.US,NVDA.US,AMD.US,GLD.US) = SPY -0.06%、QQQ +0.22%、NVDA 138.46(-1.18%)、AMD 484.44(+1.57%)、GLD +0.34%
+- 美股市场温度: query_longbridge_by_route(market/market_temperature, market=US) = 26.0（2026-12-30T23:15 UTC；12-28/12-29 分别为 31.0/30.0）
+- Polymarket 1月利率定价: query_fomc_market(meeting='', days=7, source=polymarket) = asof 2026-12-27：加息25bp 91.5%(1d +3pp)、维持 7.5%(1d -3pp)、降息25bp/50bp 合计<1%、expected +22.7bp；1月会议0人异议定价 63%(1d +5.5pp，流动性$6,325)、异议合约流动性 $6,325–9,386
+- 美联储12月纪要状态: query_calendar_events(days=3, lookback_days=1, importance=high,medium) = 2026-12-30 19:00 UTC 事件 actual=null（已发布、正文未入库）；纪要正文 query_raw_items(published_after=2026-12-30T18:00:00Z) = NO_DATA
+- 纪要焦点预览: query_raw_items(keyword='美联储 OR 纪要 OR Fed minutes OR 加息', published_after=2026-12-30T14:00:00Z)[id:924463] = Key Focus Areas of the Fed Minutes（利率路径讨论、官员对经济形势看法等）
+- 芝加哥PMI状态: query_calendar_events(2026-12-30) = 14:45 UTC 发布，前值 57.4、预期 56.0、actual 未入库
+- 韩国12月CPI: query_calendar_events(2026-12-30) = 23:00 UTC 发布，前值 2.8%、预期 2.7%、actual 未入库
+- 美国12月31日初请: query_calendar_events(2026-12-31) = 13:30 UTC，前值 18.1 万、预期 19.0 万、actual 未发布
+- 12月ISM制造业: query_calendar_events(2027-01-05) = 前值 55.4、预期 55.1、actual 未发布
+- 半导体涨价三连: query_calendar_events(2026-12-30) = 台积电2027年起先进制程报价上调5%–10%、恩智浦2027年1月起调价、TI 2027-01-01执行新价格
+- 特朗普对加关税威胁: query_calendar_events(2026-12-30) = 2027-01-01起加拿大汽车/零部件/钢铁关税提高至50%
+- 涉华AI与芯片法案进NDAA: query_calendar_events(2026-12-30) = 美国会将涉华AI与芯片法案纳入2027财年国防授权法案审议文本
+- Google比利时数据中心停工: query_raw_items(source=longbridge)[id:833546] = 当局以许可争议勒令300名工人停工（2026-11-30）
+- NVIDIA与欧盟诉讼: query_raw_items(source=longbridge)[id:889344] = 双方在并购审查诉讼中各自获得部分胜诉
+- NVDA自峰值回落幅度: query_raw_items(Dan Niles)[id:923428] = 自峰值回落约42%
+- 达拉斯联储12月商业活动指数: query_calendar_events(2026-12-28) = 实际 -1.9、预期 5.3、前值 6.8
+- 10月房价双指标: query_calendar_events(2026-12-29) = S&P/CS 20城环比 +0.17%（预期+0.03%）、FHFA 环比 -0.6%
