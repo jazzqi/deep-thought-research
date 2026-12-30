@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-29 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-30 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -236,9 +236,9 @@
   来源: longbridge | 正文长度: 633 字 | 立场: 鹰 +0.90
   片段: …Kansas City Fed President Schmid said U.S. inflation remains overheated, citing September PCE inflation at 3.6% year-on-year and core at 3.1%, well above the Fe
 
-- **Fed's Schmid: The Federal Reserve Still Has Work to Do in Bringing Down Inflation**（2026-11-15 18:44）
-  来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 638 字 | 立场: 鹰 +0.74
-  片段: …Kansas City Fed President Jeffrey Schmid said inflation remains too hot and the Fed still has work to do, noting September core inflation was above the 2% targe
+- **Fed’s Schmid warns inflation fight has grown harder**（2026-11-15 21:25）
+  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 466 字 | 立场: 鹰 +0.80
+  片段: …Kansas City Fed President Jeff Schmid warned the inflation fight has become harder, citing energy costs, tariffs, AI investment, and healthcare as drivers. Core
 
 ## 洛里·洛根（Lorie K. Logan）
 
