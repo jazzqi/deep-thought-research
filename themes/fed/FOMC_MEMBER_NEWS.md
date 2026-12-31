@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-30 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2026-12-31 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -83,10 +83,6 @@
 - **Fed Governor Barr Supports Further Rate Hikes, Citing Persistently High Inflation**（2026-11-18 18:39）
   来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 923 字 | 立场: 鹰 +0.69
   片段: …Fed Governor Michael Barr said he would likely support further monetary tightening, including interest rate hikes, if the U.S. economy evolves in line with his 
-
-- **美联储理事巴尔：AI 智能体可能加剧未来的银行挤兑**（2026-11-16 10:31）
-  来源: federalreserve.gov / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 409 字
-  片段: …美联储理事巴尔：AI 智能体可能加剧未来的银行挤兑 金十数据 11 月 16 日讯，美联储理事巴尔警告称，自主性 AI 智能体可能通过根据市场信号或利率变化自动转移客户存款，加速引发破坏性的银行挤兑。巴尔指出，大型银行已经检测到 AI 智能体试图在个人账户中采取未经授权的操作。巴尔表示：“过去客户需要亲自执行转账，而 
 
 ## 米歇尔·鲍曼（Michelle W. Bowman）
 
@@ -170,10 +166,6 @@
   来源: telegram:Financial_Express（同日 3 条已合并） | 正文长度: 30 字 | 立场: 鹰 +0.60
   片段: …美联储哈马克：美联储的沟通应明确区分政策行动和市场运作行动。
 
-- **Federal Reserve's Hammack Reiterates Support for Small, Gradual Interest Rate Hikes**（2026-11-16 19:43）
-  来源: longbridge / telegram:Financial_Express（同日 3 条已合并） | 正文长度: 1011 字 | 立场: 鹰 +0.90
-  片段: …Cleveland Fed President Beth Hammack reiterated support for small, gradual rate hikes across consecutive meetings to fully transmit restrictive policy and bring
-
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
 - **美联储巴尔金警告美国经济面临网络风险**（2026-12-15 10:13）
@@ -196,7 +188,7 @@
 
 - **Fed's Goolsbee: Should Not Precommit to Interest Rate Path, Inflation Remains Top Priority**（2026-12-17 14:11）
   来源: longbridge / telegram:Financial_Express（同日 9 条已合并） | 正文长度: 565 字 | 立场: 鹰 +0.53
-  片段: …Fed's Goolsbee: Should Not Precommit to Interest Rate Path, Inflation Remains Top Priority Federal Reserve official Goolsbee stated that the interest rate path 
+  片段: …Federal Reserve official Austan Goolsbee said the Fed should not precommit to an interest rate path, stressing that inflation remains its top priority and its t
 
 - **Goolsbee: Supports Rate Hikes as Inflation May Be Moving in the Wrong Direction**（2026-12-11 14:49）
   来源: longbridge / telegram:Financial_Express（同日 12 条已合并） | 正文长度: 554 字 | 立场: 鹰 +0.71
@@ -232,13 +224,7 @@
 
 ## 杰弗里·施密德（Jeffrey R. Schmid）
 
-- **International | Kansas City Fed President Schmid: Inflation Remains Overheated, Fed Needs to Do More**（2026-11-16 00:04）
-  来源: longbridge | 正文长度: 633 字 | 立场: 鹰 +0.90
-  片段: …Kansas City Fed President Schmid said U.S. inflation remains overheated, citing September PCE inflation at 3.6% year-on-year and core at 3.1%, well above the Fe
-
-- **Fed’s Schmid warns inflation fight has grown harder**（2026-11-15 21:25）
-  来源: longbridge / telegram:Financial_Express（同日 2 条已合并） | 正文长度: 466 字 | 立场: 鹰 +0.80
-  片段: …Kansas City Fed President Jeff Schmid warned the inflation fight has become harder, citing energy costs, tariffs, AI investment, and healthcare as drivers. Core
+数据缺失（近 45 天无可靠归属的讲话/表态）
 
 ## 洛里·洛根（Lorie K. Logan）
 
