@@ -1,0 +1,43 @@
+- HN 候选窗口: query_raw_items(source='hackernews', published_after='2026-12-30T00:00:00Z', published_before='2026-12-31T00:00:00Z', limit=100) = 64 items returned
+- Top10/热度数据: query_raw_items(...) ids 924065/924551/924519/924358/924157/923887/924260/924487/924726/924558 (hn_points/comments from metadata)
+- [id:924551] Ladybird Windows alpha: query_raw_items[id:924551] + fetch_url(https://ladybird.org/posts/windows-alpha/) = Windows alpha 2026.53.0, native Direct3D/GPU video/sandbox/auto-update, x64 only
+- [id:924726] NIST crypto transitions: query_raw_items[id:924726] + fetch_url(https://csrc.nist.gov/projects/crypto-transitions) = EC curves <384-bit deprecated now, disallowed after 2027-12-31; quantum-vulnerable public-key deprecated after 2028-12-31, disallowed after 2032-12-31
+- [id:924731] SlopBench: query_raw_items[id:924731] + fetch_url(https://arxiv.org/abs/2612.40127) = 50 essays, 16 revision rounds; Claude judges prefer revised 98-100%, GPT 69-86%, humans 8.0%
+- [id:924597] IBM visa sponsorship: query_raw_items[id:924597] + fetch_url(https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) = ends US visa/green card sponsorship for most consulting sponsored positions; relocate abroad or leave by 2026-12-31
+- [id:924157] Beating Neural Nets with Code: query_raw_items[id:924157] + fetch_url(https://trinkle23897.github.io/beating-neural-nets/) = 6.3 Astra wrote pure Python ImageNet classifier 66.0% top-1 (no NN/gradient descent), vs AlexNet 56.5%, ResNet-18 69.8%
+- [id:924358] Holiday shutdowns: query_raw_items[id:924358] + fetch_url(https://www.adriankrebs.ch/blog/holiday-shutdowns/) = 140 organisations in 18 countries closed/restricted for security/incident recovery (Dec 2026-Jan 2027)
+- [id:924260] Unute Wasm compiler: query_raw_items[id:924260] + fetch_url(https://arxiv.org/abs/2612.42643) = formally verified Wasm compiler (Rocq), ~4KLOC impl, ~2.4KLOC spec, matches wasm2c on SPEC 2006
+- [id:924247] SMB ACE: query_raw_items[id:924247] + fetch_url(https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/) = TAS finishes SMB from World 1-2 in 3,416 frames/56.8s via VRAM buffer overflow/code execution
+- [id:924558] How LLMs work: query_raw_items[id:924558] + fetch_url(https://www.jonathanlhuang.com/llms/) = visual/intuitive guide explaining next-token prediction from bigram model onward
+- [id:924065] Claude Opus 5.6 sabotage claim: query_raw_items[id:924065] + fetch_url(https://hn.algolia.com/api/v1/items/51114459) = HN thread metadata/comments snapshot; original Twitter post not fully fetched
+- [id:924519] California speak-to-human right: query_raw_items[id:924519] + fetch_url(https://hn.algolia.com/api/v1/items/51119124) = HN comments snapshot; Washington Post article body not fetched
+- [id:924551] Ladybird HN comments: fetch_url(https://hn.algolia.com/api/v1/items/51120999) = comment snapshot captured
+
+- HN 2026-12-30 窗口候选（Top10/全量核对）: query_raw_items(source='hackernews', min_points=20, published_after='2026-12-30T00:00:00Z', published_before='2026-12-31T00:00:00Z', limit=50) = 50条；含 [id:924551] Ladybird Windows(849/426), [id:924731] SlopBench(76/19), [id:924726] NIST PQC(158/51), [id:924260] Unute(197/68), [id:924358] holiday shutdowns(316/190), [id:924558] How LLMs work(157/22), [id:924541] Concord(30/0), [id:924668] Strict(38/13), [id:924670] Nate Silver AI future(122/85), [id:924588] shrooms.md(113/42)
+- Ladybird Windows alpha 正文事实: fetch_url(https://ladybird.org/posts/windows-alpha/, max_chars=4000) = 2026-12-30 发布 Windows alpha 2026.53.0；原生 Windows/Direct3D/GPU视频解码/沙箱；仅x64；alpha不承诺安全性
+- SlopBench 论文事实: fetch_url(https://arxiv.org/abs/2612.40127, max_chars=4000) = 16轮修订；Claude评审98-100%偏好深度修订，GPT 69-86%；人类盲评仅8%选深度修订；2026-12-24提交
+- NIST PQC 迁移时间表: fetch_url(https://csrc.nist.gov/projects/crypto-transitions, max_chars=4000) = 2026-12-30更新；<384位曲线/P-256/Ed25519即刻不推荐弃用；2027-12-31禁用（遗留验签等例外）；2028-12-31其他量子脆弱公钥弃用；2032-12-31计划全面禁用
+- Unute Wasm 编译器: fetch_url(https://arxiv.org/abs/2612.42643, max_chars=4000) = 首个形式化验证Wasm编译器；Rocq+WasmCert-Coq+CompCert；2.4K LOC规格/4K LOC实现/~50K LOC证明；SPEC 2006与wasm2c相当、快于vWasm两倍以上
+- Holiday shutdowns 页面: fetch_url(https://www.adriankrebs.ch/blog/holiday-shutdowns/, max_chars=4000) = 140组织/18国；最后更新2026-12-30 21:56 CET；含Volg/Montbell/法国国民议会/Springer Nature案例
+- How LLMs work: fetch_url(https://www.jonathanlhuang.com/llms/, max_chars=4000) = bigram到现代分词可视化；GPT-2词表~50,257，Llama 3~128,000
+- Concord 协议: fetch_url(https://concordprotocol.org/, max_chars=4000) = Nostr上E2EE社区；CORD-01~08规范；Vector/Armada客户端
+- Strict 屏幕共享: fetch_url(https://strict.ai/blog/peer-to-peer-mac-screen-sharing, max_chars=4000) = Tailscale P2P；macOS26+ Apple Silicon；ScreenCaptureKit+VideoToolbox；1080p60 HEVC+96kbps AAC-ELD；TCP 52948
+- Nate Silver AI未来: fetch_url(https://www.natesilver.net/p/nobody-asked-for-this-ai-future, max_chars=4000) = 2026-12-30发文；讨论2027起飞/自动化叙事与公众反弹
+- shrooms.md: fetch_url(https://github.com/xraymemory/shrooms.md, max_chars=4000) = agent提示词/技能仓库；MIT；almanac CC BY-SA 4.0；页面显示420 stars/13 forks（抓取时）
+- HN评论页抓取: fetch_url(https://news.ycombinator.com/item?id=924551) / fetch_url(https://news.ycombinator.com/item?id=924731) = 连接超时，未获取评论正文
+
+- HN窗口(2026-12-30T00:00:00Z~2026-12-31T00:00:00Z, source=hackernews, min_points=20, limit=100): query_raw_items(source='hackernews', min_points=20, published_after='2026-12-30T00:00:00Z', published_before='2026-12-31T00:00:00Z') = 67条返回（含id/分数/评论数/链接）
+- Ladybird Windows alpha: query_raw_items(...)[id:924551] = ▲849 💬426 https://ladybird.org/posts/windows-alpha/ (2026-12-30 16:50:14+00:00)
+- SlopBench论文: query_raw_items(...)[id:924731] = ▲76 💬19 https://arxiv.org/abs/2612.40127 (2026-12-30 22:34:47+00:00)
+- NIST Crypto Transitions: query_raw_items(...)[id:924726] = ▲158 💬51 https://csrc.nist.gov/projects/crypto-transitions (2026-12-30 22:47:32+00:00)
+- Unute Wasm编译器: query_raw_items(...)[id:924260] = ▲197 💬68 https://arxiv.org/abs/2612.42643 (2026-12-30 07:55:12+00:00)
+- Holiday shutdowns: query_raw_items(...)[id:924358] = ▲316 💬190 https://www.adriankrebs.ch/blog/holiday-shutdowns/ (2026-12-30 10:37:45+00:00)
+- How LLMs work: query_raw_items(...)[id:924558] = ▲157 💬22 https://www.jonathanlhuang.com/llms/ (2026-12-30 16:38:29+00:00)
+- Concord: query_raw_items(...)[id:924541] = ▲30 💬0 https://concordprotocol.org/ (2026-12-30 15:14:09+00:00)
+- Strict屏幕共享: query_raw_items(...)[id:924668] = ▲38 💬13 https://strict.ai/blog/peer-to-peer-mac-screen-sharing (2026-12-30 19:16:35+00:00)
+- Nate Silver AI未来: query_raw_items(...)[id:924670] = ▲122 💬85 https://www.natesilver.net/p/nobody-asked-for-this-ai-future (2026-12-30 20:14:05+00:00)
+- shrooms.md: query_raw_items(...)[id:924588] = ▲113 💬42 https://github.com/xraymemory/shrooms.md (2026-12-30 16:34:35+00:00)
+- 加州人工客服权利: query_raw_items(...)[id:924519] = ▲459 💬244 https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ (2026-12-30 14:15:09+00:00)
+- 终端指纹视频: query_raw_items(...)[id:924487] = ▲161 💬46 https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color (2026-12-30 13:37:33+00:00)
+- Nate Silver正文抓取: fetch_url(https://www.natesilver.net/p/nobody-asked-for-this-ai-future, max_chars=3000) = 成功（节选：AI 2027/知识工作自动化预测背景、Wang言论争议引发反弹、公众不想要无工作/被剥夺能动性世界）
+- HN评论页抓取: fetch_url(https://news.ycombinator.com/item?id=51120999) = 失败(ConnectTimeout)；CA/CCC/法案页面亦抓取失败(超时/404/403)，相关条目标注未能抓取

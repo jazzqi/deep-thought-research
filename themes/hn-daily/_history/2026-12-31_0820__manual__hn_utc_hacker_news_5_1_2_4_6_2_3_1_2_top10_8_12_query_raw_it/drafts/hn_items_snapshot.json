@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2026-12-31T00:46:21.478683+00:00",
+  "window": {
+    "after": "2026-12-30T00:00:00+00:00",
+    "before": "2026-12-31T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "924065",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "author": "fireflysentinel",
+      "points": 1250,
+      "comments": 534,
+      "published_at": "2026-12-30T04:39:27+00:00"
+    },
+    {
+      "id": "924551",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "author": "frabjoused",
+      "points": 849,
+      "comments": 426,
+      "published_at": "2026-12-30T16:50:14+00:00"
+    },
+    {
+      "id": "924519",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "author": "cainxinth",
+      "points": 459,
+      "comments": 244,
+      "published_at": "2026-12-30T14:15:09+00:00"
+    },
+    {
+      "id": "924358",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "author": "hubraumhugo",
+      "points": 316,
+      "comments": 190,
+      "published_at": "2026-12-30T10:37:45+00:00"
+    },
+    {
+      "id": "924157",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "author": "piyh",
+      "points": 307,
+      "comments": 96,
+      "published_at": "2026-12-30T06:35:19+00:00"
+    },
+    {
+      "id": "923887",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "author": "ykgoon",
+      "points": 255,
+      "comments": 292,
+      "published_at": "2026-12-30T01:09:28+00:00"
+    },
+    {
+      "id": "924260",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "author": "matt_d",
+      "points": 197,
+      "comments": 68,
+      "published_at": "2026-12-30T07:55:12+00:00"
+    },
+    {
+      "id": "924487",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "author": "ryan-c",
+      "points": 161,
+      "comments": 46,
+      "published_at": "2026-12-30T13:37:33+00:00"
+    },
+    {
+      "id": "924726",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "author": "jacobedawson",
+      "points": 158,
+      "comments": 51,
+      "published_at": "2026-12-30T22:47:32+00:00"
+    },
+    {
+      "id": "924558",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "author": "jonathanhuang",
+      "points": 157,
+      "comments": 22,
+      "published_at": "2026-12-30T16:38:29+00:00"
+    },
+    {
+      "id": "924064",
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
+      "author": "LelouBil",
+      "points": 147,
+      "comments": 32,
+      "published_at": "2026-12-30T04:01:11+00:00"
+    },
+    {
+      "id": "924597",
+      "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "author": "duhast",
+      "points": 133,
+      "comments": 61,
+      "published_at": "2026-12-30T17:52:33+00:00"
+    },
+    {
+      "id": "924590",
+      "title": "Embracing USB-C",
+      "url": "https://chuck.is/usb-c/",
+      "author": "speckx",
+      "points": 129,
+      "comments": 55,
+      "published_at": "2026-12-30T17:21:28+00:00"
+    },
+    {
+      "id": "924670",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "author": "7777777phil",
+      "points": 122,
+      "comments": 85,
+      "published_at": "2026-12-30T20:14:05+00:00"
+    },
+    {
+      "id": "924247",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "author": "33a",
+      "points": 115,
+      "comments": 60,
+      "published_at": "2026-12-30T05:06:33+00:00"
+    },
+    {
+      "id": "924588",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "author": "idempotent_",
+      "points": 113,
+      "comments": 42,
+      "published_at": "2026-12-30T16:34:35+00:00"
+    },
+    {
+      "id": "923989",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "author": "graylien",
+      "points": 110,
+      "comments": 125,
+      "published_at": "2026-12-30T02:47:06+00:00"
+    },
+    {
+      "id": "924632",
+      "title": "Claude 5.6 now bans genealogical research",
+      "url": "https://imgur.com/a/3YQon9a",
+      "author": "bennydog224",
+      "points": 95,
+      "comments": 61,
+      "published_at": "2026-12-30T19:13:52+00:00"
+    },
+    {
+      "id": "924651",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "author": "speckx",
+      "points": 90,
+      "comments": 29,
+      "published_at": "2026-12-30T20:12:23+00:00"
+    },
+    {
+      "id": "924227",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "author": "andsoitis",
+      "points": 89,
+      "comments": 138,
+      "published_at": "2026-12-30T07:44:12+00:00"
+    },
+    {
+      "id": "924520",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "author": "pombo",
+      "points": 88,
+      "comments": 69,
+      "published_at": "2026-12-30T14:28:52+00:00"
+    },
+    {
+      "id": "924486",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "author": "ki4jgt",
+      "points": 85,
+      "comments": 26,
+      "published_at": "2026-12-30T12:10:02+00:00"
+    },
+    {
+      "id": "924731",
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "author": "stinger",
+      "points": 76,
+      "comments": 19,
+      "published_at": "2026-12-30T22:34:47+00:00"
+    },
+    {
+      "id": "924540",
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "author": "pseudolus",
+      "points": 71,
+      "comments": 47,
+      "published_at": "2026-12-30T15:06:49+00:00"
+    },
+    {
+      "id": "924701",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "author": "upofadown",
+      "points": 71,
+      "comments": 8,
+      "published_at": "2026-12-30T21:55:29+00:00"
+    },
+    {
+      "id": "924705",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "author": "ledoge",
+      "points": 70,
+      "comments": 16,
+      "published_at": "2026-12-30T22:10:02+00:00"
+    },
+    {
+      "id": "924650",
+      "title": "Hollowing out the entirety of society and economy",
+      "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+      "author": "only_in_america",
+      "points": 69,
+      "comments": 20,
+      "published_at": "2026-12-30T18:10:57+00:00"
+    },
+    {
+      "id": "924725",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "author": "nickdrozd",
+      "points": 67,
+      "comments": 12,
+      "published_at": "2026-12-30T22:09:49+00:00"
+    },
+    {
+      "id": "924048",
+      "title": "I Can't Afford to Quit Facebook",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "author": "HermanMartinus",
+      "points": 63,
+      "comments": 90,
+      "published_at": "2026-12-30T04:23:57+00:00"
+    },
+    {
+      "id": "924550",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "author": "danirod",
+      "points": 63,
+      "comments": 29,
+      "published_at": "2026-12-30T15:42:51+00:00"
+    },
+    {
+      "id": "924596",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "author": "privacyishuman",
+      "points": 59,
+      "comments": 14,
+      "published_at": "2026-12-30T17:30:17+00:00"
+    },
+    {
+      "id": "924549",
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "author": "amarcheschi",
+      "points": 55,
+      "comments": 27,
+      "published_at": "2026-12-30T15:05:26+00:00"
+    },
+    {
+      "id": "924669",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "author": "Immediate-Paper",
+      "points": 53,
+      "comments": 32,
+      "published_at": "2026-12-30T19:38:51+00:00"
+    },
+    {
+      "id": "923923",
+      "title": "Oooops they did it again",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "author": "ndmrs",
+      "points": 51,
+      "comments": 17,
+      "published_at": "2026-12-30T00:04:58+00:00"
+    },
+    {
+      "id": "924448",
+      "title": "The end of coding, and the beginning of doing",
+      "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+      "author": "Fizzadar",
+      "points": 46,
+      "comments": 78,
+      "published_at": "2026-12-30T12:57:39+00:00"
+    },
+    {
+      "id": "924591",
+      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+      "url": "https://www.gq.com/story/artificial-movie-the-social-network",
+      "author": "thm",
+      "points": 42,
+      "comments": 28,
+      "published_at": "2026-12-30T17:35:24+00:00"
+    },
+    {
+      "id": "924295",
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "author": "wg0",
+      "points": 41,
+      "comments": 3,
+      "published_at": "2026-12-30T05:54:05+00:00"
+    },
+    {
+      "id": "924603",
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "author": "speckx",
+      "points": 40,
+      "comments": 31,
+      "published_at": "2026-12-30T17:47:11+00:00"
+    },
+    {
+      "id": "924668",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "author": "jjeremycai",
+      "points": 38,
+      "comments": 13,
+      "published_at": "2026-12-30T19:16:35+00:00"
+    },
+    {
+      "id": "924613",
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "author": "mraniki",
+      "points": 37,
+      "comments": 13,
+      "published_at": "2026-12-30T18:09:34+00:00"
+    },
+    {
+      "id": "924667",
+      "title": "My Dinner with Rasputin (1924)",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "author": "firefax",
+      "points": 35,
+      "comments": 9,
+      "published_at": "2026-12-30T19:16:23+00:00"
+    },
+    {
+      "id": "924199",
+      "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "author": "Sourav05",
+      "points": 34,
+      "comments": 7,
+      "published_at": "2026-12-30T05:23:10+00:00"
+    },
+    {
+      "id": "924682",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "author": "Rezo",
+      "points": 32,
+      "comments": 19,
+      "published_at": "2026-12-30T19:51:05+00:00"
+    },
+    {
+      "id": "924695",
+      "title": "Past Imperfect: The art of telling the full story",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "author": "NaOH",
+      "points": 32,
+      "comments": 5,
+      "published_at": "2026-12-30T19:22:42+00:00"
+    },
+    {
+      "id": "924589",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "author": "Tomte",
+      "points": 31,
+      "comments": 4,
+      "published_at": "2026-12-30T16:38:42+00:00"
+    },
+    {
+      "id": "924441",
+      "title": "X sends cease and desist to open-source project XActions",
+      "url": "https://github.com/nirholas/XActions",
+      "author": "nlch",
+      "points": 30,
+      "comments": 7,
+      "published_at": "2026-12-30T02:53:44+00:00"
+    },
+    {
+      "id": "924541",
+      "title": "Concord: End-to-end encrypted communities on Nostr",
+      "url": "https://concordprotocol.org/",
+      "author": "long____cat",
+      "points": 30,
+      "comments": 0,
+      "published_at": "2026-12-30T15:14:09+00:00"
+    },
+    {
+      "id": "924587",
+      "title": "Elon Musk Copied Anthropic's A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "author": "toomuchtodo",
+      "points": 30,
+      "comments": 3,
+      "published_at": "2026-12-30T16:00:56+00:00"
+    },
+    {
+      "id": "924673",
+      "title": "Ask HN: Which Linux distros are your favs?",
+      "url": "https://news.ycombinator.com/item?id=51122670",
+      "author": "herokaizer",
+      "points": 30,
+      "comments": 58,
+      "published_at": "2026-12-30T19:03:14+00:00"
+    },
+    {
+      "id": "924028",
+      "title": "How to lose all your 1Password secrets in one tap",
+      "url": "https://www.1password.community/developers-76/cli-authorization-should-grant-only-the-requested-environment-vault-or-item-not-the-whole-account-26621",
+      "author": "iosifnicolae2",
+      "points": 29,
+      "comments": 7,
+      "published_at": "2026-12-30T02:06:41+00:00"
+    },
+    {
+      "id": "924627",
+      "title": "Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'",
+      "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
+      "author": "DeepLogin",
+      "points": 27,
+      "comments": 6,
+      "published_at": "2026-12-30T17:36:20+00:00"
+    },
+    {
+      "id": "924644",
+      "title": "All Oru woodburning stove monitors recalled",
+      "url": "https://www.getoru.com/recall#refund",
+      "author": "0xWTF",
+      "points": 26,
+      "comments": 12,
+      "published_at": "2026-12-30T18:06:46+00:00"
+    },
+    {
+      "id": "924700",
+      "title": "Zoho breached, leaking customer data",
+      "url": "https://www.zoho.com/blog/general/security-notice.html",
+      "author": "pranshuchittora",
+      "points": 26,
+      "comments": 1,
+      "published_at": "2026-12-30T20:27:09+00:00"
+    },
+    {
+      "id": "924735",
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "author": "xena",
+      "points": 26,
+      "comments": 12,
+      "published_at": "2026-12-30T23:00:52+00:00"
+    },
+    {
+      "id": "924586",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "author": "martaibanez",
+      "points": 24,
+      "comments": 7,
+      "published_at": "2026-12-30T15:14:17+00:00"
+    },
+    {
+      "id": "924631",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "author": "saikatsg",
+      "points": 24,
+      "comments": 8,
+      "published_at": "2026-12-30T17:19:20+00:00"
+    },
+    {
+      "id": "924681",
+      "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "author": "cacan031",
+      "points": 24,
+      "comments": 4,
+      "published_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "924683",
+      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "author": "vemv",
+      "points": 24,
+      "comments": 1,
+      "published_at": "2026-12-30T20:20:51+00:00"
+    },
+    {
+      "id": "924027",
+      "title": "Meta's AI chief called humans 'stupid'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "author": "makerdiety",
+      "points": 23,
+      "comments": 15,
+      "published_at": "2026-12-30T00:15:49+00:00"
+    },
+    {
+      "id": "924595",
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "author": "sundar_p",
+      "points": 23,
+      "comments": 24,
+      "published_at": "2026-12-30T15:07:32+00:00"
+    },
+    {
+      "id": "924724",
+      "title": "Ooops they did it again [video]",
+      "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+      "author": "ndr",
+      "points": 22,
+      "comments": 7,
+      "published_at": "2026-12-30T18:28:03+00:00"
+    },
+    {
+      "id": "924754",
+      "title": "AI is taking away my vacation",
+      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "author": "surplus2889",
+      "points": 22,
+      "comments": 16,
+      "published_at": "2026-12-30T21:55:23+00:00"
+    },
+    {
+      "id": "924533",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "author": "latein",
+      "points": 21,
+      "comments": 6,
+      "published_at": "2026-12-30T08:22:38+00:00"
+    },
+    {
+      "id": "924756",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+      "author": "goodcanadian",
+      "points": 21,
+      "comments": 0,
+      "published_at": "2026-12-30T22:35:23+00:00"
+    },
+    {
+      "id": "924534",
+      "title": "We made our site's analytics public, including the embarrassing numbers",
+      "url": "https://dailyfix.lol/blog/2026-12-26/we-made-our-sites-analytics-public-including-the-embarrassing-numbers",
+      "author": "xerratus",
+      "points": 20,
+      "comments": 9,
+      "published_at": "2026-12-30T15:27:16+00:00"
+    },
+    {
+      "id": "924745",
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "author": "ingve",
+      "points": 20,
+      "comments": 9,
+      "published_at": "2026-12-30T18:41:03+00:00"
+    },
+    {
+      "id": "924755",
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "author": "10xDev",
+      "points": 20,
+      "comments": 1,
+      "published_at": "2026-12-30T22:32:15+00:00"
+    },
+    {
+      "id": "924709",
+      "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+      "url": "https://longbridge.cn/news/310113496",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:33:44+00:00"
+    },
+    {
+      "id": "924710",
+      "title": "Overnight U.S. Stocks | Three Major Indices Fall Together; Cybersecurity Stocks Rise Against Trend; Fed December Minutes Sound Hawkish Notes Again; International Oil Prices Drop for Fifth Consecutive Day",
+      "url": "https://longbridge.cn/news/310113494",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:36:04+00:00"
+    },
+    {
+      "id": "924711",
+      "title": "Zhitong ADR Statistics | December 31",
+      "url": "https://longbridge.cn/news/310113529",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:37:03+00:00"
+    },
+    {
+      "id": "924712",
+      "title": "Warmth Returns to Property Markets in Key Cities at Year-End as Developers Rush to Close Deals During the \"Uptick\" Window",
+      "url": "https://longbridge.cn/news/310113565",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:38:10+00:00"
+    },
+    {
+      "id": "924713",
+      "title": "US Stock Market: Major Indexes Close Lower Amid Light Trading; Fed Minutes Support Rate Hike Expectations",
+      "url": "https://longbridge.cn/news/310113706",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:38:36+00:00"
+    },
+    {
+      "id": "924714",
+      "title": "Most Federal Reserve Officials Inclined to Support Further Rate Hikes; Three Major U.S. Stock Indices Fall for Third Consecutive Day",
+      "url": "https://longbridge.cn/news/310113709",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:38:40+00:00"
+    },
+    {
+      "id": "924715",
+      "title": "\"From Disruptor to Disrupted\": Under Pressure from Autonomous Driving, Uber Tech and LYFT Poised for Largest Annual Declines Since 2022",
+      "url": "https://longbridge.cn/news/310113785",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:43:03+00:00"
+    },
+    {
+      "id": "924716",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "author": "Ava Berger",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:44:09+00:00"
+    },
+    {
+      "id": "924718",
+      "title": "Hang Seng Index Bull-Bear Market Maker Holdings Ratio (40:60) | December 31",
+      "url": "https://longbridge.cn/news/310113521",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:37:03+00:00"
+    },
+    {
+      "id": "924719",
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "url": "https://longbridge.cn/news/310114099",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:40:33+00:00"
+    },
+    {
+      "id": "924720",
+      "title": "Hong Kong Stock Market IPOs Raise Over HK$410 Billion This Year",
+      "url": "https://longbridge.cn/news/310113875",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:43:02+00:00"
+    },
+    {
+      "id": "924721",
+      "title": "Are Self-Developed Chips Not Enough? OpenAI VP of Hardware: Does Not Rule Out Building Own Foundry to Achieve Thorough Vertical Integration",
+      "url": "https://longbridge.cn/news/310114000",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:47:08+00:00"
+    },
+    {
+      "id": "924722",
+      "title": "Amazon finds an outside shopping bot it can live with",
+      "url": "https://longbridge.cn/news/310114047",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:48:34+00:00"
+    },
+    {
+      "id": "924723",
+      "title": "Musk Claims Over 1.2 Million NVIDIA Blackwell Chips Operational, Including 1 Million GB300 Units",
+      "url": "https://longbridge.cn/news/310114423",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T22:56:08+00:00"
+    },
+    {
+      "id": "924727",
+      "title": "Some Fed Officials Believe More Aggressive Action May Be Needed to Curb Inflation",
+      "url": "https://longbridge.cn/news/310114947",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:06:07+00:00"
+    },
+    {
+      "id": "924728",
+      "title": "Approximately 20% of Data Center Projects May Be Delayed; Dan Ives Bullish on Power, Cybersecurity, and Enterprise Software for 2027",
+      "url": "https://longbridge.cn/news/310114950",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:08:11+00:00"
+    },
+    {
+      "id": "924729",
+      "title": "Bitcoin Down More Than 40% This Year; Experts Predict Potential Low of $25,000 Next Year",
+      "url": "https://longbridge.cn/news/310115066",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:11:16+00:00"
+    },
+    {
+      "id": "924730",
+      "title": "Anthropic Embroiled in \"Spyware\" Controversy! Claude's Hidden Tracking Code Sparks Outrage and Is Removed, Testing Its Security Reputation",
+      "url": "https://longbridge.cn/news/310115213",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:16:02+00:00"
+    },
+    {
+      "id": "924732",
+      "title": "U.S. Official: Resources Required to Attack Certain Weaker Cryptographic Techniques Are \"Quite Limited\"",
+      "url": "https://longbridge.cn/news/310115354",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:24:08+00:00"
+    },
+    {
+      "id": "924733",
+      "title": "U.S. Judge Denies Request from Google and Meta to Block Enforcement of California's Social Media Law Targeting Minors",
+      "url": "https://longbridge.cn/news/310115585",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:24:18+00:00"
+    },
+    {
+      "id": "924734",
+      "title": "SpaceX Exposed for Secretly Using Claude to Train Grok; Project Involving Hundreds Halted",
+      "url": "https://longbridge.cn/news/310115399",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:25:14+00:00"
+    },
+    {
+      "id": "924736",
+      "title": "3:00 AM: The Federal Reserve's Year-End Preview",
+      "url": "https://longbridge.cn/news/310116396",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:26:10+00:00"
+    },
+    {
+      "id": "924737",
+      "title": "The 'Magnificent Seven' US Stocks Are Expected to Lose $250 Billion in Market Cap in 2026",
+      "url": "https://longbridge.cn/news/310115925",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:33:41+00:00"
+    },
+    {
+      "id": "924738",
+      "title": "Netflix's NFL Christmas Games Attract Record Viewership, Sparking Controversy",
+      "url": "https://longbridge.cn/news/310115918",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:33:42+00:00"
+    },
+    {
+      "id": "924739",
+      "title": "Major Signal from Fed Meeting Minutes! Further Rate Hikes Expected, Potentially Breaking the 25 Basis Point Pace",
+      "url": "https://longbridge.cn/news/310115944",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:34:09+00:00"
+    },
+    {
+      "id": "924740",
+      "title": "Daily Technology News Briefing (December 23)",
+      "url": "https://longbridge.cn/news/310116121",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:36:47+00:00"
+    },
+    {
+      "id": "924741",
+      "title": "Barclays: Fed Expected to Further Tighten Policy Amid Inflation Concerns",
+      "url": "https://longbridge.cn/news/310116527",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:46:39+00:00"
+    },
+    {
+      "id": "924742",
+      "title": "[Shanghai/Shenzhen Stock Connect] CATL Tops List of Most Actively Traded Stocks under Shenzhen-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/310116896",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:52:00+00:00"
+    },
+    {
+      "id": "924743",
+      "title": "Guojin Headlines: US Major Indices Fall for 3 Consecutive Days; Dow Drops 493 Points Below 50,000 Mark; AI Tech Competition Draws Attention as SpaceX Falls Over 2%",
+      "url": "https://longbridge.cn/news/310116897",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:52:00+00:00"
+    },
+    {
+      "id": "924744",
+      "title": "\"Stock Connect\": MiniMax Tops List of Most Actively Traded Stocks under Shanghai-Hong Kong Stock Connect",
+      "url": "https://longbridge.cn/news/310116904",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:52:00+00:00"
+    },
+    {
+      "id": "924746",
+      "title": "Tesla Robotaxi expansion in Las Vegas draws closer with approval of depot",
+      "url": "https://longbridge.cn/news/310117250",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:54:16+00:00"
+    },
+    {
+      "id": "924747",
+      "title": "CSC: Rare Earth Penalty Rules Published, Strategic Value Further Strengthened",
+      "url": "https://longbridge.cn/news/310116894",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:57:09+00:00"
+    },
+    {
+      "id": "924757",
+      "title": "WeChat Phased Rollout Test for Chat History Cloud Backup? Tencent Customer Service: Function Not Currently Available",
+      "url": "https://longbridge.cn/news/310116882",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2026-12-30T23:57:10+00:00"
+    }
+  ]
+}

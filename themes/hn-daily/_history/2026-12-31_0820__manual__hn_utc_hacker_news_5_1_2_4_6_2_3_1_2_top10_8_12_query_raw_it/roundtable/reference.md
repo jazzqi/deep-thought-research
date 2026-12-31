@@ -1,0 +1,9 @@
+- HN Top Stories 快照（Ladybird Windows alpha 等）: query_raw_items(source='hackernews', limit=50) = 50条，含 id:924551/924670/924731/924726/924358/924260/924558/924588/924541/924519 等
+- Ladybird Windows alpha 发布细节: fetch_url(https://ladybird.org/posts/windows-alpha/) = 2026-12-30 发布，Windows x64 alpha，Direct3D/沙箱/自动更新
+- Nate Silver《Nobody asked for this AI future》: fetch_url(https://www.natesilver.net/p/nobody-asked-for-this-ai-future) = 2026-12-30，讨论AI劳动力替代与公众反弹
+- SlopBench 论文: fetch_url(https://arxiv.org/abs/2612.40127) = arXiv:2612.40127，模型评审偏好修订稿98-100%，人类仅8%
+- NIST 密码算法迁移: fetch_url(https://csrc.nist.gov/projects/crypto-transitions) = 2026-12-30 更新，加速PQC迁移，P-256/Ed25519 2027-12-31后禁用
+- Unute 验证Wasm编译器: fetch_url(https://arxiv.org/abs/2612.42643) = arXiv:2612.42643，形式化验证Wasm 1.0编译器
+- How LLMs work 可视化指南: fetch_url(https://www.jonathanlhuang.com/llms/) = 2026-12-29，bigram到LLM直觉讲解
+- Holiday shutdowns 列表: fetch_url(https://www.adriankrebs.ch/blog/holiday-shutdowns/) = 140组织18国，因安全/事件停服
+- shrooms.md 项目: fetch_url(https://github.com/xraymemory/shrooms.md) = agent skill/提示词项目，420 stars
