@@ -2,7 +2,7 @@
 
 > **本文件由数据库生成（D136），请勿手工编辑。**
 > 机器可读：`GET /api/fomc/members/{id}/statements`。
-> 生成时间：2026-12-31 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
+> 生成时间：2027-01-01 20:45 UTC；数据窗口：最近 45 天；仅收录可归属到本人的讲话/表态标题。同一次讲话的官方/媒体/快讯重复收录已按「成员+日期」合并。
 
 ## 克里斯托弗·沃勒（Christopher J. Waller）
 
@@ -96,7 +96,7 @@
 
 - **Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes**（2026-12-16 14:33）
   来源: longbridge / telegram:Financial_Express（同日 17 条已合并） | 正文长度: 768 字 | 立场: 鹰 +0.50
-  片段: …Fed's Bowman: Supported Last Week's Interest Rate Hike; Policy Impact Needs Assessment Before Further Hikes Federal Reserve Governor Bowman stated that she supp
+  片段: …Federal Reserve Governor Michelle Bowman said she supported last week’s interest rate hike, citing inflation that remains excessively high and price pressures w
 
 - **美联储理事鲍曼**（2026-12-14 21:00）
   来源: telegram:Financial_Express | 正文长度: 37 字
@@ -160,11 +160,7 @@
 
 - **美联储哈玛克：2027 年还需再加息几次**（2026-12-17 12:51）
   来源: longbridge / telegram:Financial_Express（同日 6 条已合并） | 正文长度: 164 字 | 立场: 鹰 +0.74
-  片段: …美联储哈玛克：2027 年还需再加息几次 金十数据 12 月 17 日讯，美联储哈玛克周四发文称：“降低通胀是我的首要任务，这也是我支持 FOMC 在上周会议上加息的原因。根据我目前掌握的情况，我预计委员会在 2027 年还需要加息几次，才能及时实现我们的通胀目标。”她还表示，通胀范围广泛，且持续处于高位。失业率保持相
-
-- **美联储哈马克**（2026-11-17 14:36）
-  来源: telegram:Financial_Express（同日 3 条已合并） | 正文长度: 30 字 | 立场: 鹰 +0.60
-  片段: …美联储哈马克：美联储的沟通应明确区分政策行动和市场运作行动。
+  片段: …美联储官员哈玛克于12月17日表示，因通胀广泛且持续处于高位，降低通胀是其首要任务，因此支持FOMC上周会议的加息决定。她预计，按当前形势，委员会在2027年仍需再加息数次才能及时实现通胀目标。她同时指出，美国失业率目前保持相对稳定。
 
 ## 托马斯·巴尔金（Thomas I. Barkin）
 
@@ -207,10 +203,6 @@
 - **美联储穆萨莱姆呼吁继续加息至 2027 年春季**（2026-12-14 13:38）
   来源: longbridge / telegram:Financial_Express（同日 7 条已合并） | 正文长度: 253 字 | 立场: 鹰 +0.81
   片段: …美联储穆萨莱姆呼吁继续加息至 2027 年春季 金十数据 12 月 14 日讯，美联储官员穆萨莱姆表示，美联储仍需进一步加息数次，以推动通胀率在 2028 年上半年回落至接近 2%的水平。穆萨莱姆表示，目前核心通胀率接近 3.5%，且通胀压力广泛存在，与此同时，美国经济依然强劲，劳动力市场保持供需平衡。他认为，目前金融
-
-- **Fed's Musalem: May Need "Several" Rate Hikes Before Spring**（2026-11-17 12:35）
-  来源: longbridge / telegram:Financial_Express（同日 5 条已合并） | 正文长度: 447 字 | 立场: 鹰 +0.94
-  片段: …Fed's Musalem: May Need "Several" Rate Hikes Before Spring Fed's Musalem: May need "several" rate hikes before spring. The labor market is stable and balanced, 
 
 ## 尼尔·卡什卡利（Neel Kashkari）
 
