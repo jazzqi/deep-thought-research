@@ -1,0 +1,14 @@
+actions:
+- confidence: 0.7
+  priority: P1
+  recurrence: daily
+  summary: 持续监控 Codex Desktop 隐私事件（openai/codex#71902 仍为 open，31 条 issue 评论）：是否修复、是否触发企业采购限制或监管介入
+  target_flow: hn_daily
+  target_flow_params: {}
+  type: monitoring
+- confidence: 0.5
+  priority: P2
+  summary: 验证「低价模型 + 薄运行时（Pi Modulator）在 28 个编码任务上跨过 Claude Opus 5.5」的预印本结论是否被独立复现并在真实仓库成立（当前未经同行评议、作者自制基准）
+  target_flow_params: {}
+  type: follow_up
+  verification_date: '2027-02-15'

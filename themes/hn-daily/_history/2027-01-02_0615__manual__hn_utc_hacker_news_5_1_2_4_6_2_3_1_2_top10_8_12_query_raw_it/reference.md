@@ -1,0 +1,8 @@
+- Anthropic Claude Desktop 集体诉讼（本轮 Lead 新增）: query_raw_items(source=hackernews, 2026-12-31, min_points=20)[id:924999] = hallattorneys.com/dockets/anthropic，▲208/💬48（同日另条 id:925141，▲82/💬6）
+- 诉状要点: fetch_url(https://www.hallattorneys.com/anthropic) = Boswell et al. v. Anthropic, PBC，N.D. Cal. No. 3:26-cv-17205（ECF No.1，2026-12-30 立案，56 页，尚未认证集体）；标的 Umber Finch，2026-12-15~12-27，<10% Free/Pro/Max/Ultra（不含 Team/Enterprise）；12-25 外部调查者实测服务端下发 26 项检查、客户端回传 20 个可读字段 + 加密报告；12-28 移除（release notes 未提及）；12-29 帮助中心文章
+- Sony 更新 PlayStation 隐私政策允许用玩家数据训练 AI、不可退出: query_raw_items(source=hackernews, 2026-12-29)[id:923461] = notebookcheck.net，▲726/💬423
+- CCC 大会「我们忘了隐私是手段不是目的」: query_raw_items(source=hackernews, 2026-12-29)[id:923714] = media.ccc.de，▲270/💬197
+- Meta 智能眼镜荷兰禁售: query_raw_items(source=hackernews, 2026-12-26)[id:919851] = BBC，▲24/💬2
+- 医院 AI 文书的隐私/准确性/知情同意争议: query_raw_items(source=hackernews, 2026-12-31)[id:925515] = theconversation.com，▲27/💬16
+- Anthropic 账号被标记安全审查时忽略训练 opt-out: query_raw_items(source=hackernews, 2026-12-29)[id:923634] = web.archive.org 抓取的 anthropic.com/legal/privacy，▲103/💬18
+- 美股最新可得报价（资本流向验证）: market_quote(MSFT.US, GOOGL.US, NVDA.US, CRM.US；查询于 2027-01-02 22:26 UTC) = MSFT 457.31（-1.05%）、GOOGL 281.25（-0.28%）、NVDA 134.85（-1.33%）、CRM 152.53（-0.27%）
