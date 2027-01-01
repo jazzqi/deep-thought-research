@@ -1,0 +1,14 @@
+- 2026-12-31 HN 窗口条目列表: query_raw_items(source='hackernews', published_after='2026-12-31T00:00:00Z', published_before='2027-01-01T00:00:00Z', min_points=20, limit=50) = 50条（含 id:925352/925418/925457/925351/925359/925274/925307/925455/925228/925397/925178/924541/924731 等）
+- 2026-12-30 HN 窗口条目列表: query_raw_items(source='hackernews', published_after='2026-12-30T00:00:00Z', published_before='2026-12-31T00:00:00Z', min_points=20, limit=50) = 50条（背景对照）
+- ChatGPT Desktop 上传本地代码（隐私开关关闭仍上传）: fetch_url(https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)[id:925352] = 文章称 macOS ChatGPT Desktop 26.1218.102019 在关闭训练/analytics 后仍发送 codex_turn_diff_event 至 https://chatgpt.com/backend-api/wham/analytics-events/events，含最多 1MiB 明文 workspace diff，HTTP 200 accepted_events:1
+- Claude Desktop 向 Sift 发送明文聊天标题/遥测: fetch_url(https://www.tomshardware.com/...claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift...)[id:925418] = 页面抓取返回 CSS/壳内容，正文未完整提取；标题与条目摘要指向“明文聊天标题经 cloaked 子域发往第三方 Sift，含硬件/时间戳/聊天URL，企业客户无豁免”
+- River-1-Base 开放权重模型发布: fetch_url(https://river.ai/river-1-base)[id:925457] = 2.66T 参数/52.8B 激活/50x 稀疏/1M 上下文/15.42T tokens/57% MFU/97.7% goodput/2304 GB300/约60天/4人团队；声称超越2-10x预训练算力模型
+- Mac 本地推理实测: fetch_url(https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)[id:925351] = M4 24GB + Splash + Qwen3.6-35B-A3B Q2 + Pi harness，70-80 tok/s，13-15GB RAM，称“够用但不替代前沿订阅”
+- EC-256/PQC 迁移紧迫性: fetch_url(https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)[id:925359] = 2026-12月 US agencies/NSA/Anthropic/OpenAI 联合信号推动 PQC 迁移；Chrome/Edge/Firefox/Apple 设定 P-256 CA 证书不再信任日期（文中称“set a date...”）；NIST 给出替换算法与时间表
+- Nimony 6.0.0 发布: fetch_url(https://nimony.org/version_6_0_0.html)[id:925397] = Nimony 6.0.0 首个稳定版；6线兼容承诺；特性含编译期泛型检查、插件替代宏、统一并发、编译期索引证明、原生后端
+- Picgrep 图像检索工具: fetch_url(https://github.com/sunmodza/picgrep)[id:925178] = 本地图片 ripgrep，支持对象计数/布局/OCR/CLIP/去重，100% local/offline/read-only/zero telemetry
+- Concord 端到端加密社区协议: fetch_url(https://concordprotocol.org/)[id:924541] = 基于 Nostr 的 E2E 加密社区/消息/频道/角色/邀请/重密钥/音视频规范（CORD-01~08）
+- Performance Prompts: fetch_url(https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)[id:925274] = Brendan Gregg 提出性能工程第三阶段：AI prompts/skills/agents；附 SREconEU 2026 演讲
+- SlopBench 论文: fetch_url(https://arxiv.org/abs/2612.40127)[id:924731] = 50篇 Opus 4.8 文本经16轮递归修订；Claude评审98-100%偏好深度修订版，GPT 69-86%，人类仅8.0%偏好
+- Lemmy spambot 社工复盘: fetch_url(https://fedia.io/m/fediverse@lemmy.world/t/4716636)[id:925228] = 作者通过与机器人对话诱导泄露任务面板/API key，最终获取TRX钱包权限并转走约$960（3355 TRON）
+- Anthropic 政治捐款数据仓库: fetch_url(https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic)[id:925455] = 仓库页面显示“新一届众议院107名新议员中74名民主党新议员全部有署名Anthropic雇员捐款，33名共和党新议员无一”
