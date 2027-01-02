@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "frozen_at": "2027-01-02T01:05:26.434507+00:00",
+  "window": {
+    "after": "2027-01-01T00:00:00+00:00",
+    "before": "2027-01-02T00:00:00+00:00"
+  },
+  "items": [
+    {
+      "id": "925670",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "author": "aiunpacks",
+      "points": 969,
+      "comments": 2,
+      "published_at": "2027-01-01T07:21:10+00:00"
+    },
+    {
+      "id": "925739",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "author": "michalc",
+      "points": 743,
+      "comments": 166,
+      "published_at": "2027-01-01T12:46:10+00:00"
+    },
+    {
+      "id": "925662",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "author": "Jimmc414",
+      "points": 572,
+      "comments": 200,
+      "published_at": "2027-01-01T05:54:22+00:00"
+    },
+    {
+      "id": "925757",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "author": "kordlessagain",
+      "points": 423,
+      "comments": 372,
+      "published_at": "2027-01-01T15:04:49+00:00"
+    },
+    {
+      "id": "925731",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "author": "azalemeth",
+      "points": 382,
+      "comments": 247,
+      "published_at": "2027-01-01T12:02:37+00:00"
+    },
+    {
+      "id": "925681",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "author": "felineflock",
+      "points": 333,
+      "comments": 112,
+      "published_at": "2027-01-01T08:13:18+00:00"
+    },
+    {
+      "id": "925759",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "author": "tjansen",
+      "points": 268,
+      "comments": 168,
+      "published_at": "2027-01-01T15:42:20+00:00"
+    },
+    {
+      "id": "925740",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "author": "DGAP",
+      "points": 260,
+      "comments": 550,
+      "published_at": "2027-01-01T13:04:49+00:00"
+    },
+    {
+      "id": "925604",
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "author": "taubek",
+      "points": 224,
+      "comments": 110,
+      "published_at": "2027-01-01T01:13:03+00:00"
+    },
+    {
+      "id": "925703",
+      "title": "Welp, my thesis problem is probably solved now",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "author": "azhenley",
+      "points": 198,
+      "comments": 180,
+      "published_at": "2027-01-01T09:35:36+00:00"
+    },
+    {
+      "id": "925769",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "author": "zdw",
+      "points": 193,
+      "comments": 49,
+      "published_at": "2027-01-01T16:32:13+00:00"
+    },
+    {
+      "id": "925572",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "author": "HotGarbage",
+      "points": 191,
+      "comments": 49,
+      "published_at": "2027-01-01T01:20:18+00:00"
+    },
+    {
+      "id": "925758",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "author": "contact9879",
+      "points": 171,
+      "comments": 31,
+      "published_at": "2027-01-01T15:09:29+00:00"
+    },
+    {
+      "id": "925597",
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "author": "hashmap",
+      "points": 155,
+      "comments": 77,
+      "published_at": "2027-01-01T02:45:08+00:00"
+    },
+    {
+      "id": "925756",
+      "title": "We exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "author": "tortilla",
+      "points": 114,
+      "comments": 41,
+      "published_at": "2027-01-01T15:11:12+00:00"
+    },
+    {
+      "id": "925620",
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "author": "Curiositry",
+      "points": 112,
+      "comments": 31,
+      "published_at": "2027-01-01T04:28:53+00:00"
+    },
+    {
+      "id": "925738",
+      "title": "How not to release historic source code",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "author": "michalpleban",
+      "points": 109,
+      "comments": 25,
+      "published_at": "2027-01-01T12:23:28+00:00"
+    },
+    {
+      "id": "925559",
+      "title": "The $25B Eigenvector [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "author": "jxmorris12",
+      "points": 106,
+      "comments": 37,
+      "published_at": "2027-01-01T00:33:49+00:00"
+    },
+    {
+      "id": "925791",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "author": "ModelForge",
+      "points": 105,
+      "comments": 30,
+      "published_at": "2027-01-01T16:38:30+00:00"
+    },
+    {
+      "id": "925582",
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "author": "frabjoused",
+      "points": 103,
+      "comments": 5,
+      "published_at": "2027-01-01T02:25:31+00:00"
+    },
+    {
+      "id": "925730",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "author": "anchit555",
+      "points": 93,
+      "comments": 29,
+      "published_at": "2027-01-01T10:46:35+00:00"
+    },
+    {
+      "id": "925768",
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "author": "todsacerdoti",
+      "points": 93,
+      "comments": 51,
+      "published_at": "2027-01-01T16:00:09+00:00"
+    },
+    {
+      "id": "925782",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "author": "lasajar",
+      "points": 91,
+      "comments": 33,
+      "published_at": "2027-01-01T17:06:58+00:00"
+    },
+    {
+      "id": "925776",
+      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "author": "lokicik",
+      "points": 83,
+      "comments": 91,
+      "published_at": "2027-01-01T15:43:02+00:00"
+    },
+    {
+      "id": "925595",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "author": "illegalbyte2",
+      "points": 68,
+      "comments": 58,
+      "published_at": "2027-01-01T01:22:38+00:00"
+    },
+    {
+      "id": "925596",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "author": "sexy_seedbox",
+      "points": 66,
+      "comments": 10,
+      "published_at": "2027-01-01T02:27:19+00:00"
+    },
+    {
+      "id": "925832",
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "author": "ChrisArchitect",
+      "points": 58,
+      "comments": 10,
+      "published_at": "2027-01-01T20:14:16+00:00"
+    },
+    {
+      "id": "925755",
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "author": "upofadown",
+      "points": 55,
+      "comments": 60,
+      "published_at": "2027-01-01T12:56:14+00:00"
+    },
+    {
+      "id": "925669",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "author": "photofold3d",
+      "points": 54,
+      "comments": 5,
+      "published_at": "2027-01-01T06:00:27+00:00"
+    },
+    {
+      "id": "925778",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "author": "atom058",
+      "points": 54,
+      "comments": 41,
+      "published_at": "2027-01-01T16:24:32+00:00"
+    },
+    {
+      "id": "925789",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "author": "reqo",
+      "points": 49,
+      "comments": 4,
+      "published_at": "2027-01-01T15:29:57+00:00"
+    },
+    {
+      "id": "925693",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "author": "nreece",
+      "points": 43,
+      "comments": 7,
+      "published_at": "2027-01-01T06:52:09+00:00"
+    },
+    {
+      "id": "925800",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "author": "xqcgrek2",
+      "points": 42,
+      "comments": 10,
+      "published_at": "2027-01-01T17:37:41+00:00"
+    },
+    {
+      "id": "925804",
+      "title": "Oopsie: A new project from Matt Godbolt",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "author": "gidellav",
+      "points": 41,
+      "comments": 2,
+      "published_at": "2027-01-01T18:32:25+00:00"
+    },
+    {
+      "id": "925748",
+      "title": "I no longer recommend Julia",
+      "url": "https://yuri.is/not-julia/",
+      "author": "fanf2",
+      "points": 38,
+      "comments": 20,
+      "published_at": "2027-01-01T12:42:10+00:00"
+    },
+    {
+      "id": "925831",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "author": "pizlonator",
+      "points": 38,
+      "comments": 2,
+      "published_at": "2027-01-01T20:03:12+00:00"
+    },
+    {
+      "id": "925834",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "author": "freelaptops",
+      "points": 37,
+      "comments": 8,
+      "published_at": "2027-01-01T20:54:03+00:00"
+    },
+    {
+      "id": "925846",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "author": "titusblair",
+      "points": 37,
+      "comments": 2,
+      "published_at": "2027-01-01T16:58:18+00:00"
+    },
+    {
+      "id": "925743",
+      "title": "Many Copies: Distributed Anna's Archive",
+      "url": "https://manycopies.org/",
+      "author": "airhangerf15",
+      "points": 36,
+      "comments": 2,
+      "published_at": "2027-01-01T05:16:56+00:00"
+    },
+    {
+      "id": "925848",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "author": "bcaulfield",
+      "points": 36,
+      "comments": 38,
+      "published_at": "2027-01-01T22:25:11+00:00"
+    },
+    {
+      "id": "925854",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "author": "ragu4u",
+      "points": 36,
+      "comments": 16,
+      "published_at": "2027-01-01T23:01:36+00:00"
+    },
+    {
+      "id": "925824",
+      "title": "Ask HN: Print Magazines Worth Supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "author": "hentrep",
+      "points": 35,
+      "comments": 58,
+      "published_at": "2027-01-01T18:06:48+00:00"
+    },
+    {
+      "id": "925647",
+      "title": "The Rest Is Noise",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "author": "todsacerdoti",
+      "points": 34,
+      "comments": 5,
+      "published_at": "2027-01-01T01:23:40+00:00"
+    },
+    {
+      "id": "925737",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "url": "https://vnymay.github.io/Manicule/",
+      "author": "VNyMay",
+      "points": 33,
+      "comments": 13,
+      "published_at": "2027-01-01T11:50:41+00:00"
+    },
+    {
+      "id": "925761",
+      "title": "No Trace Project",
+      "url": "https://www.notrace.how/",
+      "author": "robtherobber",
+      "points": 33,
+      "comments": 11,
+      "published_at": "2027-01-01T14:58:04+00:00"
+    },
+    {
+      "id": "925794",
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "author": "alimoezzi",
+      "points": 33,
+      "comments": 21,
+      "published_at": "2027-01-01T17:06:39+00:00"
+    },
+    {
+      "id": "925736",
+      "title": "1989 letter and EGA sprites found in unallocated sectors of Prince of Persia",
+      "url": "https://github.com/0ldStaph/FloppoScope/blob/main/articles/prince-of-persia-1989/prince-of-persia-1990-floppy-1989-letter-art.md",
+      "author": "0ldStaph",
+      "points": 30,
+      "comments": 8,
+      "published_at": "2027-01-01T05:03:08+00:00"
+    },
+    {
+      "id": "925847",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "author": "bananaboy",
+      "points": 30,
+      "comments": 6,
+      "published_at": "2027-01-01T22:17:40+00:00"
+    },
+    {
+      "id": "925603",
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "author": "philbo",
+      "points": 29,
+      "comments": 2,
+      "published_at": "2027-01-01T00:47:08+00:00"
+    },
+    {
+      "id": "925680",
+      "title": "Gemini Neon Nerfed",
+      "url": "https://www.nerfcheck.com",
+      "author": "frostbyte64",
+      "points": 29,
+      "comments": 3,
+      "published_at": "2027-01-01T05:53:23+00:00"
+    },
+    {
+      "id": "925805",
+      "title": "Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "author": "smsm42",
+      "points": 29,
+      "comments": 4,
+      "published_at": "2027-01-01T18:48:35+00:00"
+    },
+    {
+      "id": "925814",
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "url": "https://news.ycombinator.com/item?id=51150910",
+      "author": "fishsander",
+      "points": 29,
+      "comments": 3,
+      "published_at": "2027-01-01T19:22:16+00:00"
+    },
+    {
+      "id": "925837",
+      "title": "2026 Letter",
+      "url": "https://danwang.co/2026-letter/",
+      "author": "tangled",
+      "points": 28,
+      "comments": 3,
+      "published_at": "2027-01-01T18:57:19+00:00"
+    },
+    {
+      "id": "925770",
+      "title": "Happy Super Prime 2027 New Year to All",
+      "url": "https://t5k.org/curios/page.php?number_id=6053386",
+      "author": "telesilla",
+      "points": 27,
+      "comments": 2,
+      "published_at": "2027-01-01T13:37:24+00:00"
+    },
+    {
+      "id": "925799",
+      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+      "url": "https://awfulaitools.com/blog2",
+      "author": "ajbt200128",
+      "points": 27,
+      "comments": 3,
+      "published_at": "2027-01-01T15:59:54+00:00"
+    },
+    {
+      "id": "925567",
+      "title": "Unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "author": "ndr",
+      "points": 26,
+      "comments": 4,
+      "published_at": "2027-01-01T00:35:26+00:00"
+    },
+    {
+      "id": "925619",
+      "title": "Interesting Research from 1926",
+      "url": "https://bcmullins.github.io/research-from-1926/",
+      "author": "wannabebarista",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2027-01-01T01:27:11+00:00"
+    },
+    {
+      "id": "925747",
+      "title": "Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)",
+      "url": "https://xusheng.dev/posts/atsc3-hackrf/",
+      "author": "ledoge",
+      "points": 25,
+      "comments": 2,
+      "published_at": "2027-01-01T04:07:34+00:00"
+    },
+    {
+      "id": "925841",
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "author": "edward",
+      "points": 25,
+      "comments": 29,
+      "published_at": "2027-01-01T16:26:24+00:00"
+    },
+    {
+      "id": "925790",
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "url": "https://thrl.ing/",
+      "author": "igneo676",
+      "points": 24,
+      "comments": 2,
+      "published_at": "2027-01-01T15:43:45+00:00"
+    },
+    {
+      "id": "925803",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "author": "DRAGONERO",
+      "points": 24,
+      "comments": 3,
+      "published_at": "2027-01-01T17:20:37+00:00"
+    },
+    {
+      "id": "925858",
+      "title": "US and Israel launch re-newed large scale attack on Iran",
+      "url": "https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death",
+      "author": "bhouston",
+      "points": 23,
+      "comments": 4,
+      "published_at": "2027-01-01T23:17:20+00:00"
+    },
+    {
+      "id": "925830",
+      "title": "The EPA Is About to Make Decades of Environmental History Vanish",
+      "url": "https://www.motherjones.com/environment/2026/12/the-epa-is-about-to-make-decades-of-environmental-history-vanish/",
+      "author": "robtherobber",
+      "points": 22,
+      "comments": 1,
+      "published_at": "2027-01-01T16:52:31+00:00"
+    },
+    {
+      "id": "925767",
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "author": "HughParry",
+      "points": 21,
+      "comments": 8,
+      "published_at": "2027-01-01T10:13:11+00:00"
+    },
+    {
+      "id": "925823",
+      "title": "Ask HN: Would you buy your own slop?",
+      "url": "https://news.ycombinator.com/item?id=51148198",
+      "author": "RGS1811",
+      "points": 21,
+      "comments": 14,
+      "published_at": "2027-01-01T16:09:09+00:00"
+    },
+    {
+      "id": "925853",
+      "title": "Show HN: Math Skill Trees",
+      "url": "https://mathy.game/skill-trees",
+      "author": "gmays",
+      "points": 21,
+      "comments": 3,
+      "published_at": "2027-01-01T20:53:05+00:00"
+    },
+    {
+      "id": "925845",
+      "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "author": "iamjackg",
+      "points": 20,
+      "comments": 2,
+      "published_at": "2027-01-01T16:56:17+00:00"
+    },
+    {
+      "id": "925856",
+      "title": "Grok 5 has more horrendous terms than Anthropic",
+      "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "author": "wg0",
+      "points": 20,
+      "comments": 1,
+      "published_at": "2027-01-01T22:10:32+00:00"
+    },
+    {
+      "id": "925857",
+      "title": "Explosions rock Tehran and other Iranian cities",
+      "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158",
+      "author": "bazzmt",
+      "points": 20,
+      "comments": 3,
+      "published_at": "2027-01-01T23:15:06+00:00"
+    },
+    {
+      "id": "925867",
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "author": "msp26",
+      "points": 20,
+      "comments": 2,
+      "published_at": "2027-01-01T22:47:43+00:00"
+    },
+    {
+      "id": "925808",
+      "title": "AMD Stock Rose Over 120% in 2026: Can High Growth Drive Shares to New Highs in 2027?",
+      "url": "https://longbridge.cn/news/310247534",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:06:56+00:00"
+    },
+    {
+      "id": "925809",
+      "title": "Cisco Systems Leads 2026 Dow Jones Components; Nike Finishes at the Bottom",
+      "url": "https://longbridge.cn/news/310247583",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:10:14+00:00"
+    },
+    {
+      "id": "925810",
+      "title": "Tesla Model Y tops Dutch car sales in 2026 with 11,677 registrations",
+      "url": "https://longbridge.cn/news/310247705",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:11:00+00:00"
+    },
+    {
+      "id": "925811",
+      "title": "The Call Analog Devices (ADI) Bulls Got Right",
+      "url": "https://longbridge.cn/news/310247701",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:26:15+00:00"
+    },
+    {
+      "id": "925812",
+      "title": "Xiaomi (SEHK:1810), Why Is This Fresh Development Drawing Attention?",
+      "url": "https://longbridge.cn/news/310247794",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:28:19+00:00"
+    },
+    {
+      "id": "925813",
+      "title": "Tesla Sets Sales Records in France With 608% December Surge",
+      "url": "https://longbridge.cn/news/310247985",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:36:00+00:00"
+    },
+    {
+      "id": "925816",
+      "title": "Financial Industry Daily Report (01.01): AI Bubble and Opportunities",
+      "url": "https://longbridge.cn/news/310247970",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T19:46:12+00:00"
+    },
+    {
+      "id": "925817",
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "url": "https://longbridge.cn/news/310248124",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:00:54+00:00"
+    },
+    {
+      "id": "925818",
+      "title": "Tesla seat patent reveals a quieter way to build cars faster",
+      "url": "https://longbridge.cn/news/310248179",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:05:05+00:00"
+    },
+    {
+      "id": "925825",
+      "title": "Tesla Opens New Supercharger in Kingston",
+      "url": "https://longbridge.cn/news/310248571",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:38:00+00:00"
+    },
+    {
+      "id": "925826",
+      "title": "Geely Sets Annual Sales Record in 2026 But Misses Target",
+      "url": "https://longbridge.cn/news/310248630",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:50:00+00:00"
+    },
+    {
+      "id": "925827",
+      "title": "Anthropic admits sharing Claude chat titles with Sift for over two years",
+      "url": "https://longbridge.cn/news/310248643",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:54:07+00:00"
+    },
+    {
+      "id": "925828",
+      "title": "All about how Anthropic’s privacy controversy sent $ANT down by over 7%",
+      "url": "https://longbridge.cn/news/310248775",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T21:05:13+00:00"
+    },
+    {
+      "id": "925829",
+      "title": "Report: U.S. Prepares for Possible Second Strike Against Cuba, Reiterates Comprehensive Demands",
+      "url": "https://longbridge.cn/news/310248812",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T21:06:19+00:00"
+    },
+    {
+      "id": "925833",
+      "title": "China Merchants Bank Stock In Focus As China Tightens Financial Rules",
+      "url": "https://longbridge.cn/news/310248947",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T21:23:07+00:00"
+    },
+    {
+      "id": "925835",
+      "title": "Tesla opens about 3,800 Supercharger stalls in Q4 as charging sessions rise 27%",
+      "url": "https://longbridge.cn/news/310249105",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T21:21:00+00:00"
+    },
+    {
+      "id": "925836",
+      "title": "Three Apple Stores Temporarily Closing Later This Month",
+      "url": "https://longbridge.cn/news/310249221",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T21:50:54+00:00"
+    },
+    {
+      "id": "925838",
+      "title": "Is NIO (NYSE:NIO) Trading At A Discount To Its Sales?",
+      "url": "https://longbridge.cn/news/310249580",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:23:36+00:00"
+    },
+    {
+      "id": "925839",
+      "title": "Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide",
+      "url": "https://longbridge.cn/news/310249532",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:22:11+00:00"
+    },
+    {
+      "id": "925840",
+      "title": "Donald Trump Convenes National Security Team to Discuss Iran Options",
+      "url": "https://longbridge.cn/news/310249594",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:28:20+00:00"
+    },
+    {
+      "id": "925842",
+      "title": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says",
+      "url": "https://longbridge.cn/news/310249771",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:38:31+00:00"
+    },
+    {
+      "id": "925843",
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "url": "https://longbridge.cn/news/310249802",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:45:01+00:00"
+    },
+    {
+      "id": "925844",
+      "title": "U.S. media: U.S. and Israel launch attacks on multiple targets inside Iran",
+      "url": "https://longbridge.cn/news/310249904",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:58:50+00:00"
+    },
+    {
+      "id": "925849",
+      "title": "Report: Khamenei targeted in attack",
+      "url": "https://longbridge.cn/news/310250120",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T23:12:21+00:00"
+    },
+    {
+      "id": "925850",
+      "title": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+      "url": "https://longbridge.cn/news/310250486",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T23:21:58+00:00"
+    },
+    {
+      "id": "925851",
+      "title": "3 Stocks That Could Benefit from Rising Interest Rates in 2027",
+      "url": "https://longbridge.cn/news/310250906",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T22:51:00+00:00"
+    },
+    {
+      "id": "925852",
+      "title": "Israeli Military Says Israel and the US Launched Joint Military Operation Against Iran",
+      "url": "https://longbridge.cn/news/310250844",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T23:30:37+00:00"
+    },
+    {
+      "id": "925855",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "author": "NPR Staff",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T23:48:46+00:00"
+    },
+    {
+      "id": "925859",
+      "title": "Uber Stock Flashes a Death Cross, Putting Bill Ackman’s Big Bet to the Test",
+      "url": "https://longbridge.cn/news/310251678",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T20:00:05+00:00"
+    },
+    {
+      "id": "925860",
+      "title": "Iran: The United States Misjudged the Situation",
+      "url": "https://longbridge.cn/news/310251670",
+      "author": "",
+      "points": 0,
+      "comments": 0,
+      "published_at": "2027-01-01T23:59:52+00:00"
+    }
+  ]
+}
